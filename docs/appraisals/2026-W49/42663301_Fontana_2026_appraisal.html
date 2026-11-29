@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eplontersen for Transthyretin Amyloid Cardiomyopathy.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Eplontersen for Transthyretin Amyloid Cardiomyopathy.</h1>
+<h1>批判性評讀：Eplontersen 用於轉甲狀腺素類澱粉心肌病變（CARDIO-TTRansform）</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Eplontersen for Transthyretin Amyloid Cardiomyopathy</li>
+<li><strong>期刊</strong>：N Engl J Med 2026;395:2098–109，DOI 10.1056/NEJMoa2608510，PMID 42663301 [文內]</li>
+<li><strong>試驗名稱</strong>：CARDIO-TTRansform（NCT04136171）。第 3 期、國際多中心（130 個中心、20 國）、雙盲、安慰劑對照 RCT</li>
+<li><strong>路由判斷</strong>：RCT。執行 SKILL-A 主流程，並加上 A1 的事件驅動複合終點／recurrent-event 相關評估</li>
+<li><strong>輸入限制</strong>：本文為 PDF 轉出的 markdown，另有 7 張正文圖頁 PNG 與 3 張 supplement 圖頁 PNG，已全部讀取。Supplement 的 CONSORT 圖（Figure S2）在 markdown 中只剩空白圖框，也沒有提供圖頁 PNG。[限制：無法核對 CONSORT 流程圖的各階段人數]</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Ahmad Masri，Oregon Health &amp; Science University 心臟科 [文內]。也是本試驗 rationale/design 論文的第一作者（Circ Heart Fail 2026;19:e014205）[文內：Supplement 參考文獻 1]。</li>
+<li><strong>共同第一作者與核心作者</strong>：
+<ul>
+<li>Marianna Fontana 與 Julian Gillmore 來自 UCL 國家類澱粉中心（National Amyloidosis Centre）。</li>
+<li>Mathew Maurer 來自 Columbia 大學。</li>
+<li>Scott Solomon 與 Brian Claggett 來自 Brigham and Women's Hospital。</li>
+<li>Pablo García-Pavía 來自 Madrid Puerta de Hierro。[文內]</li>
+</ul>
+</li>
+<li><strong>團隊過往研究</strong>（引自本文 supplement Table S2 的參考文獻）：
+<ul>
+<li>Maurer 為 ATTR-ACT（tafamidis，NEJM 2018）第一作者。</li>
+<li>Gillmore 為 ATTRibute-CM（acoramidis，NEJM 2024）第一作者。</li>
+<li>Fontana 為 HELIOS-B（vutrisiran，NEJM 2025）第一作者，也是本試驗基線特徵論文（Eur J Heart Fail 2026）第一作者。[文內]</li>
+<li>García-Pavía 另以第一作者在 Nature Medicine 發表本試驗「依背景 stabilizer 使用分層」的次要分析；Gillmore 另在 JAMA 發表 gene silencer 結局試驗統合分析。[外部：搜尋結果]</li>
+<li><strong>評論</strong>：這是 ATTR-CM 領域的核心 KOL 團隊，幾乎主導了所有樞紐試驗。好處是專業度高；風險是同一批人同時是競爭藥物（tafamidis、acoramidis、vutrisiran）樞紐試驗的主導者，Discussion 對「與 HELIOS-B 方向一致」的詮釋可能帶有既定框架。</li>
+</ul>
+</li>
+<li><strong>贊助商參與程度</strong>：
+<ul>
+<li>5 位作者為贊助商員工：Conrad、Chen（AstraZeneca）；Yang、Brice、Tsimikas（Ionis）。[文內]</li>
+<li>試驗由科學顧問委員會與 Ionis 共同設計，protocol 修訂有 AZ／Ionis 參與。資料分析由贊助商執行，再由 Brigham 學術核心實驗室「獨立驗證」。</li>
+<li>但 Solomon 本人是作者，也是本試驗 echo core lab 主持人 [文內：Supplement Central Core Imaging Laboratories]，Claggett 同屬 Brigham，所謂「獨立」驗證的獨立性有限。</li>
+<li>稿件由 AstraZeneca 付費的醫學寫手協助撰寫。[文內]</li>
+</ul>
+</li>
+<li><strong>利益揭露</strong>：個別作者的 disclosure form 只在 NEJM.org 提供，markdown 未保留。[無法取得]</li>
+<li><strong>作者立場史</strong>：多位作者先前論文的立場是「silencer 與 stabilizer 作用於同一路徑的不同位置，合併使用可能有益」（Discussion 也這樣寫）。本次結果與此相反，作者轉而提出「stabilizer 已抑制類澱粉形成後，silencer 無額外益處」。這是事後重新詮釋，不是原先假說。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received／Accepted date</strong>：markdown 未保留。[無法取得]</li>
+<li><strong>時程</strong>：線上發表 2026-08-28，與 ESC Congress 2026 Hot Line 同步 [文內／外部：ESC 新聞稿]。Topline「未達主要終點」新聞約在 2026-07-22 出現 [外部：AJMC]，所以從 topline 到全文刊出約 5 週。這是 NEJM 配合大會的快速審查流程，該期刊平均審查天數 [無法取得]。</li>
+<li><strong>期刊屬性</strong>：NEJM，2025 JIF 84.5（JCR 2026）[外部：Wolters Kluwer/Ovid 期刊頁，非 Clarivate 原始來源]，屬 Q1。Open Access 狀態 [無法取得]。</li>
+<li><strong>投稿性質</strong>：Original Article，非邀稿。</li>
+</ul>
+<h3>3. 研究背景（僅依文內）</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>ATTR-CM 是進行性、致命的限制型心肌病變。</li>
+<li>Tafamidis、acoramidis（stabilizer）與 vutrisiran（siRNA silencer）都已有結局試驗證據，但殘餘死亡與事件率仍高。</li>
+<li>Eplontersen 是 GalNAc 接合的 2′-MOE 反義寡核苷酸，已依 NEURO-TTRansform 結果核准用於 ATTRv 多發性神經病變（該試驗對照為歷史安慰劑組）。[文內]</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：Eplontersen 對 ATTR-CM 心血管結局的效果未知，在已使用 stabilizer 的背景下是否有加成效果也未知。</li>
+<li><strong>研究問題</strong>：在標準治療（允許 stabilizer）之上，eplontersen 是否能降低心血管死亡與反覆心血管事件的總負荷？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：18–90 歲 ATTRwt 或 ATTRv 心肌病變，條件為：
+<ul>
+<li>心室中隔 &gt;12 mm</li>
+<li>NYHA I–III，且有心衰竭病史</li>
+<li>NT-proBNP ≥600 pg/mL（心房顫動者 ≥1200）</li>
+<li>6MWD ≥100 m，eGFR ≥30</li>
+</ul>
+</li>
+<li><strong>I</strong>：Eplontersen 45 mg 皮下注射，每 4 週一次，共 140 週，加上每日建議量維生素 A。</li>
+<li><strong>C</strong>：安慰劑。兩組都允許使用並在試驗中開始 TTR stabilizer（主要是 tafamidis）。</li>
+<li><strong>O（主要）</strong>：140 週內心血管死亡與反覆心血管臨床事件的累積複合終點。事件包括：
+<ul>
+<li>心衰竭住院、MI、中風、TIA、心律不整住院</li>
+<li>需靜脈利尿劑的心衰竭急診或門診</li>
+<li>心臟移植、LVAD 與死因不明者視同 CV 死亡</li>
+</ul>
+</li>
+<li><strong>O（次要，依階層順序）</strong>：
+<ol>
+<li>6MWD 變化</li>
+<li>KCCQ-OS 變化</li>
+<li>反覆 CV 事件</li>
+<li>第 160 週全死因死亡</li>
+<li>第 140 週全死因死亡</li>
+<li>基線使用 stabilizer 亞組的主要終點</li>
+<li>第 160 週 CV 死亡</li>
+<li>第 140 週 CV 死亡</li>
+</ol>
+</li>
+</ul>
+<p><strong>設計細節</strong></p>
+<ul>
+<li><strong>隨機化</strong>：IWRS 1:1，依 NYHA（I/II vs III）、基因型、6MWD（≤350 vs &gt;350 m）、基線 stabilizer 使用分層。</li>
+<li><strong>盲法與判定</strong>：雙盲；CEC 在不知分組下判定所有死亡與 CV 事件；DSMB 獨立。</li>
+<li><strong>收案</strong>：2020 年 3 月至 2023 年 7 月；篩檢 2337 人，隨機分派 1438 人，1432 人接受至少一劑並納入分析。</li>
+<li><strong>主要分析</strong>：LWYY（modified Andersen–Gill，robust variance），共變數為 4 個分層因子加 log NT-proBNP。
+<ul>
+<li>治療中斷與開始使用 stabilizer 採 treatment-policy（事件照算）。</li>
+<li>非 CV 死亡採 hypothetical strategy（設限）。</li>
+</ul>
+</li>
+<li><strong>6MWD／KCCQ 分析</strong>：ANCOVA 加 pattern-mixture 多重插補。死亡以同組同訪視觀察值最差 20% 插補；因 AE 或疾病進展停藥者採 copy-reference。[文內與 Supplement Statistical Methods]</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">Eplontersen（n=715）</th>
+<th style="text-align:right">安慰劑（n=717）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>血清 TTR</strong>：循環中 TTR 濃度，藥效學指標</td>
+<td style="text-align:right">第 140 週觀察平均 <strong>−69.7%</strong></td>
+<td style="text-align:right">圖讀約 <strong>＋5%</strong>（Fig S4A）</td>
+<td style="text-align:right">校正安慰劑後 <strong>−77.2%</strong>（−81.4 to −72.9）</td>
+<td style="text-align:right">未報告</td>
+<td>第 13 週即降約 60%，之後持平；藥理作用確實達成</td>
+</tr>
+<tr>
+<td><strong>NT-proBNP</strong>：心臟壁張力指標</td>
+<td style="text-align:right">正文 <strong>＋14.8%</strong>（8.3 to 21.7）；Fig S4B 圖讀約 ＋7%</td>
+<td style="text-align:right">Fig S4B 圖讀約 <strong>＋24%</strong></td>
+<td style="text-align:right">LSM <strong>−15.7%</strong>（−21.6 to −9.4）</td>
+<td style="text-align:right">未報告</td>
+<td>兩組都上升，eplontersen 較少；正文與圖數字不一致（見下）</td>
+</tr>
+<tr>
+<td><strong>主要複合終點</strong>：CV 死亡＋反覆 CV 事件總數</td>
+<td style="text-align:right"><strong>381 件</strong>／210 人（29.4%）</td>
+<td style="text-align:right"><strong>392 件</strong>／231 人（32.2%）</td>
+<td style="text-align:right">RR <strong>0.89</strong>（0.73 to 1.09）</td>
+<td style="text-align:right"><strong>0.28</strong></td>
+<td>未達顯著；CI 同時含 1.0 與設計假設 0.80</td>
+</tr>
+<tr>
+<td>CV 死亡（主要終點組成）</td>
+<td style="text-align:right">74</td>
+<td style="text-align:right">70</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>主要終點內 CV 死亡無差異</td>
+</tr>
+<tr>
+<td>CV 臨床事件（主要終點組成）</td>
+<td style="text-align:right">307</td>
+<td style="text-align:right">322</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>僅少 15 件</td>
+</tr>
+<tr>
+<td><strong>6MWD</strong>（6-minute walk distance）：6 分鐘行走距離</td>
+<td style="text-align:right"><strong>−27.5 m</strong></td>
+<td style="text-align:right"><strong>−47.3 m</strong></td>
+<td style="text-align:right"><strong>19.7 m</strong>（9.9 to 29.6）</td>
+<td style="text-align:right">未報告（階層已中斷）</td>
+<td>名目上衰退較少，點估計低於常用 MCID</td>
+</tr>
+<tr>
+<td><strong>KCCQ-OS</strong>：心肌病變生活品質總分（0–100）</td>
+<td style="text-align:right"><strong>−5.4</strong></td>
+<td style="text-align:right"><strong>−9.4</strong></td>
+<td style="text-align:right"><strong>4.0</strong>（2.0 to 6.0）</td>
+<td style="text-align:right">未報告</td>
+<td>名目差異，點估計未達 5 分 MCID</td>
+</tr>
+<tr>
+<td>反覆 CV 事件（第 140 週，死亡設限）</td>
+<td style="text-align:right">307 件／180 人（25.2%）</td>
+<td style="text-align:right">323 件／204 人（28.5%）</td>
+<td style="text-align:right">RR 0.88（0.71 to 1.10）</td>
+<td style="text-align:right">未報告</td>
+<td>與主要終點一致，CI 跨 1</td>
+</tr>
+<tr>
+<td>全死因死亡，第 160 週</td>
+<td style="text-align:right">126（17.6%）</td>
+<td style="text-align:right">147（20.5%）</td>
+<td style="text-align:right">HR 0.78（0.61 to 0.99）</td>
+<td style="text-align:right">未報告</td>
+<td>名目顯著，不可視為證實</td>
+</tr>
+<tr>
+<td>全死因死亡，第 140 週</td>
+<td style="text-align:right">111（15.5%）</td>
+<td style="text-align:right">130（18.1%）</td>
+<td style="text-align:right">HR 0.77（0.60 to 0.99）</td>
+<td style="text-align:right">未報告</td>
+<td>ARD −2.6 個百分點 [自行計算]；名目</td>
+</tr>
+<tr>
+<td><strong>非 CV 死亡</strong>（第 140 週）：全死因減 CV 死亡</td>
+<td style="text-align:right"><strong>26</strong></td>
+<td style="text-align:right"><strong>44</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>[自行計算] 死亡差異幾乎全來自非 CV 死亡</td>
+</tr>
+<tr>
+<td>CV 死亡，第 140 週（含設限後）</td>
+<td style="text-align:right">85（11.9%）</td>
+<td style="text-align:right">86（12.0%）</td>
+<td style="text-align:right">HR 0.88（0.65 to 1.18）</td>
+<td style="text-align:right">未報告</td>
+<td>心血管死亡完全沒有分離</td>
+</tr>
+<tr>
+<td>基線使用 stabilizer 亞組：主要終點</td>
+<td style="text-align:right">209 件／105 of 410 人</td>
+<td style="text-align:right">171 件／107 of 409 人</td>
+<td style="text-align:right">RR <strong>1.14</strong>（0.85 to 1.53）</td>
+<td style="text-align:right">未報告</td>
+<td>點估計偏向安慰劑較好</td>
+</tr>
+<tr>
+<td>基線未用 stabilizer 亞組：主要終點</td>
+<td style="text-align:right">172 件／305 人</td>
+<td style="text-align:right">221 件／308 人</td>
+<td style="text-align:right">RR <strong>0.71</strong>（0.54 to 0.93）</td>
+<td style="text-align:right">P_int 未報告（估約 0.02 [自行計算]）</td>
+<td>僅供假說生成，見 D 節</td>
+</tr>
+<tr>
+<td>NAC stage 1</td>
+<td style="text-align:right">142 件／434 人</td>
+<td style="text-align:right">223 件／462 人</td>
+<td style="text-align:right">RR 0.63（0.47 to 0.84）</td>
+<td style="text-align:right">P_int 未報告</td>
+<td>未校正多重比較</td>
+</tr>
+<tr>
+<td>NAC stage 2</td>
+<td style="text-align:right">170 件／209 人</td>
+<td style="text-align:right">119 件／192 人</td>
+<td style="text-align:right">RR 1.20（0.84 to 1.73）</td>
+<td style="text-align:right">未報告</td>
+<td>方向相反</td>
+</tr>
+<tr>
+<td>NAC stage 3</td>
+<td style="text-align:right">69 件／72 人</td>
+<td style="text-align:right">50 件／63 人</td>
+<td style="text-align:right">RR 1.16（0.72 to 1.86）</td>
+<td style="text-align:right">未報告</td>
+<td>方向相反，CI 很寬</td>
+</tr>
+<tr>
+<td>嚴重不良事件</td>
+<td style="text-align:right">413（57.8%）</td>
+<td style="text-align:right">426（59.4%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">描述性</td>
+<td>沒有明確組間差異</td>
+</tr>
+<tr>
+<td>血小板 AESI（&lt;25×10⁹/L 等）</td>
+<td style="text-align:right">1（0.1%）</td>
+<td style="text-align:right">4（0.6%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">描述性</td>
+<td>沒有 inotersen 式血小板低下訊號</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表格補充</strong></p>
+<ul>
+<li><strong>事件分布</strong>：主要終點「有事件的人數」少 21 人，但事件總數只少 11 件，表示 eplontersen 組有事件者平均事件數較多（1.81 vs 1.70 件／人）[自行計算]。粗事件率比約 0.533 vs 0.547（約 0.97）[自行計算]，比 LWYY 校正後的 0.89 更接近 1。差距來自追蹤時間（安慰劑組不完整追蹤 4.7% vs 2.6%）與共變數校正，校正後 RR 的穩健性值得注意。</li>
+<li><strong>NT-proBNP 數字矛盾</strong>：正文寫 eplontersen 組觀察幾何平均變化為 ＋14.8%，但 Figure S4B 第 140 週的點約落在 ＋7%（CI 約 ＋3 到 ＋13），安慰劑約 ＋24%。用圖讀數換算的校正差約 −13%，與正文 −15.7% 較吻合；用 ＋14.8% 換算只有約 −7%。正文與 supplement 圖不一致，可能是正文誤植。</li>
+<li><strong>不良事件不平衡</strong>（Table S4，描述性、未檢定）：eplontersen 組心房顫動（24.6% vs 20.4%）、痛風（13.4% vs 8.8%）、急性腎損傷（10.9% vs 8.1%）、泌尿道感染（15.7% vs 12.8%）數值較高；心衰竭 AE 較低（31.5% vs 35.0%）。心律不整住院本身是主要終點的組成，AF 不平衡可能抵銷心衰竭事件的減少。</li>
+<li><strong>停藥與 drop-in 治療</strong>：因 AE 停藥 6.4% vs 7.4%。兩組各有 174 人（各佔基線未用 stabilizer 者的約 57%）在試驗中開始使用 tafamidis，中位約第 480–500 天 [Supplement Table S1]。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：
+<ul>
+<li>Eplontersen 未降低主要終點。</li>
+<li>名目上延緩 6MWD 與 KCCQ 衰退。</li>
+<li>基線已使用 stabilizer 者「看不到額外益處」，未用者「似有益處」，方向與 HELIOS-B 一致。</li>
+</ul>
+</li>
+<li><strong>作者的解釋</strong>：
+<ul>
+<li>背景治療進步，包括 stabilizer、SGLT2i、MRA 使用率高於 HELIOS-B 與 ATTRibute-CM。</li>
+<li>納入較晚期病人，例如 NAC stage 3 與 NT-proBNP &gt;8500。</li>
+</ul>
+</li>
+<li><strong>作者列出的限制</strong>：非白人、女性、ATTRv 比例低；stabilizer 非隨機分派；以 tafamidis 為主，難以外推到 acoramidis。</li>
+<li><strong>[評估] 限制段避重就輕的地方</strong>：
+<ol>
+<li>未提主要終點的事件定義在 2025 年 4 月（Amendment 10）才修改（排除門診處理的心律不整），stabilizer 亞組也是那時才加入次要終點。</li>
+<li>未提全死因死亡差異幾乎全來自非 CV 死亡。</li>
+<li>未提 drop-in tafamidis 使「未用 stabilizer 亞組」實際上大半成為合併治療比較。</li>
+<li>Discussion 以「suggest no additional clinical benefit … once suppression … achieved through stabilization」作結論性陳述，超出非隨機、未報告交互作用檢定的亞組所能支持的程度。</li>
+</ol>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>同期 editorial</strong>：在 NEJM、PubMed 與一般網路搜尋中，都沒有找到針對本文的同期 NEJM editorial（10.1056/NEJMe…）或 commentary。[無法取得]——未發現同期 editorial 或公開評論，因此沒有可用 <code>fetch_editorial.py</code> 抓取全文的 DOI。</li>
+<li><strong>相關的同期同儕審查出版物</strong>（非 editorial，僅取得新聞摘要，未讀全文）：
+<ul>
+<li><strong>Gillmore JD 等，JAMA 2026</strong>（DOI 10.1001/jama.2026.17246）：合併 HELIOS-B 與 CARDIO-TTRansform（n=2086，試驗層級資料）。
+<ul>
+<li>全死因死亡＋CV 事件：RR 0.81（0.69–0.94）</li>
+<li>未用 stabilizer：RR 0.69（0.57–0.85）</li>
+<li>已用 stabilizer：RR 0.97（0.77–1.23）</li>
+<li>異質性 P=0.03</li>
+<li>[外部：AJMC 2026-10-15 新聞摘要]</li>
+<li>注意：作者群與本文高度重疊，而且統合本身包含本試驗，不構成獨立驗證。</li>
+</ul>
+</li>
+<li><strong>García-Pavía 等，Nature Medicine</strong>：本試驗依背景 stabilizer 分層的次要分析。[外部：搜尋結果；全文未取得]</li>
+</ul>
+</li>
+<li><strong>獨立專家意見</strong>（僅一則，經新聞轉述，權重低）：前 ACC 理事長 Christopher Kramer 在 Healio 的引述，認為陰性結果主要源自背景治療進步，「有了有效療法後，二線、三線療法更難證明益處」，並建議找出可能的 super-responder。[外部：Healio 2026-08-28，二手新聞引述]</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用本研究結論的情境</strong>：已在使用 tafamidis 的 ATTR-CM 病人（NYHA I–III），不應期待加上 eplontersen 能降低 CV 死亡或事件。這一點是本試驗主要終點與亞組都支持的。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ol>
+<li>不要依「未用 stabilizer 亞組 RR 0.71」或「NAC stage 1 RR 0.63」把 eplontersen 當作 ATTR-CM 的單一療法首選。已有結局試驗正面結果的 tafamidis、acoramidis、vutrisiran 應優先。</li>
+<li>不要引用全死因死亡 HR 0.77 作為存活益處的證據。</li>
+<li>女性（n=135）、非白人、ATTRv 的資料有限。</li>
+</ol>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>ATTR-CM 的疾病修飾治療仍以有正面樞紐試驗的藥物為主。Eplontersen 目前只在 ATTRv 合併多發性神經病變時，有核准適應症作為神經病變治療。</li>
+<li>ATTRv 混合表型、為神經病變使用 eplontersen 的病人：本試驗顯示心臟方面安全（SAE、血小板 AESI 無不利訊號），但未證實心臟結局益處；是否併用 tafamidis 應另行評估。</li>
+<li>使用 eplontersen 時留意腎功能、尿酸／痛風與 AF 的數值性增加（描述性訊號），並持續補充維生素 A。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>「eplontersen 加在以 tafamidis 為主的現代標準治療上，沒有大幅 CV 結局益處」：<strong>中至強</strong>。大型、雙盲、事件數充足，但 CI 仍無法排除約 27% 的相對降低。</li>
+<li>「單一療法有益」或「降低死亡」：<strong>弱</strong>，屬假說生成。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數演變</strong>（Protocol 查核）：
+<ul>
+<li>原始 protocol（2019-08-28）：690 人、80% power，主要分析為 Finkelstein–Schoenfeld 階層式複合終點，治療 120 週，第 61 週以 6MWT 做期中分析（alpha 0.01）。[Protocol p.63–64]</li>
+<li>Amendment 3（2020-12）：改為 Andersen-Gill／LWYY 並移除期中分析。</li>
+<li>Amendment 5（2022-05）：增為 1000 人、140 週。</li>
+<li>Amendment 6（2022-09）：增為 1400 人。[Protocol p.195]</li>
+<li>最終假設：20% 相對降低、85% power。[Protocol Amendment 10 p.76]</li>
+<li>正文假設安慰劑組 CV 死亡率 8.7%、CV 事件 0.476 件／人、退出 15%；protocol 寫的是 5–10% dropout，兩者略有出入。</li>
+<li>實際安慰劑組 CV 死亡（主要終點內）70/717＝9.8%，CV 事件 322/717＝0.45 件／人 [自行計算]，事件率假設大致達成。所以無法歸咎為事件太少，而是真實效應（約 11%）遠小於假設的 20%。</li>
+</ul>
+</li>
+<li><strong>晚期 protocol 修訂（Amendment 10，2025-04-21）</strong>：
+<ul>
+<li>收案在 2023-07 結束，最後一位病人約在 2026 年初完成第 140 週，因此這次修訂發生在資料鎖定前約一年。修訂內容：
+<ol>
+<li>主要終點的心律不整事件定義從「心律不整住院和／或需門診或急診治療的心律不整事件」縮為住院，理由是門診事件「易受主觀與在地實務影響」。</li>
+<li>新增次要終點：第 160 週全死因與 CV 死亡、tafamidis 亞組主要終點。</li>
+<li>6MWT／KCCQ 評估時點由第 121 週改為第 140 週。</li>
+<li>刪除提早結案的情境。[Protocol p.221–222]</li>
+</ol>
+</li>
+<li>正文說分組始終保密，但在盲態下仍可看到合併事件率與合併資料分布；晚期改變主要終點的組成，屬 CONSORT 要求揭露的事項，正文完全沒有提到。</li>
+<li><strong>[限制：未逐頁核對 SAP v6.0 的修訂歷史（Protocol p.279），無法確認 hierarchy 次序何時定案]</strong></li>
+</ul>
+</li>
+<li><strong>隨機化</strong>：IWRS，4 個分層因子；分派隱藏充分。</li>
+<li><strong>盲法</strong>：受試者、研究者、CEC 皆盲。正文未報告盲法成功度檢查。Eplontersen 有注射部位反應可能，影響有限。</li>
+<li><strong>分析族群</strong>：
+<ul>
+<li>主要分析為「接受至少一劑者」（1432/1438），屬 modified ITT。</li>
+<li>6 人排除（3 人在用藥前撤回同意，3 人被研究者移除），比例極低，偏差可忽略。</li>
+<li>未報告 per-protocol 分析。</li>
+</ul>
+</li>
+<li><strong>多重比較</strong>：固定順序階層。主要終點 p=0.28，所以所有次要終點都只是名目結果，表格註腳也明說 CI 不可用來推論療效。</li>
+<li><strong>比例風險</strong>：死亡終點以 Schoenfeld 殘差與 log-log 圖檢查，未見違反。[文內]</li>
+<li><strong>缺失資料</strong>：主要終點不完整追蹤約 3.6% 病人時間（eplontersen 2.6%，安慰劑 4.7%）；第 140 週生命狀態不明 15 人（3 vs 12）。[Supplement Extent of Missing Data] 安慰劑組失聯較多，方向不利於安慰劑，但數量小。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題：原始假說方向與事後詮釋相反。</strong>
+<ul>
+<li><strong>文內證據</strong>：Protocol 的 tafamidis 亞組目標寫成「當與 tafamidis 併用時」評估療效 [Protocol 次要目標段落]，Discussion 第二段也寫「Both reduce but do not completely stop amyloid formation, a factor that raises the possibility of benefit in combination」。</li>
+<li><strong>實際結果</strong>：併用亞組 RR 1.14，作者轉而提出「stabilizer 已抑制後無額外益處」。</li>
+<li><strong>風險方向</strong>：敘事事後調整，會高估「單一療法有效」的可信度。</li>
+<li><strong>要放心需要什麼</strong>：前瞻性、隨機分派 stabilizer 背景的 factorial 或專門試驗。</li>
+</ul>
+</li>
+<li><strong>合理的機轉</strong>：
+<ol>
+<li>GalNAc-ASO 讓 TTR 降低約 70–77%，持續 140 週（Fig S4A 第 13 週即平台化）。藥效學成立。</li>
+<li>Stabilizer 讓循環 TTR 四聚體維持穩定、單體生成大幅下降時，再減少受質的邊際效益可能遞減（天花板效應），這在生物學上可信。</li>
+<li>已沉積的類澱粉不會因減少新生成而快速消退；140 週可能不足以讓晚期病人顯現差異。這與 NAC stage 2/3 無益相容。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>由 NAC stage 1 RR 0.63、stage 2/3 RR 約 1.2，推論「晚期病人較難受益」，但 stage 2 比 stage 3 更差，並非單調關係（Figure 2）。</li>
+<li>把「未用 stabilizer 亞組」說成與 HELIOS-B 方向一致，但這個亞組約 57% 在試驗中途開始用 tafamidis [Supplement Table S1]，並不是乾淨的單一療法比較。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>族群</strong>：平均 76 歲、男性 90.6%、白人 88.7%、ATTRwt 85%，與 ATTR-ACT、HELIOS-B、ATTRibute-CM 相似，代表典型的西方 ATTRwt 心臟科族群。</li>
+<li><strong>納入範圍廣</strong>：NAC stage 3 佔 9.5%，NYHA III 17%，比 HELIOS-B 廣（作者自述）。</li>
+<li><strong>背景治療較現代</strong>：MRA 43%、SGLT2i 18.5%、loop diuretic 87%。[Supplement Table S1]</li>
+</ul>
+<p><strong>外推性分級</strong></p>
+<ol>
+<li><strong>一般 ATTR-CM（ATTRwt、男性、高齡、tafamidis 已普及）</strong>：可外推「加 eplontersen 無明確結局益處」。</li>
+<li><strong>未能取得 stabilizer 的族群</strong>（例如藥物可近性受限地區）：亞組結果暗示可能有益，但不可直接外推。原因是非隨機亞組，而且多數人後來也開始用 tafamidis。</li>
+<li><strong>特殊族群</strong>：
+<ul>
+<li>女性 135 人，RR 0.65（0.33–1.26）。</li>
+<li>ATTRv 211 人，RR 1.01。Val122Ile 佔 61%，Ile68Leu 在兩組分布不均（14 vs 4）。</li>
+<li>亞洲人僅 35 人。</li>
+<li>以上族群資料不足，不應外推。</li>
+</ul>
+</li>
+</ol>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li><strong>對照組適當性（Gyawali 框架）</strong>：
+<ul>
+<li>對照是「安慰劑加上當地標準治療（含 tafamidis）」，符合真實臨床。</li>
+<li>問題是 stabilizer 背景會隨時間變化：基線 57% 使用，試驗中另有 24% 開始使用。這讓這項試驗實際上回答的是「eplontersen 加在逐漸普及的 tafamidis 上」，而非單一療法對安慰劑。</li>
+<li>這個設計對臨床有意義，但會把可能存在的單一療法效果稀釋向 null。</li>
+</ul>
+</li>
+<li><strong>前期證據</strong>：沒有 ATTR-CM 的第 2 期結局證據；心臟適應症直接進入第 3 期，依據是 NEURO-TTRansform 的藥效學與神經病變療效。</li>
+<li><strong>基線不平衡</strong>（Table 1、Table S1），整體略不利於 eplontersen：
+<ul>
+<li>NAC 2/3：39.3% vs 35.6%</li>
+<li>NT-proBNP &gt;8500：4.5% vs 2.6%</li>
+<li>eGFR &lt;45：17.8% vs 14.2%</li>
+<li>NYHA I：11.7% vs 15.1%</li>
+<li>女性：11.0% vs 7.8%</li>
+<li>主要模型校正了 log NT-proBNP 與 NYHA，但沒有校正 eGFR。</li>
+</ul>
+</li>
+<li><strong>Drop-in 與 crossover</strong>：
+<ul>
+<li>Tafamidis drop-in 兩組相同（各 174 人），中位時間也相近，對主要比較是對稱稀釋，偏向 null。</li>
+<li>第 140 週後可進入 OLE。Fig S3B 的 number at risk 在第 140→150 週急降（569→484；594→508），反映進入 OLE 的人離開。第 160 週死亡分析建立在自選的子集上。</li>
+</ul>
+</li>
+<li><strong>晚期終點定義修改</strong>（見 A 節）：
+<ul>
+<li>縮限心律不整事件的定義，理論上會降低雜訊。</li>
+<li>但 eplontersen 組 AF 不良事件較多（24.6% vs 20.4%），若門診 AF 事件被排除，可能反而讓 eplontersen 的數字較好看。方向無法確定，但屬未揭露的修訂。</li>
+</ul>
+</li>
+<li><strong>治療期長度</strong>：從 120 週延長到 140 週，對已沉積類澱粉的心肌可能仍不夠長。KM 圖也顯示分離較晚出現。</li>
+</ul>
+<p><strong>最可能造成偏差的設計點</strong></p>
+<ol>
+<li>Tafamidis 背景加上 drop-in：讓效果變小，偏向 null。</li>
+<li>基線病況不平衡（NAC 2/3、eGFR）：讓 eplontersen 效果看起來變小。</li>
+<li>晚期終點定義修改：方向不確定，但未揭露是報告層面的缺失。</li>
+</ol>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>主要終點組成的權重不均</strong>：
+<ul>
+<li>包含 TIA、MI、中風、心律不整住院，這些事件與 TTR 減量的機轉關聯較弱，會稀釋效果。</li>
+<li>心衰竭事件才是理論上最該受影響的組成，但正文沒有分開報告各組成，只有「CV 臨床事件 307 vs 322」。[限制：無法判斷心衰竭事件是否單獨有差異]</li>
+</ul>
+</li>
+<li><strong>6MWD 與 KCCQ</strong>：
+<ul>
+<li>差異 19.7 m 與 4.0 分，點估計都低於常用的 MCID（6MWD 約 25–33 m，KCCQ 約 5 分）[推算：依心衰竭文獻常用閾值]。CI 上緣才觸及 MCID。</li>
+<li>死亡以「同組最差 20% 觀察值」插補；安慰劑死亡較多，被插補的人也較多，這種方法不算保守。不過以「死亡＝0」的最差情境敏感度分析結果相似（23.5 m、4.1 分）。</li>
+<li><strong>圖表判讀</strong>：Figure 3 的 y 軸範圍窄（A：−60 到 10 m；B：−12 到 2 分），視覺上放大了組間差距。number at risk 全程標示 715/717，是插補後人數，不是實際測量人數，可能讓讀者誤以為沒有資料缺失。</li>
+<li>圖上第 140 週讀數約 −25 vs −46 m，與表格 −27.5 vs −47.3 略有出入，可能是圖示與表格採不同估計，或受圖解析度限制。</li>
+</ul>
+</li>
+<li><strong>實務意義</strong>：就算 6MWD／KCCQ 差異為真，約 20 m 與 4 分相當於減緩約 4 成的功能衰退。對個別病人的可感受程度有限，而且是在主要終點失敗後的名目結果。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>MCID（δ）</strong>：文內沒有指定臨床 MCID。以設計假設的 RR 0.80（20% 相對降低）作為臨床有意義閾值 [推算：依 protocol power calculation 與 ATTR-CM 結局試驗常見效果量]。</li>
+<li><strong>主要終點</strong>：RR 0.89（0.73–1.09），CI 同時跨越 1.0 與 0.80。
+<ul>
+<li><strong>分類：INCONCLUSIVE ❓</strong>。不是 NEGATIVE：無法排除約 27% 的相對降低，也無法排除約 9% 的增加。</li>
+<li>但可排除大於約 10% 的傷害，也幾乎可排除 RR &lt;0.73 的大益處。</li>
+</ul>
+</li>
+<li><strong>CV 死亡（第 140 週）</strong>：HR 0.88（0.65–1.18）：INCONCLUSIVE。</li>
+<li><strong>Stabilizer 亞組</strong>：RR 1.14（0.85–1.53）：INCONCLUSIVE，偏向無益，且無法排除約 50% 的事件增加。</li>
+<li><strong>作者措辭</strong>：作者寫「did not lead to a significantly lower risk」，措辭正確，沒有犯「no difference」的謬誤。但 Discussion 的「no additional clinical benefit」對亞組下了過強結論。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>主要終點事件數充足（773 件）。原假設 20% 效果可能太樂觀；實際約 11%，以此規模無法檢出。這不是樣本太小，而是假設的效果量過大。</li>
+<li><strong>名目顯著的結果有 Winner's Curse 風險</strong>：
+<ul>
+<li>全死因 HR 0.77、未用 stabilizer 亞組 RR 0.71、NAC 1 RR 0.63，都是在多重檢定、主要終點陰性的情況下挑出的。</li>
+<li>若以 0.71 為下一個「單一療法試驗」的 power 計算基礎，很可能高估效果、低估所需樣本數。</li>
+</ul>
+</li>
+<li><strong>全死因死亡的關鍵問題</strong>：第 140 週全死因 111 vs 130，CV 死亡 85 vs 86，所以非 CV 死亡為 26 vs 44 [自行計算]。死亡差異幾乎全部來自非 CV 死因（而且死因不明已計入 CV）。TTR silencing 沒有已知機轉能降低非心血管死亡（COVID-19 AE 25.7% vs 28.0% 可能是部分雜訊來源）。這強烈提示 HR 0.77 是機遇，而非藥物效果。</li>
+</ul>
+<h4>C3. Bayesian 補充分析（常態近似 [自行計算]）</h4>
+<p>主要終點：log RR＝−0.117，SE≈0.102（由 95% CI 回推）。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>Prior</th>
+<th style="text-align:right">後驗 RR 中位數</th>
+<th style="text-align:right">Pr(任何益處，RR&lt;1)</th>
+<th style="text-align:right">Pr(有臨床意義的益處，RR&lt;0.80)</th>
+<th style="text-align:right">Pr(ROPE 0.90–1.11)</th>
+<th style="text-align:right">Pr(傷害，RR&gt;1.10)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Non-informative</td>
+<td style="text-align:right">0.89</td>
+<td style="text-align:right">約 87%</td>
+<td style="text-align:right">約 15%</td>
+<td style="text-align:right">約 44%</td>
+<td style="text-align:right">約 2%</td>
+</tr>
+<tr>
+<td>Skeptical（mean 0，SD 0.10）</td>
+<td style="text-align:right">0.94</td>
+<td style="text-align:right">約 79%</td>
+<td style="text-align:right">約 1%</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">&lt;1%</td>
+</tr>
+<tr>
+<td>Optimistic（mean log 0.80，SD 0.10）</td>
+<td style="text-align:right">0.84</td>
+<td style="text-align:right">約 99%</td>
+<td style="text-align:right">約 23%</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">&lt;1%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>解讀</strong>：任何益處的機率約 8 成以上，但達到設計 MCID 的機率在所有 prior 下都不超過約 23%；有意義傷害的機率在所有 prior 下都極低。</li>
+<li><strong>最穩健的陳述</strong>：「可能有小幅益處，但大概不到臨床上預期的 20%」。</li>
+<li>不同 prior 下 Pr(RR&lt;0.80) 差異大（1% 到 23%），表示結論對 prior 敏感。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>Overpowered？</strong> 否。設計的偵測差異（20%）並未小於合理 MCID。</li>
+<li><strong>Figure 1 判讀</strong>：
+<ul>
+<li>平均累積事件曲線在前約 70 週幾乎重疊，約 80 週後才緩慢分離，第 140 週約 58 vs 62 件／100 人（圖讀）。y 軸從 0 開始，沒有誇大。</li>
+<li>第 140 週 number at risk 為 572 vs 535，安慰劑組流失較多（182 vs 143），與死亡及撤回同意較多一致。</li>
+<li>IPCW 敏感度分析 RR 0.91（0.74–1.11），結果穩健。</li>
+<li>晚期分離可能代表延遲效應，但也可能只是隨機漂移。</li>
+</ul>
+</li>
+<li><strong>Fig S3A／S3B</strong>：
+<ul>
+<li>反覆 CV 事件曲線約第 70 週後分離。</li>
+<li>全死因曲線自約第 20 週起有小幅分離並持續擴大，第 160 週約 0.18 vs 0.21（圖讀）。</li>
+</ul>
+</li>
+<li><strong>Fine–Gray 敏感度分析</strong>：SHR 0.83（0.69–1.00），採首次事件分析。Abstract 與正文都把它寫成「consistent」，但上緣剛好觸及 1.00，容易被誤讀為邊緣顯著；它也不是主要估計量。</li>
+<li><strong>交互作用檢定</strong>：Figure 2 完全沒有報告 interaction p。以 stabilizer 為例，自行估算 RR 比值約 1.61，z≈2.3，p≈0.02 [自行計算，常態近似]。在約 7 組亞組比較下，未校正。</li>
+<li><strong>Supplement 的資料錯誤</strong>：
+<ul>
+<li>Table S1 安慰劑組 ACEi 寫「117（24.7%）」，但 117/717＝16.3%，疑為誤植。</li>
+<li>年齡欄標為「IQR」，實際列的是範圍（46–91），而且 91 歲超出納入上限 90 歲。</li>
+<li>正文 NT-proBNP ＋14.8% 與 Fig S4B 不符（見第 5 節）。</li>
+</ul>
+</li>
+</ul>
+<p><strong>統計紅旗</strong></p>
+<ol>
+<li>主要終點陰性後，次要終點仍以醒目的 CI 呈現。</li>
+<li>亞組沒有報告交互作用檢定。</li>
+<li>死亡差異來自非 CV 死因。</li>
+<li>晚期修改主要終點的組成。</li>
+<li>正文與 supplement 的 NT-proBNP 數字不一致。</li>
+<li>粗事件率比（約 0.97）與校正後 RR（0.89）有差距。</li>
+<li>6MWD／KCCQ 的 number at risk 顯示插補後人數。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>標準</th>
+<th>基線 stabilizer 使用（Yes 1.14 vs No 0.71）</th>
+<th>NAC stage（1：0.63；2：1.20；3：1.16）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 有 interaction p？</td>
+<td>否（自行估算約 0.02）</td>
+<td>否</td>
+</tr>
+<tr>
+<td>2. 與其他研究一致？</td>
+<td>方向與 HELIOS-B 亞組相似；JAMA 統合分析 P_het=0.03，但包含本試驗本身，不是獨立驗證</td>
+<td>無外部驗證</td>
+</tr>
+<tr>
+<td>3. 預先指定且有方向？</td>
+<td>是分層因子，但 2025-04 才列入次要終點；protocol 預期的方向是「併用有益」，實際結果相反</td>
+<td>列於 SAP 亞組清單，未指定方向</td>
+</tr>
+<tr>
+<td>4. 生物機轉合理？</td>
+<td>部分合理（天花板效應），但原本的機轉論述支持相反方向</td>
+<td>部分合理，但 stage 2 差於 stage 3，非單調</td>
+</tr>
+<tr>
+<td>5. 研究內比較？</td>
+<td>研究內比較，但 stabilizer 使用非隨機，可能與診斷時間、地區、可近性、病況混淆；「No」組 57% 中途開始用 tafamidis</td>
+<td>研究內比較；NAC 與 stabilizer 使用的相關性未報告</td>
+</tr>
+<tr>
+<td><strong>可信度</strong></td>
+<td><strong>中偏低</strong></td>
+<td><strong>低／推測性</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：主要終點組成在資料鎖定前約一年修改，正文未揭露；stabilizer 亞組是晚期加入的次要終點。</li>
+<li><strong>統計</strong>：主要終點陰性後，名目次要結果被正面呈現；亞組沒有 interaction p。</li>
+<li><strong>敘事</strong>：Abstract 與 Discussion 強調 6MWD／KCCQ「lesser decline」與亞組益處；用亞組結果反向推論「stabilizer 後無加成」。</li>
+<li><strong>死亡</strong>：全死因 HR 0.77 的差異來自非 CV 死亡（26 vs 44），CV 死亡 85 vs 86。</li>
+<li><strong>資料一致性</strong>：NT-proBNP 正文與圖不一致；Table S1 有數字錯誤。</li>
+<li><strong>利益衝突</strong>：贊助商執行分析；「獨立」驗證機構與作者同一單位；AZ 付費的寫作協助；5 位作者為贊助商員工。</li>
+<li><strong>安全性</strong>：AF、AKI、痛風、UTI 的數值性增加，未被討論。</li>
+<li><strong>外推</strong>：女性、非白人、ATTRv、亞洲人的人數極少。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>真實但微小的效果，被 tafamidis 背景（含 drop-in）稀釋</strong>
+<ul>
+<li>支持：未用 stabilizer 者 RR 0.71；TTR 降低充分；Fig 1 晚期才分離。</li>
+<li>反對：「No」組多數後來也用了 tafamidis，卻仍呈現效果，暗示稀釋不足以解釋全部結果。</li>
+</ul>
+</li>
+<li><strong>Eplontersen 對 ATTR-CM 硬終點本身效果有限，亞組差異是機遇</strong>
+<ul>
+<li>支持：約 7 組亞組比較未校正；NAC 關係非單調；併用組方向與原假說相反。</li>
+<li>反對：外部統合分析的異質性方向一致（但非獨立資料）。</li>
+</ul>
+</li>
+<li><strong>基線病況不平衡（NAC 2/3、eGFR &lt;45、NT-proBNP &gt;8500 較多在 eplontersen 組）拉低效果</strong>
+<ul>
+<li>支持：Table 1、Table S1。</li>
+<li>反對：差距只有數個百分點，而且已校正 NT-proBNP。</li>
+</ul>
+</li>
+<li><strong>Eplontersen 有輕微的心律不整或腎臟不利作用，抵銷心衰竭獲益</strong>
+<ul>
+<li>支持：AF AE 24.6% vs 20.4%、AKI 10.9% vs 8.1%；心衰竭 AE 31.5% vs 35.0%。</li>
+<li>反對：都是描述性、未調整的數字，SAE 總數反而較低。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：
+<ul>
+<li>主要結論（加在現代標準治療上，eplontersen 未顯著降低 CV 死亡與事件）的內部效度：<strong>高</strong>。</li>
+<li>作者對亞組、死亡、功能指標的正面詮釋：<strong>低</strong>。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：已用 tafamidis 的典型 ATTRwt-CM 病人，不需為改善心臟結局加用 eplontersen。</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>以本試驗結果支持 eplontersen 作為 ATTR-CM 單一療法。</li>
+<li>引用 HR 0.77 宣稱存活益處。</li>
+<li>外推到女性、亞洲人或 ATTRv-CM。</li>
+</ul>
+</li>
+<li><strong>最需要的 3 個改進</strong>：
+<ol>
+<li>報告所有亞組的 interaction p，以及主要終點各組成（尤其心衰竭事件）的分開分析。</li>
+<li>在正文揭露 Amendment 10 的終點修訂，並以原始事件定義做敏感度分析。</li>
+<li>以前瞻性隨機試驗檢驗「未用 stabilizer 族群的單一療法」與「早期（NAC 1）族群」假說，並以 0.71 為上限、保守估計樣本數。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：Eplontersen 確實大幅降低 TTR，但加在現行治療上沒有證明能減少心血管死亡或住院；看似有益的亞組與死亡數據都只是待驗證的假說。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.escardio.org/news/press/press-releases/eplontersen-trial-did-not-meet-its-primary-endpoint-in-transthyretin-mediated-amyloid-cardiomyopathy/">ESC press release – Eplontersen trial did not meet its primary endpoint</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2026/08/24/12/30/fri-5am-cardio-ttr-esc-2026">ACC – CARDIO-TTRansform: No Significant Difference With Eplontersen vs. Placebo</a></li>
+<li><a href="https://www.healio.com/news/cardiology/20260828/no-added-cv-benefit-of-eplontersen-on-top-of-standard-care-for-attrcm">Healio – No added CV benefit of eplontersen on top of standard care for ATTR-CM</a></li>
+<li><a href="https://www.ajmc.com/view/gene-silencers-cut-attr-cm-events-mostly-in-patients-off-stabilizers">AJMC – Gene silencers cut ATTR-CM events mostly in patients off stabilizers</a></li>
+<li><a href="https://www.ajmc.com/view/eplontersen-misses-primary-end-point-in-phase-3-attr-cm-cardiovascular-outcomes-trial">AJMC – Eplontersen misses primary end point in phase 3 ATTR-CM trial</a></li>
+<li><a href="https://arci.org/cardio-ttransform-at-esc-2026-what-we-learned/">Amyloidosis Research Consortium – CARDIO-TTRansform at ESC 2026</a></li>
+<li><a href="https://academic.oup.com/ehjcvp/advance-article/doi/10.1093/ehjcvp/pvag088/8872127">EHJ-CVP – News from ESC Congress 2026 (cardiac amyloidosis)</a></li>
+<li><a href="https://www.wolterskluwer.com/en/solutions/Ovid/new-england-journal-of-medicine-624">Wolters Kluwer/Ovid – NEJM journal information (impact factor)</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT04136171">ClinicalTrials.gov NCT04136171</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-11-29 03:54 CST</footer>
+</main>
+</body>
+</html>

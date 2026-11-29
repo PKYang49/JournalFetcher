@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catheter-Directed Thrombolysis in Intermediate-High-Risk Pulmonary Embolism.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Catheter-Directed Thrombolysis in Intermediate-High-Risk Pulmonary Embolism.</h1>
+<h1>PRAGUE-26 批判性評讀：導管導向溶栓（CDT）用於中高風險肺栓塞</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Catheter-Directed Thrombolysis in Intermediate-High–Risk Pulmonary Embolism（PRAGUE-26）</li>
+<li><strong>期刊／年份</strong>：<em>N Engl J Med</em> 2026;395:2087-97（2026/8/31 線上，2026/11/26 刊出）[文內]</li>
+<li><strong>DOI</strong>：10.1056/NEJMoa2608012；ClinicalTrials.gov NCT05493163；EudraCT 2022-002218-18 [文內]</li>
+<li><strong>文章類型</strong>：多中心、開放標籤（open-label）、研究者發起的平行組 RCT → <strong>SKILL-A 主流程</strong></li>
+<li><strong>混血文章警示</strong>：不適用</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Viktor Kocka，捷克 Charles University 第三醫學院、Kralovske Vinohrady 大學醫院心臟科 [文內]。Kocka 與 Josef Kroupa 是共同設計者兼試驗 PI [Supplement p.5]。</li>
+<li><strong>團隊過往研究</strong>：同一團隊曾發表單中心 CDT 對照抗凝的前導 RCT（Kroupa et al., <em>EuroIntervention</em> 2022；ISRCTN22121045）。該研究在 2019/11–2021/4 收案，alteplase 用法同樣是兩支導管各 1 mg/h、總量 20 mg [外部: EuroIntervention / ISRCTN]。另有 PRAGUE-26 設計論文刊於 <em>EuroIntervention</em> [外部: EuroIntervention]。
+<ul>
+<li>本研究的 protocol 直接引用這個 pilot 的資料來推估樣本數 [Protocol p.12]。</li>
+<li>團隊屬於「以自己的 pilot 為基礎擴大成確認性試驗」，不是跨領域首次切入。但也表示<strong>團隊在投入前已預期 CDT 有效</strong>，存在先驗立場。</li>
+</ul>
+</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>資金來自捷克衛生部（NU23-02-00446）、Charles University Cooperatio 計畫、CarDia（NextGenerationEU）。文中強調「沒有產業贊助」[文內]。</li>
+<li>個別作者的 disclosure form 不在 markdown 中 [無法取得]。</li>
+<li>導管為 Cragg–McNamara（Medtronic）「或類似產品」，alteplase 為學名藥，商業誘因相對低。</li>
+</ul>
+</li>
+<li><strong>治理獨立性（重要）</strong>：
+<ul>
+<li><strong>Clinical Events Committee（CEC）由未設盲的試驗主持人組成</strong>，包括兩位 PI Kroupa 與 Kocka 本人 [Supplement p.4]。</li>
+<li>DSMB 主席 Petr Widimsky 是 PI 所屬第三醫學院院長 [Supplement p.4]，但附錄仍稱 DSMB「fully independent」。</li>
+<li>這兩點會在後面 B3 與 E 節深入討論。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata</h3>
+<ul>
+<li><strong>Received / Accepted date</strong>：markdown 未提供 [文內未提供]，無法計算審查天數；該期刊平均審查天數 [無法取得]。</li>
+<li><strong>發表時序</strong>：線上刊出日與 ESC Congress 2026（Munich）Hot Line 發表同步 [外部: TCTMD]。這屬於大會同步發表的快速通道。</li>
+<li><strong>期刊屬性</strong>：NEJM 為頂尖綜合醫學期刊 [推論]。最新 Impact Factor 本次未檢索到可核實數值 [無法取得]。</li>
+<li><strong>邀稿或投稿</strong>：原著論文（NEJMoa），非邀稿。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：中高風險肺栓塞即使接受抗凝，早期仍有血行動力學惡化風險。全身性溶栓能減少惡化，但大出血與顱內出血增加，因此不建議常規使用。</li>
+<li><strong>既有證據（續）</strong>：HI-PEITHO 顯示超音波輔助 CDT 可在「另有即將失代償特徵」的族群中降低早期惡化。</li>
+<li><strong>知識缺口</strong>：傳統（無超音波）CDT 用在只符合 2019 ESC 中高風險定義、沒有額外窘迫指標的病人，是否有臨床益處仍不明。</li>
+<li><strong>研究問題</strong>：在 ESC 2019 定義的中高風險肺栓塞中，CDT（alteplase）加抗凝，能否比單獨抗凝降低 7 天內的死亡、肺栓塞復發或心肺失代償？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：18–80 歲，CT 確認近端肺栓塞（主肺動脈或葉動脈），症狀 &lt;14 天，血行動力學穩定。sPESI ≥1、RV/LV ≥0.9，且 hs-troponin 或 NT-proBNP/BNP 升高。</li>
+<li><strong>I</strong>：4F valved infusion catheter（10 cm 灌注段）。每支導管先 1 mg bolus，再 1 mg/h，總量 20 mg（單側 10 mg）。輸注期間使用減量 UFH（aPTT 50–60 s）。</li>
+<li><strong>C</strong>：治療劑量 UFH 或 LMWH。隨機分派後 ≥24 小時才可轉口服抗凝。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：7 天內全死因死亡、肺栓塞復發，或心肺失代償／崩潰（心跳停止/CPR、休克、ECMO、插管或<strong>開始 NIV</strong>、24 h–7 d 間 <strong>NEWS ≥9</strong> 連續兩次）。</li>
+<li>次要終點：各組成、BARC ≥2 出血、GUSTO/ISTH 大出血、ICH、第一線治療失敗、心臟超音波、WHO 功能分級、ICU 與住院天數、SAE。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>設計細節</strong>：
+<ul>
+<li>共 11 家捷克三級心臟中心，收案期 2022/10–2026/3。</li>
+<li>採 1:1 電腦亂數「simple stratified randomization」，分層因子為年齡、性別、單/雙側、CTPA 距今 ≤/&gt;24 h、直接入院或轉院；<strong>未依中心分層</strong>。</li>
+<li><strong>未設盲</strong>。</li>
+</ul>
+</li>
+<li><strong>統計</strong>：
+<ul>
+<li>主要分析為 ITT + Fisher exact test，報告 RR 與 RD；per-protocol 為次要分析。</li>
+<li>預設 2 次期中分析 + 1 次最終分析，採 O'Brien–Fleming 邊界，最終顯著門檻 P &lt;0.047。</li>
+<li>缺失資料假設 MCAR，不做填補。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（ITT，數據來自正文 Table 3–4 與 Supplement S6、S9–S11）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">CDT 組（n=280）</th>
+<th style="text-align:right">標準照護組（n=278）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>RV/LV ratio</strong>：右／左心室舒張末期直徑比，右心負荷指標</td>
+<td style="text-align:right">1.13 → <strong>0.94</strong></td>
+<td style="text-align:right">1.14 → <strong>1.07</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>CDT 在 24 h 內右心卸載較快；屬中介指標</td>
+</tr>
+<tr>
+<td><strong>sPAP</strong>（收縮期肺動脈壓）</td>
+<td style="text-align:right">49 → <strong>35 mmHg</strong></td>
+<td style="text-align:right">48 → <strong>43 mmHg</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>方向一致；只有約 65% 病人有配對數據</td>
+</tr>
+<tr>
+<td><strong>主要複合終點</strong>：7 天內死亡／PE 復發／心肺失代償</td>
+<td style="text-align:right"><strong>2（0.7%）</strong></td>
+<td style="text-align:right"><strong>19（6.8%）</strong></td>
+<td style="text-align:right">RR <strong>0.10（0.02–0.44）</strong>；RD <strong>−6.1 pp（−9.2 to −3.0）</strong></td>
+<td style="text-align:right"><strong>&lt;0.001</strong></td>
+<td>相對效果極大，NNT 約 17；但 CDT 組只有 2 件事件</td>
+</tr>
+<tr>
+<td><strong>心肺失代償或崩潰</strong></td>
+<td style="text-align:right"><strong>2（0.7%）</strong></td>
+<td style="text-align:right"><strong>15（5.4%）</strong></td>
+<td style="text-align:right">RR 0.13（0.03–0.57）</td>
+<td style="text-align:right">未報告（未校正）</td>
+<td>複合終點的主要驅動成分</td>
+</tr>
+<tr>
+<td>其中：<strong>休克</strong></td>
+<td style="text-align:right">1（0.4%）</td>
+<td style="text-align:right">6（2.2%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>較「硬」的成分</td>
+</tr>
+<tr>
+<td>其中：<strong>插管或開始 NIV</strong></td>
+<td style="text-align:right">1（0.4%）</td>
+<td style="text-align:right">7（2.6%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>開始 NIV 的門檻受臨床判斷影響，易有偏差</td>
+</tr>
+<tr>
+<td>其中：<strong>NEWS ≥9</strong></td>
+<td style="text-align:right">1（0.4%）</td>
+<td style="text-align:right">3（1.1%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>屬生理分數，不是臨床事件</td>
+</tr>
+<tr>
+<td><strong>7 天全死因死亡</strong></td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">4（1.4%）</td>
+<td style="text-align:right">RR 0（CI 未報告）</td>
+<td style="text-align:right">未報告</td>
+<td>事件太少，且死因混雜（見表後說明）</td>
+</tr>
+<tr>
+<td><strong>PE 復發</strong></td>
+<td style="text-align:right">2（0.7%）</td>
+<td style="text-align:right">1（0.4%）</td>
+<td style="text-align:right">RR 1.99（0.18–21.77）</td>
+<td style="text-align:right">未報告</td>
+<td>完全不確定</td>
+</tr>
+<tr>
+<td><strong>第一線治療失敗</strong>：未達主要終點但接受補救性再灌流</td>
+<td style="text-align:right"><strong>0</strong></td>
+<td style="text-align:right"><strong>12（4.3%）</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>對照組有 4.3% 等同「交叉」到 CDT 類治療</td>
+</tr>
+<tr>
+<td><strong>BARC ≥2 出血（7 天）</strong></td>
+<td style="text-align:right">13（4.6%）</td>
+<td style="text-align:right">14（5.0%）</td>
+<td style="text-align:right">RR 0.92（0.44–1.93）</td>
+<td style="text-align:right">0.85</td>
+<td>沒有明確組間差異，CI 寬</td>
+</tr>
+<tr>
+<td><strong>GUSTO 大出血（7 天）</strong></td>
+<td style="text-align:right">4（1.4%）</td>
+<td style="text-align:right">6（2.2%）</td>
+<td style="text-align:right">RR 0.66（0.19–2.32）</td>
+<td style="text-align:right">0.54</td>
+<td>無法排除出血風險增加 2 倍以上</td>
+</tr>
+<tr>
+<td><strong>顱內出血（ICH）</strong></td>
+<td style="text-align:right"><strong>2（0.7%）</strong></td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.50</td>
+<td>1 例死亡；樣本數無力評估 ICH</td>
+</tr>
+<tr>
+<td><strong>30 天全死因死亡</strong></td>
+<td style="text-align:right">1（0.4%）</td>
+<td style="text-align:right">4（1.4%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>[自行計算] CDT 組唯一死亡為 ICH</td>
+</tr>
+<tr>
+<td><strong>SAE（30 天）</strong></td>
+<td style="text-align:right">18（6.4%）</td>
+<td style="text-align:right">21（7.6%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>大致相近</td>
+</tr>
+<tr>
+<td><strong>住院天數（中位數）</strong></td>
+<td style="text-align:right">4.3 天</td>
+<td style="text-align:right">5.1 天</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>未設盲下的出院決策也可能受影響</td>
+</tr>
+<tr>
+<td><strong>WHO 功能分級 I（30 天）</strong></td>
+<td style="text-align:right">58.2%</td>
+<td style="text-align:right">44.6%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>主觀評估、未設盲；對照組缺失 6.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表後補充</strong>：</p>
+<ul>
+<li>
+<p><strong>死因組成</strong>：對照組 4 例死亡中，只有 1 例是肺栓塞相關的直接心跳停止（隨機分派後 11 小時）[Supplement S7]。另外 3 例分別是：</p>
+<ul>
+<li>補救性溶栓 + ECMO 後出血；</li>
+<li>自發性腹膜後出血；</li>
+<li>缺血性中風。</li>
+</ul>
+<p>因此「死亡」成分不能直接解讀為 CDT 的存活益處。</p>
+</li>
+<li>
+<p><strong>期中數據軌跡</strong>（附錄）：</p>
+<ul>
+<li>25% 期中：CDT 1/72，對照 8/72；</li>
+<li>50% 期中：CDT 1/140，對照 11/139；</li>
+<li>後半段 [自行計算]：CDT 1/140，對照 8/139（5.8%）。</li>
+</ul>
+<p>對照組事件率前高後略降，但效果方向始終一致。</p>
+</li>
+<li>
+<p><strong>追蹤率</strong>：7 天兩組皆 100%。30 天為 99.3% vs <strong>94.6%</strong>，對照組缺失明顯較多。</p>
+</li>
+<li>
+<p><strong>Per-protocol</strong>：排除兩組各 6 名違規者後結果一致（2/274 vs 19/272，RR 0.1）[Supplement S5]。</p>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li>
+<p><strong>主要訊息</strong>：CDT 降低 7 天主要複合終點，主要靠減少心肺失代償；大出血與 SAE 沒有明顯增加。</p>
+</li>
+<li>
+<p><strong>與現有文獻</strong>：作者認為效果型態與 HI-PEITHO 相似，並把證據延伸到「無超音波」的傳統 CDT 與較寬的 ESC 定義族群。作者也提到 PEERLESS（機械取栓）有類似穩定化訊號。</p>
+</li>
+<li>
+<p><strong>作者列出的限制</strong>：</p>
+<ul>
+<li>單一國家、以白人為主；</li>
+<li>沒有 screening log；</li>
+<li>open-label，且 CEC 知道分組；</li>
+<li>未與超音波 CDT、全身溶栓或機械取栓比較；</li>
+<li>排除 &gt;80 歲；</li>
+<li>檢定力不足以排除罕見嚴重不良事件的差異。</li>
+</ul>
+</li>
+<li>
+<p><strong>[評估]</strong> 限制清單算誠實，但有三處避重就輕：</p>
+<ol>
+<li><strong>沒有說明 CEC 成員包括 PI 本人</strong>，正文只寫「CEC was aware」；</li>
+<li>沒有討論兩家中心收了 62% 病人；</li>
+<li>討論把 RV/LV、住院天數、WHO 分級當作「支持複合終點臨床意義」的證據，但這些指標全都是在未設盲下評估。</li>
+</ol>
+<p>此外，作者推論「在區域醫院，預防失代償可能更有臨床意義」，這已超出數據範圍；作者自己也承認需要進一步研究。</p>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>同期 NEJM editorial / comment</strong>：搜尋 PubMed 與網路後，未找到針對本文的同期 NEJM editorial（NEJMe）或 correspondence [無法取得]。因此沒有 DOI 可用全文擷取指令下載。</li>
+<li><strong>ESC 大會 discussant 評論</strong> [外部: TCTMD 報導之 ESC Hot Line 討論]：
+<ul>
+<li><strong>Irene M. Lang（維也納醫科大學）</strong>：
+<ul>
+<li>肯定本試驗屬學術型、不受商業影響，並延續 HI-PEITHO 的安全性訊號。</li>
+<li>指出試驗沒有回答「超音波輔助是否必要」。</li>
+<li>建議等 PEITHO-3 結果後，再把 CDT 定位為首選治療。</li>
+</ul>
+</li>
+<li><strong>Carlos Aguiar</strong>：認為本試驗會影響各國醫療組織與 PE team 的配置，而不只影響指引。</li>
+</ul>
+</li>
+<li><strong>指引脈絡</strong> [外部: Healio/TCTMD 報導]：首部 AHA/ACC 急性肺栓塞指引對此族群的 CDT 只給弱建議，保留給臨床惡化的特定病人；新版 ESC 指引預計 2027 年發布。</li>
+<li>PulmCCM 評論只有付費牆外的導言可讀 [無法取得全文]。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>80 歲以下、符合 ESC 2019 中高風險定義（sPESI ≥1 + RV 擴大 + troponin 與利鈉肽升高），出血風險低，且有能力 24 小時內完成導管溶栓的三級中心。</li>
+<li>尤其是 troponin 與 NT-proBNP 都升高的病人（次組中 14/179 vs 0/195，屬探索性）。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>
+<blockquote>
+<p>80 歲；</p>
+</blockquote>
+</li>
+<li>近期手術、出血史、未控制的高血壓（2 例 ICH 中 1 例發生在高血壓發作時）；</li>
+<li>沒有介入能力或 PE team 的醫院（試驗中對照組有即時補救再灌流可用）；</li>
+<li>非白人族群。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>CDT 可以降低「需要升級治療的惡化」，但<strong>沒有證據顯示能降低死亡</strong>。和病人討論時，應以「減少惡化與插管/休克」來表述，不要說成救命。</li>
+<li>照 protocol 嚴格執行：總量 20 mg、輸注時配合減量 UFH（aPTT 50–60 s）、輸注中與輸注後積極控制血壓、避免 LMWH 過量。本試驗 2 例 ICH 都和這些環節有關。</li>
+<li>若選擇單純抗凝，必須有密集監測與明確的補救升級路徑；對照組中有 4.3% 病人靠補救 CDT 避免了主要事件。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>中</strong>。單一大型 RCT，效果大、方向一致、per-protocol 一致；但 open-label 加上由 PI 組成的未設盲 CEC、偏軟的終點成分、CDT 組只有 2 件事件，以及單國、兩大中心主導，使確定性下修。</li>
+</ul>
+<hr />
+<h2>SKILL-A：原始研究批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：
+<ul>
+<li>根據 PEITHO（5.6%）、Becattini（6.0–7.7%）與團隊 pilot，假設事件率 1.5% vs 6.0%（RR 0.25、ARD 4.5 pp），α 0.05、power 80%，每組 279 人，總 558 人 [Protocol p.12]。</li>
+<li>實際收案 558 人，與計畫完全一致。對照組實際事件率 6.8%，接近假設。</li>
+<li><strong>注意</strong>：樣本數是用公開網路計算器（clincalc.com）算的，假設 RR 0.25 是很大的效果量 [Protocol p.12]。</li>
+</ul>
+</li>
+<li><strong>隨機化</strong>：電腦亂數分層，但 allocation concealment 的方式（中央網路系統或信封）正文沒有描述 [markdown 未提供]。5 個二分分層因子組成 32 個 strata，加上未依中心分層，小 strata 可能造成區塊失衡。</li>
+<li><strong>設盲</strong>：受試者、醫療團隊、結果評估者都未設盲。CEC 成員是未設盲的試驗主持人（含 2 位 PI），DSMB 也未設盲 [Supplement p.4]。</li>
+<li><strong>ITT vs per-protocol</strong>：主要分析為 ITT；per-protocol 排除 12 人（主要是不符合生物標記收案條件），結果一致。</li>
+<li><strong>多重比較</strong>：只有主要終點有 α 控制；次要終點明確聲明未校正。</li>
+<li><strong>期中分析與 protocol 修訂（查核）</strong>：
+<ul>
+<li>原始 protocol v2.1（2022/6）只預設 50% 與 75% 期中分析，<strong>沒有寫明 alpha spending</strong> [Protocol p.10]。</li>
+<li>v3.1（2025/3/4）才加入 25% 期中分析與 O'Brien–Fleming 方法 [Protocol p.22]。</li>
+<li>但 25% 期中分析早在 <strong>2024/6/13</strong> 就已執行，並以 chi-square 檢定 p&lt;0.05 呈報 DSMB [Supplement p.5]。</li>
+<li>supplement 只附原始版與最終版 protocol。因此 25% 期中分析在執行當時是否已預先指定，<strong>無法判定</strong>。</li>
+<li>75% 期中分析沒有執行。</li>
+<li>由於最終 P &lt;0.001，這點不影響主要結論的顯著性，但屬於 protocol 透明度問題。</li>
+</ul>
+</li>
+<li><strong>Outcome switching 查核</strong>：主要終點（含 NEWS ≥9 與 NIV）在 v2.1 與正文完全一致 [Protocol p.10]，<strong>沒有 outcome switching</strong>。
+<ul>
+<li>唯一的修訂是次要終點「第一線治療失敗」，由只算全身溶栓改為也包括局部溶栓（v3.1）。這次修訂發生在 open-label 期間；作者稱在 database lock 之前，但當時試驗團隊已能看到各自病人的升級治療情形。</li>
+</ul>
+</li>
+<li><strong>次組分析</strong>：在 protocol/SAP 全文檢索「subgroup」，未找到預先指定的次組。Figure S1 的次組應視為<strong>事後或未預先登錄</strong>；其中「中心量」明確標為 post-hoc [Supplement Figure S1 註腳]。</li>
+<li><strong>缺失資料</strong>：
+<ul>
+<li>30 天追蹤：CDT 失訪 2 人，對照組失訪 15 人。作者以 Little's MCAR test（p=0.36）支持 MCAR 假設；但這個檢定只能「無法拒絕」MCAR，不能證明 MCAR 成立。</li>
+<li>7 天 WHO 分級兩組缺失 13–15%；附錄寫 CDT 缺失 38 人為「14.6%」，實際應為 13.6% [自行計算]。</li>
+</ul>
+</li>
+<li><strong>Core lab</strong>：protocol v3.1 規定 CT 與 TTE 交由中央 core lab 判讀 [Protocol p.22–23]，但正文報告心臟超音波結果時沒有說明是否由 core lab 判讀 [markdown 未提及]。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>低劑量局部 alteplase 加速血栓溶解，降低肺動脈阻力與 RV 後負荷。24 小時 RV/LV 從 1.13 降到 0.94（對照組 1.14 → 1.07），sPAP 從 49 降到 35 mmHg [Supplement S9]，這支持機轉。</li>
+<li>RV 卸載後可阻斷「RV 缺血 → 心輸出量下降 → 休克」的惡性循環，這與主要效果集中在失代償成分一致。</li>
+<li>20 mg 低劑量，全身暴露遠低於全身溶栓（100 mg），讓出血風險的假說有生理合理性。</li>
+</ol>
+</li>
+<li><strong>可疑的敘事跳躍</strong>：
+<ol>
+<li>從「RV/LV 改善 + 失代償減少」跳到「更快恢復」，所依賴的 WHO 分級與住院天數都是未設盲、受醫師決策影響的結果。</li>
+<li>從「三級中心低死亡率」推論「區域醫院中預防失代償更有意義」，這是外推，不是本試驗數據。</li>
+<li>從「與 HI-PEITHO 型態相似」暗示「不需要超音波」：本試驗沒有比較兩者（Lang 也提出相同提醒）。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>
+<p><strong>與宣稱對象是否一致</strong>：大致一致，但有選擇性：</p>
+<ul>
+<li>入院到隨機分派中位約 17 小時，18% 在 CTPA 後 &gt;24 小時才隨機分派。最早期就惡化的病人可能在隨機前已被排除，存活偏差使收案族群偏向「撐過第一天」的病人。</li>
+<li><strong>沒有 screening log</strong>，無法得知篩選了多少人、排除了多少人。</li>
+<li>兩家中心收了 62%（177 + 168 人）[Supplement S12]；另有 3 家中心各收 ≤6 人。</li>
+</ul>
+</li>
+<li>
+<p><strong>基線平衡</strong>：多數 SMD &lt;10%，但有幾項例外，且方向一致偏向對照組較重：</p>
+<ul>
+<li>既往靜脈栓塞 22.5% vs 32.4%（SMD 22.3%，超過作者自訂的 20% 門檻）；</li>
+<li>慢性心衰竭 3.2% vs 6.1%；</li>
+<li>CKD 5.4% vs 8.6%；</li>
+<li>NT-proBNP/ULN 3.1 vs 4.0；</li>
+<li>PESI class V 6.8% vs 10.4% [Supplement S4]；</li>
+<li>心率 105 vs 110。</li>
+</ul>
+<p>這些差異的方向都可能讓 CDT 看起來較好，但作者沒有做共變量校正的敏感度分析。</p>
+</li>
+<li>
+<p><strong>外推性分級</strong>：</p>
+<ol>
+<li><strong>一般肺栓塞族群</strong>：不適用。低風險或中低風險病人沒有被納入。</li>
+<li><strong>ESC 中高風險、≤80 歲、低出血風險、在三級介入中心就醫</strong>：可外推。這最接近試驗族群。</li>
+<li><strong>&gt;80 歲、高出血風險、區域醫院、非白人</strong>：不該外推。高齡病人被排除；出血高風險者被排除；區域醫院缺少介入與補救能力；而試驗族群超過 95% 為白人。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p><strong>偏差點 1（最嚴重）——未設盲 + 由 PI 組成的 CEC + 偏軟的終點成分</strong>：</p>
+<ul>
+<li>對照組 15 件失代償事件中，「開始 NIV/插管」7 件、「NEWS ≥9」3 件（有重疊）[Supplement S6]。</li>
+<li>是否開始 NIV 高度取決於醫師判斷。NEWS 的測量頻率與記錄方式也受照護強度影響。</li>
+<li>判定這些事件的 CEC 包含 PI 本人 [Supplement p.4]。</li>
+<li>對照組醫師知道病人「沒拿到 CDT」，可能更早升級或更積極記錄惡化。</li>
+<li><strong>方向</strong>：誇大 CDT 效果。</li>
+<li><strong>要讓人放心需要</strong>：由盲化的獨立 CEC 重新判定事件，並報告只用「硬」成分（死亡、心跳停止、需升壓劑的休克、ECMO、插管）的敏感度分析。</li>
+</ul>
+<p><strong>偏差點 2——補救性交叉（rescue crossover）</strong>：</p>
+<ul>
+<li>對照組有 12 人（4.3%）沒有達到主要終點，但仍接受補救性 CDT、超音波 CDT 或全身溶栓 [Supplement S10]。</li>
+<li>若沒有這些升級，部分病人可能會發生主要事件。</li>
+<li><strong>方向</strong>：使效果被<strong>低估</strong>（偏向 null）。這反而增加了正向結果的可信度。</li>
+<li>但這也代表臨床問題實際上是「立即 CDT」vs「抗凝 + 必要時補救 CDT」，而不是 CDT vs 不做 CDT。</li>
+</ul>
+<p><strong>偏差點 3——中心效應與期中分析的獨立性</strong>：</p>
+<ul>
+<li>沒有依中心分層。PI 所在中心收了 31.7%，PI 同時參與事件判定。</li>
+<li>DSMB 主席為 PI 所屬院校的院長，數據摘要則由同院研究支援人員準備。</li>
+<li>作者強調 DSMB「fully independent」，這個說法值得保留。</li>
+</ul>
+<p><strong>對照組適當性（Gyawali 框架）</strong>：</p>
+<ul>
+<li>治療劑量 UFH/LMWH 是 ESC 中高風險肺栓塞的標準治療 [文內]，屬合理對照，並非劣質對照。</li>
+<li>前期 Phase II（pilot）為團隊自行執行 [外部]，具備前期證據支撐。</li>
+</ul>
+<p><strong>其他設計面</strong>：</p>
+<ul>
+<li>試驗<strong>沒有提早停止</strong>，避免了 truncated-trial 誇大效果的問題。</li>
+<li>隨機分派後 76 分鐘中位開始 CDT，89% 在 3 小時內，執行品質良好。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>終點階層不一致</strong>：複合終點把「死亡」與「NEWS ≥9 兩次」等權相加。對病人而言，兩者的重要性差距很大。</li>
+<li><strong>死亡成分不可靠</strong>：對照組 4 例死亡中，2 例與出血相關、1 例是缺血性中風，只有 1 例屬典型肺栓塞猝死。0 vs 4 的差異不能當作死亡率益處。</li>
+<li><strong>RV/LV 屬替代指標</strong>：24 小時的改善與長期 CTEPH 或功能預後的關聯，仍需 12–24 個月追蹤（計畫中，含 6MWT、EQ-5D）。</li>
+<li><strong>真實世界效益估算</strong>：假設在三級中心照本試驗標準執行，每 17 人治療可減少約 1 次 7 天內的惡化事件（主要是 NIV/插管或休克）。代價是約 0.7% 的 ICH 風險（點估計，CI 上限約 2.6%，Wilson 法）。
+<ul>
+<li>換算後約每 140 人出現 1 例 ICH，對比每 17 人減少 1 次惡化 [自行計算]。</li>
+<li>這個交換是否值得，取決於避免的惡化事件有多嚴重。在 NIV 佔多數的情況下，淨效益不如 RR 0.10 表面上那麼大。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>MCID</strong>：文內沒有預先指定。[推算] 以 ARD 3 pp（NNT 約 33）作為臨床有意義門檻；另以設計假設的 4.5 pp 作為「設計目標效果」。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>效果量（95% CI）</th>
+<th>CI 位置</th>
+<th>結果分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要複合終點</td>
+<td>RD −6.1 pp（−9.2 to −3.0）</td>
+<td>以 δ=3 pp 看，CI 剛好完全越過（上限 −3.0）；以 δ=4.5 pp 看，CI 跨越 MCID</td>
+<td><strong>POSITIVE（δ=3）／IMPRECISE (+)（δ=4.5）</strong></td>
+</tr>
+<tr>
+<td>心肺失代償</td>
+<td>RR 0.13（0.03–0.57）</td>
+<td>遠離 1，但屬未校正的次要終點</td>
+<td>支持性，探索層級</td>
+</tr>
+<tr>
+<td>7 天死亡</td>
+<td>0 vs 4</td>
+<td>事件數極少，CI 必然同時涵蓋 null 與有意義的益處</td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>GUSTO 大出血</td>
+<td>RR 0.66（0.19–2.32）</td>
+<td>同時涵蓋明顯減少與增加 2 倍以上</td>
+<td><strong>INCONCLUSIVE</strong>（不是「安全」）</td>
+</tr>
+<tr>
+<td>ICH</td>
+<td>0.7% vs 0</td>
+<td>試驗沒有檢定力評估</td>
+<td><strong>INCONCLUSIVE</strong>（傷害訊號無法排除）</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>禁用謬誤查核</strong>：作者寫「no apparent between-group differences in major bleeding」。對 RR 0.19–2.32 而言，正確說法應是「無法判定」，不能推論為兩組出血風險相同。</li>
+</ul>
+<h4>C2. Underpowered positive 與 Winner's Curse</h4>
+<ul>
+<li>設計假設 RR 0.25，實際觀察 RR 0.10，觀察效果是假設的 2.5 倍。</li>
+<li>CDT 組只有 2 件事件，RR 點估計非常不穩定。若 CDT 組多 2–3 件事件，RR 就會回到 0.2–0.25 左右。</li>
+<li>合理預期：後續試驗（如 PEITHO-3）或真實世界的相對效果會比 0.10 溫和。<strong>不應以 RR 0.10 作為下一個試驗的樣本數假設。</strong></li>
+<li><strong>Fragility index</strong> 約 7 [自行估算]：把 CDT 組非事件改為事件，到約 9/280 vs 19/278 時，Fisher 檢定 p 才會越過 0.05。
+<ul>
+<li>這個數值與 per-protocol 排除的 12 人、對照組 30 天的 15 名失訪者是同一量級。</li>
+<li>但 7 天追蹤完整，因此主要終點不受失訪影響。</li>
+</ul>
+</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>主要終點 p 遠小於 0.05，不需要用 Bayesian 解決判讀爭議。ICH 與死亡的 Bayesian 分析需要外部 prior，文內資料不足以執行，因此未進行。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>沒有 Kaplan–Meier 圖</strong>：主要終點只是 7 天的二元結果，用 Fisher exact 檢定合理。但無法看出事件在 0–24 h、24 h–7 d 的時間分布，也就無法判斷 CDT 是否主要預防早期（輸注期間）事件。</li>
+<li><strong>數據不一致</strong>：
+<ol>
+<li>Supplement S6 顯示對照組「心跳停止/CPR」0 件，但 S7 的 Patient 4（對照組）在隨機後 11 小時發生心跳停止並死亡。</li>
+<li>Table 2 與 S9 的 TAPSE 基線 IQR，在兩組之間互相對調（Table 2：CDT 13–20、對照 14–19；S9：CDT 14–19、對照 13–20）。</li>
+<li>正文與 S9 的 24 h RV/LV IQR 有細微差異（例如 CDT 正文 0.83–1.05，S9 0.83–1.04）。</li>
+<li>S11 中 CDT 的 7 天缺失百分比算錯（38/280 應為 13.6%，不是 14.6%）。</li>
+<li>主要終點各成分加總（4 死亡 + 1 復發 + 15 失代償 = 20）大於 19，代表有重疊，但重疊情形未完整揭露。</li>
+</ol>
+</li>
+<li><strong>Overpowered 檢查</strong>：沒有這個問題。設計偵測的差異（4.5 pp）有臨床意義。</li>
+<li><strong>統計紅旗清單</strong>：
+<ol>
+<li>CDT 組只有 2 件事件，RR 不穩定，存在 Winner's Curse 風險；</li>
+<li>次要終點多數未報告組間 CI 或 p 值；</li>
+<li>25% 期中分析在書面 protocol 中只見於事後版本；</li>
+<li>沒有共變量校正的敏感度分析，而失衡方向一致偏向 CDT；</li>
+<li>次組分析沒有 interaction p 值，也不是預先指定；</li>
+<li>supplement 內有多處數字不一致（見上）；</li>
+<li>對照組 30 天差異性失訪（5.4% vs 0.7%）。</li>
+</ol>
+</li>
+</ul>
+<h4>次組分析圖判讀（Supplement Figure S1，實際讀圖）</h4>
+<ul>
+<li><strong>座標</strong>：RR 用 0–4.0 線性座標（不是對數座標），參考線在 1.0。在線性座標上，益處端（0–1）被壓縮，傷害端被拉長。例如 Troponin+/NP− 次組的 CI 上限 3.57 在圖上看起來很長，但實際不確定性與益處端是對稱的。</li>
+<li><strong>RR=0 的次組沒有畫出</strong>：≥75 歲、BMI &lt;30、RV/LV ≥1.5、Trop+/NP+ 都是 0 事件，圖上只標示 RR=0，沒有 CI。</li>
+<li><strong>CI 跨越 1.0 的次組</strong>：女性 0.14（0.02–1.12）、低量中心 0.14（0.02–1.09）、Trop+/NP− 0.69（0.13–3.57）。</li>
+<li><strong>關鍵觀察</strong>：CDT 組 2 件事件都落在 Trop+/NP− 次組（2/40）。對照組 18/19 件事件在有 NP 數據的次組中，其中 14 件來自 Trop+/NP+（179 人），CDT 對應次組為 0/195。
+<ul>
+<li>這暗示益處可能集中在「雙生物標記都升高」的病人，而只有 troponin 升高者的益處不明確。</li>
+<li>但次組人數小、沒有 interaction 檢定、也不是預先指定，只能作為假說。</li>
+</ul>
+</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>Interaction p</th>
+<th>與其他研究一致</th>
+<th>預先指定</th>
+<th>生物合理性</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年齡、性別、BMI</td>
+<td>未報告</td>
+<td>無對照資料</td>
+<td>否（protocol 未見）</td>
+<td>無特別假說</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>RV/LV ≥1.5 vs &lt;1.5</td>
+<td>未報告</td>
+<td>—</td>
+<td>否</td>
+<td>有（RV 越大越可能受益），但 ≥1.5 只有 28 人且 0 事件</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>高量 vs 低量中心</td>
+<td>未報告</td>
+<td>—</td>
+<td>否（明確 post-hoc）</td>
+<td>有（操作者經驗）</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>Troponin/NP 組合</td>
+<td>未報告</td>
+<td>與「雙標記升高風險較高」的已知預後一致</td>
+<td>否</td>
+<td>有</td>
+<td><strong>低–中</strong>（值得前瞻驗證）</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li>🚩 <strong>設計</strong>：open-label，且 CEC 由未設盲的試驗主持人組成，<strong>包括兩位 PI</strong>。</li>
+<li>🚩 <strong>終點</strong>：主要效果由 NIV/插管與 NEWS ≥9 等受主觀判斷影響的成分驅動；死亡成分混雜出血與中風死亡。</li>
+<li>🚩 <strong>統計</strong>：CDT 組只有 2 件事件、RR 0.10 很可能被高估；fragility index 約 7。</li>
+<li>🚩 <strong>治理</strong>：DSMB 主席是 PI 所屬院校的院長；25% 期中分析在書面 protocol 中只見於事後版本。</li>
+<li>🚩 <strong>安全</strong>：ICH 0.7%（1 例死亡）；大出血 CI 0.19–2.32，作者卻用「no apparent difference」描述。</li>
+<li>🚩 <strong>外推</strong>：沒有 screening log；兩家中心佔 62%；全部為三級中心；&gt;80 歲排除；以白人為主。</li>
+<li>🚩 <strong>報告</strong>：supplement 內多處數字不一致（心跳停止計數、TAPSE IQR 對調、缺失百分比算錯）。</li>
+<li>✅ <strong>COI</strong>：沒有產業贊助，這是本試驗的優點。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>偵測／判定偏差</strong>（ascertainment bias）：對照組因醫師知道未接受 CDT，更容易被判定為「開始 NIV」或記錄 NEWS ≥9。
+<ul>
+<li><strong>支持</strong>：軟成分佔多數；CEC 未設盲且含 PI。</li>
+<li><strong>反對</strong>：休克（6 vs 1）與第一線治療失敗（12 vs 0）同樣一面倒；RV/LV 等客觀指標方向一致。</li>
+</ul>
+</li>
+<li><strong>基線失衡</strong>：對照組既往 VTE、心衰竭、CKD、NT-proBNP、PESI V 都較多。
+<ul>
+<li><strong>反對</strong>：各項 SMD 多數 &lt;15%，失衡幅度不足以解釋 RR 0.10 這麼大的效果。</li>
+</ul>
+</li>
+<li><strong>隨機高估</strong>（Winner's Curse）：事件少、效果遠大於設計假設。
+<ul>
+<li><strong>反對</strong>：25%、50%、最終三個時間點方向一致；per-protocol 一致；CI 上限仍為 RR 0.44。</li>
+</ul>
+</li>
+<li><strong>共同介入差異</strong>（co-intervention）：CDT 組 99% 使用 UFH 並有導管監測，照護強度不同。
+<ul>
+<li><strong>反對</strong>：對照組也有 ICU 停留（中位 2.8 天），監測強度差距有限。</li>
+</ul>
+</li>
+</ol>
+<p><strong>綜合判斷</strong>：CDT 確實減少早期臨床惡化的方向可信，但效果大小很可能被高估。</p>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度：中</strong></li>
+<li><strong>可採用的條件</strong>：≤80 歲、ESC 中高風險（最好 troponin 與利鈉肽都升高）、低出血風險、在有 PE team 與導管室的三級中心，嚴格照 20 mg 低劑量 protocol 執行並積極控制血壓。</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>想以「降低死亡」為理由說服病人；</li>
+<li>
+<blockquote>
+<p>80 歲或高出血風險者；</p>
+</blockquote>
+</li>
+<li>沒有介入與補救能力的醫院；</li>
+<li>把結果外推到超音波 CDT 或機械取栓的相互比較。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的 3 項改進</strong>：
+<ol>
+<li>由盲化的獨立 CEC 重新判定事件，並報告只含「硬」終點（死亡、心跳停止、需升壓劑的休克、ECMO、插管）的敏感度分析；</li>
+<li>做共變量校正（既往 VTE、NT-proBNP、PESI、中心）的敏感度分析，並報告次組 interaction p 值；</li>
+<li>以其他國家、獨立團隊的確認性 RCT（例如 PEITHO-3）檢驗效果大小與 ICH 風險，並追蹤 12–24 個月的功能與 CTEPH 結果。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：在三級中心，低劑量導管溶栓能減少中高風險肺栓塞病人早期病情惡化，但沒有證明能救命，且有少量腦出血風險。</li>
+</ul>
+<hr />
+<h3>附：效果量總表</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>CDT 組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7 天主要複合終點</td>
+<td>0.7%</td>
+<td>6.8%</td>
+<td>RR 0.10</td>
+<td>0.02–0.44</td>
+<td>−6.1 pp（−9.2 to −3.0）</td>
+<td>3 pp [推算]／4.5 pp [設計]</td>
+<td>POSITIVE／IMPRECISE (+)</td>
+<td>NNT 約 17；效果大小可能被高估</td>
+</tr>
+<tr>
+<td>心肺失代償</td>
+<td>0.7%</td>
+<td>5.4%</td>
+<td>RR 0.13</td>
+<td>0.03–0.57</td>
+<td>−4.7 pp [自行計算]</td>
+<td>—</td>
+<td>支持性（次要、未校正）</td>
+<td>主要驅動成分，含軟性事件</td>
+</tr>
+<tr>
+<td>7 天死亡</td>
+<td>0%</td>
+<td>1.4%</td>
+<td>RR 0</td>
+<td>未報告</td>
+<td>−1.4 pp</td>
+<td>—</td>
+<td>INCONCLUSIVE</td>
+<td>不能宣稱死亡率益處</td>
+</tr>
+<tr>
+<td>GUSTO 大出血（7 天）</td>
+<td>1.4%</td>
+<td>2.2%</td>
+<td>RR 0.66</td>
+<td>0.19–2.32</td>
+<td>−0.8 pp</td>
+<td>—</td>
+<td>INCONCLUSIVE</td>
+<td>不等於「安全」</td>
+</tr>
+<tr>
+<td>ICH</td>
+<td>0.7%</td>
+<td>0%</td>
+<td>—</td>
+<td>未報告</td>
+<td>+0.7 pp</td>
+<td>—</td>
+<td>INCONCLUSIVE（傷害訊號）</td>
+<td>每約 140 人 1 例；1 例死亡</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.tctmd.com/news/prague-26-catheter-directed-thrombolysis-beneficial-intermediate-high-risk-pe">TCTMD – PRAGUE-26: Catheter-Directed Thrombolysis Beneficial in Intermediate-High-Risk PE</a></li>
+<li><a href="https://www.healio.com/news/cardiology/20260921/catheterdirected-thrombolysis-succeeds-in-intermediatehighrisk-acute-pulmonary-embolism">Healio – Catheter-directed thrombolysis succeeds in intermediate-high-risk acute PE</a></li>
+<li><a href="https://www.pulmccm.org/p/catheter-directed-thrombolysis-works">PulmCCM – Catheter-directed thrombolysis works（僅導言可讀）</a></li>
+<li><a href="https://eurointervention.pcronline.com/article/a-pilot-randomised-trial-of-catheter-directed-thrombolysis-or-standard-anticoagulation-for-patients-with-intermediate-high-risk-acute-pulmonary-embolism">EuroIntervention – Pilot randomised trial of CDT vs anticoagulation (Kroupa et al.)</a></li>
+<li><a href="https://eurointervention.pcronline.com/article/design-and-rationale-of-prague-26-a-multicentre-randomised-trial-of-catheter-directed-thrombolysis-for-intermediate-high-risk-acute-pulmonary-embolism">EuroIntervention – Design and rationale of PRAGUE-26</a></li>
+<li><a href="https://www.isrctn.com/ISRCTN22121045">ISRCTN22121045</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-11-29 03:43 CST</footer>
+</main>
+</body>
+</html>

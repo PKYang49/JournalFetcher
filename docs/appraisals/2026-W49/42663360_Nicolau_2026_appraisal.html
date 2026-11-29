@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cumulative Benefit With Evolocumab in Patients With No Prior Myocardial Infarction or Stroke in the VESALIUS-CV Study.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Cumulative Benefit With Evolocumab in Patients With No Prior Myocardial Infarction or Stroke in the VESALIUS-CV Study.</h1>
+<h1>VESALIUS-CV 總事件分析批判性評讀</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Cumulative Benefit With Evolocumab in Patients With No Prior Myocardial Infarction or Stroke in the VESALIUS-CV Study</li>
+<li><strong>期刊與年份</strong>：J Am Coll Cardiol 2026;88(21):2327–2337</li>
+<li><strong>DOI</strong>：10.1016/j.jacc.2026.08.015；PMID 42663360</li>
+<li><strong>文章類型</strong>：RCT 的事前指定次級分析。母試驗是 VESALIUS-CV，屬多國、隨機、安慰劑對照、雙盲試驗（NCT03872401）。路由為 SKILL-A（RCT 主流程）。</li>
+<li><strong>分析性質</strong>：本文是 recurrent / total-event 分析。作者明確寫出後續事件與總事件分析「未受 alpha control」，因此 P 值與 CI 都只能算名目值 [文內：Statistical Analyses、Study Limitations]。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：
+<ul>
+<li>Erin A. Bohula（Brigham and Women's Hospital／TIMI Study Group）。她也是 VESALIUS-CV 主試驗 NEJM 2026 論文與設計論文的第一作者 [文內：ref 5、6]。</li>
+<li>Jose C. Nicolau（InCor，聖保羅大學）。依 PubMed 檢索，「Nicolau JC」與 FOURIER／evolocumab／TIMI 相關的條目約 69 筆，顯示他長期參與 TIMI 主導的國際試驗 [外部：PubMed]。</li>
+</ul>
+</li>
+<li><strong>團隊構成</strong>：
+<ul>
+<li>TIMI 核心成員：Sabatine、Giugliano、Bohula、Murphy、Park、Kuder。</li>
+<li>各國 national lead investigators。</li>
+<li><strong>4 位 Amgen 員工</strong>：Liu、Wang（兩位都是 PhD，推測為統計人員）、Shastri-Kumar、Cyrille [文內：作者所屬機構 e]。</li>
+</ul>
+</li>
+<li><strong>過往研究</strong>：Murphy SA 是 TIMI「總事件分析」系列的主要作者 [文內：ref 15、16]：
+<ul>
+<li>IMPROVE-IT 總事件分析（JACC 2016）</li>
+<li>FOURIER 總事件分析（JAMA Cardiol 2019；外部摘要報告總 primary endpoint 事件 IRR 0.82，95% CI 0.75–0.90）[外部：PubMed／Imperial 典藏摘要]</li>
+<li>這是該領域的核心團隊，不是跨領域首次切入。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：同一團隊已多次在 PCSK9 inhibitor 與 ezetimibe 試驗用相同框架發表「總事件效益更大」的結論。本文的方法、敘事與結論型態與先前發表高度一致，有「先承諾（prior commitment）」的風險。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>TIMI 透過 BWH 接受 Amgen 機構研究經費。</li>
+<li>多數非 Amgen 作者有 Amgen 顧問費或講者費。</li>
+<li>Nicholls 名列 Amgen 為發明人的 PCSK9 inhibitor 斑塊相關專利。</li>
+<li>文內<strong>未說明</strong>贊助商在本次分析、撰稿或投稿決策中的角色 [文內未提供]。</li>
+</ul>
+</li>
+<li><strong>評估</strong>：結論方向（總事件效益、對 payer 有意涵）與產品商業敘事高度一致。統計分析由 TIMI 與 Amgen 的統計人員共同執行的可能性高 [推論：依作者所屬機構]。</li>
+</ul>
+<h3>2. 文獻 Metadata</h3>
+<ul>
+<li><strong>審查時程</strong>：投稿 2026-07-07；修稿 2026-08-07；接受 2026-08-13 [文內]。投稿到接受 <strong>37 天</strong>，線上刊出時間與 ESC 2026 發表同步 [外部：Pharmacy Times 轉述]。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。外部聚合網站的數據定義不清，不予採用。</li>
+<li><strong>解讀</strong>：37 天屬於大型試驗搭配學會年會同步發表的快速通道，審稿深度可能受時程壓縮 [推論]。</li>
+<li><strong>期刊屬性</strong>：
+<ul>
+<li>JACC 2025 JIF 22.3（Clarivate，ACC 於 2026-06 公布）[外部：ACC]</li>
+<li>心血管領域 Q1</li>
+<li>開放取用狀態：[無法取得]</li>
+</ul>
+</li>
+<li><strong>邀稿或投稿</strong>：屬 Original Research，非邀稿；同期附有編輯評論（見第 7 節）。</li>
+</ul>
+<h3>3. 研究背景（文內）</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>傳統 time-to-first-event 分析只計算第一個事件，低估高風險族群的疾病負擔。</li>
+<li>IMPROVE-IT、FOURIER、ODYSSEY OUTCOMES、REDUCE-IT 等試驗的總事件分析，都顯示總事件數約為首次事件的 1.7–1.8 倍 [文內：Discussion，ref 15–18]。</li>
+<li>VESALIUS-CV 已證實 evolocumab 能降低「沒有 MI 或中風病史」高風險族群的首次 MACE [文內：ref 5]。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：在尚未發生過 MI 或中風的族群，後續事件的負擔有多大？evolocumab 對總事件的影響為何？</li>
+<li><strong>研究問題</strong>：evolocumab 是否降低總（首次加後續）4-P 與 3-P MACE？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P（族群）</strong>：12,257 人，皆無 MI 或中風病史。
+<ul>
+<li>納入條件：具 qualifying atherosclerosis（無 MI 的 CAD、無中風的腦血管疾病、PAD），或高風險糖尿病。</li>
+<li>在已優化的降脂治療下，LDL-C ≥90 mg/dL、或 non-HDL-C ≥120 mg/dL、或 apoB ≥80 mg/dL。</li>
+<li>依 Table 1 加權計算 [自行計算]：女性約 42.5%、白人約 93%、亞洲約 14.7%、歐洲約 69%。</li>
+</ul>
+</li>
+<li><strong>I（介入）</strong>：evolocumab 140 mg 皮下注射，每 2 週一次。</li>
+<li><strong>C（對照）</strong>：安慰劑（背景降脂治療相同）。</li>
+<li><strong>O（結果）</strong>：
+<ul>
+<li>4-P MACE：CHD 死亡、MI、缺血性中風、ischemia-driven arterial revascularization（IDR）。</li>
+<li>3-P MACE：同上但不含 IDR。</li>
+<li>兩者都計算首次、後續與總事件，並分析各組成。</li>
+</ul>
+</li>
+</ul>
+<p><strong>統計方法</strong></p>
+<ul>
+<li><strong>主分析</strong>：negative binomial 迴歸，以 log 追蹤時間作 offset，校正兩個隨機分層因子（篩選時 LDL-C &lt;160 或 ≥160 mg/dL；地區）。</li>
+<li><strong>Overdispersion 檢定</strong>：以 likelihood ratio test 檢驗，所有模型都拒絕 Poisson 分布。</li>
+<li><strong>後續事件</strong>：排除首次事件為 CHD 死亡的病人，模型中移除首次事件後再估計 IRR。</li>
+<li><strong>絕對效果的兩種估計法</strong>：
+<ul>
+<li>主法：年化發生率差 × 5。</li>
+<li>次法：逐年區間的發生率差累加。次法<strong>未計算 CI</strong>。</li>
+</ul>
+</li>
+<li><strong>敏感度分析</strong>：
+<ul>
+<li>排除缺血事件後 3 天內同血管床的血管再通，以及同日重複再通。</li>
+<li>排除 7 天內的後續事件，包含 MI 後 7 天內的 CHD 死亡。</li>
+<li>WLW marginal Cox 模型（4-P 取前 4 次事件、3-P 取前 3 次）。</li>
+<li>Ghosh-Lin 模型，處理 non-CHD death 這個 terminal event。</li>
+</ul>
+</li>
+<li><strong>ITT</strong>：效果比較採 intention-to-treat。</li>
+<li><strong>事件判定</strong>：由 TIMI 主導的事件判定委員會判定，委員不知分組也不知血脂值。</li>
+<li><strong>追蹤</strong>：中位數 4.6 年（Q1–Q3 4.0–5.2；最長 6.1 年）。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（安慰劑 n = 6,128；evolocumab n = 6,129）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">安慰劑</th>
+<th style="text-align:right">Evolocumab</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LDL-C</strong>：低密度脂蛋白膽固醇</td>
+<td style="text-align:right">基線中位數 <strong>122 mg/dL</strong>（兩組合併）；追蹤值本文未報告</td>
+<td style="text-align:right">追蹤中位數約 <strong>45 mg/dL</strong>（引用主試驗）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>本文未呈現兩組 LDL-C 差，只能參照主試驗</td>
+</tr>
+<tr>
+<td>首次 4-P MACE</td>
+<td style="text-align:right"><strong>907 件</strong>；5 年 KM <strong>16.2%</strong></td>
+<td style="text-align:right"><strong>747 件</strong>；5 年 KM <strong>13.4%</strong></td>
+<td style="text-align:right">HR <strong>0.81</strong>（0.73–0.89）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>5 年絕對差 <strong>2.8 個百分點</strong>，NNT ≈ 36 [自行計算]</td>
+</tr>
+<tr>
+<td><strong>後續 4-P MACE</strong>：首次事件之後的事件數</td>
+<td style="text-align:right"><strong>616 件</strong></td>
+<td style="text-align:right"><strong>491 件</strong></td>
+<td style="text-align:right">IRR <strong>0.75</strong>（0.61–0.91）</td>
+<td style="text-align:right">未報告（名目）</td>
+<td>每個首次事件後續平均 0.68 vs 0.66 件，幾乎相同 [自行計算]</td>
+</tr>
+<tr>
+<td>總 4-P MACE</td>
+<td style="text-align:right"><strong>1,523 件</strong></td>
+<td style="text-align:right"><strong>1,238 件</strong></td>
+<td style="text-align:right">IRR <strong>0.80</strong>（0.71–0.90）</td>
+<td style="text-align:right">0.0002</td>
+<td>年化率差 <strong>1.09%</strong>（0.71–1.47）；少 285 件</td>
+</tr>
+<tr>
+<td>首次 3-P MACE</td>
+<td style="text-align:right"><strong>443 件</strong>；5 年 KM <strong>8.0%</strong></td>
+<td style="text-align:right"><strong>336 件</strong>；5 年 KM <strong>6.2%</strong></td>
+<td style="text-align:right">HR <strong>0.75</strong>（0.65–0.86）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>5 年絕對差 <strong>1.8 個百分點</strong>，NNT ≈ 56 [自行計算]</td>
+</tr>
+<tr>
+<td>後續 3-P MACE</td>
+<td style="text-align:right"><strong>87 件</strong></td>
+<td style="text-align:right"><strong>59 件</strong></td>
+<td style="text-align:right">IRR <strong>0.63</strong>（0.42–0.94）</td>
+<td style="text-align:right">未報告（名目）</td>
+<td>事件少、CI 寬；每個首次事件後續平均 0.20 vs 0.18 件 [自行計算]</td>
+</tr>
+<tr>
+<td>總 3-P MACE</td>
+<td style="text-align:right"><strong>530 件</strong></td>
+<td style="text-align:right"><strong>395 件</strong></td>
+<td style="text-align:right">IRR <strong>0.73</strong>（0.63–0.86）</td>
+<td style="text-align:right">0.0001</td>
+<td>年化率差 <strong>0.51%</strong>（0.29–0.73）；少 135 件</td>
+</tr>
+<tr>
+<td>總 MI</td>
+<td style="text-align:right">各組未報告（合計 421）</td>
+<td style="text-align:right">各組未報告</td>
+<td style="text-align:right">IRR <strong>0.64</strong>（0.51–0.79）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>硬終點中效果最明確</td>
+</tr>
+<tr>
+<td>總缺血性中風</td>
+<td style="text-align:right">各組未報告（合計 282）</td>
+<td style="text-align:right">各組未報告</td>
+<td style="text-align:right">IRR <strong>0.78</strong>（0.60–1.00）</td>
+<td style="text-align:right">0.054</td>
+<td>CI 觸及 1，屬證據不足，不等於「無效」</td>
+</tr>
+<tr>
+<td><strong>IDR</strong>：缺血驅動的動脈血管再通，含周邊與頸動脈</td>
+<td style="text-align:right">各組未報告（合計 1,836）</td>
+<td style="text-align:right">各組未報告</td>
+<td style="text-align:right">IRR <strong>0.83</strong>（0.73–0.95）</td>
+<td style="text-align:right">0.005</td>
+<td>總事件數的主體；受臨床實務模式影響大</td>
+</tr>
+<tr>
+<td>4-P：排除 ≤3 天內的再通</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">IRR <strong>0.82</strong>（0.73–0.92）</td>
+<td style="text-align:right">0.0005</td>
+<td>少 228 件（主分析 285 件），約 20% 的「預防件數」消失 [自行計算]</td>
+</tr>
+<tr>
+<td>4-P：排除 ≤7 天內的後續事件</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">IRR <strong>0.83</strong>（0.74–0.93）</td>
+<td style="text-align:right">0.001</td>
+<td>少 209 件，約 27% 的「預防件數」消失 [自行計算]</td>
+</tr>
+<tr>
+<td>3-P：排除 ≤7 天內的後續事件</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">IRR <strong>0.75</strong>（0.64–0.87）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>少 123 件，結果穩定</td>
+</tr>
+<tr>
+<td>4-P：Ghosh-Lin（處理死亡的競爭風險）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">RR <strong>0.81</strong>（0.72–0.92）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>與主分析一致</td>
+</tr>
+<tr>
+<td>4-P：WLW 第 2 次事件</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">HR <strong>0.70</strong>（0.60–0.82）</td>
+<td style="text-align:right">未報告</td>
+<td>WLW 第 k 次事件 HR 混入前面事件的效果（見 C 節）</td>
+</tr>
+<tr>
+<td>4-P：WLW 第 3 次事件</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">HR <strong>0.79</strong>（0.61–1.02）</td>
+<td style="text-align:right">未報告</td>
+<td>CI 跨越 1</td>
+</tr>
+<tr>
+<td>3-P：WLW 第 2 次事件</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">HR <strong>0.69</strong>（0.49–0.98）</td>
+<td style="text-align:right">未報告</td>
+<td>CI 上界接近 1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表格之外的重點</strong></p>
+<ul>
+<li><strong>後續 4-P 事件的組成</strong>：1,107 件中有 <strong>870 件（79%）是 IDR</strong>。4-P 事件之間的間隔中位數只有 <strong>36 天</strong>；3-P 為 65 天。這是典型的 staged PCI 或處置相關事件聚集。</li>
+<li><strong>病人層級分布</strong>：
+<ul>
+<li>4-P：單次事件 8.2%、2 次 3.3%、≥3 次 1.9%；單一病人最多 19 次。</li>
+<li>3-P：單次 5.3%、≥2 次 1.1%。</li>
+</ul>
+</li>
+<li><strong>事件後降脂強化的組間差</strong>（首次非致死 4-P 事件之後）：
+<ul>
+<li>任何降脂強化：安慰劑 19.5% vs evolocumab 8.8%。</li>
+<li>改用開放標籤 PCSK9 inhibitor：9.7% vs 3.4%。</li>
+<li>這會讓後續事件比較偏向 null。</li>
+</ul>
+</li>
+<li><strong>文內分母小矛盾</strong>：首次非致死事件後的分母分別寫成 1,507 與 1,508；evolocumab 組寫成 673 與 674 [文內：Changes in lipid-lowering therapy]。</li>
+<li><strong>圖 1B／2B（次法，逐年累積預防件數）</strong>：
+<ul>
+<li>4-P：第 4 年 49 件、第 5 年 <strong>48 件</strong>，第 5 年反而略降。</li>
+<li>3-P：第 4 年 20 件、第 5 年 21 件。</li>
+<li>兩者都低於主法的 55 件與 25 件，且未附 CI [圖 1B、2B 可見數值]。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>作者主要訊息</strong>：相當比例的病人有多次事件；evolocumab 降低總 MACE，支持「早期、強力降 LDL-C」以預防首次與後續事件。</li>
+<li><strong>與既有文獻</strong>：
+<ul>
+<li>作者認為本研究的總事件比例（4-P 多 67%）低於 FOURIER 與 ODYSSEY（約 1.7–1.8 倍），歸因於族群風險較低。</li>
+<li>作者認為「效益幅度看起來較大」，歸因於追蹤較長、族群風險較低。</li>
+</ul>
+</li>
+<li><strong>作者列出的限制</strong> [文內]：
+<ol>
+<li>後續事件分析排除首次事件為致死者，屬 post-randomization 條件化，可能有偏差。</li>
+<li>Negative binomial 模型不考慮事件時間，因此補做 WLW。</li>
+<li>死亡率的組間差可能造成競爭風險偏差，因此補做 Ghosh-Lin。</li>
+</ol>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>作者避重就輕之處：
+<ul>
+<li>未討論「後續事件下降大多是首次事件下降的機械性結果」。</li>
+<li>未討論 staged revascularization 的計數膨脹。</li>
+<li>未討論治療醫師可能看得到 LDL-C 而造成的部分功能性解盲。</li>
+</ul>
+</li>
+<li>結論中對 payers、健保支出、生活品質的意涵沒有任何 QoL 或成本數據支持，<strong>超出數據範圍</strong>。</li>
+<li>「earlier」一詞暗示時序比較，但試驗只比較用藥與安慰劑，並未比較早期與晚期介入。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>同期 editorial</strong>（依 PubMed 檢索）：Peng AW, Minhas AS, Razavi AC, Kaul S, Blumenthal RS. &quot;Cross the Road Early: More Intensive Lipid-Lowering Earlier Along the Atherosclerotic Disease Continuum in VESALIUS-CV.&quot; <em>J Am Coll Cardiol.</em> 2026;88(21):2338–2340. <a href="https://doi.org/10.1016/j.jacc.2026.08.045">DOI</a>
+<ul>
+<li>全文擷取指令執行失敗：Cloudflare 驗證與其他所有方法均失敗。<strong>[無法取得全文]</strong></li>
+<li>只能確認上列書目資訊，不推測其論點立場。</li>
+</ul>
+</li>
+<li><strong>其他外部評論</strong>：ACC 網站轉述主試驗 NEJM 論文的評論（Ndumele &amp; Blumenthal）是針對首次事件主結果，<strong>不是</strong>針對本文 [外部：ACC 新聞頁]。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>符合 VESALIUS-CV 納入條件：無 MI 或中風、具 qualifying atherosclerosis 或高風險糖尿病，且在優化降脂治療下 LDL-C 仍 ≥90 mg/dL。</li>
+<li>本文支持「加用 evolocumab 不只降低首次事件，總事件也同向下降」，沒有出現首次事件獲益被後續事件抵銷的訊號。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>LDL-C &lt;90 mg/dL 的族群。</li>
+<li>無 qualifying atherosclerosis 的一般糖尿病病人。</li>
+<li>純初級預防。</li>
+<li>亞洲族群：試驗中僅約 15%，外推需保守。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>和病人溝通時，以<strong>首次事件</strong>的 5 年絕對差為主：4-P 減少 2.8 個百分點（NNT 約 36）；硬終點 3-P 減少 1.8 個百分點（NNT 約 56）。</li>
+<li>「每 1,000 人 5 年少 55 件事件」是<strong>事件數</strong>，不是受益人數；其中多數是血管再通，且有一部分是同一次住院前後的處置。這個數字不能換算成 NNT 約 18 位病人。</li>
+<li>總事件數據較適合用於醫療負擔與成本效益模型，不應取代首次事件作為個別病人的決策依據。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>中至強</strong>。
+<ul>
+<li>優點：隨機化、大樣本、盲性判定，總事件方向與首次事件一致。</li>
+<li>缺點：屬於名目、未受 alpha control 的次級分析；後續事件的生物學意涵被設計混淆。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：沒有針對總事件分析的 power calculation [文內未提供]。主試驗為事件驅動設計（細節見 ref 6）。</li>
+<li><strong>隨機化與分派隱藏</strong>：見主試驗，本文未重述 [文內未提供]。</li>
+<li><strong>致盲</strong>：
+<ul>
+<li>事件判定委員不知分組與血脂值。</li>
+<li>本文<strong>未說明</strong>治療醫師是否被遮蔽 LDL-C 結果。</li>
+<li>事件後安慰劑組的降脂強化率是 evolocumab 組的 2 倍以上（19.5% vs 8.8%），間接顯示醫師可能透過院內檢驗得知 LDL-C 值 [推論]。</li>
+</ul>
+</li>
+<li><strong>ITT</strong>：總事件採 ITT。後續事件分析排除首次事件為 CHD 死亡者：首次 4-P 1,654 件中約 146 件為 CHD 死亡 [自行計算：1,654 − 1,508]；各組分布未報告。</li>
+<li><strong>多重比較</strong>：作者明確標示超出首次事件的分析皆為名目值。次組分析共 7 個變項、14 組比較，未校正。</li>
+<li><strong>模型假設</strong>：
+<ul>
+<li>Negative binomial 假設病人層級事件率在追蹤期間恆定。但事件明顯聚集：同日或 3 天內的再通、中位數 36 天的間隔，違反時間同質性，模型改以 overdispersion 吸收。</li>
+<li>MCF 曲線未處理 recurrent events 與死亡之間的相依性 [文內]。</li>
+</ul>
+</li>
+<li><strong>缺失資料</strong>：失訪、生命狀態完整度與退出比例本文皆未報告 [文內未提供]。</li>
+<li><strong>治療遵從性</strong>：首次非致死事件後 1 週內永久停藥僅 1.7%（25/1,508）；整體試驗的停藥率本文未報告。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>事前指定</strong>：「總事件分析」為 prespecified [文內]，但<strong>未受 alpha control</strong>，也未預先設定後續事件的主要估計量（estimand）。</li>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>LDL-C 持續下降，延緩斑塊進展並降低斑塊破裂，使首次與後續動脈粥樣血栓事件同步減少（與 CTT 劑量反應一致）。</li>
+<li>首次 MI 或中風減少後，隨之而來的處置（PCI）與事件也跟著減少。</li>
+</ol>
+</li>
+<li><strong>敘事跳躍</strong>：
+<ul>
+<li>「evolocumab reduced subsequent events by 25%」→「prevention of recurrent events」。
+<ul>
+<li>依證據：Methods 寫明後續事件 IRR 是在全隨機族群中、去掉首次事件後的計數。分子主要取決於「有多少人發生首次事件」。</li>
+<li>每個首次事件之後的後續事件數：4-P 安慰劑 616/907 = 0.68、evolocumab 491/747 = 0.66；3-P 0.20 vs 0.18 [自行計算]。</li>
+<li>也就是說，<strong>一旦發生首次事件，兩組的再發負擔幾乎一樣</strong>。25% 的「後續事件下降」大部分來自首次事件較少（ratio ≈ 0.82）。這不是 evolocumab「預防再發」的獨立證據。</li>
+<li>這個比值本身也受 post-randomization 選擇影響，不能當成因果再發效果。但它足以說明作者的措辭過度。</li>
+</ul>
+</li>
+<li>「earlier intensive LDL-C lowering」→「emphasizing … early across the ASCVD continuum」。試驗沒有隨機分配介入時機（Discussion 第 1 段），時序推論屬框架敘事。</li>
+<li>「apparent greater magnitude of benefit than FOURIER/ODYSSEY」。屬跨試驗比較：4-P 定義不同（本試驗不含 UA 住院）、族群與追蹤長度不同；且 FOURIER 總事件 IRR 0.82 [外部] 與本文 0.80 幾乎相同 (Discussion)。</li>
+</ul>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>基線比較</strong>：Table 1 依事件數分組，兩臂合併；比較的是「1 次」與「多次」事件者。這不是組間平衡檢查（組間基線見主試驗）。
+<ul>
+<li>高血壓 87.0% vs 91.0%（p = 0.013），約 20 項檢定中僅此一項 &lt;0.05，可能是機遇。</li>
+<li>北美占比由「無事件」10.4% → 「1 次」14.2% → 「多次」17.9%，呈梯度（p = 0.105）。這提示<strong>地區實務模式（血管再通的門檻）</strong> 影響多次事件的分布 [圖：page 4 Table 1 可見]。</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：不可外推。本試驗是高風險、LDL-C ≥90 且已用降脂藥的次初級預防族群。</li>
+<li><strong>符合條件的 CAD、PAD 或高風險糖尿病病人</strong>：可外推總事件方向；絕對效益依基線風險換算。</li>
+<li><strong>亞洲與台灣族群</strong>：約 15% 為亞洲人；台灣的血管再通門檻與事件率可能不同，IDR 主導的總事件數不宜直接套用。高齡（≥65 歲）次組 3-P 效果反而較明顯（0.67），&lt;65 歲則 CI 跨越 1（0.84，0.65–1.08）。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li><strong>對照組</strong>：安慰劑加上已優化的背景降脂治療。高強度降脂治療約 72%、ezetimibe 約 20%。符合「SoC + add-on vs SoC + placebo」的合理情境，對照組適當。</li>
+<li><strong>最可能造成偏差的設計點</strong>（能判斷方向者已標註）：
+<ol>
+<li><strong>後續事件的 post-randomization 條件化</strong>：排除首次事件致死者；後續事件數主要由首次事件數決定。
+<ul>
+<li>方向：讓「後續事件降低」<strong>看起來是</strong>獨立的再發預防效果。數值本身是正確的 ITT 計數，但解讀被誇大。</li>
+</ul>
+</li>
+<li><strong>IDR 計數與 staged procedure</strong>：
+<ul>
+<li>3 天與 7 天的敏感度分析只排除部分處置相關事件；間隔中位數 36 天顯示 staged PCI 可能大量留在分析中。</li>
+<li>若 evolocumab 減少的是「首次事件 → 處置串」，總事件的絕對預防件數會被放大。主分析 285 件，排除 7 天內後變 209 件。</li>
+<li>相對效果大致穩定（0.80 → 0.83）。</li>
+</ul>
+</li>
+<li><strong>事件後的污染與交叉</strong>：安慰劑組事件後開放標籤使用 PCSK9 inhibitor（9.7%）與 ezetimibe／bempedoic acid（17.3%）多於 evolocumab 組。方向：<strong>低估</strong>後續事件的組間差，偏向 null。</li>
+<li><strong>競爭死亡</strong>：evolocumab 組整體死亡率較低 [文內]，存活者可累積更多事件，方向偏向 null；Ghosh-Lin 結果一致，影響小。</li>
+</ol>
+</li>
+<li><strong>提前停止或 crossover 校正</strong>：本文未提及提前停止；對事件後交叉沒有做 RPSFT 一類的校正。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>終點組成</strong>：
+<ul>
+<li>4-P 總事件中 IDR 占大宗（總 IDR 1,836 件；後續 4-P 事件 79% 為 IDR）。IDR 屬半軟終點，受地區、醫師與保險制度影響。</li>
+<li>3-P 是硬終點，但後續事件只有 146 件，「負擔」論點在硬終點上相對薄弱（後續事件只比首次多 19%）。</li>
+</ul>
+</li>
+<li><strong>就算結果是真的，實務效益有多大</strong>：
+<ul>
+<li>硬終點：每 1,000 人 5 年少 <strong>25 件</strong> 3-P 事件（CI 15–37）。其中首次事件 20 件、後續事件只有 5 件。</li>
+<li>總事件分析對「硬事件」的增量資訊約為每 1,000 人 5 年多 5 件，臨床增量有限。</li>
+<li>4-P 的 55 件中，相當比例是血管再通，其中約 1/4 是 7 天內的連續處置。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>MCID</strong>：文內未指定。[推算] 以 rate ratio 0.90 作為 MCID-benefit（相對下降 10%）、1.10 作為 MCID-harm。依據是每 2 週注射一次、長期用藥的負擔，以及 CTT 每降 1 mmol/L LDL-C 約減少 20% 主要血管事件的預期。</li>
+<li><strong>各終點分類</strong>：
+<ul>
+<li>總 4-P：IRR 0.80（0.71–0.90）。CI 上界恰好落在 δ，屬 <strong>POSITIVE（邊界）</strong>；若 δ 設得更嚴則為 IMPRECISE (+)。</li>
+<li>總 3-P：0.73（0.63–0.86）→ <strong>POSITIVE</strong>。</li>
+<li>總 MI：0.64（0.51–0.79）→ <strong>POSITIVE</strong>。</li>
+<li>總缺血性中風：0.78（0.60–1.00），p = 0.054 → <strong>IMPRECISE／INCONCLUSIVE</strong>。CI 同時涵蓋 null 與大幅獲益，<strong>不能</strong>寫成「中風無差異」。</li>
+<li>IDR：0.83（0.73–0.95）→ <strong>IMPRECISE (+)</strong>。</li>
+<li>後續 4-P：0.75（0.61–0.91）、後續 3-P：0.63（0.42–0.94）→ <strong>IMPRECISE (+)，且僅屬名目</strong>。如 B1 所述，其因果意涵是首次事件效果的延伸。</li>
+</ul>
+</li>
+<li><strong>禁止謬誤檢查</strong>：文內沒有把 p &gt; 0.05 寫成無差異（中風 p = 0.054 時用「22% reduction」描述，略偏樂觀但未犯該謬誤）；未使用 post-hoc power。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>母試驗大且首次事件達顯著（1,654 件），Winner's Curse 風險低。</li>
+<li>後續 3-P 事件僅 146 件，IRR 0.63 的點估計可能被誇大。此外它是 HR 0.75 的機械延伸，不應作為後續試驗設計的效應量。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>主要結果 p 值遠小於 0.05，Neutral 與 Negative 的區分沒有臨床爭議，不執行 Bayesian 補充分析。</p>
+<h4>C4. 報告完整性與其他問題</h4>
+<ul>
+<li><strong>MCF 與 KM 圖判讀</strong>（圖 1A、2A，實際可見）：
+<ul>
+<li>兩組 MCF 約在第 0.5–1 年開始分離，之後持續擴大，沒有交叉。</li>
+<li>4-P 在 5 年時約 0.275 vs 0.23 次／人；3-P 約 0.097 vs 0.074。</li>
+<li>Y 軸從 0 起算，沒有放大效果的作圖問題。</li>
+<li><strong>第 5 年的 number-at-risk 僅剩 1,602／1,641 人</strong>（MCF）、1,368／1,448 人（KM），約為起始人數的 22–26%。</li>
+<li>3-P 的 evolocumab MCF 在接近第 5 年時出現明顯上揚，尾段的估計不穩定。</li>
+</ul>
+</li>
+<li><strong>絕對效益外推的問題</strong>：
+<ul>
+<li>主法（年化差 × 5）假設事件率恆定，產生 55／25 件。</li>
+<li>依圖 1B、2B，次法第 5 年實際累積為 48／21 件，而且 4-P 第 4 年 49 件 → 第 5 年 48 件出現回落。</li>
+<li>次法沒有 CI。摘要只報較大的主法數字，屬<strong>選擇性呈現較有利估計</strong>。</li>
+</ul>
+</li>
+<li><strong>WLW 模型的解讀</strong>：WLW 第 k 次事件的 HR，以「從隨機分派到第 k 次事件」為時間軸，必然包含對前 k−1 次事件的效果。它不是再發預防的獨立證據。
+<ul>
+<li>圖 3：4-P 第 3 次事件 HR 0.79（CI 跨越 1）、第 4 次 HR 0.87（CI 約 0.5–1.4，跨越 1）。</li>
+<li>3-P 第 3 次事件僅 13 件，HR 0.62，CI 極寬（約 0.2–1.9）。</li>
+<li>HR 隨事件序次回歸 1 並擴寬，與「效果主要來自首次事件」相容 [圖：page 8 可見]。</li>
+</ul>
+</li>
+<li><strong>統計紅旗</strong>：
+<ol>
+<li>超出首次事件的分析全部為名目值，摘要與結論仍使用「reduced」等確定性語氣。</li>
+<li>後續事件 IRR 的估計量定義模糊，會被讀成「再發預防」。</li>
+<li>摘要只報主法絕對預防件數（較大），次法較小且沒有 CI。</li>
+<li>各組成（MI、中風、IDR）的組別事件數沒有在正文報告，只給 IRR。</li>
+<li>次組交互作用只寫「P &gt; 0.05」，沒有給確切數值，也未說明次組是否事前指定。</li>
+<li>失訪與資料完整度未報告。</li>
+<li>文內分母不一致（1,507／1,508；673／674）。</li>
+</ol>
+</li>
+</ul>
+<h3>D. 次組分析評估（圖 4）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>4-P IRR（95% CI）</th>
+<th>3-P IRR（95% CI）</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年齡 ≥65 vs &lt;65 歲</td>
+<td>0.78 vs 0.82</td>
+<td>0.67 vs <strong>0.84（0.65–1.08）</strong></td>
+<td>中：差異小，交互作用 p &gt; 0.05</td>
+</tr>
+<tr>
+<td>男性 vs 女性</td>
+<td>0.80 vs 0.79</td>
+<td>0.74 vs 0.73</td>
+<td>高：一致</td>
+</tr>
+<tr>
+<td>Qualifying atherosclerosis vs 高風險糖尿病（無 atherosclerosis）</td>
+<td>0.82 vs 0.74</td>
+<td>0.75 vs 0.71</td>
+<td>中：一致</td>
+</tr>
+<tr>
+<td>LDL-C Q1／Q2／Q3／Q4</td>
+<td>0.73／0.85／<strong>0.67</strong>／<strong>0.94（0.73–1.20）</strong></td>
+<td>0.73／0.77／0.59／<strong>0.87（0.64–1.19）</strong></td>
+<td>低：非單調變化，Q4 最弱，與「基線 LDL-C 越高、絕對 LDL-C 降幅越大、效益越大」的預期相反，最可能是機遇</td>
+</tr>
+<tr>
+<td>非高強度 vs 高強度 statin</td>
+<td><strong>0.87（0.71–1.05）</strong> vs 0.75</td>
+<td><strong>0.88（0.68–1.13）</strong> vs 0.67</td>
+<td>低至中：點估計明顯不同，非高強度組 CI 跨越 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>依 JAMA 5 項標準：</p>
+<ol>
+<li>僅報告交互作用「P &gt; 0.05」，沒有確切值。</li>
+<li>方向與 FOURIER 的次組大致一致，但 LDL-C Q4 的減弱缺乏一致性證據。</li>
+<li>文內未說明總事件次組是否事前指定。</li>
+<li>Statin 強度次組的差異沒有明確的生物機轉。PCSK9 inhibitor 降 LDL-C 的效果不依賴 statin，非高強度組可能混有 statin 不耐受與遵從性差的病人。</li>
+<li>均為單一試驗內的比較。</li>
+</ol>
+<p><strong>作者宣稱「across statin intensity consistent」</strong>：交互作用 p &gt; 0.05 只表示沒有證據顯示不一致，不能證明一致；非高強度 statin 次組的 CI 跨越 1，宣稱一致過度簡化。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：後續事件 IRR 本質上是首次事件效果的延伸，被敘述為再發預防。</li>
+<li><strong>終點</strong>：4-P 總事件的主體是 IDR；約 1/4 的預防件數在排除 7 天內事件後消失；staged PCI 未排除。</li>
+<li><strong>統計</strong>：所有後續與總事件結果皆為名目值；絕對效益只報較大的主法估計；第 5 年 number-at-risk 剩約 1/4。</li>
+<li><strong>敘事</strong>：「earlier」「greater magnitude than FOURIER」「payers 意涵」皆超出數據支持範圍。</li>
+<li><strong>COI</strong>：Amgen 贊助；4 位 Amgen 員工（含 2 位推測為統計人員）列名作者；同一 TIMI 團隊第 3 度以相同框架發表總事件分析；贊助商角色未揭露。</li>
+<li><strong>解盲疑慮</strong>：事件後兩組降脂強化率差 2 倍，醫師可能得知 LDL-C 值，可能影響 IDR 這類有判斷成分終點的決策 [推論]。</li>
+<li><strong>外推</strong>：亞洲人約 15%；北美病人在多次事件者中占比較高，顯示實務模式效應。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>「後續事件下降」只是首次事件下降的下游結果</strong>
+<ul>
+<li>支持：每個首次事件後的後續事件數 0.68 vs 0.66（4-P）幾乎相同；WLW 的 HR 隨序次回歸 1。</li>
+<li>反對：3-P 的比值 0.20 vs 0.18（ratio 約 0.89），以及事件後安慰劑組的強化治療偏向 null，留有一些獨立再發效果的空間。</li>
+</ul>
+</li>
+<li><strong>總事件數被處置串（procedure cascade）放大</strong>
+<ul>
+<li>支持：4-P 間隔中位數 36 天；79% 的後續 4-P 是 IDR；排除 7 天內事件後預防件數由 285 降到 209。</li>
+<li>反對：相對效果穩定（IRR 0.83）；硬終點 3-P 結果同向。</li>
+</ul>
+</li>
+<li><strong>次組異質性（LDL-C Q4、statin 強度）屬機遇</strong>
+<ul>
+<li>支持：Q1–Q4 呈非單調變化；交互作用不顯著。</li>
+<li>反對：沒有確切交互作用 p 值，無法排除真實差異。</li>
+</ul>
+</li>
+<li><strong>部分功能性解盲影響 IDR 決策</strong>
+<ul>
+<li>支持：事件後降脂強化率不對稱 [推論]。</li>
+<li>反對：事件由盲性委員判定；MI 這類硬終點的效果最強（IRR 0.64），不像偏差驅動。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：
+<ul>
+<li><strong>高</strong>：「evolocumab 降低總 MACE，首次事件效益沒有被後續事件抵銷」這個方向。</li>
+<li><strong>中低</strong>：「evolocumab 預防再發事件」的獨立效果，以及「每 1,000 人 5 年預防 55 件」的絕對值。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：以首次事件 ARR／NNT 作為臨床決策依據；總事件數據只作為疾病負擔與成本效益模型的參考輸入。</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>把 55／1,000 換算成 NNT 18 位病人。</li>
+<li>以後續事件 IRR 0.75／0.63 宣稱 evolocumab 能降低「已發生事件病人」的再發率。</li>
+<li>外推到 LDL-C &lt;90 mg/dL 或純初級預防族群。</li>
+</ul>
+</li>
+<li><strong>最需要的三項改進</strong>：
+<ol>
+<li>報告針對再發事件的明確估計量。例如首次非致死事件存活者的 landmark 分析或 principal-stratum 類方法，並明確排除 staged 或計畫性再通。</li>
+<li>為次法累積預防件數提供 CI，並報告各組成（MI、中風、IDR，首次與後續）的兩組原始事件數及確切交互作用 p 值。</li>
+<li>補上病人層級的 QoL 與醫療成本數據，再談 payer 意涵；同時揭露贊助商在分析與撰稿中的角色。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：evolocumab 減少的總心血管事件以血管再通為主，主要來自首次事件被預防；看病人個別效益仍應以首次事件的絕對差為準。</li>
+</ul>
+<hr />
+<h3>效果量總表（CI + MCID 分類）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID [推算]</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>首次 4-P</td>
+<td>747（KM 13.4%）</td>
+<td>907（KM 16.2%）</td>
+<td>HR 0.81</td>
+<td>0.73–0.89</td>
+<td>−2.8%／5 年 [自行計算]</td>
+<td>RR 0.90</td>
+<td>POSITIVE</td>
+<td>NNT ≈ 36／5 年</td>
+</tr>
+<tr>
+<td>總 4-P</td>
+<td>1,238</td>
+<td>1,523</td>
+<td>IRR 0.80</td>
+<td>0.71–0.90</td>
+<td>−1.09%／年；−55／1,000／5 年（次法 −48）</td>
+<td>RR 0.90</td>
+<td>POSITIVE（邊界）</td>
+<td>多為 IDR；為事件數，非受益人數</td>
+</tr>
+<tr>
+<td>首次 3-P</td>
+<td>336（KM 6.2%）</td>
+<td>443（KM 8.0%）</td>
+<td>HR 0.75</td>
+<td>0.65–0.86</td>
+<td>−1.8%／5 年 [自行計算]</td>
+<td>RR 0.90</td>
+<td>POSITIVE</td>
+<td>NNT ≈ 56／5 年</td>
+</tr>
+<tr>
+<td>總 3-P</td>
+<td>395</td>
+<td>530</td>
+<td>IRR 0.73</td>
+<td>0.63–0.86</td>
+<td>−0.51%／年；−25／1,000／5 年（次法 −21）</td>
+<td>RR 0.90</td>
+<td>POSITIVE</td>
+<td>後續硬事件只多約 5／1,000</td>
+</tr>
+<tr>
+<td>後續 4-P</td>
+<td>491</td>
+<td>616</td>
+<td>IRR 0.75</td>
+<td>0.61–0.91</td>
+<td>未直接報告（−24／1,000／5 年）</td>
+<td>RR 0.90</td>
+<td>IMPRECISE (+)，名目</td>
+<td>主要反映首次事件被預防</td>
+</tr>
+<tr>
+<td>後續 3-P</td>
+<td>59</td>
+<td>87</td>
+<td>IRR 0.63</td>
+<td>0.42–0.94</td>
+<td>−5／1,000／5 年</td>
+<td>RR 0.90</td>
+<td>IMPRECISE (+)，名目</td>
+<td>事件少，點估計可能誇大</td>
+</tr>
+<tr>
+<td>總 MI</td>
+<td>未報告</td>
+<td>未報告</td>
+<td>IRR 0.64</td>
+<td>0.51–0.79</td>
+<td>未報告</td>
+<td>RR 0.90</td>
+<td>POSITIVE</td>
+<td>硬終點效果最明確</td>
+</tr>
+<tr>
+<td>總缺血性中風</td>
+<td>未報告</td>
+<td>未報告</td>
+<td>IRR 0.78</td>
+<td>0.60–1.00</td>
+<td>未報告</td>
+<td>RR 0.90</td>
+<td>INCONCLUSIVE／IMPRECISE</td>
+<td>不可解讀為無效</td>
+</tr>
+<tr>
+<td>總 IDR</td>
+<td>未報告</td>
+<td>未報告</td>
+<td>IRR 0.83</td>
+<td>0.73–0.95</td>
+<td>未報告</td>
+<td>RR 0.90</td>
+<td>IMPRECISE (+)</td>
+<td>受實務模式影響</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>外部來源</strong></p>
+<ul>
+<li>PubMed：本文 <a href="https://doi.org/10.1016/j.jacc.2026.08.015">DOI</a>；同期 editorial（Peng 等）<a href="https://doi.org/10.1016/j.jacc.2026.08.045">DOI</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2026/06/17/17/26/just-announced">ACC – 2025 Journal Impact Factor Scores Announced</a></li>
+<li><a href="https://www.pharmacytimes.com/view/evolocumab-cuts-mace-in-at-risk-patients-with-no-prior-events-in-vesalius-cv">Pharmacy Times – Evolocumab Cuts MACE in At-Risk Patients With No Prior Events in VESALIUS-CV</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2025/11/03/16/19/sat-1010am-vesalius-aha-2025">ACC – VESALIUS-CV: Evolocumab vs. Placebo in Patients Without Previous MI or Stroke</a></li>
+<li><a href="https://spiral.imperial.ac.uk/handle/10044/1/70910">FOURIER total events analysis（Imperial 典藏）</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-11-29 08:22 CST</footer>
+</main>
+</body>
+</html>

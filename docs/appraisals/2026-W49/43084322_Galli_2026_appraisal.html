@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antithrombotic Therapy After Coronary Artery Bypass Grafting.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Antithrombotic Therapy After Coronary Artery Bypass Grafting.</h1>
+<h1>批判性評讀：Antithrombotic Therapy After Coronary Artery Bypass Grafting（JAMA Cardiology 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Antithrombotic Therapy After Coronary Artery Bypass Grafting</li>
+<li><strong>期刊／年份</strong>：<em>JAMA Cardiology</em>，2026（2026/11/25 線上發表）</li>
+<li><strong>DOI</strong>：10.1001/jamacardio.2026.5118；PMID 43084322</li>
+<li><strong>文章類型（路由判斷）</strong>：SKILL-B，套用 A3 子模組（敘事型 review）
+<ul>
+<li>期刊欄目是「Clinical Review &amp; Education｜Special Communication」[文內]。</li>
+<li>文中沒有搜尋策略、PRISMA flow、預設 PICO、雙人篩選、偏差風險評估，也沒有量化合成。</li>
+</ul>
+</li>
+<li><strong>Review 子型</strong>：Narrative review／state-of-the-art review，內容同時含<strong>實務建議</strong>。正文有「Practical Recommendations」段落，Box 列出「CABG-Specific Time-Adapted Strategy」，eTable 1 提供依情境分層的用藥建議。</li>
+<li><strong>⚠️ 自稱與實際之間的落差（非 SR 型混血，但值得標注）</strong>：
+<ul>
+<li>摘要說本文「critically appraises contemporary randomized evidence」，並「proposes a risk-adapted framework」[文內]。實際上沒有任何系統性的證據擷取或品質評估方法。</li>
+<li>文章最後輸出的是接近指引格式的建議，但沒有 CPG 應有的證據分級（GRADE／Class–LOE），也沒有共識程序。</li>
+<li>讀者容易把它當成「準指引」。評讀時除了 A3，也會指出它在 A2 意義上的缺口。</li>
+</ul>
+</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>
+<ul>
+<li><strong>Dominick J. Angiolillo</strong>（University of Florida College of Medicine–Jacksonville，心臟科）[文內]：血小板藥理學與 DAPT 策略研究的核心人物 [推論：依其公開發表紀錄與本文 COI 的產業合作範圍]。</li>
+<li><strong>Sigrid Sandner</strong>（Medical University of Vienna，心臟與胸主動脈外科）[文內]。</li>
+</ul>
+</li>
+<li><strong>團隊構成</strong>：心臟內科（Angiolillo、Galli、Capodanno、Mehran、Kastrati、Gorog、Gragnano、Calabrò）加上心臟外科（Gaudino、Sandner、Jeppsson、Fremes、Greco）。內外科跨領域組成是本文的優點 [文內 Author Affiliations]。</li>
+<li><strong>團隊與被評論證據之間的重疊（關鍵）</strong>
+<ul>
+<li><strong>Sandner</strong>：2022 年 JAMA ticagrelor-DAPT 預防靜脈 graft failure 的 IPD meta-analysis 第一作者（本文 ref 50）[外部: PubMed 35943473]；2025 ESC/EACTS antithrombotic after CABG clinical consensus statement 第一作者（EHJ, doi:10.1093/eurheartj/ehaf423）[外部: Weill Cornell VIVO／ESC]；ODIN 試驗設計論文第一作者（EuroIntervention 2024）[外部: EuroIntervention]。</li>
+<li><strong>Jeppsson</strong>：TACSI 試驗第一作者（NEJM 2025）[文內 Table]。</li>
+<li><strong>Gaudino</strong>：上述 consensus 與 Viewpoint 的共同作者 [外部]。</li>
+<li>換句話說，本文評論的核心 RCT、meta-analysis 與 consensus，有相當比例出自本文作者自己。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>
+<ul>
+<li>2026/04/22 Sandner、De Caterina、Gaudino 在同一期刊發表 Viewpoint〈Antiplatelet Therapy After CABG—Toward a Mechanistic Approach〉（doi:10.1001/jamacardio.2026.0840）。主張與本文幾乎一致：早期 graft failure 以血栓為主、之後轉為動脈硬化，所以應短期 DAPT 再改回 aspirin，並以 ODIN 作為驗證方向 [外部: JAMA Cardiology 摘要頁]。</li>
+<li>本文是同一論點的延伸版，確認偏差風險高。</li>
+<li>更值得注意的是：本文主推的「1–3 個月 DAPT → aspirin」正是 ODIN（Sandner 主導設計、尚未完成）要檢驗的假說。作者在試驗結果出來前，先把這個假說寫進臨床框架，存在<strong>智識利益衝突（intellectual COI）</strong>。</li>
+</ul>
+</li>
+<li><strong>利益揭露</strong> [文內]
+<ul>
+<li>Angiolillo：AstraZeneca（ticagrelor 原廠）、Bayer、Daiichi Sankyo、Chiesi（cangrelor）等多家公司的機構研究經費，以及多家公司的個人費用。</li>
+<li>Mehran：極廣泛的產業關係。</li>
+<li>Capodanno、Jeppsson：有個別藥廠或基金會關係。</li>
+<li>其餘作者未申報。</li>
+<li>文內未見本文的經費來源說明 [markdown 未保留 Funding 段]。</li>
+</ul>
+</li>
+<li><strong>評估</strong>：全文結論相當保守（aspirin 為基礎、不支持常規 12 個月 DAPT），看不出明顯藥廠導向。但有兩處與 COI 方向一致、證據卻薄弱的偏好，值得留意：
+<ul>
+<li>ACS-CABG「prefer ticagrelor」；</li>
+<li>高血栓風險時以 cangrelor 橋接。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received date</strong>：[markdown 未保留；出版社頁面亦未顯示]。</li>
+<li><strong>Accepted → 線上發表</strong>：2026/10/02 → 2026/11/25，約 54 天 [文內]。</li>
+<li><strong>送審至接受天數</strong>：無法計算；該刊平均審查天數 [無法取得]。</li>
+<li><strong>期刊</strong>：<em>JAMA Cardiology</em>，2025 JIF 約 15.2，Cardiac &amp; Cardiovascular Systems 分類 Q1 [外部: Wolters Kluwer 期刊頁、Manusights；非 Clarivate JCR 原始頁面，數值待核]。採訂閱制，本文需付費。</li>
+<li><strong>邀稿或投稿</strong>：文內未揭露 [無法取得]。JAMA 系列的 Special Communication 多為邀稿或編輯部主導 [推論]。</li>
+</ul>
+<h3>3. 研究背景（僅依文內）</h3>
+<ul>
+<li><strong>既有事實</strong>
+<ul>
+<li>CABG 仍是複雜冠心病的血運重建基石。</li>
+<li>約 90–95% 病人至少接一條 SVG。</li>
+<li>Graft failure 依時間分成兩種機轉：早期以血栓為主，晚期以內膜增生與動脈硬化為主。</li>
+<li>術後 aspirin 可改善通暢率與預後。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>
+<ul>
+<li>Aspirin 以外的 antiplatelet 強度與時程缺乏 CABG 專屬 RCT。</li>
+<li>現行建議多由 PCI／ACS 族群外推。</li>
+</ul>
+</li>
+<li><strong>Research question</strong>：摘要宣稱要整理生物學依據、評論當代 RCT，並提出整合 graft failure 機轉、臨床表現與出血易感性的風險調整框架 [文內 Introduction 末段]。</li>
+</ul>
+<h3>4. 文章範疇與架構</h3>
+<ul>
+<li><strong>涵蓋範疇</strong>：CABG 術後抗血栓治療，包括 aspirin、P2Y12 抑制劑、DAPT、DOAC／VKA、AF 合併 OAC、hybrid revascularization、endarterectomy 等特殊情境。</li>
+<li><strong>章節架構</strong>：
+<ul>
+<li>生物學依據</li>
+<li>質性／量化風險分層（含 PRECISE-DAPT）</li>
+<li>RCT 回顧（分 graft 終點與臨床終點兩類）</li>
+<li>現行指引</li>
+<li>特殊情境</li>
+<li>實務建議與未來展望</li>
+<li>結論</li>
+<li>圖表：Box（指引 vs 作者時間調整策略）、Table（6 個 RCT）、Figure 1–2、eTable 1–3</li>
+</ul>
+</li>
+<li><strong>文獻來源</strong>：[無搜尋策略描述]。</li>
+<li><strong>引用文獻</strong>：至少 71 篇（文中引用編號到 71）。[限制：markdown 未保留參考文獻清單，無法檢查年份分布、自引比例，也無法核對各編號對應哪篇文獻]</li>
+</ul>
+<h3>5. 核心論點與證據呈現</h3>
+<p><strong>作者核心論點</strong></p>
+<ol>
+<li>Graft failure 有時間依賴性：早期是血小板介導的血栓，晚期是內膜增生與動脈硬化。因此抗血栓強度應隨時間遞減。</li>
+<li>PCI 的 DAPT 範式不能直接套用到 CABG。</li>
+<li>強化抗血小板（ticagrelor-DAPT）能改善 SVG 通暢率，但沒有一致轉化為臨床硬終點改善，而且增加出血。</li>
+<li>終身 aspirin 是基礎；P2Y12 單藥沒有勝過 aspirin 的證據。</li>
+<li>作者建議採「早期強化（選擇性 1–3 個月 DAPT）→ 降階 → aspirin 單藥」的時間調整框架。</li>
+</ol>
+<p><strong>證據類型分布</strong></p>
+<ul>
+<li>支撐論點 3、4 的是 RCT 與 IPD meta-analysis。</li>
+<li>支撐論點 1 的是病理生理與機轉文獻。</li>
+<li>論點 5 的核心依據是作者群自己的 consensus（ref 12，被引用約 30 次）與病理生理推論。文中自己也承認「solid evidence is still lacking」。</li>
+</ul>
+<p><strong>文中引用的 RCT 關鍵數字</strong>（數字取自正文；組間差為自行相減；95% CI 本文均未報告）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">介入組</th>
+<th style="text-align:right">對照組</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CASCADE</strong>：SVG 內膜面積（IVUS，1 年）</td>
+<td style="text-align:right">DAPT（aspirin＋clopidogrel）<strong>4.1 mm²</strong></td>
+<td style="text-align:right">aspirin <strong>4.5 mm²</strong></td>
+<td style="text-align:right">−0.4 mm² [自行計算]（未報告）</td>
+<td style="text-align:right">0.44</td>
+<td>n=113，無法排除差異，也無法證明等效</td>
+</tr>
+<tr>
+<td><strong>DACAB</strong>：SVG 通暢率（1 年）</td>
+<td style="text-align:right">ticagrelor-DAPT <strong>88.7%</strong></td>
+<td style="text-align:right">aspirin <strong>76.5%</strong></td>
+<td style="text-align:right">＋12.2 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>通暢率差距大，但 aspirin 組基線失敗率偏高</td>
+</tr>
+<tr>
+<td><strong>DACAB</strong>：MACE（5 年，延伸追蹤）</td>
+<td style="text-align:right">ticagrelor-DAPT <strong>22.6%</strong></td>
+<td style="text-align:right">aspirin <strong>29.9%</strong></td>
+<td style="text-align:right">−7.3 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">0.04</td>
+<td>開放標示、非主要終點，屬假說生成</td>
+</tr>
+<tr>
+<td><strong>POPULAR CABG</strong>：SVG 閉塞（CCTA，1 年）</td>
+<td style="text-align:right">ticagrelor＋aspirin <strong>10.5%</strong></td>
+<td style="text-align:right">aspirin＋placebo <strong>9.1%</strong></td>
+<td style="text-align:right">＋1.4 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">0.38</td>
+<td>歐洲族群沒有看到通暢率好處</td>
+</tr>
+<tr>
+<td><strong>POPULAR CABG</strong>：BARC 2/3/5 出血</td>
+<td style="text-align:right"><strong>17.7%</strong></td>
+<td style="text-align:right"><strong>8.9%</strong></td>
+<td style="text-align:right">＋8.8 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">未報告</td>
+<td>出血接近加倍；Table 卻寫「numerically」</td>
+</tr>
+<tr>
+<td><strong>TOP-CABG</strong>：SVG 閉塞（1 年，非劣性）</td>
+<td style="text-align:right">3 個月 DAPT <strong>10.8%</strong></td>
+<td style="text-align:right">12 個月 DAPT <strong>11.2%</strong></td>
+<td style="text-align:right">−0.4 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">非劣性 0.008</td>
+<td>非劣性 margin 本文未報告</td>
+</tr>
+<tr>
+<td><strong>TOP-CABG</strong>：BARC 2/3/5 出血</td>
+<td style="text-align:right"><strong>8.3%</strong></td>
+<td style="text-align:right"><strong>13.2%</strong></td>
+<td style="text-align:right">−4.9 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>縮短 DAPT 明確減少出血</td>
+</tr>
+<tr>
+<td><strong>TOP-CABG</strong>：MACE</td>
+<td style="text-align:right"><strong>2.3%</strong></td>
+<td style="text-align:right"><strong>2.7%</strong></td>
+<td style="text-align:right">−0.4 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">未報告</td>
+<td>事件數太少，無法判讀臨床效益</td>
+</tr>
+<tr>
+<td><strong>TICAB</strong>：心血管死亡／MI／中風／再血管化</td>
+<td style="text-align:right">ticagrelor 單藥 <strong>9.7%</strong></td>
+<td style="text-align:right">aspirin <strong>8.2%</strong></td>
+<td style="text-align:right">＋1.5 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">0.28</td>
+<td>方向不利 ticagrelor；試驗提前終止</td>
+</tr>
+<tr>
+<td><strong>TACSI</strong>：死亡／MI／中風／再血管化（ACS-CABG）</td>
+<td style="text-align:right">ticagrelor＋aspirin <strong>4.8%</strong></td>
+<td style="text-align:right">aspirin <strong>4.6%</strong></td>
+<td style="text-align:right">HR 1.06（0.72–1.56）[外部: NEJM／ESC]</td>
+<td style="text-align:right">0.77</td>
+<td>不能排除最多約 28% 的相對好處，但大幅好處不太可能</td>
+</tr>
+<tr>
+<td><strong>TACSI</strong>：major bleeding</td>
+<td style="text-align:right"><strong>4.9%</strong></td>
+<td style="text-align:right"><strong>2.0%</strong></td>
+<td style="text-align:right">HR 2.50（1.52–4.11）[外部]</td>
+<td style="text-align:right">未報告</td>
+<td>出血增加的證據穩健</td>
+</tr>
+<tr>
+<td><strong>TACSI</strong>：淨不良臨床事件（NACE）</td>
+<td style="text-align:right"><strong>9.1%</strong></td>
+<td style="text-align:right"><strong>6.4%</strong></td>
+<td style="text-align:right">＋2.7 百分點 [自行計算]（未報告）</td>
+<td style="text-align:right">未報告</td>
+<td>淨效益不利 DAPT</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>量化呈現方式</strong>：本文沒有 forest-plot 式圖表。Table 只用文字描述結果（例如「No significant reduction」），<strong>全文沒有報告任何 HR／RR 及其 95% CI</strong>；上表 TACSI 的 HR 是外部補的。</li>
+<li><strong>Figure 1</strong>（研究時間軸）
+<ul>
+<li>把 ODIN（2026）和 TICAB、TACSI 並列在「Clinical outcomes」軌道上，看起來像已完成的證據。</li>
+<li>但 eTable 2 寫 ODIN 預計 2027 年 1 月完成。這是<strong>正文、圖與 supplement 之間的不一致</strong>，會讓「time-adapted era」看起來證據比實際多。</li>
+<li>時間軸上 2000–2010 年沒有任何試驗。</li>
+<li>TOP-CABG 標為 2026，但它在 ESC 2025 已發表 [外部: ESC press release]。</li>
+</ul>
+</li>
+<li><strong>Figure 2</strong>（時間調整策略示意圖）
+<ul>
+<li>Y 軸只標「Risk」，沒有刻度、單位或資料來源，純屬概念圖。</li>
+<li>出血曲線（橘）在術後最初幾天陡升，之後呈水平；缺血曲線（深藍）單調下降。</li>
+<li>圖中標了「early crossover」與「late crossover」兩個交叉點，但兩條線的實際交會位置約在 intermediate phase 前段；「late crossover」箭頭卻指向 intermediate phase 末端的虛線，圖形本身不精確。</li>
+<li>圖說說「bleeding risk increasing with treatment intensity and cumulative exposure」，但圖上出血曲線在早期高峰後是平的，<strong>圖與圖說矛盾</strong>。</li>
+<li>這張圖把沒有數據支持的「風險交叉點」視覺化，容易讓讀者以為交叉時點已有實證。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：把「治療時程與生物學風險對齊」視為 CABG 後處置的「fundamental shift」。</li>
+<li><strong>與現有文獻的關係</strong>：
+<ul>
+<li>與 ACC/AHA 2021（DAPT 1 年 IIb）和 ESC（ACS-CABG DAPT 至 12 個月，class I LOE C）的差別在於：本文不支持常規 12 個月 DAPT。</li>
+<li>作者引用 TACSI 作為反證，引用 TOP-CABG 作為縮短療程的依據。</li>
+</ul>
+</li>
+<li><strong>作者承認的限制</strong>（散見正文）：
+<ul>
+<li>多數試驗只有 graft 終點、檢定力不足以看臨床終點；</li>
+<li>DACAB、TOP-CABG 只收東亞族群；</li>
+<li>TOP-CABG 沒有 aspirin 單藥組；</li>
+<li>TICAB 提前終止；</li>
+<li>TACSI 為開放標示、事件率低、停藥率高；</li>
+<li>1–3 個月 DAPT「solid evidence is still lacking」。</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>
+<ul>
+<li>個別試驗的限制揭露相當誠實。</li>
+<li>但限制沒有回饋到框架強度：在承認缺乏證據的同時，仍以 Box 和 eTable 1 的類指引格式給出具體月數。</li>
+<li>「underpowered」被反覆用來解釋 graft 通暢率沒轉化為臨床好處，卻沒討論另一個可能：通暢率本身就是不良替代指標。</li>
+<li>東亞族群的限制只被用來削弱 DACAB 與 TOP-CABG 的外推性，卻沒有一致地處理「TOP-CABG 是支持短期 DAPT 的最強證據」這個說法。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>同期 editorial／comment</strong>：[無法取得]。在出版社頁面與 PubMed 相關搜尋中，都沒有找到針對本文（doi:10.1001/jamacardio.2026.5118）的同期 editorial 或 comment，因此沒有 DOI 可下載全文。</li>
+<li><strong>相關但非針對本文的文獻</strong>（僅列書目，不推論其立場）：
+<ul>
+<li>Sandner S, De Caterina R, Gaudino M. Antiplatelet Therapy After CABG—Toward a Mechanistic Approach. <em>JAMA Cardiol</em>. 2026;11(6):489-490. doi:10.1001/jamacardio.2026.0840。這是本文部分作者的 Viewpoint，不是獨立外部意見；摘要頁內容與本文主張一致 [外部: JAMA Cardiology 摘要頁]。</li>
+<li>2026 年 8 月 JAMA Cardiology 有一篇針對上述 Viewpoint 的讀者來信〈Toward Precision Antiplatelet Therapy After CABG〉及作者回覆 [外部: JAMA Network 書目頁；未取得全文，不推論內容]。</li>
+</ul>
+</li>
+<li><strong>ACC 對 TOP-CABG 的試驗摘要</strong>：該試驗排除 ACS、複雜 graft 解剖與不完全血運重建的病人 [外部: ACC.org]。這與本文 Table 寫的「91% with CCS」不完全一致（全排除 ACS 理應接近 100% CCS），差異來源 [無法判定]。更重要的是，這直接限制了本文把 TOP-CABG 外推到 ACS-CABG 與高風險解剖的做法（見 D 節）。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>
+<ul>
+<li>作為 CABG 後抗血栓治療的<strong>證據地圖與教學導讀</strong>。</li>
+<li>本文最有價值的訊息有三點：
+<ul>
+<li>CCS-CABG 預設 aspirin 單藥；</li>
+<li>不需要為了 graft 通暢率常規使用 12 個月 ticagrelor-DAPT（TACSI、TOP-CABG 的出血代價明確）；</li>
+<li>ticagrelor 單藥不能取代 aspirin。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>
+<ul>
+<li>把 Box／eTable 1 的「1–3 個月 DAPT」當作已驗證的時程。它沒有任何 RCT 直接比較過 aspirin 單藥。</li>
+<li>把 TOP-CABG（中國、選擇性、CCS、以 off-pump 為主）的結果外推到 ACS-CABG 或歐美 on-pump 族群。</li>
+<li>AF 合併 CABG 的 OAC＋SAPT 時程。完全由 PCI 證據外推。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>
+<ol>
+<li>CCS-CABG：術後 6–24 小時內開始 aspirin 75–100 mg，終身使用。只有 SVG 負擔大、出血風險低的人，才考慮短期 DAPT，並與病人討論「換到的是通暢率，不是已證實的事件減少」。</li>
+<li>ACS-CABG：不要自動恢復 12 個月 DAPT（TACSI：主要終點 HR 1.06，major bleeding HR 2.50）。若選擇恢復，訂好 1–3 個月的再評估點，並優先考慮出血風險。</li>
+<li>合併 AF：避免三合一療法，以 OAC＋單一 antiplatelet 為過渡；這部分屬專家意見層級。</li>
+</ol>
+</li>
+<li><strong>證據強度分級</strong>：
+<ul>
+<li>aspirin 基礎與「不常規使用 12 個月 DAPT」：<strong>中</strong>（有多個 CABG 專屬 RCT，但異質）；</li>
+<li>時間調整框架本身：<strong>弱</strong>（病理生理推論加上作者群的 consensus）。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-B：Review Article 批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>宣稱的適用範疇</strong>：所有 CABG 病人，分 CCS、ACS、AF 三類，另加特殊情境。目標族群清楚，但沒有界定框架對 on-pump／off-pump、全動脈 graft、東亞／非東亞族群是否同樣適用。</li>
+<li><strong>引用文獻的時間範圍</strong>：涵蓋到 2026 年（TOP-CABG、TACSI、CHAMPION-AF）。[限制：參考文獻清單未保留，無法確認是否引用 2025 ACC/AHA ACS 指引，或 AHA 2026「Secondary Prevention After CABG: 2026 Update」（後者確實存在 [外部: AHA professional.heart.org]）]</li>
+</ul>
+<h4>A3. Narrative Review 子模組</h4>
+<p><strong>A3.1 SANRA 評分</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th style="text-align:right">分數</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1) Importance</td>
+<td style="text-align:right">2</td>
+<td>Introduction 明確說明 SVG 使用率與證據外推的問題</td>
+</tr>
+<tr>
+<td>(2) Aims</td>
+<td style="text-align:right">2</td>
+<td>Introduction 末段與摘要清楚陳述目的</td>
+</tr>
+<tr>
+<td>(3) Literature search</td>
+<td style="text-align:right">0</td>
+<td>完全沒有搜尋方法描述</td>
+</tr>
+<tr>
+<td>(4) Referencing</td>
+<td style="text-align:right">1</td>
+<td>多數陳述有引用，但關鍵框架論點（thrombotic risk front-loaded、1–3 個月 DAPT）引用的是作者群自己的 consensus 與 review（ref 12、17、22、26），不是原始數據；部分機轉陳述（如 competitive flow 促進血栓）以 review 支撐</td>
+</tr>
+<tr>
+<td>(5) Scientific reasoning</td>
+<td style="text-align:right">1</td>
+<td>有區分 surrogate 與臨床終點，這是優點；但從「病理生理合理」直接跳到「建議月數」，論證不夠嚴謹</td>
+</tr>
+<tr>
+<td>(6) Data presentation</td>
+<td style="text-align:right">1</td>
+<td>有絕對事件率與 p 值，但全文沒有任何 HR／CI；Table 結果欄只有質性描述；非劣性 margin 未交代</td>
+</tr>
+<tr>
+<td><strong>總分</strong></td>
+<td style="text-align:right"><strong>7／12</strong></td>
+<td><strong>中等品質</strong>（略高於 Baethge 2019 驗證樣本平均 6.0）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A3.2 Narrative review 紅旗清單</strong></p>
+<p><strong>I. 結構性偏差</strong></p>
+<ul>
+<li>相關 SR 已存在：Sandner 2022 JAMA IPD meta-analysis（871 人）與 network meta-analyses（ref 50、51）。本文引用了它們，沒有規避，但沒有更新整合 TACSI、TOP-CABG 這兩個最大型的試驗。結果是「臨床終點不一致」這個核心判斷只停在逐試驗的文字描述，沒有量化。</li>
+<li><strong>自引或圈內引用嚴重</strong>：ref 12 被引用約 30 次，幾乎撐起所有建議。ref 12 依上下文應為作者群主筆的 ESC／EACTS consensus [推論：文中「consensus documents recommend… [12]」、「EACTS similarly recommends… [12]」]。等於是用自己的 consensus 支持自己的 review 框架，形成循環論證。</li>
+<li><strong>證據層級混用</strong>：endarterectomy（小型觀察性）、off-pump（無直接 RCT 次組證據）與 RCT 結論，在 eTable 1 中被並列為「Consider DAPT」，沒有分級。</li>
+</ul>
+<p><strong>II. 敘事框架偏差</strong></p>
+<ul>
+<li><strong>機轉敘事的吸引力</strong>：「front-loaded thrombotic risk」是整個框架的支點，但全文沒有提供任何 CABG 後缺血事件的時間分布數據（例如 landmark analysis）。TACSI 從術後第 3–11 天就開始給 ticagrelor，已涵蓋所謂的高風險早期窗口，卻沒有效益。作者沒有正面處理這個反證。</li>
+<li><strong>Surrogate → 臨床</strong>：作者明確承認通暢率沒有轉化為臨床效益，這點值得肯定。但在建議段落（CCS 高 graft-failure 風險者「Consider DAPT」），實際上仍以通暢率作為給藥理由。</li>
+<li><strong>反向證據的處理</strong>：TACSI 被標成「open-label、低事件率、停藥率高」，TICAB 被標成「提前終止」；DACAB 的 5 年 MACE（開放標示、事後延伸追蹤、p=0.04）卻只受到族群外推性的質疑，對其統計脆弱性沒有同等程度的批判。</li>
+</ul>
+<p><strong>III. 作者立場與利益</strong></p>
+<ul>
+<li>主要作者群同時是 TACSI、IPD-MA、ESC／EACTS consensus、ODIN 的作者，而且 2026 年 4 月已發表同方向的 Viewpoint。本文較像<strong>立場宣示的擴寫</strong>。</li>
+<li>本文推薦的「1 個月或 1–3 個月 DAPT → aspirin」與 ODIN 的試驗臂相同。在 ODIN 結果公布前就將其寫入臨床框架（Figure 1 甚至把 ODIN 列為 2026 年的臨床終點試驗），可能預先形塑讀者對日後試驗結果的詮釋。</li>
+</ul>
+<p><strong>IV. 圖表的「準量化」偽裝</strong></p>
+<ul>
+<li><strong>Figure 2</strong> 的缺血／出血曲線與「early／late crossover」完全沒有資料基礎，卻以精確的交叉點呈現。這屬於典型「把假說畫成已建立事實」。</li>
+<li><strong>Figure 1</strong> 將進行中的 ODIN 放進已發表證據的時間軸。</li>
+</ul>
+<p><strong>V. 自我宣稱的誠實度</strong></p>
+<ul>
+<li>文章沒有標示自己是 narrative review，也沒有聲明其方法學限制（非系統性搜尋、選擇偏差）。</li>
+<li>摘要用「critically appraises」與「proposes a framework」，加上 Box 與 eTable 1 的指引式排版，容易讓讀者高估證據強度。</li>
+<li>正文有「solid evidence is still lacking」等保留語，但這些保留沒有出現在 Box 與 eTable 1 中。實際被臨床讀者帶走的往往正是 Box 與 eTable 1。</li>
+</ul>
+<p><strong>A3.3 合理應用範疇的判斷</strong></p>
+<p>本文確實完成了兩件有價值的工作：</p>
+<ul>
+<li>「機轉導向的領域整合」：時間依賴的 graft biology；</li>
+<li>「教育性綜述」：試驗比較表與特殊情境。</li>
+</ul>
+<p>但它同時「以 narrative review 形式提出未經系統合成的臨床建議」（Box、eTable 1、Practical Recommendations），而且沒有 A2 意義上的證據分級與共識程序。</p>
+<hr />
+<h3>B. 論證架構重建（純描述）</h3>
+<p><strong>主論點</strong>：CABG 後抗血栓治療應從「PCI 外推的固定時程 DAPT」轉為「CABG 專屬、隨時間調整、依風險個人化」的策略，以終身 aspirin 為基礎，DAPT 只在早期、選擇性地使用。</p>
+<pre><code>1. 前提 A：Graft failure 機轉隨時間改變（早期血栓 → 晚期內膜增生／動脈硬化）
+   └─ 依據：病理生理文獻（ref 3, 4, 18, 23–25）
+   └─ 推論：抗血小板治療的效益應集中在早期
+
+2. 前提 B：CABG 與 PCI 的缺血機轉與出血風險不同
+   └─ 依據：ref 12, 17, 18；CABG 繞過的是病灶而非治療病灶
+   └─ 推論：PCI 的 12 個月 DAPT 不能直接外推
+
+3. 前提 C：強化抗血小板改善 SVG 通暢率，但臨床事件沒有一致改善，出血增加
+   └─ 依據：DACAB、POPULAR CABG、TOP-CABG、TICAB、TACSI、IPD-MA（ref 20, 40–44, 50）
+
+4. 前提 D：P2Y12 單藥不優於 aspirin
+   └─ 依據：DACAB、TICAB、另一小型 RCT（ref 41, 42, 47）
+
+5. 前提 E：出血風險與治療強度、累積暴露成正比；血栓風險集中在前期
+   └─ 依據：ref 12, 17, 26（consensus／review）
+
+6. 中間結論：A + C + E → 早期強化、之後降階在生物學上合理
+
+7. 最終結論：
+   - CCS：預設 aspirin；高 graft-failure 風險且低出血者考慮短期 DAPT
+   - ACS：高血栓／低出血者考慮早期 DAPT（偏好 ticagrelor），約 1–3 個月後再評估並降階
+   - AF：OAC＋SAPT（aspirin 或 clopidogrel），6–12 個月後改 OAC 單藥
+   - 終身 aspirin 為基礎
+</code></pre>
+<ul>
+<li><strong>敘事策略</strong>：機轉 → 風險分層 → 試驗回顧（graft 終點 → 臨床終點）→ 指引 → 特殊情境 → 作者框架。屬於「問題到解方」的結構。</li>
+<li><strong>作者自承的限制位置</strong>：
+<ul>
+<li>「Clinical Studies on Graft Failure Prevention」首段（surrogate 的根本限制）；</li>
+<li>各試驗段落末句；</li>
+<li>Practical Recommendations（「solid evidence is still lacking」「absence of an aspirin-monotherapy comparator」）。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 引用品質評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>論點</th>
+<th>引用類型</th>
+<th>證據層級</th>
+<th>與論點的關聯</th>
+<th>問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 時間依賴的 graft biology</td>
+<td>病理、機轉 review</td>
+<td>中（機轉層級）</td>
+<td>間接</td>
+<td>沒有提供 CABG 後臨床事件時間分布的數據</td>
+</tr>
+<tr>
+<td>B CABG ≠ PCI</td>
+<td>review、consensus</td>
+<td>低至中</td>
+<td>間接</td>
+<td>合理，但主要靠作者群自己的文獻</td>
+</tr>
+<tr>
+<td>C 通暢率↑、臨床未改善</td>
+<td>RCT、IPD-MA</td>
+<td>高</td>
+<td>直接</td>
+<td>沒有報告 HR／CI；沒有把 TACSI、TOP-CABG 納入更新合成</td>
+</tr>
+<tr>
+<td>D P2Y12 單藥 ≯ aspirin</td>
+<td>RCT</td>
+<td>中</td>
+<td>直接</td>
+<td>TICAB 提前終止，檢定力不足，但方向一致</td>
+</tr>
+<tr>
+<td>E 血栓前期集中、出血與暴露成正比</td>
+<td>consensus（ref 12）、review</td>
+<td>低</td>
+<td>類推（多來自 PCI／ACS）</td>
+<td>這是框架支點，卻是全文最弱的引用</td>
+</tr>
+<tr>
+<td>ACS-CABG「prefer ticagrelor」</td>
+<td>PCI／ACS 外推（PLATO 次組）</td>
+<td>低</td>
+<td>類推</td>
+<td>CABG 族群唯一的 ticagrelor-DAPT 臨床終點 RCT（TACSI）是陰性</td>
+</tr>
+<tr>
+<td>技術因素（off-pump、endarterectomy）→ DAPT</td>
+<td>小型觀察性研究</td>
+<td>低</td>
+<td>間接</td>
+<td>eTable 1 標「High」風險，並與 RCT 證據並列</td>
+</tr>
+<tr>
+<td>AF：OAC＋SAPT、時程</td>
+<td>PCI 試驗、consensus</td>
+<td>低</td>
+<td>類推</td>
+<td>沒有 CABG 專屬 RCT；PACeS 仍進行中</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>引用紅旗</strong></p>
+<ul>
+<li>大量引用作者自己的文獻（ref 12、20、50、21 等）[推論]。</li>
+<li>雖然有引用反面證據（TACSI），但沒有用它檢驗框架的核心假設。</li>
+<li>多處以 PCI／ACS 證據推論 CABG。</li>
+<li>整體而言，引用的研究族群與結論對象常常不一致：TOP-CABG 是 CCS 族群，卻被用來支持 ACS-CABG 的短期 DAPT 建議。</li>
+</ul>
+<h3>D. 過度推論分析</h3>
+<p><strong>推論 1：「thrombotic risk front-loaded → 早期強化有 strong rationale」</strong></p>
+<ul>
+<li>原始引用說了什麼：graft 病理研究顯示早期 SVG 閉塞以血栓為主（ref 3、4、24）。</li>
+<li>作者結論：選擇性病人早期 DAPT 具「strong rationale」，並給出 1–3 個月的時窗。</li>
+<li>跳躍：從「graft 局部病理」跳到「病人層級的臨床事件也集中在早期，而且 DAPT 在早期有淨效益」。TACSI 在早期窗口（術後第 3–11 天）就開始 DAPT，卻沒有好處，這與推論直接衝突。</li>
+<li>嚴重度：<strong>中度</strong>。</li>
+</ul>
+<p><strong>推論 2：「The most robust evidence supporting abbreviated DAPT after CABG comes from TOP-CABG」</strong></p>
+<ul>
+<li>原始引用說了什麼：TOP-CABG 中，3 個月 DAPT 的 graft 閉塞<strong>不劣於</strong> 12 個月 DAPT（10.8% vs 11.2%），出血較少；族群為選擇性 CCS、中國、以 off-pump 為主。</li>
+<li>作者結論：用它支持「1–3 個月 DAPT（相對於 aspirin 單藥）」，並放進 ACS-CABG 的建議中。</li>
+<li>跳躍：TOP-CABG 只能回答「縮短 DAPT 是否可以」，不能回答「短期 DAPT 是否優於 aspirin 單藥」。它的對照組是 12 個月 DAPT，本身就不是標準治療。作者在下一句承認沒有 aspirin 組，但框架仍以它為依據。此外，非劣性 margin 沒有交代，MACE 事件率只有 2.3–2.7%，無法評估臨床效果。</li>
+<li>嚴重度：<strong>中度至嚴重</strong>（用於 ACS-CABG 時屬嚴重）。</li>
+</ul>
+<p><strong>推論 3：ACS-CABG「prefer potent P2Y12 inhibitors (eg, ticagrelor)」（Box）</strong></p>
+<ul>
+<li>原始引用說了什麼：唯一的 CABG 專屬 ticagrelor-DAPT 臨床終點 RCT（TACSI）中，主要終點 HR 1.06（0.72–1.56），major bleeding HR 2.50（1.52–4.11）[外部]。</li>
+<li>作者結論：ACS-CABG 若用 DAPT，優先選 ticagrelor。</li>
+<li>跳躍：偏好 ticagrelor 的依據來自 PCI 背景的 ACS 試驗，CABG 族群沒有 P2Y12 抑制劑間的頭對頭比較。</li>
+<li>嚴重度：<strong>中度</strong>。</li>
+</ul>
+<p><strong>推論 4：Figure 2 的風險交叉點</strong></p>
+<ul>
+<li>原始引用說了什麼：沒有任何量化數據。</li>
+<li>作者結論：用有交叉點的曲線呈現降階時機。</li>
+<li>跳躍：把概念假說視覺化成近似量化的關係，而且圖說與曲線形狀互相矛盾。</li>
+<li>嚴重度：<strong>中度</strong>。</li>
+</ul>
+<p><strong>推論 5：技術因素（off-pump、endarterectomy、diffuse disease）= High ischemic risk → Consider DAPT（eTable 1）</strong></p>
+<ul>
+<li>原始引用說了什麼：endarterectomy 只有小型觀察性研究（作者自己也說「supported only by small observational studies」）。</li>
+<li>作者結論：在 eTable 1 中與 ACS 等情境並列，建議「Consider DAPT（preferably ticagrelor + aspirin）」。</li>
+<li>嚴重度：<strong>輕微至中度</strong>。</li>
+</ul>
+<p><strong>推論 6：「underpowered」用來解釋通暢率沒有轉化為臨床效益</strong></p>
+<ul>
+<li>原始引用說了什麼：TACSI 收了 2201 人，主要終點 95% CI 0.72–1.56，已能排除大幅好處，同時出血增加明確。</li>
+<li>作者結論：graft 試驗沒有看到臨床效益，部分原因是檢定力不足。</li>
+<li>跳躍：檢定力不足能解釋 graft 終點試驗，卻不能解釋 TACSI。作者沒有區分這兩類試驗。</li>
+<li>嚴重度：<strong>輕微</strong>。</li>
+</ul>
+<p><strong>另外三處正文與圖表之間的不一致</strong></p>
+<ul>
+<li><strong>ACS-CABG 預設方案</strong>：Box 中間期寫「De-escalate to aspirin monotherapy in most patients (at 3 mo)」，暗示預設給 DAPT；eTable 1 卻寫「Aspirin alone <strong>or</strong> short-course DAPT」，兩者並列。Figure 2 的治療時間軸則把 DAPT 畫成所有病人早期的預設治療，與正文「CCS 預設 aspirin 單藥」衝突。</li>
+<li><strong>AF 合併 CABG 改 OAC 單藥的時機</strong>：Box 寫「3–12 個月期間考慮改 OAC 單藥」，正文寫「6–12 個月後」。另外 Box 有一句語法殘缺（「only if especially in patients with high thrombotic risk」）。</li>
+<li><strong>POPULAR CABG 出血</strong>：正文 BARC 2/3/5 出血 17.7% vs 8.9%（接近加倍），Table 卻寫「Numerically increased bleeding」。</li>
+</ul>
+<h3>E. 論證結構完整性</h3>
+<p><strong>沒有被支撐的前提（hidden assumptions）</strong></p>
+<ol>
+<li>CCTA 測得的 SVG 通暢率是有效的臨床 surrogate。作者承認不完全是，但建議仍依賴它。</li>
+<li>病人的缺血事件風險曲線與 graft 局部的血栓風險曲線同步。</li>
+<li>臨床與解剖表型能挑出會從 DAPT 得到淨效益的病人。這點從未被驗證，作者自己把它列為 eTable 3 的第 1、4、5 題。</li>
+<li>東亞族群的出血與血栓差異只限制 DACAB 與 TOP-CABG 的外推性，卻不影響「縮短 DAPT」這個結論本身。</li>
+</ol>
+<p><strong>邏輯斷層</strong></p>
+<ul>
+<li>「12 個月 DAPT 不好（TACSI）」加上「3 個月不劣於 12 個月（TOP-CABG）」，推不出「3 個月優於 aspirin 單藥」。框架的核心建議恰好落在沒有證據覆蓋的區間。</li>
+</ul>
+<p><strong>替代解釋</strong></p>
+<ol>
+<li><strong>DAPT 在 CABG 後任何時間窗都可能沒有臨床淨效益。</strong> 手術繞過病灶，並保護 graft 吻合處近端的冠狀動脈（這也是作者群 Viewpoint 的論點），aspirin 可能已經足夠。依此解釋，問題不在時間沒對齊，而在 DAPT 對 CABG 本身就沒有臨床角色。TACSI 的早期開始卻沒有好處，與這個解釋相容。</li>
+<li><strong>通暢率的改善可能被基線 graft failure 率修飾，而不是被時間修飾。</strong> DACAB 的 aspirin 組 1 年通暢率只有 76.5%（失敗率約 23.5%），off-pump 約 76%；POPULAR CABG 以 on-pump 為主，aspirin 組閉塞 9.1%，沒有看到好處。效果差異可能來自手術技術（off-pump）與族群，而非 DAPT 時程。</li>
+<li><strong>部分 SVG 閉塞可能在臨床上沉默。</strong> 例如接到小血管或有競爭血流的 graft，即使閉塞也不一定造成事件。這樣一來，通暢率沒有轉化為臨床效益可能是生物學本質，而不只是檢定力不足。這個解釋會削弱以「高 SVG 負擔」作為 DAPT 適應症的邏輯。</li>
+</ol>
+<hr />
+<h3>F. 最終裁決</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>評定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>論證結構完整性</td>
+<td><strong>中</strong>：機轉鋪陳完整，但框架核心建議（1–3 個月 DAPT）落在證據空白區</td>
+</tr>
+<tr>
+<td>引用品質</td>
+<td><strong>部分適當</strong>：RCT 引用正確，但關鍵論點依賴作者群自己的 consensus；沒有效果量與 CI</td>
+</tr>
+<tr>
+<td>過度推論嚴重程度</td>
+<td><strong>中度</strong>（TOP-CABG 外推到 ACS-CABG 屬嚴重）</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>可採用的情境</strong>
+<ul>
+<li>作為 CABG 後抗血栓治療的領域導讀與試驗比較參考。</li>
+<li>支持兩個去強化的方向：CCS-CABG 預設 aspirin 單藥；ACS-CABG 不常規使用 12 個月 ticagrelor-DAPT。</li>
+</ul>
+</li>
+<li><strong>不建議直接引用的情境</strong>
+<ul>
+<li>把 Box／eTable 1 的月數當作有實證的建議。</li>
+<li>把 TOP-CABG 的結果外推到 ACS 或歐美 on-pump 族群。</li>
+<li>把 Figure 2 的風險交叉點當作實際的決策時點。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要</strong>：
+<ol>
+<li>ODIN 等「短期 DAPT vs aspirin 單藥」的 RCT，以臨床終點為主要結果，且在非東亞族群中進行。</li>
+<li>對 TACSI、TOP-CABG、DACAB、POPULAR CABG 做更新的 IPD meta-analysis，加上 landmark（例如 30 天、90 天）分析，直接驗證「early benefit, late harm」。</li>
+<li>預先指定的效果修飾分析（on-pump vs off-pump、SVG 數量、ACS vs CCS），驗證表型能否預測 DAPT 的淨效益。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：CABG 後以 aspirin 為基礎、不常規給 12 個月 DAPT 有根據；「1–3 個月 DAPT」仍是未驗證的假說。</li>
+</ul>
+<p><strong>Narrative Review 專屬欄位</strong></p>
+<ul>
+<li><strong>SANRA 總分</strong>：7／12，中等品質。</li>
+<li><strong>文章類型自我宣稱的誠實度</strong>：
+<ul>
+<li>沒有標示為 narrative review，摘要以「critically appraises」與「proposes a framework」自我定位。</li>
+<li>Box 與 eTable 1 採指引式排版，會模糊讀者對證據強度的判斷。</li>
+<li>正文的保留語（「solid evidence is still lacking」）沒有被帶進建議表格。</li>
+</ul>
+</li>
+<li><strong>在證據生態系中的角色</strong>：同時是作者群 ESC／EACTS consensus（2025）與 JAMA Cardiology Viewpoint（2026/04）的延伸立場文件，也是為 ODIN 等進行中試驗鋪陳的機轉整合；不是證據補缺型的合成。</li>
+<li><strong>適合的引用方式</strong>：
+<ul>
+<li>[x] 領域導讀（reference for orientation only）</li>
+<li>[x] 機轉論述的整合（mechanistic synthesis, not clinical recommendation）</li>
+<li>[x] 立場文件（position paper）</li>
+<li>[ ] 概念整合（conceptual framework proposal）：雖然提出框架，但缺乏可檢驗的操作定義</li>
+<li>[x] 不建議作為臨床決策的證據基礎（特別是 DAPT 的月數與 ACS-CABG 的 P2Y12 選擇）</li>
+</ul>
+</li>
+</ul>
+<hr />
+<p>Sources:</p>
+<ul>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/article-abstract/2857213">Antithrombotic Therapy After Coronary Artery Bypass Grafting – JAMA Cardiology abstract page</a></li>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/article-abstract/2847709">Antiplatelet Therapy After CABG—Toward a Mechanistic Approach (JAMA Cardiology Viewpoint)</a></li>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/article-abstract/2852858">Toward Precision Antiplatelet Therapy After CABG (letter)</a></li>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/article-abstract/2852857">Toward Precision Antiplatelet Therapy After CABG—Reply</a></li>
+<li><a href="https://www.escardio.org/Working-groups/Working-Group-on-Cardiovascular-Pharmacotherapy/Publications/antithrombotic-therapy-after-cabg-a-new-consensus-statement-helps-strike-the-balance">ESC: Antithrombotic therapy after CABG – a new consensus statement</a></li>
+<li><a href="https://vivo.weill.cornell.edu/display/pubid40884067">Weill Cornell VIVO record (ESC/EACTS consensus)</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2026/01/20/11/31/the-top-cabg-trial">ACC: The TOP-CABG Trial</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2025/08/26/11/47/mon-821am-cabg-esc-2025">ACC: TACSI and TOP-CABG Trials Explore Antiplatelet Therapy Following CABG</a></li>
+<li><a href="https://www.escardio.org/news/press/press-releases/Dual-antiplatelet-therapy-is-not-more-effective-than-aspirin-alone-after-coronary-artery-bypass-grafting/">ESC press release: DAPT not more effective than aspirin alone after CABG (TACSI)</a></li>
+<li><a href="https://www.escardio.org/news/press/press-releases/De-escalation-of-dual-antiplatelet-therapy-provides-benefits-in-patients-after-coronary-artery-bypass-grafting/">ESC press release: De-escalation of DAPT after CABG (TOP-CABG)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9364127">Sandner et al. JAMA 2022 IPD meta-analysis (PMC)</a></li>
+<li><a href="https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-23-00699">ODIN trial design – EuroIntervention</a></li>
+<li><a href="https://professional.heart.org/en/science-news/secondary-prevention-after-coronary-artery-bypass-graft-surgery-2026-update">AHA: Secondary Prevention After CABG: 2026 Update</a></li>
+<li><a href="https://www.wolterskluwer.com/en/Solutions/Ovid/jama-cardiology-13841">Wolters Kluwer – JAMA Cardiology journal info (JIF)</a></li>
+<li><a href="https://manusights.com/blog/jama-cardiology-impact-factor">Manusights – JAMA Cardiology impact factor</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：narrative  ·  產出時間：2026-11-29 08:27 CST</footer>
+</main>
+</body>
+</html>

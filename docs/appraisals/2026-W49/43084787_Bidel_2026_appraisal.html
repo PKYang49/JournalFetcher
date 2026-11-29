@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.</h1>
+<h1>批判性評讀：Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum（NEJM 2026;395:2121-32）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum</li>
+<li><strong>期刊／年份</strong>：N Engl J Med 2026;395(21):2121-32（2026 年 11 月 26 日）</li>
+<li><strong>DOI</strong>：10.1056/NEJMoa2607848；PMID 43084787</li>
+<li><strong>文章類型</strong>：一階段（one-stage）個別受試者資料（IPD）統合分析，資料來自 51 個 RCT，屬 BPLTTC 第三輪。路由判定為 <strong>SKILL-B／A1：Systematic Review / Meta-analysis（量化合成型）</strong>。</li>
+<li><strong>子型判定</strong>：有 PROSPERO 註冊（CRD42018099283）、PRISMA 式流程圖（Figure S1）、事前 protocol／SAP，並以 Cox 模型做量化合成，所以屬 systematic／IPD-MA，不是 narrative review。</li>
+<li><strong>混血文章警示</strong>：不適用。不過要注意三點。第一，系統性搜尋只做到 <strong>2018 年 6 月 1 日</strong>，資料庫「last update 2025」[Figure S1]。第二，本分析的 protocol v1.0 定稿於 2025 年 2 月，這時資料集早已存在而且被同一團隊多次分析過。因此這是對現有資料集的「預先登錄次級分析」，不是嚴格意義的前瞻性統合分析。第三，PROSPERO 註冊號屬於整個 BPLTTC 第三輪，不是本題專屬的註冊。[文內＋Supplement]</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Kazem Rahimi，Deep Medicine, Nuffield Dept. of Women's and Reproductive Health, University of Oxford；BPLTTC Steering Committee 主席。[文內]</li>
+<li><strong>團隊構成</strong>：核心分析小組為 Bidel、Nazarzadeh、Canoy、Rahimi，前兩位為共同第一作者，負責統計與初稿。其餘作者包括多位原始試驗主持人：Cushman（ALLHAT、SPRINT、ACCORD）、Davis（ALLHAT）、Chalmers 與 Woodward（ADVANCE、PROGRESS）、Teo（ONTARGET/TRANSCEND）、Pepine（INVEST）。另有 Kent（PATH Statement 作者）與 Sundström。[文內；Supplement p.4–7]</li>
+<li><strong>機構聲譽</strong>：Oxford 與 George Institute 都是血壓與心血管試驗統合的核心機構。[推論]</li>
+<li><strong>團隊過往相關研究</strong>（依 appendix 引文與本次搜尋）：
+<ul>
+<li>BPLTTC. <em>Lancet</em> 2021;397:1625-36：不同基線血壓下降壓治療對初級與次級預防的 IPD-MA。[Supplement ref 9]</li>
+<li>Nazarzadeh et al. <em>J Hypertens</em> 2022;40:847-52：BPLTTC 方法學澄清。[Supplement ref 10]</li>
+<li>Canoy et al. <em>Heart</em> 2022;108:1281-9：降壓藥長期降壓幅度。[Supplement ref 26]</li>
+<li>Karmali et al. <em>PLoS Med</em> 2018：risk-based vs BP-based 治療策略的 IPD-MA（11 試驗），即本文所稱的前一版 BPLTTC 分析。[外部: PMC5860698 搜尋結果]</li>
+<li>新聞報導提到同一 51 試驗資料集另有 <em>Nature Medicine</em> 2026;32:3082–3092（doi:10.1038/s41591-026-04514-3），並於 ESC 2026 發表。[外部: HCPLive 新聞]；與本文的重疊程度<strong>無法核實</strong>。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：BPLTTC 長期主張「降壓的相對效益與基線血壓、心血管病史無關」（Lancet 2021），本文延伸到「也與預測風險無關」，結論和團隊既有立場高度一致。同一資料集已重複發表多次，有 prior commitment bias 的疑慮。[推論]</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>[文內] 資金來自 British Heart Foundation（PG/18/65/33872），文中聲明資助者不參與研究。Boehringer Ingelheim 提供其中一個試驗的資料，並「被給予審閱稿件的機會」（涉及其產品的醫學準確性與智財考量）。完整 disclosure forms 不在本次輸入內。</li>
+<li>[外部: HCPLive 新聞] 編者註揭露 Rahimi 與 Medtronic 及多個研究資助者有關係。</li>
+<li><strong>評估</strong>：學術資金為主，商業影響有限。但藥廠有審稿權仍是值得記錄的瑕疵。真正的偏差風險比較可能來自團隊的「理念承諾」，而不是金錢。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata</h3>
+<ul>
+<li>Received／Accepted date：[無法取得]（markdown 未保留，NEJM 頁面回傳 403）</li>
+<li>該期刊平均審查天數：[無法取得]</li>
+<li>Impact Factor／分區：[無法取得：本次未檢索到可核實來源]。NEJM 為綜合醫學頂尖期刊。[推論]</li>
+<li>Open Access：[無法取得]</li>
+<li>邀稿或投稿：原著論文（Original Article），非邀稿。[文內]</li>
+</ul>
+<h3>3. 研究背景（僅依文內）</h3>
+<ul>
+<li><strong>既有證據</strong>：降壓治療能降低高風險族群的心血管事件。以絕對風險決定治療，比單看血壓門檻更有資訊量。相對效益大致與基線血壓無關。[文內]</li>
+<li><strong>知識缺口</strong>：前一版 BPLTTC 只有 11 個試驗、4 個風險層，最低層定義為 &lt;11%，總事件數 4167，低風險者與事件都太少，看不出「相對效益一致」是真的還是只是檢定力不足。指引對低風險族群的建議也因此保守而且互不一致。[文內]</li>
+<li><strong>Research question</strong>：在完整的預測心血管風險光譜上（特別是 5 年風險 &lt;4%），每降 5 mm Hg 收縮壓的相對與絕對效益是否一致？傷害是否隨風險改變？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>P</strong>：51 個 RCT、357,440 人，平均 65.0 歲，女性 41.6%，平均基線血壓 152.4/87.3 mm Hg。基線已有心衰竭者排除。</li>
+<li><strong>I</strong>：降幅較大的組別，包括降壓藥、較強的降壓策略，或兩種活性藥中降壓較多的一方。</li>
+<li><strong>C</strong>：安慰劑、常規照護、降幅較小的活性藥，或強度較低的策略。
+<ul>
+<li>試驗組成：placebo-controlled 20 個（108,097 人）、<strong>active-controlled 23 個（217,171 人，占 61%）</strong>、intensity 8 個（32,172 人）。[Figure S1]</li>
+</ul>
+</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：首次重大心血管事件（致死／非致死中風、致死／非致死缺血性心臟病、心衰竭致死或住院）。</li>
+<li>次要終點：全死因死亡、心血管死亡、各個組成。</li>
+<li>安全性：3 個複合終點，見下文 SAP 偏離。</li>
+</ul>
+</li>
+<li><strong>風險模型</strong>：只用對照組資料，以 trial-stratified Cox 模型、10 個預測因子建立 5 年風險，再依預測風險分成 10 等分。內部驗證 C-index 0.689，calibration slope 0.853，O/E 0.965。[Method S4]</li>
+<li><strong>效果估計</strong>：one-stage fixed-effect Cox 模型，以試驗分層，加入試驗層級的平均收縮壓差 Δ 與 treatment×Δ 交互作用，把 HR 標準化到「每降 5 mm Hg」。decile 別的效果以 treatment×decile 與 treatment×decile×Δ 交互項取得。</li>
+<li><strong>絕對效果</strong>：對照組 5 年 Kaplan–Meier 風險乘上 decile 別的 HR 換算得到。<strong>介入組的事件率不是直接觀察值</strong>。[Figure 2 圖說]</li>
+<li><strong>安全性分析</strong>：限 19 個安慰劑／常規照護（含 3 個強度）試驗，取前 3 年資料。</li>
+<li><strong>追蹤</strong>：中位 4.2 年（IQR 3.2–4.9）。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（HR 為每降 5 mm Hg 收縮壓）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">介入組 事件/人數</th>
+<th style="text-align:right">對照組 事件/人數</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>主要終點 MACE</strong>（中風＋IHD＋HF 複合）</td>
+<td style="text-align:right"><strong>19,202/169,042（11.4%）</strong></td>
+<td style="text-align:right"><strong>24,398/188,398（13.0%）</strong></td>
+<td style="text-align:right">HR <strong>0.90</strong>（0.88–0.92）</td>
+<td style="text-align:right">未報告</td>
+<td>每降 5 mm Hg，相對風險約降 10%</td>
+</tr>
+<tr>
+<td>最低 decile（預測 &lt;4%，平均 3.0%）</td>
+<td style="text-align:right">359/18,673（1.9%）</td>
+<td style="text-align:right">347/17,071（2.0%）</td>
+<td style="text-align:right">HR 0.85（0.68–1.06）</td>
+<td style="text-align:right">未報告</td>
+<td>CI 跨過 1，單看此層無法排除無效</td>
+</tr>
+<tr>
+<td>同上，5 年 ARR</td>
+<td style="text-align:right">推算 2.3%</td>
+<td style="text-align:right">KM 2.7%</td>
+<td style="text-align:right"><strong>ARR 0.4 pp（−0.1 to 0.9）</strong>，NNT 255</td>
+<td style="text-align:right">未報告</td>
+<td>ARR 的 CI 也跨 0；介入組數值是模型推算</td>
+</tr>
+<tr>
+<td>最高 decile（&gt;27%，平均 41.6%）</td>
+<td style="text-align:right">4,403/16,185（27.2%）</td>
+<td style="text-align:right">5,808/19,559（29.7%）</td>
+<td style="text-align:right">HR 0.91（0.88–0.95）；ARR <strong>2.6 pp</strong>（1.6–3.7），NNT 38</td>
+<td style="text-align:right">未報告</td>
+<td>絕對效益約為最低層的 6.5 倍</td>
+</tr>
+<tr>
+<td>無心血管病史、預測 &lt;3%</td>
+<td style="text-align:right">161/10,239</td>
+<td style="text-align:right">148/9,524</td>
+<td style="text-align:right">HR 0.94（0.65–1.35）；<strong>ARR 0.1 pp（−0.6 to 0.8），NNT 833</strong></td>
+<td style="text-align:right">未報告</td>
+<td>真正低風險的初級預防者看不到可偵測的效益 [Fig S10/S11]</td>
+</tr>
+<tr>
+<td>中風</td>
+<td style="text-align:right">6,526/169,037</td>
+<td style="text-align:right">8,345/188,386</td>
+<td style="text-align:right">HR 0.87（0.84–0.90）</td>
+<td style="text-align:right">未報告</td>
+<td>降壓效益最明確的組成 [Fig S7]</td>
+</tr>
+<tr>
+<td>缺血性心臟病</td>
+<td style="text-align:right">9,363/169,035</td>
+<td style="text-align:right">12,194/188,382</td>
+<td style="text-align:right">HR 0.92（0.90–0.95）</td>
+<td style="text-align:right">未報告</td>
+<td>效果較弱，卻占約一半事件，稀釋了整體效果</td>
+</tr>
+<tr>
+<td>心衰竭（45 試驗）</td>
+<td style="text-align:right">3,403/149,634</td>
+<td style="text-align:right">4,680/169,382</td>
+<td style="text-align:right">HR 0.87（0.83–0.92）</td>
+<td style="text-align:right">未報告</td>
+<td>6 個試驗未收集此終點</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td style="text-align:right">13,903/169,025（8.2%）</td>
+<td style="text-align:right">16,771/188,366（8.9%）</td>
+<td style="text-align:right">HR 0.96（0.94–0.99）</td>
+<td style="text-align:right">未報告</td>
+<td>效果小但穩定</td>
+</tr>
+<tr>
+<td>第 2 型糖尿病次族群</td>
+<td style="text-align:right">7,745/48,268</td>
+<td style="text-align:right">9,517/54,581</td>
+<td style="text-align:right">HR <strong>0.93</strong>（0.90–0.97）</td>
+<td style="text-align:right">未報告</td>
+<td>比整體弱；多數 decile 的 CI 跨 1 [Fig S12]</td>
+</tr>
+<tr>
+<td><strong>心血管／血行動力事件</strong>（心悸、心搏過緩、低血壓）</td>
+<td style="text-align:right">1,666/52,666（<strong>12.0</strong>/1000 人年）</td>
+<td style="text-align:right">895/51,438（6.5）</td>
+<td style="text-align:right">HR <strong>1.66</strong>（1.53–1.80）</td>
+<td style="text-align:right">未報告</td>
+<td>主要由低血壓推動（HR 1.91）</td>
+</tr>
+<tr>
+<td><strong>腎臟不良事件</strong>（腎病症候群、AKI、ESRD）</td>
+<td style="text-align:right">354/41,640（3.3）</td>
+<td style="text-align:right">238/40,379（2.2）</td>
+<td style="text-align:right">HR 1.49（1.26–1.75）</td>
+<td style="text-align:right">未報告</td>
+<td>主要由 AKI 推動（HR 1.54）</td>
+</tr>
+<tr>
+<td><strong>神經前庭／跌倒相關</strong>（頭暈、暈厥、跌倒、骨折）</td>
+<td style="text-align:right">2,638/53,483（19.1）</td>
+<td style="text-align:right">2,251/52,192（16.6）</td>
+<td style="text-align:right">HR 1.09（1.03–1.15）</td>
+<td style="text-align:right">未報告</td>
+<td>暈厥 HR 1.22；跌倒 0.92、骨折 1.05 未增加</td>
+</tr>
+</tbody>
+</table></div>
+<p>表後補充：</p>
+<ul>
+<li><strong>交互作用檢定沒有報告</strong>：SAP 明訂以 joint likelihood-ratio test 加 1-df trend test 檢定 treatment×decile 交互作用，並以 Hommel 法校正 [Protocol p.7]。但正文與 supplement 都只寫「no evidence of variation」，<strong>沒有給出交互作用 p 值</strong>。附錄只給 two-stage 各 decile 的 I²（0–27%）和 competing-risk 分析的 I² 0% [Table S10, Method S11]。</li>
+<li><strong>點估計有反向梯度</strong>：D1–D3 為 0.82–0.85，D7–D10 為 0.91–0.92。如果有異質性，方向也是「低風險相對效益較大」，和「低風險效益不足」的擔憂相反。只是 D1 的 CI 很寬（0.68–1.06）。</li>
+<li><strong>Kaplan–Meier 圖的觀察</strong>：[Figure S6，圖像判讀] 各層曲線在第 1 年內就開始分離，高風險層最明顯。所有曲線在約第 5 年都出現同步的階梯式跳升，可能來自多數試驗在此時結案、風險集變少。<strong>圖上沒有 number-at-risk</strong>，但 Table S8a 顯示第 5 年仍在追蹤的只剩約 27%（介入 27.4%、對照 26.1%）。<strong>5 年 ARR 的分母實際上建立在約四分之一的受試者上</strong>。</li>
+<li><strong>安全性的絕對值（粗率）</strong>：D1 的心血管／血行動力事件為 43.3 vs 20.5／1000 人年（HR 1.48，1.10–1.99）。粗估 3 年超額約 6.8／100 人 [自行計算；粗率未依試驗校正，Table 2 註明不可直接比較]，遠大於 D1 的 5 年效益 0.4／100 人。但事件嚴重度不同，多為症狀性低血壓、心搏過緩，作者也承認沒有量化 benefit–harm 平衡。</li>
+<li><strong>數字不一致</strong>（見 C 節）：安全性樣本數、腎臟複合終點的試驗數，在 supplement 不同位置互相矛盾。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：每降 5 mm Hg 收縮壓，相對風險降低約 10%，且不隨預測風險改變。絕對效益隨風險上升，NNT 從 255 降到 38。傷害的相對增加也不隨風險改變，所以低風險者的 benefit–harm 空間變窄，無法用單一風險或血壓門檻劃分。</li>
+<li><strong>與文獻比較</strong>：延伸了前一版 BPLTTC 的風險範圍。作者引用一篇 scoping review：約一半的 risk-modeling 分析在絕對效果有差異時，相對效果也有異質性，以此說明「同質不是必然」，強化本研究的意義。</li>
+<li><strong>作者列出的限制</strong>：
+<ol>
+<li>試驗情境與真實世界有差距（治療時間、遵從性）；</li>
+<li>安全性證據較窄（19 試驗、3 年）；</li>
+<li>部分安全性事件率低，估計不精確；</li>
+<li>對照組資料同時用於建模與估計效果；</li>
+<li>預測風險排序不完美，會稀釋真實異質性，所以無法排除中度異質性；</li>
+<li>缺血性心臟病效果較弱，稀釋了整體效果。</li>
+</ol>
+</li>
+<li><strong>[評估]</strong> 限制列得算完整，第 5 點尤其誠實。但以下幾點被避重就輕：
+<ul>
+<li>61% 為 active-controlled 試驗，「對照組」多數仍在接受降壓藥；</li>
+<li>有 48 個試驗（約 19.7 萬人）的資料沒有取得，其中包括最相關的低／中風險初級預防試驗 HOPE-3；</li>
+<li>安全性分析是 <strong>post hoc 改寫</strong>（見 C 節），正文只淡化成「SAP was amended」；</li>
+<li>D1 族群組成特殊（見 E 節）。</li>
+</ul>
+</li>
+<li><strong>結論措辭</strong>：結論寫「decreased risk… including a predicted 5-year risk below 4%」，最後一段甚至用了 &quot;resulted in&quot;。但 D1 自身的 HR 與 ARR 的 CI 都跨過無效值，這個結論實際上是<strong>靠「沒有偵測到交互作用」借用整體估計</strong>得來的，不是 D1 的直接證據。</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>[無法取得]</strong>——經兩次 WebSearch，未找到 NEJM 同期 editorial／commentary 的 DOI，NEJM 原文頁面回傳 403。因為沒有可擷取的 DOI，fetch_editorial 沒有執行。</li>
+<li>只找到新聞報導（Medical Dialogues、HCPLive、Memesita）與 journal club 摘要頁，依規則不作為專業意見來源。HCPLive 只引用 Rahimi 本人的說法，沒有外部專家評論。[外部: HCPLive]</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>已在考慮降壓藥、5 年預測風險屬中高（約 ≥7%）的病人，可以把「每降 5 mm Hg、相對風險約降 10%」直接乘上病人的絕對風險來溝通 NNT。</li>
+<li>這也支持用絕對風險（如 PREVENT、SCORE2）而非單一血壓門檻來排序治療優先順序。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>無心血管病史、5 年風險 &lt;3–4% 的年輕初級預防者。這一層的直接估計是 ARR 0.1 pp（−0.6 to 0.8）、NNT 833，而低血壓、AKI、暈厥的相對增加並不因風險低而減少。</li>
+<li>不能把本文的內部風險模型當作臨床風險計算器，作者也明確禁止。</li>
+<li>基線 SBP 130–139 的族群：本研究平均基線 SBP 152，D1 族群為 153.5/91.3。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>和低風險病人討論時，說清楚「5 年每 255 人治療才少 1 件事件（而且 CI 包含 0）」，並且「每約 15–30 人可能多 1 件症狀性低血壓或頭暈」[推論，依粗率，僅供量級參考]；</li>
+<li>有開藥時，優先處理可逆的耐受性問題，並監測腎功能（AKI HR 1.54）；</li>
+<li>糖尿病病人的相對效益可能較弱（HR 0.93），單憑「糖尿病即高風險」不足以保證效益。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>中高風險族群的相對效益：<strong>強</strong>（大型 IPD、RCT 隨機化、結果一致）；</li>
+<li>預測風險 &lt;4% 族群的效益：<strong>弱到中</strong>（依賴同質性外推，直接估計不精確，族群組成特殊）；</li>
+<li>安全性隨風險不變：<strong>弱</strong>（post hoc 改寫、19 試驗、事件少）。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-B：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>宣稱範疇</strong>：作者宣稱的適用族群是「整個風險光譜，含 &lt;4%」。但 D1 平均 58.5 歲、SBP 153.5、50.3% 已在服用非試驗降壓藥、43.9% 為亞洲人 [Table 1]，和「低血壓、低風險、未治療的年輕人」相差很遠。</li>
+<li><strong>時間範圍</strong>：試驗發表年份為 1979–2015 [Supplement Method S1, Table S6]，搜尋截至 2018 年 6 月。2018 年後的大型降壓試驗（如 STEP、ESPRIT、BPROAD 等）[背景知識，本次未逐一檢索核實] 都沒有納入，背景治療（statin、SGLT2i 使用率）也和現在不同：D1 降脂藥只有 22.7%。</li>
+</ul>
+<h4>A1. Systematic Review / IPD Meta-analysis 子模組</h4>
+<p><strong>搜尋策略與選擇流程</strong></p>
+<ul>
+<li>搜尋 MEDLINE、Cochrane Central、ClinicalTrials.gov，加上前一版 aggregate-data MA，共 11,494 筆 → 100 個合格試驗 → 取得 52 個 → 分析 51 個 [Figure S1]。</li>
+<li>有預先指定的納入條件：每組追蹤 ≥1000 人年，排除心衰竭試驗。是否雙人篩選與 κ 值未在本次材料中說明 [無法判定]。</li>
+<li><strong>資料取得率只有 52%</strong>：48 個試驗、196,878 人（占合格隨機化人數 595,974 的 33%）沒有取得 [Table S1]。其中包括：
+<ul>
+<li><strong>HOPE-3（12,705 人，中風險初級預防，結果 neutral）</strong>：與「低風險者是否受益」最直接相關；</li>
+<li>HOT（18,790 人）、MRC-1（17,354 人）、ACCOMPLISH、FEVER、SCOPE。</li>
+</ul>
+</li>
+<li>作者引用先前的 funnel plot／Egger 檢定說明沒有資料取得偏差 [Method S2]，但本次材料沒有提供針對低風險層的檢驗。</li>
+</ul>
+<p><strong>GRADE 五大降級因素</strong>（依本文研究問題「預測風險 &lt;4% 族群的降壓效益」評估；中高風險族群另述）</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因素</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>偏差風險</td>
+<td>個別 RCT 大致為低風險；ITT 分析；排除的 1,206 人在各組平衡，極端情境 HR 介於 0.88–0.93 [Table S15]。但 STONE、Syst-China 採交替分配（未納入）。<strong>不降級</strong></td>
+</tr>
+<tr>
+<td>不一致性</td>
+<td>two-stage 整體 I² 42%，納入 Δ 後降到 32.5%；D1 的 I² 0% [Table S10]。<strong>不降級</strong></td>
+</tr>
+<tr>
+<td>間接性</td>
+<td>① 61% 為 active-controlled，「對照組」仍在服降壓藥；② HR 是每 5 mm Hg 的模型推算值，實際中位 Δ 只有 3.0 mm Hg（IQR 1.6–6.3）[Method S8]；③ D1 族群高度集中於亞洲、已治療、血壓偏高者；④ 試驗年代老舊。<strong>降一級</strong></td>
+</tr>
+<tr>
+<td>不精確性</td>
+<td>D1：HR 0.85（0.68–1.06）、ARR 0.4（−0.1 to 0.9），CI 同時涵蓋「NNT 約 110 的效益」與「無效」。無心血管病史且 &lt;3% 者 ARR 0.1（−0.6 to 0.8）。<strong>降一級</strong></td>
+</tr>
+<tr>
+<td>發表／取得偏差</td>
+<td>33% 的合格受試者缺失，HOPE-3 缺席可能讓低／中風險層偏向有效。[推論] <strong>可考慮降級</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>→ 低風險層效益的證據確定性：<strong>低到中</strong>。中高風險層：<strong>高</strong>。</p>
+<p><strong>模型與方法學要點</strong></p>
+<ul>
+<li><strong>Δ 標準化的代價</strong>：logHR(Δ*) = βT + βTΔ·Δ*。作者強調 βT（Δ=0 時的截距）「不解釋」，但每 5 mm Hg 的 HR 仍包含 βT，等於把藥物類別的非血壓效應平均進去了。權重與 Δ 成正比，D1 主要由降幅很小的日本 active-controlled 試驗（CASE-J、COLM、COPE、HOMED-BP、VALISH 等，Δ 約 0.3–2 mm Hg）組成 [Table S2]。所以 D1 的「每 5 mm Hg」效果有相當比例是<strong>沿線性假設外推</strong>而來 [推論]。Figure S34 的線性診斷是 51 個試驗整體的檢查，不是 D1 內部的檢查。</li>
+<li><strong>風險模型</strong>：只用對照組建模，偏離 PATH 建議的 whole-trial 模型 [Method S3]。這種做法理論上會<em>誇大</em>異質性，對「同質」的結論是保守方向。C-index 0.69 屬中等，作者也承認排序不完美會稀釋真實異質性。Calibration 圖 [Figure S4，圖像判讀] 顯示最高 decile 預測約 0.42、觀察約 0.35，高估明顯。</li>
+<li><strong>Fixed vs random effects</strong>：one-stage random-effects 與 two-stage 的估計和主分析差距都在 0.01–0.04 之間 [Table S10]，結果穩健。</li>
+</ul>
+<h3>B. 論證架構重建（第一階段，純描述）</h3>
+<p><strong>主論點</strong>：降壓的相對效益在整個心血管風險光譜上一致，包括 5 年風險 &lt;4% 者；絕對效益隨風險增加；傷害的相對增加也一致。</p>
+<pre><code>1. 前提 A：先前證據顯示相對效益與基線血壓無關，但低風險層樣本與事件太少，無法區分「真的同質」與「檢定力不足」
+   └─ 依據：BPLTTC 前一版（11 試驗、最低層 &lt;11%、4167 事件）
+2. 前提 B：本資料集有 357,440 人、43,600 事件，每個 decile 約 35,744 人，有足夠精確度
+   └─ 依據：SAP 檢定力估算
+3. 前提 C：內部風險模型能適當排序受試者（C-index 0.69、O/E 0.965）
+4. 中間結論：各 decile 的 HR 0.82–0.92，沒有異質性證據 → 整體 HR 0.90 適用所有 decile
+   └─ 推論：同質相對效果 × 不同基線風險 → ARR 0.4 到 2.6 pp
+5. 前提 D：安全性 HR 在各 decile 間也沒有變化
+6. 最終結論：降壓降低所有風險層（含 &lt;4%）的事件；benefit–harm 平衡隨風險降低而變窄，無法用單一門檻劃分
+</code></pre>
+<p><strong>敘事策略</strong>：問題 → 方法 → 結果，以「同質相對效果、梯度絕對效果」的框架貫穿全文。</p>
+<p><strong>作者承認的限制</strong>：Discussion 第 4–6 段列出 6 點，見 SECTION-0 第 6 節。</p>
+<h3>C. 引用品質與證據品質評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>論點編號</th>
+<th>證據類型</th>
+<th>證據層級</th>
+<th>與論點關聯性</th>
+<th>問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1（前提 A）</td>
+<td>前一版 IPD-MA</td>
+<td>高</td>
+<td>直接</td>
+<td>無</td>
+</tr>
+<tr>
+<td>2（前提 B）</td>
+<td>SAP 檢定力計算</td>
+<td>中</td>
+<td>間接</td>
+<td>檢定力是針對「各層效果」估算，<strong>不是針對交互作用</strong>；而 D1 的事件數只有 706 件</td>
+</tr>
+<tr>
+<td>3（前提 C）</td>
+<td>內部驗證</td>
+<td>中</td>
+<td>直接</td>
+<td>只有內部驗證；高風險層 calibration 不佳</td>
+</tr>
+<tr>
+<td>4（中間結論）</td>
+<td>IPD-MA 估計</td>
+<td>高（整體）／中（D1）</td>
+<td>直接</td>
+<td><strong>SAP 規定的交互作用 LRT、trend test 與 Hommel 校正 p 值都沒有報告</strong></td>
+</tr>
+<tr>
+<td>5（前提 D）</td>
+<td>19 試驗安全性分析</td>
+<td>低到中</td>
+<td>直接</td>
+<td><strong>post hoc 改寫</strong>，見下方</td>
+</tr>
+<tr>
+<td>6（最終結論）</td>
+<td>上述推論</td>
+<td>中</td>
+<td>以「無交互作用」推論 D1 有效</td>
+<td>「沒有證據顯示異質」被當成「證明同質」</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>紅旗</strong></p>
+<ul>
+<li><strong>SAP 偏離（重要）</strong>：protocol v1.0／v1.2 事先指定的安全性分析是 6 個事件（低血壓、暈厥、心搏過緩、跌倒、骨折、AKI），以<strong>嚴重度排序的 win ratio</strong> 分析 [Protocol p.6–7]。2026 年 6 月 2 日的 <strong>Amendment 3、4 都標註為 post hoc</strong>：新增心悸、腎病症候群、ESRD、頭暈 4 項，改成三個機轉複合終點，改用 Cox HR，限前 3 年，並排除 active-comparator 試驗 [Protocol p.33–34]。理由聽起來合理（讓效益與傷害可用同一指標比較），但時間點在資料可見之後。正文只寫「SAP was amended」，沒有標明 post hoc。</li>
+<li><strong>Amendment 2（2025 年 7 月）</strong>：新增 4 個次族群分析，晚於 v1.0，但標示為事前。[Protocol p.33]</li>
+<li><strong>數字不一致</strong>：
+<ul>
+<li>Table S4 註腳寫腎臟複合終點「only four trials in total」，Table S12 卻寫 k=13。</li>
+<li>Figure S1 寫安全性樣本數範圍為 82,019–104,929，但 Table 2 神經前庭複合終點的分母合計為 53,483+52,192=<strong>105,675</strong> [自行計算]，超過上限。</li>
+<li>正文稱安全性分析是「inactive comparator（placebo or usual care）」，括號內又承認其中 3 個是強度試驗；Table 2 註腳則完全沒有提到強度試驗。</li>
+</ul>
+</li>
+<li><strong>反面文獻</strong>：HOPE-3 BP 臂結果為 neutral 且資料未取得，卻在 appendix 被引用來支持線性關係（ref 24）[Supplement Method S6]，正文沒有討論它缺席可能造成的影響。</li>
+<li><strong>自我引用</strong>：方法學正當性大量引用團隊自己的前作（ref 3、14、16、24、26）。這在 collaboration 中常見，但缺乏獨立複製。</li>
+</ul>
+<h3>D. 過度推論分析</h3>
+<p><strong>推論 1：「包括預測 5 年風險 &lt;4% 者，降壓都降低重大心血管事件」</strong></p>
+<ul>
+<li>原始數據：D1 HR 0.85（0.68–1.06）、ARR 0.4 pp（−0.1 to 0.9）[Figure 1, Figure 2]；無心血管病史且 &lt;3% 者 ARR 0.1（−0.6 to 0.8）[Figure S11]。</li>
+<li>作者結論：Abstract 寫「across the risk spectrum, including a predicted 5-year risk below 4%」，結語寫「resulted in a decreased 5-year cumulative risk… including the lowest decile」。</li>
+<li>跳躍：從「沒有偵測到交互作用（而且 p 值未報告）」跳到「D1 有效」，再從 association 用語跳到 &quot;resulted in&quot; 的因果語氣。</li>
+<li>嚴重度：<strong>中度</strong>。有同質性模型支持，但跨越了「該層直接證據不足」的條件。</li>
+</ul>
+<p><strong>推論 2：「絕對效益 ARR 0.4–2.6 pp」被當作觀察結果呈現</strong></p>
+<ul>
+<li>原始數據：介入組事件率不是觀察值，而是 KM 對照組風險乘上每 5 mm Hg 的 HR 換算出來的 [Figure 2 圖說, Method S7]；實際中位 Δ 只有 3.0 mm Hg。</li>
+<li>作者結論：「the absolute reduction… was 0.4 vs 2.6 percentage points」，Abstract 沒有交代這是假設性推算。</li>
+<li>跳躍：把「假設每人都降 5 mm Hg」的模型值，呈現得像兩組實際觀察到的差異。D1 粗事件比例只有 1.9% vs 2.0%。</li>
+<li>嚴重度：<strong>輕到中度</strong>。</li>
+</ul>
+<p><strong>推論 3：「傷害的相對增加不隨風險改變」</strong></p>
+<ul>
+<li>原始數據：只有 19 試驗；腎臟事件 D1 只有 14 vs 7 件；交互作用 p 值未報告；分析為 post hoc 改寫。</li>
+<li>跳躍：在低事件數、低檢定力下，把「沒有偵測到變化」推論為「沒有變化」。</li>
+<li>嚴重度：<strong>中度</strong>。</li>
+</ul>
+<p><strong>推論 4：「absolute benefit 由預測風險而非血壓決定」[Figure S33]</strong></p>
+<ul>
+<li>血壓本身就是風險模型的預測因子，作者在圖說中也承認這一點。這個比較在結構上就偏向風險。</li>
+<li>嚴重度：<strong>輕微</strong>。</li>
+</ul>
+<h3>E. 論證結構完整性評估</h3>
+<ul>
+<li><strong>隱藏假設</strong>：
+<ol>
+<li>不同藥物類別、不同年代的效果可以用同一條 Δ–logHR 直線串連；</li>
+<li>「在 active comparator 上再多降 1–2 mm Hg」與「從不治療到治療」的效益等價；</li>
+<li>預測風險排序在不同次族群間可以比較（次族群分析會重算 decile）。</li>
+</ol>
+</li>
+<li><strong>邏輯斷層</strong>：檢定力計算針對的是各層效果大小，結論卻依賴交互作用檢定的陰性結果，而後者的 p 值沒有呈現。</li>
+<li><strong>超出證據範圍</strong>：從「平均 SBP 153、半數已服藥的低預測風險者」推論到「指引中 SBP 130–139、未治療的低風險初級預防者」。</li>
+</ul>
+<p><strong>替代解釋</strong>：</p>
+<ol>
+<li><strong>族群組成造成的假性同質</strong>：D1 有 43.9% 是亞洲人，ARB 使用率高達 15.5%（其他層約 6%）[Table 1]，主要來自日本的 active-controlled 試驗。D1 的效果估計可能反映「特定試驗群的藥物類別差異加上線性外推」，而不是低風險者對降壓本身的反應。[推論]</li>
+<li><strong>選擇性取得偏差</strong>：未取得的試驗包括中風險初級預防的 neutral 試驗 HOPE-3。如果它被納入，低到中 decile 的估計可能往無效方向移動。[推論]</li>
+<li><strong>追蹤時間差異</strong>：D1 的中位追蹤 3.4 年，比 D10 的 4.2 年短，第 5 年的 KM 估計只依賴約四分之一的受試者 [Table S8a]。低風險層的 5 年 ARR 可能因外推而不穩定；第 5 年附近的階梯跳升 [Figure S6] 也提示試驗結案造成的人工現象。</li>
+</ol>
+<h3>F. 最終裁決</h3>
+<ul>
+<li><strong>論證結構完整性</strong>：中到強（中高風險層強；低風險層的論證依賴同質性推論）</li>
+<li><strong>證據品質</strong>：部分適當（IPD 品質高，但缺失 33% 受試者，安全性分析為 post hoc 改寫，交互作用 p 值未報告）</li>
+<li><strong>過度推論嚴重程度</strong>：中度（集中在 &lt;4% 族群的「有效」宣稱與 Abstract 的 ARR 呈現方式）</li>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>以絕對風險決定降壓強度，並和病人溝通「相對 10%／每 5 mm Hg」乘上個人風險的 NNT；</li>
+<li>中高風險者（5 年風險 ≥7%）的治療決策。</li>
+</ul>
+</li>
+<li><strong>不建議直接引用的情境</strong>：
+<ul>
+<li>主張「低風險年輕初級預防者也應開始用藥」的依據；</li>
+<li>作為 SBP 130–139、未治療者的直接證據；</li>
+<li>引用「傷害不隨風險改變」作為安全性保證。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要</strong>：
+<ol>
+<li>報告 SAP 規定的交互作用 LRT／trend p 值與 Hommel 校正結果，並提供 D1 依試驗類型（placebo／active／intensity）拆分的估計；</li>
+<li>取得 HOPE-3 與 2018 年後的強化降壓試驗資料，或做包含這些試驗的敏感度分析；</li>
+<li>以事前指定的 win ratio 或嚴重度加權方法量化低風險層的淨效益，並以外部驗證的風險工具（如 PREVENT）重新分層。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：降壓的相對效益在各風險層大致一致，但最低風險層的實際絕對效益很小而且不確定，副作用並沒有比較少，是否用藥應個別權衡。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2607848">Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum (NEJM)</a></li>
+<li><a href="https://medicaldialogues.in/cardiology-ctvs/news/blood-pressure-reduction-lowers-cardiovascular-risk-across-all-risk-groups-nejm-184052">Medical Dialogues 新聞</a></li>
+<li><a href="https://www.hcplive.com/view/blood-pressure-treatment-shows-consistent-benefit-across-cardiovascular-risk-spectrum">HCPLive: Blood pressure treatment shows consistent benefit across cardiovascular risk spectrum</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5860698/">Karmali et al. PLoS Med 2018 (PMC5860698)</a></li>
+<li><a href="https://jclub.com.au/a/43084787">jclub 摘要頁</a></li>
+<li><a href="https://www.memesita.com/bp-lowering-prevents-major-cardiovascular-events-across-entire-risk-spectrum-study-shows/">Memesita 新聞</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：sr  ·  產出時間：2026-11-29 03:47 CST</footer>
+</main>
+</body>
+</html>
