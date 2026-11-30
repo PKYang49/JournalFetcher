@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urinary tract infection and continuation of sodium-glucose cotransporter-2 inhibitors in diabetic patients.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Urinary tract infection and continuation of sodium-glucose cotransporter-2 inhibitors in diabetic patients.</h1>
+<h1>批判性評讀：Urinary tract infection and continuation of SGLT2 inhibitors in diabetic patients（Wu MZ et al., Eur Heart J 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Urinary tract infection and continuation of sodium-glucose cotransporter-2 inhibitors in diabetic patients</li>
+<li><strong>期刊／卷期</strong>：European Heart Journal 2026;47:6612–6624（online 17 Oct 2025）[文內]</li>
+<li><strong>DOI</strong>：10.1093/eurheartj/ehaf788；PMID 41104542</li>
+<li><strong>文章類型（路由判斷）</strong>：回溯性世代研究，屬觀察性研究 → <strong>SKILL-A 主流程 + 觀察性子模組 + 因果推論 Appendix</strong></li>
+<li><strong>一篇文章包含兩個不同的研究問題</strong>：
+<ol>
+<li><strong>預後分析</strong>：有發生 incident UTI 的人和沒發生的人比較預後，用 IPTW 加權後跑 Cox 模型。這部分本質是預後／關聯研究。</li>
+<li><strong>治療策略分析</strong>：UTI 後停用和繼續 SGLT2i 的比較，採 target trial emulation，方法是 clone–censor–weight。這部分宣稱估計的是因果效果。</li>
+</ol>
+</li>
+<li><strong>方法學提醒</strong>：兩個分析的偏差結構完全不同，所以本評讀分開處理。作者在 Abstract 與結論中把第二個分析寫成近乎因果的語氣（&quot;continued use … may effectively mitigate the complications&quot;），但它仍然是觀察性研究對 per-protocol effect 的類比估計（Table S2 自己也承認 ITT 效果無法模擬）。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Kai-Hang Yiu，香港大學 Queen Mary Hospital 心臟科，兼港大深圳醫院心臟科 [文內]。外部搜尋顯示，Yiu 是多篇用香港 CDARS 資料比較 SGLT2i 與 DPP-4i 的全港性研究的共同作者，主題包括 ICU 入住與死亡、動脈粥樣血栓事件；這些研究的整體結論都偏向 SGLT2i 有利 [外部: PMC / Springer / HKU Hub 搜尋結果]。</li>
+<li><strong>團隊構成</strong>：港大心臟科為主體；Carolyn S.P. Lam 來自 National Heart Centre Singapore、Duke-NUS 與 Groningen，是心衰竭領域的研究者；Chi-Ho Lee 來自港大內分泌科 [文內]。文內沒有 Author Contributions 段落 [markdown 未保留]。</li>
+<li><strong>領域地位</strong>：團隊長期使用 CDARS 做藥物流行病學，屬於該資料庫的核心使用群 [外部]。</li>
+<li><strong>作者立場史</strong>：團隊過去的 CDARS 研究多支持 SGLT2i 的心腎好處。本篇結論（「應繼續用 SGLT2i」）與既有立場高度一致，有確認偏差的風險。這不代表結果錯，但讀者在判斷時應更重視方法學本身 [推論]。</li>
+<li><strong>利益揭露</strong>：文內寫 &quot;All authors declare no disclosure of interest for this contribution&quot; [文內]。資金來自中國國家自然科學基金、廣東省自然科學基金、深圳三名工程、廣州市衛健委，沒有藥廠資金 [文內]。作者在本篇以外的產業關係 [無法取得]（「for this contribution」的寫法只涵蓋與本文相關的利益）。</li>
+<li><strong>評估</strong>：沒有藥廠直接資助，產業影響研究方向的可能性低；主要風險在學術立場一致性，而不是商業利益。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>投稿與接受日期</strong>：Received 16 Nov 2024；revised 9 Mar 2025；accepted 18 Sep 2025 [文內]。投稿到接受約 <strong>306 天</strong> [自行計算]，其中修稿後到接受約 6 個月。</li>
+<li><strong>EHJ 平均審查天數</strong>：[無法取得]。306 天以頂尖心臟期刊來說偏長 [推論：可能經過多輪修稿]。</li>
+<li><strong>期刊屬性</strong>：2024 JIF 35.6，ESC 官方列表；Wolters Kluwer 列為 35.7 [外部: ESC Impact Factors 2024；Wolters Kluwer]。OUP 頁面列 2025 IF 45.3，但不同頁面數值不一 [外部: OUP]。屬於 Q1 的 Cardiac &amp; Cardiovascular Systems 類別。本文為 CC BY-NC Open Access [文內]。</li>
+<li><strong>邀稿或投稿</strong>：Original Clinical Research，屬於投稿，並附同期 editorial [文內]。</li>
+</ul>
+<h3>3. 研究背景（僅根據文內）</h3>
+<ul>
+<li><strong>既有事實</strong>：SGLT2i 對 T2DM、HF、CKD 有心腎好處，且是一線用藥；glucosuria 可能增加 UTI；UTI 和腎功能惡化、MACE 有關；UTI 是停用 SGLT2i 的主要原因（ref 11, 12）[文內]。</li>
+<li><strong>知識缺口</strong>：UTI 後停用 SGLT2i 對預後的影響未知 [文內]。</li>
+<li><strong>研究問題</strong>：(1) T2DM 使用 SGLT2i 的病人發生新 UTI 後，心血管、腎臟、死亡風險是否上升？(2) UTI 後 120 天內停藥和繼續用藥相比，心腎事件與 UTI 復發率是否不同？[文內]</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO（分析 1：UTI 與無 UTI）</strong></p>
+<ul>
+<li><strong>P</strong>：香港 CDARS 中 2015/1–2022/6 開立 empagliflozin、dapagliflozin、canagliflozin 的 T2DM 成人，共 61,606 人。排除既往 UTI、缺 HbA1c 或 eGFR、UTI 前 120 天內未在用 SGLT2i、UTI 與死亡同日者 [文內; Supplement Figure S1]。</li>
+<li><strong>E</strong>：首次 incident UTI。定義為尿液培養 ≥10⁵ cfu/mL 且 ≤2 種菌，<strong>和／或</strong> ICD-9 590、595、597、599.0 [文內]。</li>
+<li><strong>C</strong>：無 UTI；index date 從某次 SGLT2i 處方日中<strong>隨機抽取</strong> [文內]。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點 1：心血管複合終點，包含 HF 住院、中風、MI、全死因。</li>
+<li>主要終點 2：腎臟複合終點，包含 eGFR 下降 50%、ESRD、全死因。</li>
+<li>次要終點：UTI 復發。</li>
+<li>三級終點：MACE、腎臟專屬複合終點、CV 死亡、全死因。</li>
+</ul>
+</li>
+</ul>
+<p><strong>PICO（分析 2：Target trial emulation）</strong></p>
+<ul>
+<li><strong>P</strong>：上述 3,921 名 incident UTI 病人。</li>
+<li><strong>I</strong>：UTI 後 120 天內沒有新的 SGLT2i 處方，即停藥。</li>
+<li><strong>C</strong>：120 天內有續開處方，即繼續用藥。</li>
+<li><strong>O</strong>：同上，再加上安全性終點（DKA、截肢、新需透析）[Supplement Table S11]。</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li><strong>加權方法</strong>：
+<ul>
+<li>分析 1 用 CBPS 估計 propensity score 後做 IPTW，以 SMD &lt;0.10 判斷平衡。</li>
+<li>分析 2 用 clone–censor–weight。每人複製成兩個 clone；繼續組的 clone 若 120 天內沒有續開，在第 120 天設限；停藥組的 clone 若有續開，在續開日設限。IPCW 用 pooled logistic regression 估計。CI 用 200 次 bootstrap [文內]。</li>
+</ul>
+</li>
+<li><strong>IPCW 的共變項</strong>：只列出 baseline 變項，包括年齡、性別、共病、用藥、severe UTI、DKA、HbA1c、eGFR 等，<strong>沒有任何時間變動共變項</strong> [文內 Methods]。</li>
+<li><strong>追蹤</strong>：到發生主要終點、死亡或 2022/8/31 為止 [文內]。Table S2 另寫 target trial 追蹤最多 2 年，和正文寫法不完全一致 [Supplement Table S2]。</li>
+<li><strong>PH 假設</strong>：只用 log-minus-log 圖檢查；UTI 復發分析違反 PH，改用 time-dependent covariate [文內]。</li>
+<li><strong>敏感度分析</strong>：1:2 exact matching 處方日到 index 的間隔；校正 calendar year 或 COVID 時期；grace period 延長到 180 天；排除 DKA 或透析病人；Fine–Gray 競爭風險分析 [文內; Table S4–S10]。</li>
+<li><strong>主要變項定義</strong>：UTI 復發定義為初發後 6 個月內再發，或 12 個月內 ≥2 次，兩次間隔 ≥14 天 [文內]。</li>
+<li><strong>樣本數計算</strong>：無。這是資料庫研究，不適用事前 power calculation [文內]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>表 A：分析 1，incident UTI 與無 UTI（IPTW 加權；中位追蹤 0.94 年）</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">無 UTI（n=57,685）</th>
+<th style="text-align:right">有 UTI（n=3,921）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>心血管主要複合終點</strong>：HF 住院、中風、MI 或全死因</td>
+<td style="text-align:right"><strong>64.12</strong>/1000 PY</td>
+<td style="text-align:right"><strong>185.51</strong>/1000 PY</td>
+<td style="text-align:right">HR <strong>3.18</strong>（2.88–3.51）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>每千人年多約 <strong>121 件</strong> [自行計算]，但其中混入全死因</td>
+</tr>
+<tr>
+<td><strong>MACE</strong>：主要複合終點把全死因換成 CV 死亡</td>
+<td style="text-align:right"><strong>42.23</strong></td>
+<td style="text-align:right"><strong>108.81</strong></td>
+<td style="text-align:right">HR <strong>2.82</strong>（2.49–3.19）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>拿掉非 CV 死亡後 HR 降低</td>
+</tr>
+<tr>
+<td><strong>腎臟主要複合終點</strong>：eGFR 下降 50%、ESRD 或全死因</td>
+<td style="text-align:right"><strong>105.21</strong></td>
+<td style="text-align:right"><strong>243.29</strong></td>
+<td style="text-align:right">HR <strong>2.51</strong>（2.32–2.72）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>同樣混入全死因</td>
+</tr>
+<tr>
+<td><strong>腎臟專屬複合終點</strong>：死亡只算腎因死亡</td>
+<td style="text-align:right"><strong>88.21</strong></td>
+<td style="text-align:right"><strong>183.87</strong></td>
+<td style="text-align:right">HR <strong>2.34</strong>（2.04–2.45）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>CI 對點估計明顯不對稱，疑似誤植</td>
+</tr>
+<tr>
+<td>CV 死亡</td>
+<td style="text-align:right"><strong>14.49</strong></td>
+<td style="text-align:right"><strong>35.65</strong></td>
+<td style="text-align:right">HR <strong>2.71</strong>（2.13–3.45）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>方向一致</td>
+</tr>
+<tr>
+<td>全死因</td>
+<td style="text-align:right"><strong>39.41</strong></td>
+<td style="text-align:right"><strong>120.58</strong></td>
+<td style="text-align:right">HR <strong>3.40</strong>（3.00–3.86）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>所有終點中 HR 最大：UTI 比較像「病重」的標記</td>
+</tr>
+<tr>
+<td>1:2 依間隔配對（Table S4）</td>
+<td style="text-align:right">心血管主要終點 IR 81.33</td>
+<td style="text-align:right">183.35</td>
+<td style="text-align:right">HR <strong>2.51</strong>（2.17–2.90）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>換個 index 對齊方式，HR 就從 3.18 降到 2.51</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>UTI 族群的特徵</strong> [Table S3]：92.78% 培養陽性，但其中 <strong>Candida 佔 21.99%</strong>、Streptococcus 佔 11.93%；severe UTI 只佔 8.39%。Candiduria 多見於住院、置放導尿管或廣效抗生素使用的病人 [推論]，說明「UTI」裡混了不少住院中的定植或導管相關感染。</li>
+<li><strong>加權前差異</strong> [Table 1]：UTI 組明顯比較老、病比較重，例如 insulin 63.1% vs 32.3%（SMD 0.65）、diuretics 40.7% vs 17.3%（SMD 0.53）、HF 20.9% vs 8.6%。IPTW 後 SMD 都 &lt;0.10，但這只代表<strong>已測量</strong>變項平衡。</li>
+<li><strong>次群組</strong> [Supplement Figure S3/S4，圖可辨識]：
+<ul>
+<li>心血管終點方面，無 CVD 者 HR 4.03 vs 有 CVD 者 3.06（P_int &lt;0.01）；HbA1c ≤7% 者 3.69 vs &gt;7% 者 2.99（P_int &lt;0.05）。</li>
+<li>腎臟終點方面，eGFR &gt;60 者 HR 4.05 vs ≤60 者 2.01（P_int &lt;0.001）。</li>
+<li>低基線風險族群的相對 HR 較大，符合「HR 隨基線風險縮放」的模式，不一定代表生物學上的交互作用 [推論]。</li>
+</ul>
+</li>
+</ul>
+<p><strong>表 B：分析 2，UTI 後停用與繼續 SGLT2i（clone–censor–weight；中位追蹤 0.74 年）</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">繼續 SGLT2i</th>
+<th style="text-align:right">停用 SGLT2i</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>心血管主要複合終點</strong></td>
+<td style="text-align:right"><strong>201.06</strong>/1000 PY</td>
+<td style="text-align:right"><strong>293.78</strong></td>
+<td style="text-align:right">HR <strong>1.35</strong>（1.20–1.53）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>每千人年多 <strong>92.7 件</strong> [自行計算]，在觀察性資料中屬於偏大的效果</td>
+</tr>
+<tr>
+<td>MACE</td>
+<td style="text-align:right"><strong>125.04</strong></td>
+<td style="text-align:right"><strong>164.28</strong></td>
+<td style="text-align:right">HR <strong>1.21</strong>（1.04–1.42）</td>
+<td style="text-align:right">.02</td>
+<td>終點越接近「CV 專屬」，HR 越小</td>
+</tr>
+<tr>
+<td><strong>腎臟主要複合終點</strong></td>
+<td style="text-align:right"><strong>264.98</strong></td>
+<td style="text-align:right"><strong>388.55</strong></td>
+<td style="text-align:right">HR <strong>1.35</strong>（1.21–1.51）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>每千人年多 <strong>123.6 件</strong> [自行計算]</td>
+</tr>
+<tr>
+<td>腎臟專屬複合終點</td>
+<td style="text-align:right"><strong>207.94</strong></td>
+<td style="text-align:right"><strong>289.72</strong></td>
+<td style="text-align:right">HR <strong>1.28</strong>（1.14–1.45）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>方向一致</td>
+</tr>
+<tr>
+<td>CV 死亡</td>
+<td style="text-align:right"><strong>36.67</strong></td>
+<td style="text-align:right"><strong>53.40</strong></td>
+<td style="text-align:right">HR <strong>1.38</strong>（1.05–1.83）</td>
+<td style="text-align:right">.02</td>
+<td>CI 下限接近 1</td>
+</tr>
+<tr>
+<td><strong>全死因</strong></td>
+<td style="text-align:right"><strong>122.36</strong></td>
+<td style="text-align:right"><strong>192.03</strong></td>
+<td style="text-align:right">HR <strong>1.49</strong>（1.29–1.73）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>非專一性死亡增幅最大，是 sick-stopper 的典型訊號</td>
+</tr>
+<tr>
+<td><strong>UTI 復發</strong>：初發後 6 個月內再發，或 12 個月內 ≥2 次</td>
+<td style="text-align:right"><strong>53.63</strong>（154 件）</td>
+<td style="text-align:right"><strong>58.68</strong>（174 件）</td>
+<td style="text-align:right">HR <strong>0.96</strong>（0.22–4.29）</td>
+<td style="text-align:right">.96</td>
+<td>CI 從 −78% 到 ＋329%，完全無法下結論</td>
+</tr>
+<tr>
+<td>UTI 復發（Fine–Gray）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">sHR <strong>1.09</strong>（0.86–1.39）</td>
+<td style="text-align:right">未報告</td>
+<td>可排除停藥讓復發減少 ≥14%</td>
+</tr>
+<tr>
+<td>grace period 延長為 180 天（Table S7）</td>
+<td style="text-align:right">心血管主要終點 200.96</td>
+<td style="text-align:right">268.95</td>
+<td style="text-align:right">HR <strong>1.26</strong>（1.12–1.42）；全死因 HR <strong>1.36</strong>（1.18–1.57）</td>
+<td style="text-align:right">&lt;.001</td>
+<td>停藥定義放寬，效果就變小</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>人數流向</strong> [Supplement Figure S1，圖可辨識，數字一致]：70,526 人扣除 5,297、7、2,332 人後剩 62,890；再扣除 1,231、53 人後剩 61,606。UTI 組 3,921 人，其中繼續用藥 2,356、停藥 1,267、120 天內死亡或設限 298，加總為 3,921，數字吻合。</li>
+<li><strong>Figure 2（圖可辨識）</strong>：兩條曲線在約 <strong>100–150 天前幾乎重疊</strong>，之後停藥組才明顯上升，在約 120–200 天間出現陡升段。這和 CCW 設計相符：grace period 內兩組 clone 的事件相同，分離集中在「剛被判為停藥」之後，正是 protopathic／sick-stopper 偏差最常出現的時間點 [推論]。<strong>所有 KM 曲線都沒有附 number-at-risk</strong>，Figure 1 的追蹤尾段延伸到 2,000 天，但中位追蹤只有 0.94 年，尾段的平台與階梯不可靠。</li>
+<li><strong>安全性</strong> [Table S11]：DKA HR 0.92（0.61–1.39）；截肢 1.32（0.55–3.16）；新需透析 1.32（0.90–1.95）。三者 CI 都很寬，無法下結論。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：UTI 是後續不良預後的標記；UTI 後停用 SGLT2i 和心腎事件與死亡增加有關，而且沒有減少 UTI 復發，所以應考慮繼續用藥 [文內 Discussion / Clinical implications]。</li>
+<li><strong>與文獻比較</strong>：UTI 增加 MACE 的結論與 ref 8–10、39 一致；32.31% 的停藥率與 ref 11（37%）相近；作者用 MRA／RAASi 因高血鉀停藥後預後變差的研究（ref 45–47）作為類比 [文內]。</li>
+<li><strong>作者自述的限制</strong> [文內]：殘餘干擾、缺乏 UTI 危險因子（停經、社經地位、營養）、無法掌握服藥順從性。</li>
+<li><strong>[評估] 避重就輕之處</strong>：
+<ol>
+<li>完全沒討論<strong>停藥原因</strong>（AKI、eGFR 下降、住院、臨終照護）造成的 protopathic bias，這是本研究最核心的威脅。</li>
+<li>沒提到 IPCW 只用 baseline 共變項。</li>
+<li>沒討論 grace period 內的 UTI 復發會同時算進兩組 clone，使 UTI 復發的比較被稀釋向無差異。</li>
+<li>「simulating a TTE to reduce the immortal time bias」只處理了 immortal time，<strong>處理不了干擾</strong>，作者卻把它列為優勢。</li>
+<li>Take-home message 寫 continued use &quot;may effectively mitigate the complications&quot;，已超出觀察性資料能支持的範圍。</li>
+</ol>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p><strong>Cosentino F, Prattichizzo F, Ceriello A. &quot;Hygiene measures and persistent adherence to SGLT-2 inhibitors minimize risks and maximize cardiorenal protection.&quot; Eur Heart J 2026;47:6625–6627. DOI 10.1093/eurheartj/ehaf945</strong> [外部: EHJ editorial 全文]</p>
+<ul>
+<li><strong>肯定之處</strong>：認為本研究回答了「UTI 本身與 UTI 後停藥是否與心腎結果有關」這個尚未有人探討的問題；認同輕度 UTI 不應停用 SGLT2i，只有需要 ICU 的重症感染才依指引改用 insulin。</li>
+<li><strong>延伸建議</strong>：
+<ul>
+<li>若病人在輕中度 UTI 後不願繼續用藥，可改用有心腎證據的 GLP-1RA，但作者也坦承這「沒有直接證據」。</li>
+<li>強調生殖器衛生衛教是降低 SGLT2i 相關感染最有力的做法，不過也承認缺乏專門試驗。</li>
+<li>提出「UTI 加上停藥共同造成促發炎狀態」的機轉假說。</li>
+</ul>
+</li>
+<li><strong>方法學保留</strong>：明確指出 target trial emulation「高度依賴觀察性資料的品質、完整性、精確性與代表性」，需要前瞻性研究確認；並稱本研究為 &quot;hypothesis-generating&quot;。</li>
+<li><strong>評讀者附註</strong>：
+<ol>
+<li>編輯評論把分析 2 描述成依臨床變項做 IPTW 配對，和原文的 CCW 加 IPCW 不完全一致。</li>
+<li>編輯評論的圖示把「SGLT2i 增加 UTI 風險」當成前提，但本研究<strong>沒有非 SGLT2i 使用者作對照</strong>，無法支持這一點。</li>
+<li>Cosentino 與 Ceriello 揭露多家 SGLT2i 廠商（AstraZeneca、Boehringer Ingelheim 等）的顧問費，對「持續使用」的立場可能有利益重疊 [外部: editorial Disclosure]。</li>
+</ol>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可以採用的情境</strong>：T2DM 病人在 SGLT2i 治療中發生<strong>輕度、門診可處理、對抗生素反應良好</strong>的 UTI 時，不必因為「怕 UTI 再發」而常規停藥。這個方向本來就和現行指引一致；本研究補充的是 Fine–Gray sHR 1.09（0.86–1.39），大致排除停藥能讓復發明顯減少。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ol>
+<li>重症 UTI、urosepsis、合併 AKI 或體液不足、DKA 者，這些情況本來就應依 sick-day rule 暫停。</li>
+<li>以「停藥會讓死亡增加 49%」來說服病人，這個數字很可能大部分來自 sick-stopper 偏差。</li>
+<li>外推到非亞洲族群、非公立醫療體系。</li>
+</ol>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>UTI 治癒、病況穩定後，<strong>主動檢查 SGLT2i 是否已恢復處方</strong>，避免「暫停」變成永久停藥。</li>
+<li>新發 UTI，尤其是住院中或培養出 Candida，應視為病況整體惡化的警訊，安排全面評估，而不只是治療感染。</li>
+<li>起始 SGLT2i 時提供衛生衛教；病人若堅持不用，再考慮其他有心腎證據的藥物。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。UTI 作為預後標記的證據為中等；停藥的因果效應證據為弱。理由是觀察性設計、停藥原因不明、IPCW 沒有時間變動共變項、沒有 negative control。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>隨機化與盲法</strong>：不適用。觀察性資料，結果判定靠行政編碼與檢驗值。</li>
+<li><strong>分析族群</strong>：CCW 只能估計 per-protocol 的類比效果。Table S2 自己寫「ITT 效果無法模擬，因為每個人都進入所有暴露組」，這和 Hernán &amp; Robins 對 grace period 的說明一致：此設計需要「adequate adjustment」，而且要以時間變動因子做 IP weighting 才能修正設限偏差 [參考: hernanrobins_WhatIf_2jan25.md 第 22.5 節 / Fine Point 22.5]。本文 IPCW 只有 baseline 變項，<strong>未達這個要求</strong>。</li>
+<li><strong>Clone 數量描述有誤</strong>：正文寫「A total of 3921 duplicates were generated after cloning」，但 clone 設計應有 7,842 個 clone [文內 Results]；這可能只是用字問題，但顯示方法描述不夠嚴謹。</li>
+<li><strong>Table 3 的設計矛盾</strong>：Table 3 用「IPTW 前後 SMD」比較實際停藥（1,267）與繼續（2,356）兩組。但在 CCW 中，兩組 clone 在 time zero 的基線<strong>完全相同</strong>，因為是同一批人。真正需要檢查的是<strong>設限後</strong>加權族群的平衡，這部分文內沒有呈現。</li>
+<li><strong>多重比較</strong>：2 個主要終點、1 個次要、4 個三級、3 個安全終點，再加上每個分析各 8 組次群組，沒有任何校正。</li>
+<li><strong>缺失資料</strong>：缺 HbA1c 或 eGFR 的 2,332 人直接排除（complete-case），沒有比較被排除者的特徵。</li>
+<li><strong>PH 假設</strong>：只用圖形檢查；UTI 復發違反 PH 後加入 time-dependent covariate，但沒交代報告的 HR 0.96 對應哪個時間點。</li>
+</ul>
+<p><strong>觀察性研究的干擾控制</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>本文使用</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多變項迴歸</td>
+<td>次要使用</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Propensity score（IPTW、CBPS）</td>
+<td>分析 1</td>
+<td>SMD 平衡良好，但缺 UTI 的關鍵決定因子：導尿管、住院狀態、失能程度、停經</td>
+</tr>
+<tr>
+<td>Clone–censor–IPCW</td>
+<td>分析 2</td>
+<td>只用 baseline 共變項，<strong>沒處理 120 天內惡化引起的 informative censoring</strong></td>
+</tr>
+<tr>
+<td>IV、negative control、E-value</td>
+<td>無</td>
+<td>沒有 negative control outcome 是重大缺漏</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>E-value</strong> [自行計算，把 HR 當 RR 近似]：心血管主要終點 HR 1.35 的 E-value 約 <strong>2.04</strong>，CI 下限 1.20 的 E-value 約 <strong>1.69</strong>。也就是說，只要有一個未測量干擾因子同時讓停藥機率與結局風險各增加約 1.7 倍，就足以讓 CI 跨過 1。「臨床醫師判斷病人狀況變差而不續開」很容易達到這個強度 [推論]。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<p><strong>問題 1：「UTI 導致心腎事件」的機轉敘事跳得太快</strong></p>
+<ul>
+<li>
+<p><strong>文內證據</strong>：Discussion 引用肺炎引起的促凝狀態、病原體直接感染動脈壁等機轉（ref 40–43）[文內 Discussion]。</p>
+</li>
+<li>
+<p><strong>風險方向</strong>：高估 UTI 的因果角色。</p>
+</li>
+<li>
+<p><strong>反面線索</strong>：</p>
+<ul>
+<li>全死因 HR（3.40）大於 CV 死亡 HR（2.71）。</li>
+<li>腎臟主要終點 HR 2.51 主要由全死因驅動。</li>
+<li>22% 的培養是 Candida。</li>
+<li>Figure 1 的 UTI 組在頭 100–150 天急升到約 0.2。</li>
+</ul>
+<p>這些都更符合「UTI 是住院、失能、重病的標記」。</p>
+</li>
+<li>
+<p><strong>需要什麼才放心</strong>：排除院內 UTI 或導管相關 UTI 的分析；用 landmark 排除 index 後 30 天內的事件；和非 SGLT2i 糖尿病病人的 UTI 做比較。</p>
+</li>
+</ul>
+<p><strong>問題 2：「停藥造成心腎惡化」的效果量在生物學上偏大</strong></p>
+<ul>
+<li><strong>文內證據</strong>：全死因 HR 1.49，大於 CV 死亡 1.38，大於 MACE 1.21 [Table 4]。</li>
+<li><strong>風險方向</strong>：高估。</li>
+<li><strong>推論</strong>：如果停藥的害處來自失去 SGLT2i 的藥理保護，CV 專屬終點的效果應該大於或等於全死因。實際上卻相反，而且中位追蹤只有 0.74 年。在 T2DM 族群中，大型 CVOT 對全死因的效果多半是中等甚至未達顯著，觀察到的停藥害處大到幾乎等於把 SGLT2i 的最佳試驗效益完全反轉，生物學上不太合理 [推論]。</li>
+<li><strong>最可能的合理機轉</strong>：
+<ol>
+<li>停藥後失去 SGLT2i 對 HF 住院的短期保護，這部分有藥理基礎。</li>
+<li>停藥後 eGFR 的保護消失，但停藥同時會讓初期的 eGFR dip 回升，理論上反而會<strong>減少</strong>「eGFR 下降 50%」事件。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>把關聯寫成 &quot;mitigate the complications&quot;。</li>
+<li>把 UTI 復發的 null 結果當作「停藥無益」的證據，忽略了 grace period 的稀釋效應（見 C4）。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>研究族群</strong>：香港公立醫療體系的華人 T2DM 病人，平均 63 歲，男性 64% [Table 1]。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：不適用，研究只納入 T2DM 使用 SGLT2i 者。</li>
+<li><strong>特定病患族群（T2DM、SGLT2i、UTI）</strong>：方向上可參考。但本研究族群病情明顯偏重：繼續用藥組的全死因 IR 仍高達 122/1000 PY [Table 4]，代表 UTI 族群本身就非常虛弱。結論不能直接外推到年輕、門診、單純膀胱炎的病人。次群組中 ≤60 歲者的 HR 為 1.07（0.78–1.49）與 1.20（0.88–1.48），兩者都跨過 1 [Supplement Figure S5/S6]。</li>
+<li><strong>非 T2DM 的 HF 或 CKD 族群</strong>：無資料，不可外推。</li>
+<li><strong>非亞洲、私人醫療或 HbA1c 控制不同的族群</strong>：UTI 診斷習慣、尿液培養送驗率、處方週期（90 天）都可能不同。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p>依可能造成的偏差排序，列出最重要的三點：</p>
+<p><strong>1. Protopathic／sick-stopper bias（讓停藥看起來更有害，高估）</strong></p>
+<ul>
+<li><strong>文內證據</strong>：停藥者在加權前比較老（71 vs 68 歲），AKI 7.18% vs 4.84%，severe UTI 13.10% vs 7.98%，DKA 3.55% vs 0.81%，eGFR 68 vs 77 [Table 3]。這些變項只在 UTI 當天量測；120 天內 eGFR 是否惡化、是否再住院、是否轉入安寧照護，都沒有進入 IPCW [文內 Methods]。</li>
+<li><strong>補強線索</strong>：grace period 延長到 180 天後，心血管主要終點 HR 從 1.35 降到 1.26，全死因從 1.49 降到 1.36 [Table S7]。這代表「短期內沒續開」的人預後最差，符合 sick-stopper 偏差。</li>
+<li><strong>需要什麼才放心</strong>：
+<ul>
+<li>把 IPCW 擴充為含時間變動共變項，例如 eGFR、住院、AKI、ICU。</li>
+<li>抽樣病歷確認停藥原因。</li>
+<li>設計 negative control outcome，例如髖部骨折、癌症新診斷、白內障手術。</li>
+<li>排除 grace period 後 30 天內事件的 landmark 分析。</li>
+</ul>
+</li>
+</ul>
+<p><strong>2. 分析 1 的 index date 不可比（高估 UTI 的關聯）</strong></p>
+<ul>
+<li><strong>文內證據</strong>：UTI 組以診斷日為 index，無 UTI 組隨機挑一次處方日 [文內]。UTI 常在住院中被診斷，而住院本身就是高風險時期。1:2 間隔配對後 HR 從 3.18 降到 2.51，無 UTI 組的 IR 從 64 升到 81 [Table S4]，可見 index 對齊方式對結果影響很大。</li>
+<li><strong>需要什麼才放心</strong>：改用 time-varying exposure 的 Cox 模型，或 risk-set（incidence density）抽樣，並以「當時是否住院」配對。</li>
+</ul>
+<p><strong>3. 暴露錯誤分類與 UTI 復發的稀釋（推向無差異，低估停藥對復發的效果）</strong></p>
+<ul>
+<li><strong>文內證據</strong>：停藥只根據「120 天內有沒有新處方」判定，無法掌握實際服藥，作者也承認順從性資料有限 [文內]。若病人在 UTI 前剛領了 90 天的藥，就算不吃也會被歸為繼續；反之住院期間的藥物可能未被計入。另外，UTI 復發定義中「6 個月內再發」有很大部分落在 120 天 grace period 內，這些事件會<strong>同時算進兩組 clone</strong>，使比較被系統性拉向無差異 [推論，依 CCW 規則；參考: hernanrobins_WhatIf_2jan25.md Fine Point 22.5「events during grace period are assigned to both strategies」]。</li>
+<li><strong>需要什麼才放心</strong>：UTI 復發只計算 grace period 結束後的事件；以 PDC 或 MPR 作為依從性的敏感度分析。</li>
+</ul>
+<p><strong>對照組適當性</strong>：比較的是「持續」與「停用」兩種策略，算合理。但停藥組後來改用什麼藥（GLP-1RA、insulin 加量）完全沒有描述，等於沒交代後續治療（post-protocol treatment）。</p>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>UTI 定義</strong>：「培養<strong>和／或</strong> ICD 編碼」[文內]。作者說這是「保守」定義，但 ICD 單獨成立也可以，所以實際上並不保守；而且 Candida 被歸在「Positive urine culture with bacteria」底下 [Table S3]，分類有誤，也可能包含無症狀定植。</li>
+<li><strong>複合終點</strong>：兩個主要複合終點都包含<strong>全死因</strong>，把非專一性死亡混入「心血管」與「腎臟」的名稱下，會放大臨床上的解讀。</li>
+<li><strong>eGFR 下降 50%</strong>：需要有後續檢驗才會被偵測到，病重、常抽血的人更容易被測到，屬於 detection bias [推論]。</li>
+<li><strong>實務意義</strong>：就算關聯是真的，絕對差異也很大（心血管主要終點每千人年 92.7 件）。但這個數字裡有多少可以靠「繼續用藥」改變，本研究無法區分。真實世界中，「避免 UTI 後慣性停藥」這個介入的實際效益很可能<strong>遠小於</strong>表中數字 [推論]。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID 框架；以「停藥 vs 繼續」為主分析）</h4>
+<ul>
+<li><strong>MCID 設定</strong>：文內沒有預先指定。本評讀設定<strong>有臨床意義的傷害門檻為 HR ≥1.10</strong>；UTI 復發的<strong>有意義利益門檻為停藥讓 HR ≤0.80</strong> [推算：依心血管結局試驗常見的臨床意義閾值]。</li>
+<li><strong>注意</strong>：以下分類只描述<strong>統計關聯</strong>的位置，不等於因果效應已確立。</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">停藥組（介入）</th>
+<th style="text-align:right">繼續組（對照）</th>
+<th style="text-align:right">效果量</th>
+<th style="text-align:right">95% CI</th>
+<th style="text-align:right">ARD（/1000 PY）[自行計算]</th>
+<th>MCID [推算]</th>
+<th>結果分類（關聯層級）</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>心血管主要複合終點</td>
+<td style="text-align:right">293.78</td>
+<td style="text-align:right">201.06</td>
+<td style="text-align:right">HR 1.35</td>
+<td style="text-align:right">1.20–1.53</td>
+<td style="text-align:right">＋92.7</td>
+<td>HR 1.10</td>
+<td>POSITIVE（傷害關聯）✅</td>
+<td>關聯穩定，但很可能被 sick-stopper 偏差高估</td>
+</tr>
+<tr>
+<td>腎臟主要複合終點</td>
+<td style="text-align:right">388.55</td>
+<td style="text-align:right">264.98</td>
+<td style="text-align:right">HR 1.35</td>
+<td style="text-align:right">1.21–1.51</td>
+<td style="text-align:right">＋123.6</td>
+<td>HR 1.10</td>
+<td>POSITIVE（傷害關聯）✅</td>
+<td>同上；包含全死因</td>
+</tr>
+<tr>
+<td>MACE</td>
+<td style="text-align:right">164.28</td>
+<td style="text-align:right">125.04</td>
+<td style="text-align:right">HR 1.21</td>
+<td style="text-align:right">1.04–1.42</td>
+<td style="text-align:right">＋39.2</td>
+<td>HR 1.10</td>
+<td>IMPRECISE（＋）</td>
+<td>CI 下限 1.04 低於 MCID，效果量不確定</td>
+</tr>
+<tr>
+<td>CV 死亡</td>
+<td style="text-align:right">53.40</td>
+<td style="text-align:right">36.67</td>
+<td style="text-align:right">HR 1.38</td>
+<td style="text-align:right">1.05–1.83</td>
+<td style="text-align:right">＋16.7</td>
+<td>HR 1.10</td>
+<td>IMPRECISE（＋）</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>全死因</td>
+<td style="text-align:right">192.03</td>
+<td style="text-align:right">122.36</td>
+<td style="text-align:right">HR 1.49</td>
+<td style="text-align:right">1.29–1.73</td>
+<td style="text-align:right">＋69.7</td>
+<td>HR 1.10</td>
+<td>POSITIVE（傷害關聯）✅</td>
+<td>非專一性，大於 CV 死亡，是警訊</td>
+</tr>
+<tr>
+<td>UTI 復發（Cox）</td>
+<td style="text-align:right">58.68</td>
+<td style="text-align:right">53.63</td>
+<td style="text-align:right">HR 0.96</td>
+<td style="text-align:right">0.22–4.29</td>
+<td style="text-align:right">＋5.1</td>
+<td>HR 0.80</td>
+<td><strong>INCONCLUSIVE ❓</strong></td>
+<td>CI 同時涵蓋大幅利益與大幅傷害</td>
+</tr>
+<tr>
+<td>UTI 復發（Fine–Gray）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">sHR 1.09</td>
+<td style="text-align:right">0.86–1.39</td>
+<td style="text-align:right">—</td>
+<td>HR 0.80</td>
+<td><strong>NEGATIVE ❌</strong>（排除有意義的利益，傷害未排除）</td>
+<td>停藥能讓復發減少 ≥20% 的可能性低，但受 grace period 稀釋影響</td>
+</tr>
+<tr>
+<td>新需透析</td>
+<td style="text-align:right">25.85</td>
+<td style="text-align:right">18.03</td>
+<td style="text-align:right">HR 1.32</td>
+<td style="text-align:right">0.90–1.95</td>
+<td style="text-align:right">＋7.8</td>
+<td>—</td>
+<td>INCONCLUSIVE ❓</td>
+<td>不可據以下結論</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>作者用語</strong>：作者將 UTI 復發寫成 &quot;risk … was similar&quot; 與 &quot;not associated with fewer recurrent UTI&quot;。以 Cox 的 CI 來說，「similar」並不成立，那是 Inconclusive，不是 Neutral；只有 Fine–Gray 的結果勉強支持「沒有明顯減少」。</li>
+<li><strong>禁止謬誤檢查</strong>：作者沒有使用 post-hoc power，這點正確；但把 Cox HR 0.96 的 p=.96 解讀為「similar」，屬於 p&gt;0.05 被當作「無差異」的誤用。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>主要終點事件數多（心血管主要終點 1,373 件、腎臟主要終點 1,749 件），<strong>不是 power 不足</strong>。本研究的問題是<strong>偏差</strong>，不是精確度。</li>
+<li>UTI 復發的 Cox CI 跨度達 20 倍，但約 328 件事件理論上應可得到大約 0.75–1.3 的 CI [推論]。過寬的 CI 很可能來自 time-dependent covariate 的參數化方式加上 200 次 bootstrap，而不是資訊不足。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>不執行。主要終點的 p 值遠小於 0.05；核心爭議在系統性偏差，不在統計不確定性。Bayesian 重分析無法修正干擾。</p>
+<h4>C4. 報告完整性與統計紅旗</h4>
+<ol>
+<li><strong>Table 2 的 UTI 組 IR CI 窄得不合理</strong>：心血管主要終點 185.51（182.64–188.42），寬度只有約 ±1.6%，甚至比 57,685 人的無 UTI 組（±2.7%）還窄。3,921 人、幾百件事件的 Poisson CI 應約 ±7%。最可能是用 IPTW（ATE 權重把 UTI 組放大到接近全體人數）的加權人數計算，而沒有做 robust variance 修正 [推論]。</li>
+<li><strong>腎臟專屬複合終點 HR 2.34（2.04–2.45）</strong>：點估計在 log 尺度上偏向上限，對稱位置應約為 2.24，疑似誤植 [Table 2；自行計算]。Supplement Figure S6 中 ≤60 歲 HR 1.20（0.88–1.48）也有同樣的不對稱。</li>
+<li><strong>Table S6 無 UTI 組 IR 61.11（60.54–63.71）</strong>：點估計和 Table S5 完全相同，但 CI 不同且不對稱，疑似複製貼上錯誤 [Supplement Table S5 vs S6]。</li>
+<li><strong>UTI 復發的 Cox CI（0.22–4.29）和 Fine–Gray CI（0.86–1.39）寬度差了 10 倍以上</strong>，沒有說明；time-dependent HR 的時間點也沒有說明。</li>
+<li><strong>CCW 的方法描述錯誤</strong>：寫成 3,921 個「duplicates」；Table 3 用 IPTW 框架比較實際分組，和 clone 設計的邏輯不一致。</li>
+<li><strong>IPCW 沒有時間變動共變項</strong>，違反 Table S2 自己寫的 target trial protocol（&quot;adjust for baseline and post-randomization covariates&quot;）。</li>
+<li><strong>沒有任何多重比較校正</strong>；分析 1 的次群組報告了 3 個顯著交互作用，但都沒有事前假說。</li>
+<li><strong>所有 KM 曲線都沒有 number-at-risk</strong>；Figure 1 追蹤延伸到 2,000 天，但中位追蹤只有 0.94 年，尾段的階梯不可靠。</li>
+<li><strong>圖文數字可能不一致</strong>：正文說 35.76% 的 UTI 發生在用藥後 6 個月內，但 Supplement Figure S2 前兩個長條約 565 加 435，約 1,000 人，約佔 25.5% [圖示讀值，自行計算]。可能是分組方式不同，作者沒有說明。</li>
+<li><strong>只用 200 次 bootstrap</strong>，對 95% CI 的尾端估計偏少。</li>
+<li><strong>追蹤截止的寫法前後矛盾</strong>：正文寫追到 2022/8/31，Table S2 寫最多 2 年。</li>
+</ol>
+<h3>D. 次群組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次群組結果</th>
+<th>有交互作用檢定</th>
+<th>與其他研究一致</th>
+<th>事前指定且有方向</th>
+<th>生物機轉</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UTI→CV：無 CVD 者 HR 較大（4.03 vs 3.06，P_int &lt;0.01）</td>
+<td>✔</td>
+<td>未知</td>
+<td>✘</td>
+<td>弱，較可能是基線風險效應</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>UTI→CV：HbA1c ≤7% 者較大（3.69 vs 2.99，P_int &lt;0.05）</td>
+<td>✔</td>
+<td>未知</td>
+<td>✘</td>
+<td>弱</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>UTI→腎：eGFR &gt;60 者較大（4.05 vs 2.01，P_int &lt;0.001）</td>
+<td>✔</td>
+<td>未知</td>
+<td>✘</td>
+<td>可能和 eGFR 下降 50% 的偵測方式、基線風險有關</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>停藥→CV／腎：各次群組一致（所有 P_int &gt;0.05）</td>
+<td>✔</td>
+<td>—</td>
+<td>✘</td>
+<td>—</td>
+<td><strong>中</strong>。但 ≤60 歲者 CI 跨過 1（1.07，0.78–1.49），作者寫「irrespective of age」言過其實</td>
+</tr>
+<tr>
+<td>停藥→CV：未用 ACEI/ARB 者 HR 較大（1.66 vs 1.30，P_int 0.15）</td>
+<td>✔，不顯著</td>
+<td>—</td>
+<td>✘</td>
+<td>—</td>
+<td><strong>推測性</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>整體來看，次群組是用來佐證結果穩定，不應用來挑選特定族群。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li>🚩 <strong>停藥原因不明</strong>：最可能的 sick-stopper 偏差沒有被處理。</li>
+<li>🚩 <strong>IPCW 只有 baseline 共變項</strong>，偏離自己寫的 target trial protocol。</li>
+<li>🚩 <strong>全死因 HR 大於 CV 死亡 HR 大於 MACE HR</strong>：非專一性效果的典型樣態。</li>
+<li>🚩 <strong>grace period 一延長效果就縮小</strong>，屬於劑量反應式的偏差訊號。</li>
+<li>🚩 <strong>UTI 復發的比較被 grace period 稀釋</strong>，CI 寬到無法解讀，卻被寫成「similar」。</li>
+<li>🚩 <strong>分析 1 的 index date 不對稱</strong>；Candida 佔 22%，「UTI」混入住院定植。</li>
+<li>🚩 <strong>兩個主要複合終點都含全死因</strong>，名稱誤導。</li>
+<li>🚩 <strong>表格數字有多處疑似誤植</strong>（Table 2、S6、Figure S6）；IR CI 疑似以加權人數計算。</li>
+<li>🚩 <strong>沒有 negative control、E-value、number-at-risk</strong>。</li>
+<li>🚩 <strong>結論語氣具因果性</strong>（&quot;mitigate&quot;），超出觀察性設計能支持的範圍；編輯評論者有 SGLT2i 廠商顧問關係。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>Sick-stopper／protopathic bias</strong>：醫師在病人腎功能惡化、急性病、住院或接近臨終時停藥，而這些狀態本身就會導致事件。
+<ul>
+<li><strong>支持</strong>：停藥者基線 AKI、DKA、severe UTI、insulin、diuretics 較多，eGFR 較低 [Table 3]；全死因 HR 最大；180 天 grace 使 HR 縮小；Figure 2 的分離始於 grace period 結束前後。</li>
+<li><strong>反對</strong>：基線加權後平衡良好，次群組一致。但這兩點都無法排除 120 天內的惡化。</li>
+</ul>
+</li>
+<li><strong>Healthy adherer effect</strong>：會回診續開藥的人，本身比較健康、對醫療比較投入。
+<ul>
+<li><strong>支持</strong>：效果非專一，連全死因都增加。</li>
+<li><strong>反對</strong>：文內沒有可檢驗的資料；需要 negative control 才能判斷。</li>
+</ul>
+</li>
+<li><strong>UTI 是重病與住院的標記，不是原因</strong>（分析 1）。
+<ul>
+<li><strong>支持</strong>：Candida 佔 22%；全死因 HR 3.40 為最大；Figure 1 早期急升；間隔配對後 HR 下降。</li>
+<li><strong>反對</strong>：門診輕度 UTI 也包含在內，但作者沒有按 UTI 嚴重度或場域做分層。</li>
+</ul>
+</li>
+<li><strong>暴露錯誤分類</strong>：處方日和實際服藥不一致，而且住院用藥可能沒被記錄成「續開」。
+<ul>
+<li><strong>支持</strong>：作者承認順從性資料有限。</li>
+<li><strong>偏差方向</strong>：不確定 [推論]。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>低</strong>，指本文核心的因果主張「停藥導致心腎事件、繼續用藥可減輕併發症」。「UTI 是 SGLT2i 使用者預後差的標記」這個關聯性結論可信度為中等。</li>
+<li><strong>可以採用的條件</strong>：作為「輕度 UTI 後不需要常規停用 SGLT2i」的補充性觀察證據，和現行指引及 Fine–Gray 的復發結果相容。另外可以提醒臨床注意 UTI 後的慣性停藥（32%）。</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>引用 HR 1.35 或 1.49 作為停藥危害的量化依據。</li>
+<li>外推到重症感染、AKI、DKA 期間的「暫停」決策。</li>
+<li>外推到非 T2DM 或非亞洲族群。</li>
+</ul>
+</li>
+<li><strong>要改變評價，最需要的三項改進</strong>：
+<ol>
+<li>含時間變動共變項的 IPCW，並以病歷確認停藥原因。</li>
+<li>negative control outcome 與 E-value 分析，搭配 grace period 後的 landmark 分析。</li>
+<li>UTI 復發只計算 grace period 之後的事件，並與非 SGLT2i 糖尿病族群的 UTI 預後比較。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：UTI 後別慣性停 SGLT2i 是合理的，但本研究顯示的停藥危害，大部分可能反映的是「停藥的人本來就比較病」。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.escardio.org/news/news-room/impact-factors-2024/">ESC — Impact Factors 2024</a></li>
+<li><a href="https://www.wolterskluwer.com/en/solutions/ovid/european-heart-journal-2148">Wolters Kluwer — European Heart Journal</a></li>
+<li><a href="https://academic.oup.com/EURHEARTJ/pages/About">OUP — European Heart Journal About</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10164005">PMC10164005（Yiu 共同作者之 CDARS SGLT2i 研究）</a></li>
+<li><a href="https://link.springer.com/10.1007/s10557-022-07319-x">Springer s10557-022-07319-x（CDARS SGLT2i vs DPP-4i 研究）</a></li>
+<li><a href="https://hub.hku.hk/bitstream/10722/340238/1/content.pdf">HKU Hub 10722/340238</a></li>
+<li>Cosentino F, et al. Eur Heart J 2026;47:6625–6627. doi:10.1093/eurheartj/ehaf945（editorial 全文，透過本機 dlbydoi 擷取）</li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：observational  ·  產出時間：2026-11-30 21:10 CST</footer>
+</main>
+</body>
+</html>
