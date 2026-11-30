@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Effects of Ischemic Preconditioning on Post-exercise Injury Biomarkers, DOMS, and Endothelial Function: A Systematic Review and Meta-analysis.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Effects of Ischemic Preconditioning on Post-exercise Injury Biomarkers, DOMS, and Endothelial Function: A Systematic Review and Meta-analysis.</h1>
+<h1>批判性評讀：Effects of Ischemic Preconditioning on Post-exercise Injury Biomarkers, DOMS, and Endothelial Function: A Systematic Review and Meta-analysis</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Effects of Ischemic Preconditioning on Post-exercise Injury Biomarkers, DOMS, and Endothelial Function: A Systematic Review and Meta-analysis</li>
+<li><strong>期刊／年份</strong>：<em>Sports Medicine</em>（Auckland, N.Z.），2026</li>
+<li><strong>DOI</strong>：10.1007/s40279-026-02554-w；PMID 43086582</li>
+<li><strong>文章類型（路由結果）</strong>：Systematic review + 多層次（three-level）meta-analysis，執行 SKILL-B／A1。</li>
+<li><strong>Review 子型</strong>：量化合成型 systematic review。有 PROSPERO 註冊、PRISMA flow、RoB 2／ROBINS-I、GRADE 與 forest plot。</li>
+<li><strong>混血文章警示：適用。</strong> 文章自稱的方法學和實際執行有多處落差：
+<ul>
+<li><strong>篩選</strong>：摘要寫「三位審查者獨立篩選」，但 Methods 2.3 寫明標題／摘要階段只有 Y.Z. 一人篩選，雙人獨立篩選只做在全文階段。[文內]</li>
+<li><strong>資料庫</strong>：摘要與 Methods 列的是 EMBASE，但 Fig. 1 與 Supplement 2 實際列的是 Cochrane Library，沒有 EMBASE。[文內；Fig. 1；Supplement Table 2]</li>
+<li><strong>附錄沿用舊稿</strong>：Supplement 的 PRISMA checklist 標題是作者另一篇論文〈Enhancing Physical Performance with Ischemic Preconditioning…〉。PET／PEESE 附圖（Supplement Fig. 10–11）列的研究（Artés 2024、Ceylan 2022、Panza 2019、Zuj 2018）<strong>都不在本文納入的 13 篇裡</strong>，看起來是從另一個分析貼過來的。[Supplement 1；Supplement Fig. 10–11]</li>
+<li><strong>影響</strong>：這些落差直接影響可重現性與「發表偏誤已校正」這個主張的可信度。</li>
+</ul>
+</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Mingyue Yin，Australian Catholic University（Mary MacKillop Institute），並列上海體育大學、暨南大學。[文內]</li>
+<li><strong>核心成員</strong>：
+<ul>
+<li>Olivier Girard（University of Western Australia）是運動生理、低氧與高地訓練領域的知名研究者。[外部：Biology of Sport 作者列]</li>
+<li>第一作者 Yilin Zhang 同時隸屬 UWA 與天津體育學院。</li>
+<li>團隊成員多為運動科學背景，<strong>沒有心臟科或血管生理臨床研究者</strong>。這和文中把 cTn、FMD 延伸到心血管保護的論述範圍不相稱。[推論]</li>
+</ul>
+</li>
+<li><strong>作者分工</strong>：Zhang 與 Girard 構思；Zhang 主筆；Yin、Xu、Deng 負責程式碼驗證與資料分析；Kong 負責資料萃取。[文內 Author contributions]</li>
+<li><strong>團隊過往研究</strong>：
+<ul>
+<li>同團隊 2025–2026 年在 <em>Biology of Sport</em> 發表 IPC 與運動表現的多層次 meta-analysis（90 個試驗、1,439 人，g = 0.13，並提出 warm-up、性別、訓練程度為調節因子）。[外部：Biology of Sport / termedia]</li>
+<li>本文多次引用這篇前作（文中 ref [54]，誤標為「Yilin et al.」），用來支撐「warm-up 與 IPC 有協同作用」「IPC 效果有時間窗」等論點。</li>
+<li>其他代表作：[無法取得]。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：本文與前作的方法框架和結論方向高度一致（IPC 有益、受 warm-up 與時間調節）。<strong>有先入立場延續（prior commitment）的風險</strong>：本文對 DOMS 正面結果的解讀明顯比對 CK／cTn 陰性結果寬鬆。</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>無經費、無競爭利益。[文內]</li>
+<li>沒有產業資助或器材廠商介入的跡象。主要偏差來源是學術立場，不是商業利益。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>收稿／接受日期</strong>：Received date [markdown 未保留／文內未提供]；Accepted 24 September 2026。[文內]</li>
+<li><strong>審查天數</strong>：無法計算。</li>
+<li><strong>該期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>期刊屬性</strong>：
+<ul>
+<li><em>Sports Medicine</em>（Adis/Springer），2025 年 IF 約 11.0。此數字來自二手來源（SciJournal、Bioxbio 引述 JCR），未直接查證 Clarivate。[外部]</li>
+<li>運動科學 Q1。</li>
+<li>本文為 Open Access（CC BY 4.0）。[文內]</li>
+</ul>
+</li>
+<li><strong>邀稿或投稿</strong>：文內未揭露，應為一般投稿。[推論]</li>
+<li><strong>對審查品質的提醒</strong>：多處數字前後矛盾（見下文），且附錄混入其他論文的圖表。顯示 peer review 對數據層級的核對有限。[推論]</li>
+</ul>
+<h3>3. 研究背景（僅依文內）</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>激烈運動會短暫升高 CK、cTn，並造成 FMD 暫時下降。</li>
+<li>IPC（短暫反覆的缺血–再灌流）在臨床上有器官保護證據，例如 RIPC 降低圍術期心肌梗塞：3% vs 7%，OR 0.46（0.21–0.99）。</li>
+<li>運動科學領域已有多篇 IPC 增進運動表現的 meta-analysis。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：沒有 meta-analysis 系統性檢視 IPC 對「運動誘發傷害指標」的效果，也沒有比較 LIPC vs RIPC、急性 vs 重複施作。</li>
+<li><strong>研究問題</strong>：運動前施作 IPC，能否減輕運動後的 cTn、總 CK、DOMS 與 FMD 變化？IPC 型態（局部／遠端、急性／慢性）與恢復時間是否為調節因子？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P</strong></td>
+<td>健康受試者，涵蓋不同活動量</td>
+</tr>
+<tr>
+<td><strong>I</strong></td>
+<td>只在運動前施作 IPC（排除運動中或運動後施作）</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>SHAM（低壓袖帶）或 CON（不加壓）</td>
+</tr>
+<tr>
+<td><strong>O</strong></td>
+<td>總 CK、肌肉痠痛（MS/DOMS）、FMD、cTn</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>收錄設計</strong>：RCT、隨機交叉試驗（RC），以及作者所稱的「cross-sectional」研究（實際上是有 IPC 組與對照組的介入研究，這個名稱本身就不恰當）。</p>
+<p><strong>統計方法</strong></p>
+<ul>
+<li><strong>效果量</strong>：Hedges' g。
+<ul>
+<li>只有 post-test 的研究，把 pre-test 設為 mean 0、SD 0，再和 pre–post 變化值的 SMD 混合合併。</li>
+<li>pre–post 相關係數 r：CK 0.7、MS 0.7、FMD 0.6、cTn 0.6；另做 r = 0.5–0.9 的敏感度分析。</li>
+</ul>
+</li>
+<li><strong>模型</strong>：三層次 random-effects（REML）加 cluster-robust variance（clubSandwich, CR2）。FMD 因只有 3 個效果量，改用 DerSimonian–Laird random effects。</li>
+<li><strong>其他分析</strong>：
+<ul>
+<li>次族群：時間點、LIPC vs RIPC。急性 vs 慢性的次族群因資料不足，改成 leave-one-out。</li>
+<li>Meta-regression：以恢復時間為調節變項。</li>
+<li>發表偏誤：Egger 檢定加 PET-PEESE。</li>
+<li>證據確定性：GRADE。</li>
+</ul>
+</li>
+<li><strong>註冊</strong>：PROSPERO CRD420251103305。註冊日期與搜尋日期（2025-06-29）的先後 [無法取得]。哪些次族群分析是事先指定的，文內未說明。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要 pooled 結果表</strong>（負 SMD 代表 IPC 組的上升幅度較小；FMD 則是正 SMD 代表 IPC 較佳）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">研究數／效果量數</th>
+<th style="text-align:right">I²</th>
+<th style="text-align:right">Pooled SMD（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>總 CK</strong>：血中肌酸激酶，間接反映肌膜受損</td>
+<td style="text-align:right">6 篇／18 ES</td>
+<td style="text-align:right">L2 59.9%、L3 14.9%</td>
+<td style="text-align:right">−0.38（−1.26 to 0.50）</td>
+<td style="text-align:right">0.32</td>
+<td>CI 很寬，從中度有益到小幅有害都可能；<strong>無法下結論</strong>，不能等同「確定無效」</td>
+</tr>
+<tr>
+<td><strong>DOMS／MS</strong>：VAS 主觀痠痛，<strong>混入了運動中的急性肌肉痛，不全是 DOMS</strong></td>
+<td style="text-align:right">7 篇／40 ES</td>
+<td style="text-align:right">總計 86.1%</td>
+<td style="text-align:right">−0.92（−1.83 to −0.01）</td>
+<td style="text-align:right">0.049</td>
+<td>剛好擦過顯著；預測區間 −3.77 至 1.93，未來研究可能反向</td>
+</tr>
+<tr>
+<td>LIPC 次族群（DOMS）</td>
+<td style="text-align:right">6 篇／16 ES</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">−1.16（−1.82 to −0.50）；小樣本校正後（−2.00 to −0.32）</td>
+<td style="text-align:right">校正 p 0.02</td>
+<td>摘要主打的數字；仍依賴少數研究，且含資料萃取疑點（見 C、D 節）</td>
+</tr>
+<tr>
+<td>RIPC 次族群（DOMS）</td>
+<td style="text-align:right">1 篇／24 ES</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.27（−1.02 to 1.55）；校正後（−14.66 to 15.19）</td>
+<td style="text-align:right">0.68</td>
+<td>單一研究（Pereira），量的是運動中疼痛，不是 DOMS</td>
+</tr>
+<tr>
+<td><strong>FMD</strong>：肱動脈血流介導擴張，反映內皮功能</td>
+<td style="text-align:right">3 篇／3 ES</td>
+<td style="text-align:right">66%（Q p = 0.053）</td>
+<td style="text-align:right">0.98（0.11 to 1.84）；common effect 0.80（0.31 to 1.29）</td>
+<td style="text-align:right">0.03</td>
+<td>k = 3 卻用 DL 法，CI 偏窄；預測區間 −2.27 至 4.22</td>
+</tr>
+<tr>
+<td><strong>cTn</strong>：心肌肌鈣蛋白，反映心肌受損</td>
+<td style="text-align:right">3 篇／12 ES</td>
+<td style="text-align:right">L2 65.2%、L3 12.8%</td>
+<td style="text-align:right">0.08（−1.79 to 1.96）</td>
+<td style="text-align:right">0.86</td>
+<td>極度不精確，<strong>完全無法判斷</strong>；所有 cTn 數據都來自 RIPC</td>
+</tr>
+<tr>
+<td>cTn 對恢復時間的 meta-regression</td>
+<td style="text-align:right">3 篇／12 ES</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">β = 0.016／小時（0.01 to 0.02）</td>
+<td style="text-align:right">0.02</td>
+<td>斜率為正，依本文符號慣例代表<strong>時間越晚越偏向不利 IPC</strong>，和作者的解讀相反</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表格未呈現的重點</strong></p>
+<ul>
+<li><strong>DOMS 的顯著性非常脆弱</strong>：
+<ul>
+<li>移除 Franz 2018 後 SMD −0.69，p = 0.11。</li>
+<li>移除 Cook's distance 高影響的三篇（Franz、Daab、Xin）後 −0.78（−1.75 to 0.18），p = 0.09。</li>
+<li>r = 0.5 或 0.6 時 p = 0.052／0.051，跨過 0.05。[Supplement Table 4、Table 16；Supplement Fig. 4]</li>
+</ul>
+</li>
+<li><strong>改用「每篇研究合併成一個 cluster」重跑</strong>：DOMS −1.03（−1.61 to −0.45），CK −0.31（−1.01 to 0.39），cTn 0.08（−0.70 to 0.85）。[Supplement Table 15–17] 不同模型的結果落差大，代表模型選擇本身就是重要的不確定性來源。</li>
+<li><strong>FMD 對 r 值高度敏感</strong>：r = 0.5 → 0.87；r = 0.9 → 1.94，I² 由 58.6% 升到 88.2%。作者在正文寫「對 r 不敏感、結果穩健」，與附圖不符。[Supplement Fig. 6]</li>
+<li><strong>樣本數加總對不上</strong>：正文寫 263 人（243 男、20 女），但 Supplement Table 10 各研究人數加總是 <strong>269</strong>。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：
+<ul>
+<li>LIPC 能減輕 24–48 小時的 DOMS，特別是高強度離心運動之後。</li>
+<li>IPC 對 FMD 有保護作用。</li>
+<li>CK 與 cTn 沒有顯著變化，作者歸因於生物標記不夠敏感，而不是 IPC 無效。</li>
+</ul>
+</li>
+<li><strong>與既有文獻的關係</strong>：作者引用 Franz 2018、Bailey 2012 等正面研究，也承認 El Messaoudi 2013、Patterson 2021 是陰性結果。</li>
+<li><strong>作者自承的限制</strong>：
+<ul>
+<li>合併 RCT 與交叉試驗。</li>
+<li>RCT 數量少、異質性高、樣本小、無法細分調節因子。</li>
+<li>cTn 只有 3 篇研究。</li>
+</ul>
+</li>
+<li><strong>[評估] 作者避重就輕之處</strong>：
+<ol>
+<li>沒有討論<strong>交叉設計中的「重複運動效應」（repeated bout effect）</strong>。對離心運動誘發的肌肉傷害而言，這是交叉設計最致命的 carryover 偏差。</li>
+<li>沒有討論 DOMS 是<strong>主觀 VAS、無法真正盲化</strong>，sham 袖帶的低壓感受很容易被受試者分辨。</li>
+<li>沒有承認多處資料萃取與數字前後不一致。</li>
+<li>結論對陰性結果的解讀不對稱：生物標記陰性被歸因於「標記不敏感」，主觀痠痛的陽性卻直接當成「保護作用」。</li>
+<li>5.1 節直接建議運動員「200–220 mmHg、3–4 × 5 分鐘」施作 LIPC，<strong>超出數據能支持的範圍</strong>。</li>
+</ol>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>[無法取得]</strong>：未發現針對本文的同期 editorial、commentary 或 letter，因此沒有可以下載全文的 DOI。</li>
+<li>搜尋只找到相關但不針對本文的文獻：2025 年 <em>Sports Medicine</em> 的 IPC 回顧（DOI 10.1007/s40279-025-02232-3），以及同團隊的 <em>Biology of Sport</em> meta-analysis。[外部]</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可參考本文的情境</strong>：作為研究假設的來源。例如設計一個有適當 sham、平行組、評估者盲化的 RCT，檢驗 LIPC 對高強度離心運動後 24–48 小時痠痛的影響。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>任何<strong>心血管保護用途</strong>：cTn 證據近乎空白；meta-regression 的方向還可能被作者解讀反了。</li>
+<li>女性、中老年人、有心血管疾病的族群：納入研究幾乎全是年輕健康男性，只有 20 名女性。</li>
+<li>用 FMD 結果推論「運動前 RIPC 可保護內皮」：只有 3 篇研究，其中一篇測的是 2 週訓練後的慢性適應。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>有心血管風險的病人或耐力運動員，<strong>不要</strong>為了「心肌保護」在運動前施作 RIPC。</li>
+<li>若運動員想用 LIPC 減輕訓練後痠痛，可告知：目前證據顯示「可能有感受上的改善，但無法排除安慰劑效應與研究偏差」；也要提醒 200 mmHg 以上加壓可能造成不適與麻木。</li>
+<li>評估 IPC 研究時，要特別檢查 sham 設計、交叉試驗的洗出期（離心運動需要數週以上），以及結果是否只建立在主觀 VAS 上。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。各結果 SMD 的 CI 都很寬，DOMS 顯著性脆弱，偏誤風險被低估，資料萃取有錯誤。</li>
+</ul>
+<hr />
+<h2>SKILL-B 批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>宣稱範疇</strong>：標題與結論以「運動誘發傷害」為對象，討論與 Fig. 8 卻延伸到「心血管風險族群」「CVD 患者」。這和收案族群（全為健康年輕人）不一致。</li>
+<li><strong>文獻時間範圍</strong>：2012–2025 年。搜尋只到 2025-06-29。限英文，可能漏掉中文體育期刊（作者群有中國背景）。</li>
+</ul>
+<h4>A1. Systematic Review／Meta-analysis 子模組</h4>
+<p><strong>搜尋策略與選擇流程</strong></p>
+<ul>
+<li>搜尋式完整列在 Supplement 2，可重現。但 IPC、RIPC 等縮寫與 &quot;recovery&quot;、&quot;training&quot;、&quot;heart&quot; 等極廣泛的詞混用，PubMed 只得到 137 筆，敏感度存疑。</li>
+<li>PRISMA flow 的數字（Fig. 1）：455 → 移除重複 202 → 篩選 253 → 排除 192 → 全文評估 61 → 排除 48 → 納入 13。
+<ul>
+<li>正文寫「移除 253 筆重複」，與圖不符。</li>
+<li>另由 other methods 找到 16 筆，評估 15 筆後全部排除，淨增加 0 筆。</li>
+</ul>
+</li>
+<li>全文排除理由包含「non-acute exercise（n = 4）」，但這不在 Table 1 的納排標準裡，屬於事後新增的排除條件。</li>
+<li>標題／摘要階段單人篩選，未報告 κ 值。</li>
+<li>有 PROSPERO 註冊，但無法確認註冊時間在搜尋之前，也無法確認哪些分析是事先指定的。</li>
+</ul>
+<p><strong>GRADE 五大降級因素：本評讀的獨立判斷 vs 作者判斷</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因素</th>
+<th>本評讀評估</th>
+<th>作者 Table 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>偏差風險</strong></td>
+<td><strong>應降級</strong>。理由：① IPC 無法真正盲化，DOMS 為主觀 VAS，評估者也多為 NI／PN；② 交叉設計中離心運動的重複運動效應，supplement 卻在 S.3 全部勾「有足夠洗出期」；③ RoB 判定在三處互相矛盾（見下）</td>
+<td>四項結果都判「Low，不降級」</td>
+</tr>
+<tr>
+<td><strong>不一致性</strong></td>
+<td>應降級。DOMS 的 I² 86%、預測區間跨 0；cTn、CK 的預測區間也都跨 0</td>
+<td>作者把異質性錯放在「indirectness」欄降級</td>
+</tr>
+<tr>
+<td><strong>間接性</strong></td>
+<td><strong>應降級</strong>。Pereira 2020 的 24 個 ES 是 20% MVC 疲勞任務中與結束後 120 分鐘內的肌肉疼痛，不是 DOMS；Shannon 2024 的 FMD 是 2 週訓練後的適應，不是「急性運動誘發的 FMD 下降被保護」；cTn 是健康人的生理性升高，不能外推到心肌保護</td>
+<td>作者把 inconsistency 欄標成 ↔，並在 Methods 2.6.5 把 imprecision 定義成「PICOS 不符」、inconsistency 定義成「樣本小或 CI 寬」——<strong>GRADE 定義整個錯置</strong></td>
+</tr>
+<tr>
+<td><strong>不精確性</strong></td>
+<td><strong>應降二級</strong>。cTn 的 CI 為 −1.79 至 1.96，DOMS 上界 −0.01 貼著無效線，FMD 只有 3 篇研究</td>
+<td>cTn、MS 都標「None」</td>
+</tr>
+<tr>
+<td><strong>發表偏誤</strong></td>
+<td>CK 的 Egger 檢定 p 值在三處分別是 0.017（Fig. 3）、&lt;0.01（正文）、0.045（Supplement 6）；PET-PEESE 附圖用的是無關研究；以 7 篇研究、40 個相依 ES 做的 Egger 檢定意義有限</td>
+<td>CK 降級，其餘不降</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>作者的 GRADE 結論與修正</strong></p>
+<ul>
+<li>作者給的確定性：CK 極低、MS 中、FMD 中、<strong>cTn 高</strong>（以「劑量反應梯度」升級）。</li>
+<li><strong>修正判斷</strong>：四項結果都應為<strong>極低至低</strong>。</li>
+<li>cTn 尤其不合理。這是 3 篇研究、pooled 結果為 null、CI 跨約 ±1.9 SD 的結果，卻被評為最高確定性。升級的依據是時間這個 meta-regression 斜率。但 GRADE 的劑量反應指的是「暴露劑量」與效果之間的梯度；「測量時間點」不是劑量，而且這個斜率的方向本身還有疑義（見 D 節推論 4）。[參考：GRADE 的不精確性與升級條件屬一般方法學常識，未調閱本機 JAMA 檔]</li>
+</ul>
+<p><strong>RoB 判定三處互相矛盾</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>研究</th>
+<th>正文 Fig. 2</th>
+<th>Supplement Fig. 12</th>
+<th>Supplement 逐項表</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Franz 2018</td>
+<td>H（高）</td>
+<td>Moderate</td>
+<td>（ROBINS-I 表未見）</td>
+</tr>
+<tr>
+<td>El Messaoudi 2013</td>
+<td>S</td>
+<td><strong>High</strong></td>
+<td>Some concerns</td>
+</tr>
+<tr>
+<td>Mieszkowski 2021</td>
+<td>L</td>
+<td>L</td>
+<td><strong>Some concerns</strong></td>
+</tr>
+<tr>
+<td>Bailey 2012</td>
+<td>S</td>
+<td>L</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Xin 2024</td>
+<td>S</td>
+<td>L</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Patterson 2021</td>
+<td>L</td>
+<td>S</td>
+<td>Some concerns</td>
+</tr>
+</tbody>
+</table></div>
+<p>正文 3.3 節又寫「RCT 為低風險，整體風險低」。偏差評估在不同位置互相矛盾，無法作為降級判斷的依據。</p>
+<p><strong>多層次模型與效果量計算的技術問題</strong></p>
+<ol>
+<li><strong>交叉試驗被當成平行組分析</strong>：forest plot 中 N1 = N2，例如 El Messaoudi 20 vs 20、Daab 14 vs 14。忽略受試者內相關，SE 估計會錯。</li>
+<li><strong>把 pre 設為 0、SD 0，再與變化值 SMD 混合</strong>：變化值的 SD 通常比 post 值的 SD 小，用變化值 SD 標準化會放大 SMD，兩種 SMD 的量尺不同，不能直接合併。</li>
+<li><strong>El Messaoudi 的 cTnI 數據</strong>：平均 0.00–0.04、SD 0.00–0.02，四捨五入後 SD 為 0，仍算出 SMD 0.25–1.16。SMD 是用經四捨五入的數字算出來的，可信度很低。[Supplement Fig. 9]</li>
+<li><strong>FMD 只有 k = 3 卻用 DL 加 z 分布</strong>：沒有用 HKSJ 或 t 分布校正。若以 t(df = 2) 粗估，95% CI 約 <strong>−0.9 至 2.9</strong>，跨過 0。[自行估算，SE 由公布的 CI 反推，僅供方向參考]</li>
+<li><strong>Fig. 4 與附錄不一致</strong>：Fig. 4 把 FMD 標成「k = 12／N = 3、異質性 p &lt; 0.01」，附錄是 k = 3、p = 0.053；cTn 也被標成 z = −2.48（附錄為 Z = 0.20）。</li>
+<li><strong>Fig. 4 方向標示錯誤</strong>：圖例把左側寫成「Favored SHAM or Control」，但對 CK、DOMS、cTn 而言，負 SMD 代表 IPC 組上升較少，也就是有利於 IPC。</li>
+</ol>
+<p><strong>Network meta-analysis</strong>：不適用。</p>
+<hr />
+<h3>B. 論證架構重建（第一階段：純描述）</h3>
+<p><strong>主論點</strong>：IPC 的臨床器官保護作用可以延伸到運動誘發的傷害，主要表現在功能性指標（DOMS、FMD），生物標記則因敏感度不足而沒有呈現。</p>
+<p><strong>論證主幹</strong></p>
+<pre><code>1. 前提 A：激烈運動會造成骨骼肌、內皮、心肌的短暫傷害（CK↑、DOMS、FMD↓、cTn↑）
+   └─ 支撐：refs [8–41]，運動生理文獻
+2. 前提 B：IPC 在臨床（心臟手術、腎、肝、腦）有器官保護效果
+   └─ 支撐：refs [42–48]，含 RIPC phase II RCT
+   └─ 推論：A + B → 運動前 IPC 可能減輕運動傷害
+3. 中間結論 1：LIPC 減輕 24–48 h 的 DOMS（SMD −1.16）
+   └─ 支撐：pooled 分析＋次族群（Table 3）＋leave-one-out
+   └─ 機轉：局部反應性充血 → shear stress → eNOS/NO → 抗發炎；缺血反覆刺激造成疼痛適應（Fig. 6）
+4. 中間結論 2：IPC 改善 FMD（SMD 0.98）
+   └─ 支撐：Bailey 2012（RIPC）、Shannon 2024（2 週 LIPC）；Cocking 2018 為陰性
+   └─ 機轉：RIPC 經神經體液路徑、LIPC 經 shear stress → PI3K/Akt/eNOS（Fig. 7）
+5. 中間結論 3：CK、cTn 無顯著差異，但 cTn 的保護可能在較晚時間點出現（β = 0.02）
+6. 最終結論：IPC 有潛力作為運動傷害的保護策略；
+   生物標記陰性反映「標記敏感度不足與方法學限制」，而非保護效果不存在
+</code></pre>
+<p><strong>敘事策略</strong>：從「臨床保護」到「運動情境」，再到「機轉推演」；每個結果都配一張機轉示意圖（Fig. 6–8）。</p>
+<p><strong>作者承認的限制</strong>：RCT 與交叉試驗混合、樣本小、異質性高、cTn 只有 3 篇研究（Section 6）；慢性 IPC 每個結果都只有 1 篇研究，屬探索性（Section 5.2）。</p>
+<hr />
+<h3>C. 引用品質評估（第二階段：開始批判）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>論點</th>
+<th>引用類型</th>
+<th>證據層級</th>
+<th>與論點關聯</th>
+<th>問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2（臨床 IPC 保護）</td>
+<td>RCT（心臟手術）</td>
+<td>中</td>
+<td><strong>類推</strong></td>
+<td>臨床器官缺血–再灌流和運動造成的肌肉機械性傷害是不同病理機制，作者自己也引用 El Messaoudi 指出「運動後心肌標記升高可能不是缺血–再灌流傷害」</td>
+</tr>
+<tr>
+<td>3（DOMS）</td>
+<td>7 篇小型交叉／平行試驗</td>
+<td>低</td>
+<td>部分直接</td>
+<td><strong>資料萃取疑點</strong>：① Patterson 2021 在正文 3.5.2 寫「對 DOMS 無效（p = 0.71）」，forest plot 卻呈現 4 個 SMD −1.25 至 −1.68、全部顯著有利 IPC，且 N = 23 vs 23（同研究的 CK 數據用 8 vs 8）；② Fan／Zihan 2025 的 DOMS 數據是 1.00 ± 1.00 vs 1.00 ± 1.00、2.00 ± 2.00 vs 2.00 ± 2.00，像佔位數值；③ Xin 2024 在 Fig. 2 與 Supplement Table 11 都標示「MS↑」，forest plot 卻有兩個顯著有利 IPC 的 ES；④ Xin 在 Supplement Table 10 寫 RIPC，在 Table 11、Fig. 2 與正文寫 LIPC，LIPC／RIPC 次族群的歸類因此可疑</td>
+</tr>
+<tr>
+<td>3（DOMS 機轉）</td>
+<td>動物、離體、其他情境研究</td>
+<td>低</td>
+<td>類推</td>
+<td>本文沒有任何研究測量發炎或 NO 與痠痛的中介關係；作者自己也寫「this interpretation remains hypothetical」</td>
+</tr>
+<tr>
+<td>4（FMD）</td>
+<td>3 篇交叉試驗</td>
+<td>低</td>
+<td>部分間接</td>
+<td>Shannon 2024 是 2 週 LIPC 的訓練適應；Cocking 2018 同時有 LIPC 與 RIPC 兩臂，forest plot 只有一列，不清楚用的是哪一臂，正文又說「pooled 包含一個 LIPC、一個 RIPC」</td>
+</tr>
+<tr>
+<td>5（cTn）</td>
+<td>3 篇研究</td>
+<td>極低</td>
+<td>間接</td>
+<td>1 篇為 10 天慢性 RIPC 加馬拉松，2 篇為約 1 小時運動；三者的運動類型與測量時窗都不同</td>
+</tr>
+<tr>
+<td>6（生物標記不敏感）</td>
+<td>生理學綜述</td>
+<td>低</td>
+<td><strong>未經檢驗的推論</strong></td>
+<td>沒有數據支持「功能結果才是真效果」；同樣的論證也可以反過來說「主觀痠痛受安慰劑影響，生物標記才客觀」</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>引用品質紅旗</strong></p>
+<ul>
+<li><strong>自我引用</strong>：前作 [54] 被用來支撐 warm-up 協同作用與 IPC 時間窗。</li>
+<li><strong>文字描述與數據不符</strong>：3.5.2 把 Xin（網球、7 天）與 Pereira（20% MVC、性別差異）的特徵混成同一個研究描述。</li>
+<li><strong>與自身數據矛盾</strong>：4.1.2 寫「所有 CK 研究都只納入男性」，但 El Messaoudi（CK 研究之一）有 10 名女性。</li>
+<li><strong>類推</strong>：大量動物研究（例如大鼠胃、腸繫膜缺血）被用來解釋人體 RIPC 的部位依賴性。</li>
+<li><strong>沒有討論的反面證據</strong>：IPC 研究中 sham 的可辨識性與安慰劑效應，作者前作其實已觸及這個議題（ref [51]）。</li>
+</ul>
+<hr />
+<h3>D. 過度推論分析</h3>
+<p><strong>推論 1：「LIPC 減輕 DOMS 達 48 小時」（摘要、結論）</strong></p>
+<ul>
+<li><strong>數據實際說了什麼</strong>：整體 p = 0.049。移除單一研究（Franz）或三篇高影響研究後都不顯著；r ≤ 0.6 時 p &gt; 0.05。LIPC 次族群含有上述 Patterson、Fan、Xin 的萃取疑點。所有結果都是無法盲化的主觀 VAS。</li>
+<li><strong>作者結論</strong>：寫成確立的效果，並在 5.1 節給出具體施作參數。</li>
+<li><strong>跳躍在哪裡</strong>：把脆弱、可能受偏差與萃取錯誤影響的統計顯著，當成穩健效果，再直接轉成實務處方。</li>
+<li><strong>嚴重程度</strong>：<strong>中度到嚴重</strong>。</li>
+</ul>
+<p><strong>推論 2：「IPC 改善 FMD」（摘要、Key Points）</strong></p>
+<ul>
+<li><strong>數據實際說了什麼</strong>：3 篇研究、3 個 ES；DL 模型沒做小樣本校正；r = 0.9 時效果量加倍；預測區間 −2.27 至 4.22。三篇研究的介入（急性 RIPC、急性 LIPC／RIPC、慢性 LIPC）與結果性質（運動後即刻 vs 訓練適應）都不同。</li>
+<li><strong>作者結論</strong>：「may provide some protection against exercise-induced endothelial dysfunction」，並稱「三篇研究從互補角度一致支持」。</li>
+<li><strong>跳躍在哪裡</strong>：把三種不同的問題合併成一個效果量，再用機轉敘事把異質性說成「互補」。Cocking 2018 是陰性，卻被解釋成「刺激不足」。</li>
+<li><strong>嚴重程度</strong>：<strong>中度</strong>。</li>
+</ul>
+<p><strong>推論 3：「功能結果陽性、標記陰性，反映標記不敏感而非沒有保護」（結論）</strong></p>
+<ul>
+<li><strong>數據實際說了什麼</strong>：CK 的 CI 為 −1.26 至 0.50，cTn 為 −1.79 至 1.96，兩者都無法下結論。</li>
+<li><strong>作者結論</strong>：陰性歸因於工具，陽性歸因於療效。</li>
+<li><strong>跳躍在哪裡</strong>：不對稱詮釋。同樣合理的替代解釋是：主觀結果受期待效應影響，客觀標記才反映真實的組織傷害。</li>
+<li><strong>嚴重程度</strong>：<strong>嚴重</strong>，因為這構成整篇文章的總結訊息。</li>
+</ul>
+<p><strong>推論 4：「cTn 的心臟保護可能在較晚時間點出現」（4.4、5.1、Fig. 8）</strong></p>
+<ul>
+<li><strong>數據實際說了什麼</strong>：β = 0.016／小時，為正值。依本文的符號慣例（負 SMD = IPC 組較低），斜率為正代表<strong>越晚測量越偏向無益或不利 IPC</strong>。Fig. 5c 中，Mieszkowski 從早期的約 −1.07 移到 72 小時的約 +0.14，也是同一方向。另外，8 小時之後只有 Mieszkowski 一篇研究（2 個點），而且那是慢性 RIPC 加馬拉松。</li>
+<li><strong>作者結論</strong>：「ES 隨恢復時間增加 → 保護可能在後期出現」，並據此把 GRADE 升為「高」，再推論到「潛在心肌損傷或亞臨床心肌梗塞者可用 RIPC 作為輔助」。</li>
+<li><strong>跳躍在哪裡</strong>：① 斜率方向可能被反讀；② 3 篇研究、12 個相依 ES 的 meta-regression 被當成劑量反應證據；③ 從健康人外推到心肌損傷病人。</li>
+<li><strong>嚴重程度</strong>：<strong>嚴重</strong>。這對心臟科讀者是最需要警惕的錯誤。</li>
+</ul>
+<p><strong>推論 5：「本研究首次系統性發現 IPC 的保護作用可延伸到運動傷害」（摘要 Conclusions）</strong></p>
+<ul>
+<li><strong>跳躍在哪裡</strong>：四個結果中，兩個是 null、一個勉強顯著、一個只有 3 篇研究，不足以支持「發現保護作用」這種措辭。</li>
+<li><strong>嚴重程度</strong>：中度。</li>
+</ul>
+<hr />
+<h3>E. 論證結構完整性評估</h3>
+<p><strong>未被支撐的隱藏前提</strong></p>
+<ul>
+<li>交叉試驗的洗出期足以消除離心運動的重複運動效應（supplement 一律勾 Y，沒有附任何依據）。</li>
+<li>sham（低壓袖帶）可以成功盲化受試者。</li>
+<li>「pre = 0、SD = 0」轉換後的 SMD，與 pre–post 變化值的 SMD 量尺相同。</li>
+<li>同一研究在不同時間點與性別的多個 ES（Pereira 一篇就佔 40 個 ES 中的 24 個）能被三層模型充分處理。</li>
+</ul>
+<p><strong>邏輯斷層</strong>：機轉圖（Fig. 6–7）呈現 eNOS、NO、發炎、Ca²⁺ 等路徑，但本文納入的研究沒有任何一篇測量這些中介變項。機轉敘事與數據之間是斷開的。</p>
+<p><strong>替代解釋</strong></p>
+<ol>
+<li><strong>期待／安慰劑效應</strong>：IPC 與 sham 的加壓感受明顯不同，DOMS 是自評 VAS。效果只出現在主觀指標、不出現在客觀標記，正符合偏差效應的模式。</li>
+<li><strong>缺血誘發的疼痛調節（hypoalgesia）</strong>：作者自己提到「疼痛適應」。如果痠痛減輕來自痛覺閾值改變，那就是止痛效果，不是「組織保護」，臨床意義完全不同：可能掩蓋傷害，而不是減少傷害。</li>
+<li><strong>資料萃取與設計偏差</strong>：Patterson、Fan 數據的疑點，加上交叉設計的重複運動效應（第二次離心運動的痠痛本來就較輕，如果 IPC 在第二期的比例不平衡就會產生偏差），本身就足以產生 SMD 約 −1 的假陽性。</li>
+</ol>
+<hr />
+<h3>F. 最終裁決</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>論證結構完整性</td>
+<td><strong>弱</strong></td>
+</tr>
+<tr>
+<td>引用品質</td>
+<td><strong>明顯不足</strong>：資料萃取與文字描述有多處錯誤，附錄混入無關分析</td>
+</tr>
+<tr>
+<td>過度推論嚴重程度</td>
+<td><strong>嚴重</strong>：cTn 方向解讀、GRADE「高」、實務施作建議</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>可採用本文的情境</strong></p>
+<ul>
+<li>把它當作「IPC 與運動傷害」的文獻地圖：13 篇研究的特徵整理在 Fig. 2 與 Supplement Table 10–11。</li>
+<li>用來產生研究假設，例如 LIPC 對離心運動後 24–48 小時痠痛的效果。</li>
+</ul>
+<p><strong>不建議直接引用的情境</strong></p>
+<ul>
+<li>引用「IPC 改善 FMD」或「RIPC 具運動心肌保護」作為臨床或運動處方依據。</li>
+<li>引用 GRADE「cTn 高確定性」。</li>
+<li>在衛教或運動員指導中引用「LIPC 確實減輕 DOMS」。</li>
+</ul>
+<p><strong>若要改觀，最需要</strong></p>
+<ol>
+<li>作者公開可驗證的萃取資料（文中說有 GitHub，但 markdown 未提供網址），並更正 Patterson、Fan、Xin 的數據與 LIPC／RIPC 歸類，修正 PET-PEESE 附圖與 RoB 判定的矛盾。</li>
+<li>統一模型重跑：交叉試驗以配對方式處理，FMD 改用 HKSJ 或 t 分布，DOMS 排除 Pereira 這類非 DOMS 的結果；重新評定 GRADE，並更正 cTn meta-regression 的方向解讀。</li>
+<li>至少一個大型、平行組、有可信 sham、評估者盲化、同時測量主觀痠痛與客觀功能（例如 MVC、超音波、MRI）的 RCT。</li>
+</ol>
+<p><strong>一句話結論</strong>：運動前加壓的缺血預處理，可能讓運動後痠痛感覺減輕，但證據很脆弱，也可能是安慰劑效應；目前沒有證據支持它能保護心臟或血管。</p>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.termedia.pl/Enhancing-physical-performance-with-ischemic-preconditioning-r-na-systematic-review-and-meta-analysis-of-moderators-and-r-nperformance-outcomes,78,56933,1,1.html">Biology of Sport — Enhancing physical performance with ischemic preconditioning: a systematic review and meta-analysis of moderators and performance outcomes</a></li>
+<li><a href="https://ro.ecu.edu.au/ecuworks2022-2026/7947">ECU Research Online — author record</a></li>
+<li><a href="https://link.springer.com/10.1007/s40279-025-02232-3">Sports Medicine 2025 IPC review (10.1007/s40279-025-02232-3)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12296812">PMC summary of the 2025 IPC review</a></li>
+<li><a href="https://www.scijournal.org/sports-med">SciJournal — Sports Medicine impact factor</a></li>
+<li><a href="https://www.bioxbio.com/journal/SPORTS-MED">Bioxbio — Sports Medicine</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：sr  ·  產出時間：2026-11-30 21:36 CST</footer>
+</main>
+</body>
+</html>
