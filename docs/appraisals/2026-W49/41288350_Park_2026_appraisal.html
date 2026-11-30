@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Underweight and cardiovascular risk in Type 2 diabetes: a Korean nationwide study.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Underweight and cardiovascular risk in Type 2 diabetes: a Korean nationwide study.</h1>
+<h1>批判性評讀：Underweight and cardiovascular risk in Type 2 diabetes: a Korean nationwide study（Eur Heart J 2026;47:6628–6641）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章基本資料</h3>
+<ul>
+<li><strong>標題</strong>：Underweight and cardiovascular risk in Type 2 diabetes: a Korean nationwide study</li>
+<li><strong>期刊／年份</strong>：European Heart Journal 2026;47:6628–6641（線上預刊 2025-11-25）</li>
+<li><strong>DOI</strong>：10.1093/eurheartj/ehaf903；PMID 41288350</li>
+<li><strong>文章類型（路由）</strong>：觀察性研究，屬於全國性健保資料庫的回溯性世代研究。依 SKILL-A 主流程，加上觀察性子模組與因果推論附錄評讀。</li>
+<li><strong>定位提醒</strong>：本文其實是<strong>預後關聯研究</strong>，回答的是「低 BMI 是否標記較高 CVD 風險」。它不能回答「讓體重增加能否降低風險」這個介入型問題，後面 B1 與因果推論附錄會詳細說明。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Sun-Joon Moon、Won-Young Lee，Kangbuk Samsung Hospital 內分泌新陳代謝科（成均館大學）[文內]。</li>
+<li><strong>共同第一作者 Kyungdo Han</strong>：Soongsil University 統計與精算系 [文內]。Han 是以韓國 NHIS 資料庫產出大量流行病學論文的核心統計學者，曾共同發表多篇「BMI／過輕與心血管或死亡結局」的研究 [外部: PMC / DOAJ 搜尋結果]：
+<ul>
+<li>Kwon 等，J Cachexia Sarcopenia Muscle 2021，一般族群 416 萬人。過輕依嚴重度與中風、MI、全死因呈劑量反應，severe underweight 的 MI aHR 為 1.86。<strong>本文的過輕分級切點（17、16）完全沿用該研究</strong> [外部]。</li>
+<li>糖尿病族群的過輕與心衰竭研究 [外部]。</li>
+<li>178 萬名 T2DM 患者的過輕與死亡研究（即本文 ref 13）[外部: Korea JoongAng Daily 報導]。</li>
+</ul>
+</li>
+<li><strong>評估</strong>：這是 NHIS「BMI × 結局」系列研究的延伸，團隊是這個資料庫的熟手，分析技術成熟。但<strong>同一資料來源、同一分析框架反覆產出相同方向的結論</strong>，屬於 prior commitment 的情境：結果大致可預期，而且至今沒有獨立資料庫的複製研究。</li>
+<li><strong>利益揭露</strong>：作者聲明「nothing to declare」[文內]。經費來自韓國保健福祉部 KHIDI 政府計畫（HI23C0679）[文內]，沒有產業贊助，商業利益偏差的風險低。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li>Received 2025-01-25，revised 2025-05-17，accepted 2025-10-21 [文內]。投稿到接受共 <strong>269 天</strong>（自行計算），中間至少經過一輪修改。</li>
+<li>EHJ 官方沒有公布平均審查天數。第三方聚合網站估計 time to accept 約 6 個月 [外部: researcher.life，非官方]。本篇約 9 個月，<strong>比估計值慢</strong>，與修稿內容相符：正文提到補做 WHO 一般切點的敏感度分析，以及以 non-underweight 為參考組的分析，[推論] 這些很可能是審稿人要求的。</li>
+<li><strong>期刊屬性</strong>：2024 JIF 35.6 [外部: ESC]，心血管領域 Q1 頂級期刊，非 Open Access（&quot;All rights reserved&quot;）[文內]。</li>
+<li><strong>邀稿或投稿</strong>：屬 Clinical Research 原著投稿，同期另附 editorial（Barzilay）[文內]。</li>
+</ul>
+<h3>3. 研究背景（僅根據文內資料）</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>T2DM 與肥胖是 CVD 危險因子。</li>
+<li>但 T2DM 中存在「obesity paradox」。</li>
+<li>一般族群中，過輕與 CVD 風險上升有關。</li>
+<li>T2DM 患者體重下降也與 CVD 上升有關 [文內 Introduction]。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：
+<ol>
+<li>多數研究把 BMI &lt;18.5 視為單一類別，沒有依嚴重度分層。</li>
+<li>研究多在一般族群；作者引用 ref 13 指出，T2DM 族群中過輕對死亡的影響不同於一般族群。</li>
+</ol>
+</li>
+<li><strong>Research question</strong>：T2DM 患者中，不同嚴重度的過輕與 MI、缺血性中風的風險關係為何？與全 BMI 光譜（含 BMI ≥35）相比如何？[文內 Introduction 末段]</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：2015–2016 年接受國家健檢、年齡 ≥20 歲的 T2DM 成人，共 2,064,406 人。排除既往 MI 或缺血性中風、健檢後 1 年內發生事件或死亡者，以及有缺漏變項者。</li>
+<li><strong>I（暴露）</strong>：健檢時單次量測的 BMI 類別，採 WHO 西太平洋區切點：
+<ul>
+<li>severe &lt;16、moderate 16–16.9、mild 17–18.4</li>
+<li>23–24.9、25–29.9、30–34.9、≥35</li>
+</ul>
+</li>
+<li><strong>C</strong>：BMI 18.5–22.9（主分析）。另做兩個參考組的分析：BMI ≥18.5 全體（Table 3），以及 WHO 一般切點 18.5–24.9（Supplement Table S1）。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要：新發 CVD（MI 或缺血性中風的複合，取先發生者）</li>
+<li>各組成：MI（住院 I21/I22）、缺血性中風（住院 I63/I64 且有 CT/MRI 申報）</li>
+<li>追蹤至 2022-12-31</li>
+</ul>
+</li>
+</ul>
+<p><strong>設計細節</strong></p>
+<ul>
+<li><strong>T2DM 定義</strong>：空腹血糖 ≥126 mg/dL，<strong>或</strong> E11–E14 診斷碼加降糖藥處方 [文內]。注意 E12 是 malnutrition-related DM、E14 是 unspecified；另外單次 FPG ≥126 即可入組。</li>
+<li><strong>共變項</strong>：Model 3 校正年齡、性別、所得、吸菸、飲酒、身體活動、高血壓、血脂異常、CKD、FPG、≥3 種口服藥、胰島素、糖尿病病程 [文內 Table 2 footnote]。
+<ul>
+<li><strong>未納入</strong>：statin、抗血小板藥、HbA1c（健檢沒有測）、癌症、COPD、心衰竭、AF、失智等共病。</li>
+</ul>
+</li>
+<li><strong>統計</strong>：
+<ul>
+<li>主分析為 Cox 比例風險模型。</li>
+<li>BMI 連續變項以 penalized spline 分析（df=4，參考點 23.0）。</li>
+<li>次群組交互作用以 Wald test 檢定。</li>
+<li>Kaplan–Meier 曲線與 log-rank test。</li>
+<li>敏感度分析只有「換用 WHO 一般切點」一項。</li>
+</ul>
+</li>
+<li><strong>平均追蹤</strong>：5.7 ± 1.1 年 [文內]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（Model 3 = 完整校正，參考組為 BMI 18.5–22.9；IR = 每千人年發生率）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">重度過輕 &lt;16（n=1,858）</th>
+<th style="text-align:right">中度 16–16.9（n=4,198）</th>
+<th style="text-align:right">輕度 17–18.4（n=20,864）</th>
+<th style="text-align:right">正常 18.5–22.9（n=478,404）</th>
+<th style="text-align:right">BMI ≥35（n=29,041）</th>
+<th style="text-align:right">組間差（重度 vs 正常，95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年齡 ≥65 歲比例</td>
+<td style="text-align:right">45.6%</td>
+<td style="text-align:right">40.5%</td>
+<td style="text-align:right">37.3%</td>
+<td style="text-align:right">34.3%</td>
+<td style="text-align:right"><strong>10.8%</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td>過輕組較老、≥35 組最年輕，粗率比較必然被年齡扭曲</td>
+</tr>
+<tr>
+<td>胰島素使用率</td>
+<td style="text-align:right"><strong>13.4%</strong></td>
+<td style="text-align:right">13.5%</td>
+<td style="text-align:right">12.7%</td>
+<td style="text-align:right">8.8%</td>
+<td style="text-align:right">6.2%</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td>過輕組偏向胰島素缺乏型或病程較晚期</td>
+</tr>
+<tr>
+<td><strong>Statin</strong> 使用率（未被校正）</td>
+<td style="text-align:right"><strong>21.2%</strong></td>
+<td style="text-align:right">21.9%</td>
+<td style="text-align:right">25.5%</td>
+<td style="text-align:right">36.9%</td>
+<td style="text-align:right">39.5%</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td>過輕組 statin 少了約 16 個百分點，模型完全沒處理</td>
+</tr>
+<tr>
+<td>CVD 事件數（%）</td>
+<td style="text-align:right">167（9.0%）</td>
+<td style="text-align:right">379（9.0%）</td>
+<td style="text-align:right">1,522（7.3%）</td>
+<td style="text-align:right">29,001（6.1%）</td>
+<td style="text-align:right">1,106（3.8%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>粗累積比例</td>
+</tr>
+<tr>
+<td>CVD 粗 IR</td>
+<td style="text-align:right"><strong>19.41</strong></td>
+<td style="text-align:right">18.14</td>
+<td style="text-align:right">13.86</td>
+<td style="text-align:right">10.83</td>
+<td style="text-align:right">6.70</td>
+<td style="text-align:right">＋8.58／千人年 [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>重度過輕每千人年多約 9 件，但含年齡差</td>
+</tr>
+<tr>
+<td><strong>CVD aHR</strong>（Model 2：年齡、性別）</td>
+<td style="text-align:right">1.63（1.40–1.90）</td>
+<td style="text-align:right">1.58（1.43–1.75）</td>
+<td style="text-align:right">1.26（1.19–1.32）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.21（1.14–1.28）</td>
+<td style="text-align:right">1.63（1.40–1.90）</td>
+<td style="text-align:right">未報告</td>
+<td>還沒校正中介因子時，過輕仍高於 ≥35</td>
+</tr>
+<tr>
+<td><strong>CVD aHR</strong>（Model 3）</td>
+<td style="text-align:right"><strong>1.49（1.28–1.73）</strong></td>
+<td style="text-align:right"><strong>1.47（1.33–1.63）</strong></td>
+<td style="text-align:right">1.19（1.13–1.25）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.14（1.08–1.22）</td>
+<td style="text-align:right">1.49（1.28–1.73）</td>
+<td style="text-align:right">未報告（CI 不含 1）</td>
+<td>中、重度過輕風險約高 50%；輕度與 ≥35 只是小幅上升</td>
+</tr>
+<tr>
+<td>MI 粗 IR</td>
+<td style="text-align:right">10.06</td>
+<td style="text-align:right">9.45</td>
+<td style="text-align:right">6.82</td>
+<td style="text-align:right">5.21</td>
+<td style="text-align:right">3.61</td>
+<td style="text-align:right">＋4.85／千人年 [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>MI aHR</strong>（Model 3）</td>
+<td style="text-align:right"><strong>1.69（1.37–2.09）</strong></td>
+<td style="text-align:right">1.66（1.44–1.91）</td>
+<td style="text-align:right">1.24（1.15–1.33）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.15（1.06–1.25）</td>
+<td style="text-align:right">1.69（1.37–2.09）</td>
+<td style="text-align:right">未報告</td>
+<td>MI 的關聯在三個終點中最強</td>
+</tr>
+<tr>
+<td>缺血性中風粗 IR</td>
+<td style="text-align:right">9.82</td>
+<td style="text-align:right">10.07</td>
+<td style="text-align:right">7.86</td>
+<td style="text-align:right">6.16</td>
+<td style="text-align:right">3.35</td>
+<td style="text-align:right">＋3.66／千人年 [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>缺血性中風 aHR</strong>（Model 3）</td>
+<td style="text-align:right">1.26（1.02–1.55）</td>
+<td style="text-align:right"><strong>1.39（1.21–1.59）</strong></td>
+<td style="text-align:right">1.16（1.09–1.24）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.12（1.03–1.22）</td>
+<td style="text-align:right">1.26（1.02–1.55）</td>
+<td style="text-align:right">未報告</td>
+<td>中度高於重度，劑量反應不單調，CI 下限貼近 1</td>
+</tr>
+<tr>
+<td>年齡 &lt;40：CVD aHR</td>
+<td style="text-align:right"><strong>4.28（1.76–10.41）</strong>（5 件）</td>
+<td style="text-align:right">1.33（0.49–3.57）（4 件）</td>
+<td style="text-align:right">1.65（1.08–2.52）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.86（1.51–2.30）</td>
+<td style="text-align:right">4.28（1.76–10.41）</td>
+<td style="text-align:right">P_int &lt;0.001</td>
+<td>只有 5 件事件，點估計極不穩定</td>
+</tr>
+<tr>
+<td>年齡 ≥65：CVD aHR</td>
+<td style="text-align:right">1.30（1.06–1.60）</td>
+<td style="text-align:right">1.32（1.15–1.52）</td>
+<td style="text-align:right">1.11（1.03–1.19）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.13（1.01–1.27）</td>
+<td style="text-align:right">1.30（1.06–1.60）</td>
+<td style="text-align:right">P_int &lt;0.001</td>
+<td>高齡組的關聯明顯較弱</td>
+</tr>
+<tr>
+<td>目前吸菸：CVD aHR</td>
+<td style="text-align:right">1.28（0.97–1.68）</td>
+<td style="text-align:right">1.47（1.24–1.75）</td>
+<td style="text-align:right">1.27（1.17–1.39）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.01（0.88–1.15）</td>
+<td style="text-align:right">1.28（0.97–1.68）</td>
+<td style="text-align:right">P_int &lt;0.001</td>
+<td>CI 跨過 1，資料不足以判斷，不等於「沒有風險」</td>
+</tr>
+<tr>
+<td>非目前吸菸：CVD aHR</td>
+<td style="text-align:right"><strong>1.60（1.33–1.92）</strong></td>
+<td style="text-align:right">1.47（1.30–1.67）</td>
+<td style="text-align:right">1.14（1.07–1.22）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">1.19（1.11–1.27）</td>
+<td style="text-align:right">1.60（1.33–1.92）</td>
+<td style="text-align:right">P_int &lt;0.001</td>
+<td>排除吸菸干擾後，重度過輕的關聯反而更強</td>
+</tr>
+<tr>
+<td>CKD 有：CVD aHR</td>
+<td style="text-align:right">1.35（0.93–1.95）</td>
+<td style="text-align:right">1.71（1.36–2.15）</td>
+<td style="text-align:right">1.08（0.94–1.24）</td>
+<td style="text-align:right">1（ref）</td>
+<td style="text-align:right">0.98（0.83–1.15）</td>
+<td style="text-align:right">1.35（0.93–1.95）</td>
+<td style="text-align:right">P_int 0.011</td>
+<td>只有 28 件事件，CI 寬</td>
+</tr>
+</tbody>
+</table></div>
+<p>資料出處：[文內 Table 1、Table 2；Supplement Table S2]</p>
+<p><strong>表格補充</strong></p>
+<ul>
+<li><strong>改以全體 BMI ≥18.5 為參考組（Table 3）</strong>：重度過輕 CVD aHR 1.53（1.32–1.78）、MI 1.73（1.41–2.14），中度過輕缺血性中風 1.44（1.26–1.65），與主分析一致。</li>
+<li><strong>改用 WHO 一般切點（18.5–24.9 為參考，Supplement Table S1）</strong>：
+<ul>
+<li>重度過輕 CVD 1.51（1.30–1.76）</li>
+<li>BMI ≥35 為 1.17（1.10–1.24）</li>
+<li>BMI 30–34.9 對 MI 為 1.06（1.02–1.09），在這個切點下也變得顯著</li>
+<li>結論方向不變。</li>
+</ul>
+</li>
+<li><strong>整體負擔</strong>：過輕者共 26,920 人（1.3%），2,068 件事件，IR 14.85／千人年 [文內 Discussion]。若暫且把各組 aHR 當成因果並計算歸因事件，過輕可歸因的超額事件約 420 件，只占全部 111,522 件的 <strong>0.4%</strong> [自行計算，公式為 events × (1−1/HR)]。對個別病人來說風險不低，但對整個族群的歸因負擔很小。</li>
+<li><strong>正文與 Supplement 數字不一致</strong>：
+<ul>
+<li>正文 Methods 寫「1 年 lag 排除 69,852 人、缺漏變項 26,805 人」；Supplement Figure 1 流程圖剛好相反，寫缺漏 69,852、lag 26,805。</li>
+<li>起始人數方面，正文為 2,616,505（已排除 &lt;20 歲），流程圖為 2,616,828（含 323 名 &lt;20 歲），這部分可以吻合。</li>
+<li>但上述兩項排除人數對調，至少有一處是錯的，會影響對 reverse causation 處理強度的判斷。若真正因 lag 排除的只有 26,805 人，比例只有 1.3%。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>作者主要訊息</strong>：
+<ul>
+<li>T2DM 患者中，過輕與 CVD 呈劑量反應關係，且風險「超過肥胖」，整體呈 reverse J 形曲線。</li>
+<li>&lt;40 歲與非吸菸者的關聯更強。</li>
+<li>作者因此呼籲制定「過輕 T2DM 專屬指引」。</li>
+</ul>
+</li>
+<li><strong>與文獻比較</strong>：與一般族群研究方向一致（Kwon 2021；ref 6、8、29、30）。作者強調本文是第一個在 T2DM 族群中同時做過輕分層、並涵蓋全 BMI 範圍的研究。</li>
+<li><strong>作者提出的機轉</strong>：營養不良與衰弱、體重波動、胰島素分泌不足型的病理生理（含 lipodystrophy 等少見病因）、肌肉量低與發炎。</li>
+<li><strong>作者自述的限制</strong> [文內]：
+<ol>
+<li>觀察性設計與殘餘干擾</li>
+<li>外推到其他族群受限</li>
+<li>BMI 無法反映身體組成</li>
+<li>可能誤把 T1DM 歸為 T2DM（作者引用驗證研究：準確度 93%、特異度 96%）</li>
+<li>沒有 HbA1c</li>
+<li>&lt;40 歲次群組事件數少</li>
+</ol>
+</li>
+<li><strong>[評估]</strong> 作者的限制清單<strong>避重就輕</strong>，至少漏掉以下幾點：
+<ul>
+<li>只用 1 年 lag，<strong>沒有任何</strong>延長 lag 或排除早期事件的敏感度分析；這是過輕研究中最核心的偏差。</li>
+<li>沒有校正癌症、COPD、心衰竭、失智等消耗性疾病。</li>
+<li>statin 與抗血小板使用差異沒有處理。</li>
+<li>沒有考慮死亡的 competing risk。</li>
+<li>沒有檢驗比例風險假設。</li>
+<li>作者稱這個世代「non-biased」，但健檢參與者本身就有 healthy-user selection，這個說法不成立。</li>
+<li>「需要專屬指引」的結論超出資料能支持的範圍：本研究沒有任何證據顯示改變體重或採取特定處置能降低風險。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p><strong>Barzilay J. &quot;Why do underweight individuals have high cardiovascular disease risk? The 'skinny' on skinny.&quot; Eur Heart J 2026;47:6642–6644. doi:10.1093/eurheartj/ehaf1049</strong> [外部: 期刊 editorial 全文]</p>
+<ul>
+<li><strong>核心論點</strong>：過輕 T2DM 是「多種疾病與病理過程的混合體」，風險上升是多因子造成的。
+<ul>
+<li><strong>脂肪組織的保護角色</strong>：脂肪太少時，脂質無法正常儲存，會沉積到異位組織（類似 lipodystrophy），反而促成代謝症候群與動脈硬化。</li>
+<li><strong>肌少症與衰弱</strong>：肌肉流失伴隨發炎與動脈硬化。過輕組規律運動比例低，作者認為比較可能是「肌肉量低的結果而非原因」。</li>
+<li><strong>血壓「異常地正常」</strong>：過輕組 SBP 只比肥胖組低約 10–12 mmHg，相對於體重的巨大差異，差距並不大；可能存在代償性升壓機轉。</li>
+<li><strong>外在因素</strong>：吸菸與低社經地位；病程較長、胰島素使用較多；CKD 較多，代表併發症較晚期。</li>
+</ul>
+</li>
+<li><strong>質疑與方法學提醒</strong>：
+<ul>
+<li>沒有 HbA1c，無法判斷血糖控制。</li>
+<li>糖尿病分型不確定，年輕過輕者中可能混有 T1DM，以及營養不良相關的「type 5」糖尿病。</li>
+<li>過輕持續多久不清楚。</li>
+<li>體重下降的其他原因（癌症、憂鬱、失智、飲食障礙、甲亢、慢性感染、肝腸疾病）都可能存在。</li>
+</ul>
+</li>
+<li><strong>結論</strong>：不論機轉為何，臨床醫師應意識到低體重帶有較高的 CVD 風險。</li>
+<li><strong>對 editorial 的評論</strong>：
+<ul>
+<li>Editorial 偏重機轉解說，<strong>沒有</strong>觸及 reverse causation 的處理強度（只有 1 年 lag）、competing risk、中介因子過度校正等設計問題，對本文的方法學挑戰不夠深入。</li>
+<li>Editorial 寫「severe underweight 多數在 ≥65 歲」，但 Table 1 顯示 severe 組 ≥65 歲占 45.6%，40–64 歲占 47.7%，並非多數；這是 editorial 的小錯誤。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：門診遇到 BMI &lt;17（尤其 &lt;16）的 T2DM 病人時，<strong>不要因為「瘦」、血壓與 LDL 看起來漂亮，就把他歸為低 CV 風險而降低預防強度</strong>。本研究過輕組的 statin 使用率只有 21%，正常體重組為 37%，可能正反映這種錯誤直覺。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>不能據此建議過輕者「增重」作為 CVD 預防策略，因為沒有介入證據。</li>
+<li>不能據此在瘦的病人身上停用 SGLT2 inhibitor 或 GLP-1 RA；這兩類藥物有 RCT 證實的心腎效益，本研究沒有評估藥物。</li>
+<li>非東亞族群、非健檢族群不宜直接外推。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>BMI &lt;17 的 T2DM 病人，先<strong>找出體重低的原因</strong>：
+<ul>
+<li>惡性腫瘤、甲亢、慢性肝腸疾病、憂鬱或失智、飲食障礙</li>
+<li>糖尿病分型：必要時檢測 C-peptide、GAD 抗體，排除 LADA 或 T1DM</li>
+</ul>
+</li>
+<li>依一般 ASCVD 風險與既有指引積極處理 LDL 與血壓，不因低 BMI 降階；同時評估衰弱與肌少症（握力、步速），以及胰島素使用者的低血糖風險。</li>
+<li>對近期體重明顯下降者提高警覺，因為「正在變瘦」可能比「一直很瘦」更危險。不過本研究沒有體重軌跡資料，無法區分這兩者。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>作為<strong>預後標記</strong>：<strong>中</strong>。樣本大、方向一致、有劑量反應，但有 reverse causation 與殘餘干擾。</li>
+<li>作為<strong>因果或介入依據</strong>：<strong>弱</strong>。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：觀察性研究批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數</strong>：屬資料庫研究，沒有事前 power calculation。重度過輕組只有 1,858 人、167 件 CVD 事件；&lt;40 歲重度過輕只有 125 人、5 件事件。整體樣本很大，但<strong>關鍵暴露組的樣本並不大</strong>。</li>
+<li><strong>追蹤起點</strong>：文中沒有清楚說明 follow-up 是從健檢日或 lag 結束後起算。健檢在 2015–16 年、追蹤到 2022 年底，平均 5.7 年，[推論] 比較像是從 lag 結束後起算，但無法確定。若從健檢日起算，排除前 1 年內事件者等於造成 immortal time。</li>
+<li><strong>缺失資料</strong>：以 complete-case 排除（26,805 或 69,852 人，見前述數字矛盾），沒有比較被排除者的特徵，也沒有做 multiple imputation。</li>
+<li><strong>多重比較</strong>：3 個終點 × 8 個 BMI 類別 × 3 個模型，加上 4 個次群組 × 3 個終點，共 12 個交互作用檢定，都沒有校正，也沒有事前登錄的分析計畫。</li>
+<li><strong>比例風險假設</strong>：<strong>未報告</strong>。</li>
+<li><strong>Competing risk</strong>：沒有處理，未做 Fine–Gray 或 cause-specific 的說明。KM 圖的 y 軸標示為「incidence probability」，實際是 1−KM；在高死亡率的過輕組，這會<strong>高估</strong>絕對累積發生率。</li>
+</ul>
+<h4>混淆控制方法</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>本文是否使用</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多變量迴歸（Cox）</td>
+<td>✔</td>
+<td>屬中等強度；共變項清單缺少 statin／抗血小板、HbA1c、消耗性共病（癌症、COPD、HF、AF、失智、肝病）</td>
+</tr>
+<tr>
+<td>Propensity score</td>
+<td>✘</td>
+<td>不適用：暴露是多類別的連續生理量</td>
+</tr>
+<tr>
+<td>Instrumental variable / Mendelian randomization</td>
+<td>✘</td>
+<td>沒有 MR 交叉驗證，而 MR 正是區分低 BMI 因果與反向因果最有力的工具</td>
+</tr>
+<tr>
+<td>敏感度分析</td>
+<td>只換 BMI 切點</td>
+<td>換切點只能檢驗分類的穩健性，<strong>無法</strong>檢驗干擾或 reverse causation</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>殘餘干擾</strong>：作者在 Discussion 中承認存在，但沒有做 E-value、negative control outcome 或量化偏差分析。</li>
+<li><strong>時間序列</strong>：BMI 在事件之前量測，時序成立，但只有單一時間點。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題：假說非事前登錄</strong>
+<ul>
+<li>文內證據：沒有 protocol 或註冊（&quot;Pre-registered Clinical Trial Number: Not applicable&quot;）。</li>
+<li>風險方向：可能選擇性呈現有利的次群組，例如把 MI 的吸菸交互作用 p=0.59 寫成「所有類別都更強」。</li>
+<li>需要什麼才放心：事前登錄分析計畫。</li>
+</ul>
+</li>
+<li><strong>最可能的合理機轉</strong>：
+<ol>
+<li><strong>消耗性疾病或亞臨床疾病</strong>（癌症、慢性發炎、心衰竭前期、失智）同時造成體重低與 CV 事件，也就是 reverse causation 加干擾。[文內] 支持線索：過輕組 CKD 較多、規律運動最少、胰島素使用多。</li>
+<li><strong>胰島素缺乏型糖尿病</strong>（LADA、T1DM 誤分類、胰臟疾病、E12 營養不良相關糖尿病）伴隨較長病程與較晚期的血管病變；過輕組胰島素使用率 13.4%，正常組 8.8% [Table 1]。</li>
+<li><strong>肌少症與衰弱</strong>。[文內 Discussion] 由作者提出，但本研究沒有身體組成資料。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>「過輕的風險<strong>超過肥胖</strong>」：Model 3 同時校正了高血壓、血脂異常、FPG，這些是<strong>肥胖通往 CVD 的中介因子</strong>。校正之後，肥胖的 HR 被系統性壓低（≥35：Model 2 為 1.21，Model 3 為 1.14），過輕組受影響較小，「過輕比肥胖更危險」的比較因此被放大。不過 Model 2 下過輕（1.63）仍高於 ≥35（1.21），<strong>排序方向大致成立，但差距被誇大</strong> [Table 2]。</li>
+<li>「需要過輕 T2DM 專屬指引」：從關聯直接跳到處置建議，沒有任何介入證據。</li>
+<li>「非吸菸者 BMI 相關風險梯度較陡，是因為他們對預防介入反應較好」：屬於純粹臆測，沒有資料支持。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>問題：健檢參與者偏差</strong>
+<ul>
+<li>文內證據：只納入有參加國家健檢者 [Methods]。最虛弱或已重病的過輕者可能根本不參加健檢。</li>
+<li>風險方向：可能<strong>低估</strong>最嚴重族群的風險，但也讓研究族群相對「健康化」。</li>
+</ul>
+</li>
+<li><strong>問題：亞洲 BMI 切點</strong>
+<ul>
+<li>過輕只占 1.3%，很少見；西方族群 BMI 分布與體脂組成不同。</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：不適用，本研究只納入 T2DM。</li>
+<li><strong>東亞 T2DM 門診病人</strong>：近距離。可外推「低 BMI 為風險標記」這個訊息，前提是病人與健檢族群類似。</li>
+<li><strong>西方 T2DM、高齡衰弱、安寧或末期病人</strong>：中到遠距離。前者 BMI 與體組成不同；後者 competing death 占主導，CVD 風險本身已非重點。</li>
+<li><strong>&lt;40 歲 lean T2DM</strong>：遠距離。事件數極少，而且這群人最可能是誤分類的 T1DM、LADA 或 MODY。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p>以下是最可能造成偏差的三個設計點，並說明對 HR 的影響方向：</p>
+<ol>
+<li><strong>Reverse causation 處理不足（使過輕組 HR 偏大）</strong>
+<ul>
+<li>只用 1 年 lag，而且 lag 排除人數在正文與流程圖互相矛盾。</li>
+<li>KM 圖（Figure 2、Supplement Figure 2）顯示過輕組與參考組<strong>從第 0 年就開始分離</strong>，之後大致呈線性擴大，沒有「早期分離、後期收斂」的典型反向因果圖形。這是有利於作者的證據。但亞臨床疾病往往持續數年，1 年 lag 遠遠不夠。</li>
+<li>缺少的分析：排除前 2–3 年事件、限定 never-smoker 且無癌症史者、使用體重穩定者（需要前一次健檢的體重）。</li>
+</ul>
+</li>
+<li><strong>沒有處理治療差異（方向不確定，可能使 HR 偏大）</strong>
+<ul>
+<li>過輕組 statin 使用率 21% vs 正常組 37%，抗血小板 13% vs 19% [Table 1]，Model 3 都沒有納入。</li>
+<li>部分超額風險可能是<strong>治療不足</strong>造成，這反而是可修正的臨床缺口。</li>
+<li>但直接校正 statin 也有 confounding by indication 的問題，最理想的做法是分層呈現。</li>
+</ul>
+</li>
+<li><strong>結局判定方式（使過輕組 HR 偏大，主要影響 MI）</strong>
+<ul>
+<li>MI 以住院 I21/I22 診斷碼定義，沒有區分 type 1 與 type 2 MI。</li>
+<li>衰弱、消瘦的病人更常因敗血症、貧血、急性疾病住院，產生需求性缺血或 type 2 MI，以及 troponin 升高後的編碼 [推論]。</li>
+<li>這和「MI 的 HR（1.69）明顯高於缺血性中風（1.26）」的模式相符。</li>
+<li>另外，I64（未特定中風）也被納入缺血性中風定義。</li>
+</ul>
+</li>
+</ol>
+<p>另有一點：Model 3 校正了中介因子，使肥胖端的 HR 偏小，只影響過輕 vs 肥胖的比較，見 B1。</p>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>BMI</strong>：健檢實測，可靠度高；但只有單次測量，<strong>無法區分「長期瘦」與「最近變瘦」</strong>，兩者的預後意義完全不同。</li>
+<li><strong>終點</strong>：MI 與缺血性中風是硬終點，但沒有 CV 死亡、心衰竭、全死因。對過輕者來說，死亡才是最重要的結局，沒有報告會讓整體圖像不完整。</li>
+<li><strong>就算關聯是真的，真實世界的用處有多大？</strong>
+<ul>
+<li>個人層級：重度過輕者粗 IR 每千人年多約 8.6 件 CVD。套用 aHR 於參考組 IR 估算，校正後超額約 <strong>5.3／千人年</strong>（10.83 × 0.49）[自行計算]。5.7 年累計約多 3%，有臨床意義。</li>
+<li>族群層級：過輕只占 1.3%，歸因負擔約 0.4% [自行計算]。在公衛層面的影響遠小於肥胖。作者「需要專屬指引」的訴求，在族群層級的影響力有限。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID 框架）</h4>
+<ul>
+<li><strong>MCID 設定</strong>：觀察性關聯沒有公認的 MCID。這裡以 <strong>HR 1.25</strong> 作為「臨床上值得改變風險評估」的門檻 [推算]。依據是一般風險分層中，風險增加約 25% 以上才會影響治療閾值的判斷。這個門檻本身是任意的，下列分類只作為輔助解讀。</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>暴露組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD（粗，每千人年）[自行計算]</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CVD</td>
+<td>重度過輕</td>
+<td>BMI 18.5–22.9</td>
+<td>aHR 1.49</td>
+<td>1.28–1.73</td>
+<td>＋8.58</td>
+<td>1.25 [推算]</td>
+<td>POSITIVE（關聯）</td>
+<td>CI 完全高於門檻；作為風險標記，結論穩健</td>
+</tr>
+<tr>
+<td>CVD</td>
+<td>中度過輕</td>
+<td>同上</td>
+<td>aHR 1.47</td>
+<td>1.33–1.63</td>
+<td>＋7.31</td>
+<td>1.25</td>
+<td>POSITIVE（關聯）</td>
+<td>與重度相近，劑量反應在 BMI &lt;17 以下趨於平台</td>
+</tr>
+<tr>
+<td>CVD</td>
+<td>輕度過輕</td>
+<td>同上</td>
+<td>aHR 1.19</td>
+<td>1.13–1.25</td>
+<td>＋3.03</td>
+<td>1.25</td>
+<td>IMPRECISE(+)／小效應</td>
+<td>統計顯著，但效果量多半在門檻以下</td>
+</tr>
+<tr>
+<td>CVD</td>
+<td>BMI ≥35</td>
+<td>同上</td>
+<td>aHR 1.14</td>
+<td>1.08–1.22</td>
+<td>−4.13（粗率較低，因年齡較輕）</td>
+<td>1.25</td>
+<td>顯著但小於門檻</td>
+<td>被中介因子校正壓低，無法和過輕直接比較</td>
+</tr>
+<tr>
+<td>MI</td>
+<td>重度過輕</td>
+<td>同上</td>
+<td>aHR 1.69</td>
+<td>1.37–2.09</td>
+<td>＋4.85</td>
+<td>1.25</td>
+<td>POSITIVE（關聯）</td>
+<td>關聯最強，但可能混有 type 2 MI</td>
+</tr>
+<tr>
+<td>缺血性中風</td>
+<td>重度過輕</td>
+<td>同上</td>
+<td>aHR 1.26</td>
+<td>1.02–1.55</td>
+<td>＋3.66</td>
+<td>1.25</td>
+<td>IMPRECISE(+)</td>
+<td>CI 下限貼近 1</td>
+</tr>
+<tr>
+<td>CVD，&lt;40 歲</td>
+<td>重度過輕（5 件）</td>
+<td>同上（192 件）</td>
+<td>aHR 4.28</td>
+<td>1.76–10.41</td>
+<td>粗累積 ＋3.0 個百分點 [4.0% vs 1.0%]</td>
+<td>1.25</td>
+<td>IMPRECISE(+)，高 Winner's curse 風險</td>
+<td>點估計不可信，只能作為假說</td>
+</tr>
+<tr>
+<td>CVD，目前吸菸</td>
+<td>重度過輕（52 件）</td>
+<td>同上</td>
+<td>aHR 1.28</td>
+<td>0.97–1.68</td>
+<td>粗累積 ＋2.3 個百分點</td>
+<td>1.25</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>不能解讀為「吸菸者過輕沒有風險」</td>
+</tr>
+<tr>
+<td>CVD，有 CKD</td>
+<td>重度過輕（28 件）</td>
+<td>同上</td>
+<td>aHR 1.35</td>
+<td>0.93–1.95</td>
+<td>—</td>
+<td>1.25</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>樣本不足</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>作者文中「among current smokers, increased CVD risk was observed only in mild and moderate underweight groups」這句話，把<strong>不顯著當成無效</strong>，屬於 p &gt; 0.05 = no effect 的謬誤。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>&lt;40 歲重度過輕：5 件事件，HR 4.28，CI 跨越近 6 倍。同年齡層的中度過輕只有 4 件事件，HR 1.33（0.49–3.57），<strong>劑量反應反轉</strong>，正是小樣本雜訊的典型表現。</li>
+<li>這類 subgroup 的顯著結果很可能有 Type M error，也就是效果量被誇大。作者把它寫進 Abstract 與 Key Finding（&quot;younger individuals … showing stronger associations&quot;），屬於過度強調。</li>
+<li>雖然交互作用 p &lt;0.001，但這是<strong>跨所有 BMI 類別</strong>的整體檢定。&lt;40 歲組在肥胖端也同樣陡峭（≥35 的 HR 1.86，Figure 4A），可能只是反映年輕參考組基線事件少（192 件），在 HR 尺度下自然放大，未必是「過輕特別危險」。</li>
+</ul>
+<h4>C3. Bayesian 補充分析</h4>
+<ul>
+<li>主要 HR 的 CI 都遠離 1，p 值不在 0.05 附近，也沒有 Neutral 或 Negative 的判讀爭議，<strong>不需要</strong>執行 Bayesian 補充分析。</li>
+<li>需要注意的是：在這種 n=200 萬的研究中，即使 CI 很窄，主要不確定性來自<strong>系統性偏差</strong>，不是隨機誤差。任何 Bayesian 或頻率學派的 CI 都無法反映這一點。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>KM 圖判讀</strong>（Figure 2、Supplement Figure 2）：
+<ul>
+<li>沒有 numbers at risk。</li>
+<li>重度過輕（紅線）約在第 6 年後出現大段階梯式跳升，CVD 從約 0.12 跳到 0.13，MI 跳到約 0.07，代表晚期風險集合人數極少，尾端不可靠。</li>
+<li>曲線之間沒有交叉，各過輕層級與參考組從早期即分離，視覺上大致符合比例風險，但作者沒有正式檢定。</li>
+<li>Y 軸是 1−KM，在 competing death 存在下會高估絕對風險。</li>
+</ul>
+</li>
+<li><strong>Spline 圖</strong>（Figure 1、Figure 4）：
+<ul>
+<li>X 軸延伸到 BMI 約 12，但這一端資料極少；MI 曲線在 BMI 12 時 HR 約 2.15，CI 上緣頂到 2.6。</li>
+<li>Figure 4A（&lt;40 歲）的 CI 上緣超出 3.5，被座標軸截斷，下緣約 1.25；<strong>截斷的 CI 讓不確定性在視覺上被低估</strong>。</li>
+<li>Y 軸採線性刻度、從 1.0 起，左側上升段在視覺上比右側肥胖段陡峭，但這部分大致反映數據本身，不算刻意誇大。</li>
+</ul>
+</li>
+<li><strong>Graphical Abstract</strong> 只並列「severe underweight vs severe obesity（≥35）」兩端，沒有呈現各肥胖分層，也沒有呈現絕對風險，框架上強化了「瘦比胖危險」的訊息。</li>
+<li><strong>正文與 Supplement 不一致</strong>：
+<ol>
+<li>Lag 與缺漏的排除人數互換（正文 vs Supplement Figure 1）。</li>
+<li>Figure 3 圖說寫「排除分層變項本身」，Supplement Table S2 footnote 卻寫校正了「age, sex, … 全部」，兩者對共變項的描述互相矛盾。</li>
+<li>Figure 3 中 CKD-yes 重度過輕為 1.34（0.93–1.95），Supplement Table S2 為 1.35（0.93–1.95），小幅不一致。</li>
+<li>Table 2 標題拼錯為「boy mass index」，屬編輯疏失。</li>
+</ol>
+</li>
+<li><strong>統計面紅旗</strong>：
+<ol>
+<li>比例風險假設未檢驗。</li>
+<li>沒有 competing risk 分析，KM 絕對風險被高估。</li>
+<li>以中介因子校正後再比較過輕與肥胖。</li>
+<li>沒有任何偏差量化工具（E-value、negative control）。</li>
+<li>12 個交互作用檢定未校正，也沒有事前計畫。</li>
+<li>依 5 件事件的 subgroup 結果寫進摘要結論。</li>
+<li>流程圖與正文數字矛盾。</li>
+<li>唯一的敏感度分析（換 BMI 切點）與主要偏差來源無關。</li>
+</ol>
+</li>
+</ul>
+<h3>D. 次組分析評估（JAMA Subgroup Criteria）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>① 有交互作用檢定？</th>
+<th>② 與其他研究一致？</th>
+<th>③ 事前指定並有預期方向？</th>
+<th>④ 生物合理性</th>
+<th>⑤ 屬 within-study？</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年齡（&lt;40 歲較強）</td>
+<td>有，P &lt;0.001（整體 BMI 檢定，非針對過輕端）</td>
+<td>部分一致（ref 5、8 為一般族群）</td>
+<td>未事前登錄；年齡切點有說明理由</td>
+<td>中：可能與肌肉量或 T1DM 誤分類有關</td>
+<td>是</td>
+<td><strong>低</strong>：5 件事件，肥胖端同樣陡峭</td>
+</tr>
+<tr>
+<td>吸菸（非吸菸者較強）</td>
+<td>CVD、中風 P &lt;0.001；<strong>MI P=0.59</strong></td>
+<td>與 Kwon 2021 一致</td>
+<td>否</td>
+<td>中：吸菸本身會降低體重，吸菸者的低 BMI 部分是吸菸造成的，過輕特有的訊號因此被稀釋 [推論]</td>
+<td>是</td>
+<td><strong>中</strong>：非吸菸者 HR 1.60 反而是干擾較少的估計，強化了主結論；但「所有 BMI 類別都更強」的說法在 MI 不成立</td>
+</tr>
+<tr>
+<td>性別</td>
+<td>CVD P &lt;0.001</td>
+<td>不確定</td>
+<td>否</td>
+<td>低到中</td>
+<td>是</td>
+<td><strong>低</strong>：過輕端男女相近（1.52 vs 1.47），差異主要在肥胖端</td>
+</tr>
+<tr>
+<td>CKD（無 CKD 者較強）</td>
+<td>CVD P=0.011；中風 P=0.62</td>
+<td>不確定</td>
+<td>否</td>
+<td>低</td>
+<td>是</td>
+<td><strong>推測性</strong>：CKD 組只有 28 件事件</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：只用 1 年 lag；沒有校正消耗性共病；沒有體重軌跡；單次 BMI 測量。</li>
+<li><strong>設計</strong>：lag 與缺漏的排除人數在正文和流程圖互相矛盾。</li>
+<li><strong>統計</strong>：用 Model 3（已校正中介因子）比較過輕與肥胖；比例風險假設未報告；沒有 competing risk 分析。</li>
+<li><strong>統計</strong>：&lt;40 歲 5 件事件被寫進 Abstract 與 Key Finding。</li>
+<li><strong>混淆</strong>：statin 與抗血小板使用相差約 16 與 6 個百分點，沒有處理；沒有 HbA1c。</li>
+<li><strong>結局</strong>：MI 沒有區分 type 1／type 2，可能讓過輕組的 MI 被高估。</li>
+<li><strong>族群</strong>：T2DM 定義含單次 FPG ≥126 與 E12–E14 碼，可能混入 T1DM、LADA 或營養不良相關糖尿病。</li>
+<li><strong>敘事</strong>：把 CI 跨 1 的次群組寫成「無風險」；「所有 BMI 類別都更強」與 MI 的 P=0.59 矛盾；自稱「non-biased cohort」。</li>
+<li><strong>敘事</strong>：從關聯推論出「需要專屬指引」。</li>
+<li><strong>COI</strong>：無產業贊助。但同一團隊反覆用同一資料庫產出同方向結論，至今沒有獨立複製。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>亞臨床消耗性疾病（reverse causation 加干擾）</strong>
+<ul>
+<li>支持：過輕組 CKD 較多、運動最少，lag 只有 1 年，沒有校正癌症、心衰竭、COPD。</li>
+<li>反對：KM 曲線從早期就呈穩定線性分離，沒有隨時間收斂的跡象；排除吸菸者後 HR 反而上升到 1.60。</li>
+</ul>
+</li>
+<li><strong>糖尿病分型誤分類</strong>（T1DM、LADA、胰臟性糖尿病）
+<ul>
+<li>支持：過輕組胰島素使用率高、FPG 高且變異大（SD 78）、&lt;40 歲效應最強；定義寬鬆，含單次 FPG 與 E12–E14 碼。</li>
+<li>反對：作者引用驗證研究，指出準確度 93%；但該研究並非針對 lean 族群驗證。</li>
+</ul>
+</li>
+<li><strong>治療不足與醫療照護差異</strong>
+<ul>
+<li>支持：statin 使用率只有 21%，正常組 37%；低所得比例較高（29.7% vs 22.5%）。</li>
+<li>反對：過輕組 LDL 本來就較低（95 vs 103 mg/dL），statin 較少部分是合理的處方差異。</li>
+</ul>
+</li>
+<li><strong>低血糖與胰島素相關事件，以及 type 2 MI</strong>
+<ul>
+<li>支持：胰島素使用多、體重低時低血糖風險高；MI 的 HR 高於中風 [推論]。</li>
+<li>反對：文中沒有低血糖或 MI 分型資料，無法驗證。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>三個 EBM 核心問題</strong>：
+<ul>
+<li><strong>結果是否有效？</strong> 作為預後關聯，內部效度中等；作為因果推論，效度低。主要威脅是 reverse causation 與殘餘干擾。</li>
+<li><strong>結果是什麼？</strong> BMI &lt;17 的 T2DM 患者，CVD aHR 約 1.5，MI 約 1.7；粗超額約每千人年 7–9 件。輕度過輕只是小幅上升。「比肥胖更危險」的方向大致成立，但差距被中介因子校正放大。</li>
+<li><strong>對我的病人有幫助嗎？</strong> 有，作為<strong>風險辨識</strong>用途：不要因為瘦就降低預防強度，並積極找出低體重的原因。沒有幫助的部分是<strong>介入</strong>：不能據此建議增重或更換降糖藥。</li>
+</ul>
+</li>
+<li><strong>整體可信度</strong>：<strong>中</strong>（作為預後標記）；<strong>低</strong>（作為因果主張或「瘦比胖危險」的比較主張）。</li>
+<li><strong>可採用的條件</strong>：東亞 T2DM 門診病人、BMI &lt;17、非末期疾病，作為臨床警示訊號。</li>
+<li><strong>不建議採用的情境</strong>：作為增重介入的依據；作為停用 SGLT2i 或 GLP-1 RA 的依據；外推到 &lt;40 歲（證據太少）或西方族群。</li>
+<li><strong>最需要的三個改進</strong>：
+<ol>
+<li>用 3–5 年 lag、排除癌症或 COPD 等消耗性疾病、限定 never-smoker 且體重穩定者，做 reverse causation 敏感度分析，並報告 E-value。</li>
+<li>以 Model 2 和 Model 3 並列比較過輕與肥胖；把 statin 與抗血小板納入或分層；加入 competing risk（Fine–Gray）與全死因、CV 死亡、心衰竭結局。</li>
+<li>以 Mendelian randomization，或在有身體組成、C-peptide、GAD 資料的獨立世代中複製驗證。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：瘦的第二型糖尿病患者心血管風險並不低，重度過輕者約高五成；但這比較可能是警訊，不是要病人增重的理由。</li>
+</ul>
+<hr />
+<h2>APPENDIX：因果推論框架</h2>
+<ul>
+<li><strong>Target trial 思維</strong>：理想的試驗是「將 BMI &lt;17 的 T2DM 患者隨機分配到增重介入（營養、阻力訓練）或常規照護，比較 CVD」。
+<ul>
+<li>本研究無法對應到這樣的試驗，因為「過輕」不是一個定義明確的介入。透過增加肌肉、增加脂肪或治療潛在疾病來達到相同 BMI，效果可能完全不同。</li>
+</ul>
+</li>
+<li><strong>Consistency（一致性）</strong>：嚴重違反，理由同上。BMI 是多種狀態的混合指標，正如 editorial 所說的 &quot;amalgamation&quot;。</li>
+<li><strong>Exchangeability（可交換性）</strong>：不成立的可能性高。未測量的干擾包括消耗性疾病、HbA1c、糖尿病分型、營養與飲食障礙、憂鬱或失智、藥物。殘餘干擾的方向多半會<strong>放大</strong>過輕組的 HR。</li>
+<li><strong>Positivity（正值性）</strong>：在 &lt;40 歲、有 CKD、目前吸菸的重度過輕分層中，人數只有 125–572 人，接近隨機性 positivity 不足，這些分層的估計不穩定。</li>
+<li><strong>Time-varying confounding</strong>：沒有處理。體重、共病、用藥在追蹤期間都會改變，只用基線 BMI 無法區分慢性低體重與進行性消瘦。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.koreajoongangdaily.com/korea/new-study-finds-that-type-2-diabetics-with-lower-bmi-have-higher-mortality-rate/12296937">Korea JoongAng Daily – T2DM lower BMI higher mortality</a></li>
+<li><a href="https://doaj.org/article/25afff2b3a2e459fb9363b4b33c40929">Kwon et al. J Cachexia Sarcopenia Muscle 2021 (DOAJ)</a></li>
+<li><a href="https://www.pubmed.gov/33619889/">Kwon et al. 2021 – PubMed 33619889</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8061358">PMC – NHIS underweight and heart failure in diabetes</a></li>
+<li><a href="https://www.escardio.org/news/news-room/impact-factors-2024/">ESC – Impact Factors 2024</a></li>
+<li><a href="https://academic.oup.com/EURHEARTJ/pages/About">OUP – European Heart Journal About</a></li>
+<li><a href="https://researcher.life/ko/journal/european-heart-journal/4681">Researcher.life – European Heart Journal metrics（非官方）</a></li>
+<li><a href="https://manusights.com/blog/european-heart-journal-review-time">Manusights – EHJ review time（非官方）</a></li>
+<li>Barzilay J. Eur Heart J 2026;47:6642–6644. doi:10.1093/eurheartj/ehaf1049（全文經本機擷取）</li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：observational  ·  產出時間：2026-11-30 21:03 CST</footer>
+</main>
+</body>
+</html>
