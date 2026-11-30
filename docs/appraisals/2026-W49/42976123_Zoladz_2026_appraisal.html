@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moderate-Intensity Interval Training Is Sufficient to Increase Muscle Mitochondrial Respiratory Capacity and Exercise Tolerance in Young Untrained Men.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W49.html">← 回到 2026-W49 週報</a></nav>
+<main>
+<h1>Moderate-Intensity Interval Training Is Sufficient to Increase Muscle Mitochondrial Respiratory Capacity and Exercise Tolerance in Young Untrained Men.</h1>
+<h1>批判性評讀：Moderate-Intensity Interval Training Is Sufficient to Increase Muscle Mitochondrial Respiratory Capacity and Exercise Tolerance in Young Untrained Men（Zoladz et al., <em>Med Sci Sports Exerc</em> 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Moderate-Intensity Interval Training Is Sufficient to Increase Muscle Mitochondrial Respiratory Capacity and Exercise Tolerance in Young Untrained Men</li>
+<li><strong>期刊／年份</strong>：<em>Medicine &amp; Science in Sports &amp; Exercise</em>（MSSE），2026，Publish Ahead of Print（Accepted manuscript，CC BY 4.0 open access）[文內]</li>
+<li><strong>DOI</strong>：10.1249/MSS.0000000000004203；PMID 42976123</li>
+<li><strong>文章類型（路由判斷）</strong>：<strong>單組前後測介入研究</strong>（uncontrolled pre–post interventional study）。研究包含人體生理終點，以及肌肉切片的分子與粒線體機轉終點。
+<ul>
+<li>本文是介入研究，<strong>不是 RCT</strong>：沒有對照組、沒有隨機分派、沒有盲法。依 SKILL 路由，採用 SKILL-A 主流程＋觀察性/因果推論子模組（target trial 思維）。肌肉切片的分子資料（Western blot、homogenate respirometry）另外用前臨床/機轉子模組評估。</li>
+<li><strong>設計自我宣稱與實際能力的落差</strong>：標題用「Is Sufficient to Increase」，是因果、充分性的語氣。單組前後測沒有對照，無法把變化歸因於訓練本身。下文會逐項說明。</li>
+</ul>
+</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Jerzy A. Zoladz，Jagiellonian University Medical College（波蘭 Kraków），Chair of Exercise Physiology and Muscle Bioenergetics [文內]</li>
+<li><strong>團隊構成</strong>：共 11 位作者，senior authorship 由 J.A.Z.、M.L.-A.、G.S.、M.R.W. 共享 [文內]。
+<ul>
+<li>Kraków 團隊（Zoladz、Grandys、Majerczak）：運動生理、乳酸閾值、整體攝氧。</li>
+<li>Nencki Institute（Wieckowski、Lebiedzinska-Arciszewska、Sumara、Pakula）：粒線體生物學、代謝訊號、Western blot。</li>
+<li>Tarnów 應用科技大學：訓練執行與護理支援。</li>
+<li>文內沒有 Author Contributions 段落 [markdown 未保留]。</li>
+</ul>
+</li>
+<li><strong>團隊過往研究</strong> [外部: WebSearch 結果，見文末來源]：
+<ul>
+<li>Zoladz、Majerczak 等，<em>PLOS ONE</em> 2016（DOI 10.1371/journal.pone.0154135）：12 名男性騎車訓練 20 週，VO2peak 沒有顯著變化，但 LT 功率上升。</li>
+<li>同團隊在 <em>Physiol Res</em> 的研究：24 名年輕男性隨機分到 20 週耐力訓練或不運動對照組；LT 定義同樣是「每階乳酸上升 ≥0.5 mmol/L」。</li>
+<li>Zoladz 團隊，<em>IJMS</em> 2022（DOI 10.3390/ijms231810843）：8 名未訓練男性跑步 20 週，1500 m 速度提升 14%，但腓腸肌粒線體體積密度沒有改變。</li>
+<li>另有一篇 5 週中強度訓練研究（15 名未訓練男性）：vastus lateralis 的 UCP3、cytochrome c、COX 含量都沒有改變。</li>
+<li>結論：這個團隊長期研究「以 LT 為錨的中低強度訓練」，是該主題的核心研究群，不是跨領域首次切入。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：團隊過往研究反覆強調「LT 的改善可以獨立於 VO2max」「中低強度訓練就足夠」。本文結論與既有立場高度一致，有一定<strong>確認偏差風險</strong> [推論]。值得注意的是，團隊自己較早的 5 週研究顯示粒線體蛋白沒有變化，本文卻報告 ~50% 的呼吸能力上升，但作者沒有在討論中處理這個差異 [推論，依外部摘要]。另外，團隊先前的 <em>Physiol Res</em> 研究已有隨機對照組，本文卻沒有設對照組，這是設計上的退步。</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>經費全部來自學術與公部門：波蘭 National Science Centre（OPUS 22 LAP、Sonata Bis 10）、Dioscuri Centre（Max Planck／NCN）、EU Grant 101080329、Jagiellonian「Excellence Initiative」[文內]。</li>
+<li>作者聲明沒有利益衝突 [文內]。</li>
+<li>評估：沒有產業資助，商業 COI 風險低。主要偏差來源是學術立場，不是金錢。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received／Accepted date</strong>：[markdown 未保留]，所以無法計算審查天數。</li>
+<li><strong>該期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>Impact Factor</strong>：第三方彙整站列 2025 年 IF 約 3.74 [外部: SciJournal]。ACSM 官方頁面（年份不明）列 IF 4.0、Sports Sciences 排名 17/136 [外部: ACSM]。以此推論屬 Q1 [推論]；正式數字需以 Clarivate JCR 為準。</li>
+<li><strong>Open Access</strong>：是（CC BY 4.0）[文內]</li>
+<li><strong>邀稿 vs 投稿</strong>：文內沒有揭露；從文章型態看應為一般投稿原著 [推論]。</li>
+</ul>
+<h3>3. 研究背景</h3>
+<ul>
+<li>
+<p><strong>既有證據</strong>[文內]：</p>
+<ul>
+<li>耐力訓練能增加粒線體蛋白與 OXPHOS 能力（Holloszy）。</li>
+<li>HIIT/SIT 被推廣為時間效率最高的粒線體適應策略。</li>
+<li>近期研究（Flockhart 2021）指出極端 HIIT 3 週可能損害粒線體功能與血糖恆定。</li>
+<li>DesOrmeaux 研究顯示，在高訓練量運動員身上額外加入 HIIT 會使表現下降。</li>
+</ul>
+</li>
+<li>
+<p><strong>知識缺口</strong>：「多少運動劑量就足以引起粒線體適應」尚未定義；強度較低的介入研究證據較少。</p>
+</li>
+<li>
+<p><strong>研究問題</strong>：7 週以 LT 為錨的中強度間歇騎車（MIIT），能否在未訓練的年輕男性身上提升：</p>
+<ol>
+<li>肌肉 homogenate 最大呼吸與 ETC 次單元含量</li>
+<li>NRF2</li>
+<li>血糖恆定</li>
+<li>LT 功率</li>
+<li>肺部 VO2max</li>
+</ol>
+<p>作者的假說是「這樣就足夠」[文內，Introduction 末段]。</p>
+</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：11 名健康、未訓練但有身體活動的年輕男性。年齡 21 ± 1 歲，體重 76.1 ± 17.7 kg，BMI 範圍 15.7–32.7。原本收 12 人，1 人因血液檢查異常排除 [文內]。</li>
+<li><strong>I</strong>：7 週騎車訓練，每週 4 次、每次 40 分鐘，60 rpm。
+<ul>
+<li>Protocol A（週一、週四）：在 LT 功率與 25%Δ 之間交替。</li>
+<li>Protocol B（週二、週五）：在 LT 功率與 35%Δ 之間交替，第 2 週後改為 60%Δ。</li>
+<li>Δ 定義為 PO at VO2max 與 PO at LT 的差值。</li>
+</ul>
+</li>
+<li><strong>C</strong>：<strong>沒有對照組</strong>，以受試者自身訓練前數值作比較。</li>
+<li><strong>O</strong>：作者沒有明確指定主要終點。樣本數計算以 PO at LT、PO at VO2max、粒線體氧化能力為「主要實驗結果」。
+<ul>
+<li>次要終點：TOM20、OXPHOS 次單元、PGC-1α、TFAM、NRF2、SOD1/2、catalase、AMPK、AKT、FOXO1、PKD、SCD1、空腹血糖、胰島素、HbA1c、HOMA-IR、體組成。</li>
+</ul>
+</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li><strong>收案與時程</strong>：4 月初到 5 月底訓練，前後各 2 週測試期（Figure 1）[文內，圖]。</li>
+<li><strong>測試方式</strong>：
+<ul>
+<li>VO2max：在 Ergoselect 電磁式車上做遞增測試（每分鐘加 30 W）。</li>
+<li>LT：另一次遞增測試，在 Monark 機械式車上進行，每階 6 分鐘、每階加 30 W，用指尖血 Lactate Scout 4 測乳酸。</li>
+</ul>
+</li>
+<li><strong>肌肉切片</strong>：右側 vastus lateralis，超音波引導，針徑 2 mm。檢體<strong>全部液態氮冷凍</strong>後才做 homogenate 呼吸量測。</li>
+<li><strong>粒線體呼吸量測</strong>：Clark 電極。受質只用 succinate，並加入外源性 cytochrome c 與 CCCP 去偶聯，以測最大電子傳遞能力。</li>
+<li><strong>統計</strong>：Wilcoxon signed-rank exact test，雙尾。沒有多重比較校正，沒有報告效果量或 CI。</li>
+<li><strong>樣本數估算</strong>：G*Power，效果量 1.1–1.4，α 0.05、power 0.8，估算需 7–10 人。</li>
+<li><strong>試驗登錄</strong>：沒有提到任何試驗登錄 [文內未提及]。</li>
+</ul>
+<p><strong>主要變項定義</strong></p>
+<ul>
+<li><strong>LT</strong>：「最高的功率，超過這個功率後血乳酸每階持續上升 ≥0.5 mmol/L」。</li>
+<li><strong>Skeletal muscle homogenate VO2max</strong>：冷凍 homogenate 在 succinate＋cyt c＋最適 CCCP 條件下的最大 O2 消耗率，單位為 nmol O2/mg homogenate protein/min。結果以訓練前平均值（6.27）為 100% 呈現。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p>以下單組前後比較中，所謂「組間差」都是「訓練後減訓練前」的<strong>組內變化</strong>，不是對照組比較。文內<strong>沒有報告任何 CI</strong>，p 值都是組內 Wilcoxon exact p。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">訓練前</th>
+<th style="text-align:right">訓練後</th>
+<th style="text-align:right">前後差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PO at LT</strong>：乳酸閾值功率，以 30 W 為一階判定</td>
+<td style="text-align:right"><strong>54.6 ± 26.2 W</strong></td>
+<td style="text-align:right"><strong>98.2 ± 33.1 W</strong></td>
+<td style="text-align:right">＋43.6 W [自行計算]（CI 未報告）</td>
+<td style="text-align:right">0.0010（組內）</td>
+<td>平均多約一階半；但量測解析度只有 30 W</td>
+</tr>
+<tr>
+<td><strong>PO at VO2max</strong>（Wmax）</td>
+<td style="text-align:right"><strong>244.1 ± 41.8 W</strong></td>
+<td style="text-align:right"><strong>263.6 ± 42.0 W</strong></td>
+<td style="text-align:right">＋19.5 W，＋8.0% [自行計算]</td>
+<td style="text-align:right">0.0117（組內）</td>
+<td>增幅小於一個 30 W 階梯</td>
+</tr>
+<tr>
+<td><strong>VO2max（絕對值）</strong></td>
+<td style="text-align:right"><strong>2.60 ± 0.48 L/min</strong></td>
+<td style="text-align:right"><strong>2.80 ± 0.44 L/min</strong></td>
+<td style="text-align:right">＋0.20 L/min，＋7.7% [自行計算]</td>
+<td style="text-align:right">0.0137（組內）</td>
+<td>中等增幅，接近測量變異上限</td>
+</tr>
+<tr>
+<td><strong>VO2max（相對值）</strong></td>
+<td style="text-align:right"><strong>34.7 ± 3.5 mL/kg/min</strong></td>
+<td style="text-align:right"><strong>37.0 ± 4.3 mL/kg/min</strong></td>
+<td style="text-align:right">＋2.3（約 0.66 MET）[自行計算]</td>
+<td style="text-align:right">0.0137（組內）</td>
+<td>未達常用的 1 MET 臨床門檻</td>
+</tr>
+<tr>
+<td><strong>Homogenate VO2max</strong>：冷凍肌肉、succinate＋CCCP 下的最大 ETC 流量，不是 OXPHOS 或原位呼吸</td>
+<td style="text-align:right"><strong>100%</strong>（= 6.27 nmol O2/mg/min）</td>
+<td style="text-align:right"><strong>約 150%</strong>（中位數約 146%，最高約 236%）[圖讀]</td>
+<td style="text-align:right">約 ＋50%（CI 未報告）</td>
+<td style="text-align:right">0.0010（組內）</td>
+<td>11 人全部上升，其中 1 人幾乎不變</td>
+</tr>
+<tr>
+<td><strong>TOM20</strong>：粒線體外膜標記，代表粒線體量</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">約 120% [圖讀]</td>
+<td style="text-align:right">約 ＋20%</td>
+<td style="text-align:right"><strong>0.0537</strong></td>
+<td><strong>未達顯著</strong>，作者卻據此宣稱粒線體量增加</td>
+</tr>
+<tr>
+<td><strong>NDUFB8</strong>（Complex I）/總蛋白</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">中位數約 130% [圖讀]</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.0322</td>
+<td>有上升</td>
+</tr>
+<tr>
+<td><strong>SDHB</strong>（Complex II）/總蛋白</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">中位數約 80% [圖讀]</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.8984</td>
+<td>沒有變化；但呼吸量測只用 CII 受質</td>
+</tr>
+<tr>
+<td><strong>UQCRC2</strong>（Complex III）/總蛋白</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">中位數約 140% [圖讀]</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.0322</td>
+<td>有上升</td>
+</tr>
+<tr>
+<td><strong>MTCO1</strong>（Complex IV）/總蛋白</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">中位數約 140% [圖讀]</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right"><strong>0.0674</strong></td>
+<td><strong>未達顯著</strong>，但內文寫「elevated」</td>
+</tr>
+<tr>
+<td><strong>ATP5A</strong>（Complex V）/總蛋白</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">中位數約 110% [圖讀]</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.1392</td>
+<td>沒有明確變化</td>
+</tr>
+<tr>
+<td><strong>OXPHOS 次單元/TOM20</strong>：每單位粒線體所含的複合體</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">CI、CIII、CIV、CV 上升，後測最高達 300–800% [圖讀]</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">CI/III/IV/V 皆 0.0010；CII 0.8984</td>
+<td>比值放大雜訊；顯著性主要來自分母變化</td>
+</tr>
+<tr>
+<td><strong>PGC-1α</strong></td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">中位數約 100%，離散度大</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.4648</td>
+<td>沒有明確變化</td>
+</tr>
+<tr>
+<td><strong>TFAM</strong>（n=10）</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">約 100%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.7695</td>
+<td>沒有明確變化</td>
+</tr>
+<tr>
+<td><strong>NRF2</strong>（n=10）：抗氧化轉錄因子，量的是總量、非核內量</td>
+<td style="text-align:right">中位數約 85%</td>
+<td style="text-align:right">中位數約 120%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.0645</td>
+<td>趨勢；無法判定功能活化</td>
+</tr>
+<tr>
+<td><strong>SOD2</strong>（n=7）</td>
+<td style="text-align:right">中位數約 85%</td>
+<td style="text-align:right">中位數約 120%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.1562</td>
+<td>n=7 的最小可能 p 是 0.0156，檢定力極低</td>
+</tr>
+<tr>
+<td><strong>Catalase</strong>（n=7）</td>
+<td style="text-align:right">中位數約 60%</td>
+<td style="text-align:right">中位數約 95%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.3125</td>
+<td>同上</td>
+</tr>
+<tr>
+<td><strong>pAMPK/AMPK</strong>（n=10）</td>
+<td style="text-align:right">中位數約 55%</td>
+<td style="text-align:right">中位數約 70%，離散度大</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.1055</td>
+<td>休息狀態，沒有明確差異</td>
+</tr>
+<tr>
+<td><strong>pAKT/AKT、pFOXO1/FOXO1、pPKD/PKD、SCD1</strong>（n=7）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.94／0.16／0.47／0.58</td>
+<td>胰島素訊號沒有明確變化；檢定力極低</td>
+</tr>
+<tr>
+<td><strong>空腹胰島素</strong>（n=10）</td>
+<td style="text-align:right">中位數 <strong>7.82 μU/mL</strong></td>
+<td style="text-align:right">中位數 <strong>9.51 μU/mL</strong></td>
+<td style="text-align:right">＋1.69（中位數差）[自行計算]</td>
+<td style="text-align:right">0.11</td>
+<td><strong>方向不利</strong>；不能解讀為「沒有不良影響」</td>
+</tr>
+<tr>
+<td><strong>HOMA-IR</strong>：胰島素阻抗估算（n=10）</td>
+<td style="text-align:right"><strong>1.68</strong>（1.26–2.74）</td>
+<td style="text-align:right"><strong>2.02</strong>（1.80–2.93）</td>
+<td style="text-align:right">＋0.34（中位數差）[自行計算]</td>
+<td style="text-align:right">0.11</td>
+<td>中位數上升約 20%；Inconclusive</td>
+</tr>
+<tr>
+<td><strong>空腹血糖／HbA1c</strong>（n=10）</td>
+<td style="text-align:right">4.89 mmol/L／5.05%</td>
+<td style="text-align:right">4.87／5.00</td>
+<td style="text-align:right">約 0</td>
+<td style="text-align:right">0.55／0.28</td>
+<td>沒有明確變化</td>
+</tr>
+<tr>
+<td><strong>BMI</strong></td>
+<td style="text-align:right">22.8</td>
+<td style="text-align:right">22.5</td>
+<td style="text-align:right">−0.3</td>
+<td style="text-align:right">0.04</td>
+<td>臨床意義微小</td>
+</tr>
+<tr>
+<td><strong>HRmax</strong></td>
+<td style="text-align:right">184</td>
+<td style="text-align:right">179（最低值 172 → 160）</td>
+<td style="text-align:right">−5</td>
+<td style="text-align:right">0.28</td>
+<td>後測最大努力程度可能有差異</td>
+</tr>
+</tbody>
+</table></div>
+<p>（[圖讀] 表示數值由 page_045–048 的圖目測，精度有限。）</p>
+<p><strong>表後補充</strong>：</p>
+<ul>
+<li><strong>Exact p 值有地板效應</strong>：n=11 時，exact Wilcoxon 雙尾最小可能 p = 2/2^11 ≈ <strong>0.00098</strong>，四捨五入後就是報告的 <strong>P=0.0010</strong>。所以 PO at LT、homogenate VO2max、OXPHOS/TOM20 的 P=0.0010，實際意思是「11 人全部同向改變」，不代表效果量大。n=7 時最小 p = 0.0156；n=10 時最小 p = 0.00195。</li>
+<li><strong>原文內部不一致</strong>：
+<ul>
+<li>方法說「以中位數（IQR）呈現」，結果內文卻用 mean ± SD。</li>
+<li>PO at VO2max 增幅在結果寫「8%」，討論寫「7%」。</li>
+<li>摘要說「due to increased mitochondrial mass」，但 TOM20 的 P = 0.0537。</li>
+<li>內文說 MTCO1 有上升，但 Figure 5E 的 P = 0.0674。</li>
+</ul>
+</li>
+<li><strong>樣本數不一致且沒有解釋</strong>：Figure 6–7 的 n 從 11 降到 10 或 7，血糖指標 n=10，文內都沒有說明流失原因。</li>
+<li><strong>訓練依從性與安全性沒有報告</strong>：沒有報告完成堂數比例（應為 28 堂）、不良事件或切片併發症。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li>
+<p><strong>作者主要訊息</strong>：強度遠低於 HIIT/SIT 的 MIIT，就足以讓粒線體呼吸能力上升約 50%、LT 大幅右移、VO2max 中度上升，而且不傷害血糖恆定。</p>
+</li>
+<li>
+<p><strong>與文獻比較</strong>：</p>
+<ul>
+<li>作者引用 Botella 等（MICT 優於 SIT）支持自己的論點。</li>
+<li>作者承認 Daussin、MacInnis 的研究顯示 HIIT 優於做功相等的 MICT。</li>
+<li>作者以 Flockhart 的結果凸顯 HIIT 的潛在風險。</li>
+</ul>
+</li>
+<li>
+<p><strong>限制（作者觀點）</strong>：作者主要只承認兩點：</p>
+<ul>
+<li>切片在最後一次訓練後約 46 小時取得，可能錯過 PGC-1α、TFAM、AMPK 的短暫活化。</li>
+<li>NRF2 只量了總蛋白，無法推論功能活化。</li>
+</ul>
+</li>
+<li>
+<p><strong>[評估]</strong>：作者的限制段<strong>明顯避重就輕</strong>。最核心的「沒有對照組」完全沒有被承認。以下問題也都沒有討論：</p>
+<ul>
+<li>LT 量測解析度</li>
+<li>冷凍 homogenate 呼吸量測的效度</li>
+<li>多重比較</li>
+<li>胰島素與 HOMA-IR 呈不利方向</li>
+</ul>
+<p>結論「MIIT 有很大潛力改善健康」「建議在規劃運動時不要忽略 MIIT」超出資料支持範圍：研究沒有測任何健康結果，也沒有與 HIIT 直接比較。</p>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>[無法取得]</strong>：以標題搜尋 editorial／commentary，沒有找到同期 editorial 或公開評論 [外部: WebSearch]。PubMed 查詢遇到速率限制，沒有完成。因為沒有取得任何 editorial DOI，所以沒有執行全文擷取。</li>
+<li><strong>外部脈絡</strong> [外部: WebSearch 摘要]：MacInnis 等（<em>J Physiol</em> 2017）與 Frontiers 的 Opinion 文章都認為，強度是粒線體呼吸提升的關鍵因子。本文結論挑戰這個觀點，但兩者設計不同（本文沒有對照，對方是做功相等的對照設計），不能直接對比。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可參考的情境</strong>：
+<ul>
+<li>對健康、未訓練的年輕男性，以 LT 為錨、心率多數 &lt;80% HRmax 的 7 週騎車間歇訓練，可<strong>合理預期</strong> LT 功率與 VO2max 會有一定改善。</li>
+<li>這和大量既有耐力訓練文獻一致，本文只是增加一筆單組資料。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>心臟病患、心臟復健、中老年人、女性、代謝疾病族群：本文沒有這些族群的資料，60%Δ 的強度也可能已進入 severe domain。</li>
+<li>以本文主張「MIIT 與 HIIT 一樣有效」或「MIIT 對血糖更安全」：沒有比較組，胰島素與 HOMA-IR 方向還不利。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>規劃心肺復健或初學者處方時，可把「LT 錨定＋短段高於 LT 的間歇」當成 HIIT 之外的選項。但療效證據仍應以有對照組的臨床試驗為準，不能以本文作依據。</li>
+<li>不要引用本文的「粒線體呼吸 +50%」向病人或學員說明效果。這是冷凍 homogenate 在去偶聯、單一 CII 受質下的數值，不等於體內有氧能力。</li>
+<li>若要評估訓練對胰島素敏感度的影響，本文的空腹單點資料不夠，應看有 clamp 或 OGTT 的研究。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。理由是單組前後測、n=11、沒有對照、沒有登錄、終點多且未校正、核心量測（LT、冷凍 homogenate 呼吸）效度有疑慮。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li>
+<p><strong>樣本數估算</strong>：有事前計算，但根據的是「PO at LT／Wmax（ES≈1.1）」與「citrate synthase／COX 活性（ES≈1.4）」。本文實際量的是<strong>冷凍 homogenate 的 succinate 驅動最大呼吸</strong>，與估算依據的指標不同。分子終點（WB）完全沒有納入估算，而且這些分析的 n 只有 7–10。</p>
+</li>
+<li>
+<p><strong>隨機化、分派隱藏、致盲</strong>：都不適用，因為沒有對照組。文內也<strong>沒有提到</strong> LT 判讀者、WB 定量者或呼吸量測者是否知道樣本屬於前測或後測。從 Figure 5A、6A、7A 看，前後樣本是成對上樣（B/A 相鄰），定量者很可能不是盲的 [推論]。</p>
+</li>
+<li>
+<p><strong>ITT vs per-protocol</strong>：沒有報告。原有 12 人，1 人在介入前排除，介入期間沒有報告流失。但分子分析 n=10 或 7 的缺漏原因沒有交代，可能是切片組織量不足，屬於選擇性分析。</p>
+</li>
+<li>
+<p><strong>多重比較</strong>：約 30 個以上的檢定，沒有任何校正，主要終點也沒有預先指定。</p>
+</li>
+<li>
+<p><strong>缺失資料</strong>：沒有說明處理方式（推論為 complete-case）。</p>
+</li>
+<li>
+<p><strong>時程不一致</strong>：Figure 1 顯示訓練結束後依序為：≥2 天 → LT 測試、&gt;2 天 → 抽血、≥1 天 → VO2max 測試、&gt;2 天 → 切片。依此推算，切片距最後訓練應 ≥7 天。但內文寫「切片在最後一次訓練後 46.4 ± 3.2 小時」。兩者矛盾，可能的解釋包括：</p>
+<ul>
+<li>測試期間仍持續訓練；</li>
+<li>「最後一次訓練」其實指最大測試。</li>
+</ul>
+<p>這直接影響急性效應與去訓練效應的判讀。</p>
+</li>
+</ul>
+<h4>單組前後測的混淆控制</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>威脅</th>
+<th>本文狀況</th>
+<th>偏差方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>迴歸均值</td>
+<td>以「未訓練」入選，LT 基線極低（30–60 W）</td>
+<td>高估 LT 改善</td>
+</tr>
+<tr>
+<td>學習／熟悉效應</td>
+<td>每項測試前後各只做一次，沒有熟悉測試</td>
+<td>高估 Wmax、VO2max、LT</td>
+</tr>
+<tr>
+<td>季節與自由活動</td>
+<td>4–5 月春季；只「要求」不要額外運動，沒有用加速度計監測</td>
+<td>方向不確定，可能高估</td>
+</tr>
+<tr>
+<td>飲食</td>
+<td>只有測驗前 3 天的飲食指引，7 週期間沒有控制</td>
+<td>不確定</td>
+</tr>
+<tr>
+<td>測量漂移（WB 批次、呼吸儀）</td>
+<td>沒有說明前後樣本是否同批處理</td>
+<td>不確定</td>
+</tr>
+<tr>
+<td>時程效應（切片與抽血距最後運動的時間）</td>
+<td>時程矛盾（見上）</td>
+<td>影響 NRF2、AMPK、胰島素等</td>
+</tr>
+</tbody>
+</table></div>
+<h4>A1. 前臨床/機轉子模組（肌肉切片分析）</h4>
+<ul>
+<li><strong>模型效度</strong>：
+<ul>
+<li>冷凍組織 homogenate 會破壞外膜與內膜完整性，作者自己也承認。所以只能量「去偶聯下的最大 ETC 流量」，無法量 ADP-stimulated OXPHOS、偶聯效率、complex I 連結呼吸。</li>
+<li>標題寫「mitochondrial respiratory capacity」，內文卻多處寫「OXPHOS activity」「oxidative capacity」，用詞超出量測範圍。</li>
+<li>目前的標準方法是新鮮 permeabilized fiber 的高解析呼吸量測（如 Oroboros），本文沒有採用。</li>
+</ul>
+</li>
+<li><strong>受質選擇與蛋白資料的矛盾</strong>：
+<ul>
+<li>呼吸量測只用 succinate（CII 驅動），結果上升約 50%。</li>
+<li>但 SDHB（CII 次單元）完全沒有變化（P=0.898）。</li>
+<li>理論上，CII 驅動流量的上升必須來自 CIII/CIV 下游限制的解除，或 CII 活性的翻譯後調控。作者沒有討論這個機轉張力。</li>
+</ul>
+</li>
+<li><strong>正規化</strong>：
+<ul>
+<li>呼吸以「mg homogenate protein」正規化。訓練如果改變肌肉蛋白組成（例如肌原纖維與粒線體比例），分母本身就會變。</li>
+<li>沒有同時報告 citrate synthase 活性作為粒線體量的功能指標。</li>
+</ul>
+</li>
+<li><strong>WB 品質</strong>：
+<ul>
+<li>每組只展示 11 人中 3 人的代表性 blot。</li>
+<li>Figure 5B 總蛋白染色第 4 道（After）有明顯黑色污損 [圖讀，page_046]，可能影響該道的正規化。</li>
+<li>Figure 5A 標示「UQCRQ2」與正文「UQCRC2」不一致。</li>
+<li>OXPHOS 抗體是「Total OXPHOS <strong>Rodent</strong> WB Antibody Cocktail（ab110413）」，用在人類組織卻沒有說明物種交叉反應驗證 [推論：需確認]。</li>
+<li>Figure 5 圖說「Panel D shows」後面是空白，原稿漏字。</li>
+</ul>
+</li>
+<li><strong>統計單位</strong>：每人一個生物樣本，沒有把 technical replicate 當成 biological replicate 的問題。</li>
+<li><strong>轉譯聲明</strong>：作者從 homogenate 呼吸推論「改善健康狀態」，屬於過度外推。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>撒網式測量</strong>：
+<ul>
+<li>問題：Introduction 列了 5 類終點，Western blot 涵蓋 17 種以上蛋白；主要終點沒有預先指定，也沒有登錄。</li>
+<li>文內證據：Methods「Western Blot」段落；Figures 5–7。</li>
+<li>風險方向：選擇性強調顯著結果，例如摘要只提顯著項目，NRF2 在摘要外被描述為「clear tendency」。</li>
+<li>需要什麼才放心：事前登錄的 protocol，以及預先指定的主要終點。</li>
+</ul>
+</li>
+<li><strong>合理機轉</strong>：
+<ul>
+<li>粒線體 ETC 蛋白增加，使同一功率下 ADP、Pi、H⁺ 的擾動減少，LT 右移。這是成熟的生理機轉（Discussion），與 LT 大幅改善、VO2max 小幅改善的分離現象一致。</li>
+</ul>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>「VO2max 增加是 due to increased mitochondrial mass」（摘要）：TOM20 的 P=0.0537，而且 VO2max 主要受氧氣輸送限制，作者自己在討論中也這樣說，前後矛盾。</li>
+<li>「had no adverse effect on blood glucose homeostasis」（摘要）：沒有顯著差異不等於沒有影響，胰島素與 HOMA-IR 方向還是不利。</li>
+<li>「MIIT is far less demanding… contributes to… maintenance of good health」：沒有任何健康結果、疲勞量表或與 HIIT 的比較。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>受試者是 11 名男性，年齡 21 ± 1 歲。體重範圍 48.7–114.4 kg、BMI 15.7–32.7，異質性大，同時包含體重過輕與肥胖者。</li>
+<li>相對 VO2max 只有 34.7 mL/kg/min，以「有身體活動」的年輕男性來說偏低。基線 LT 只有 30–60 W（約 Wmax 的 22%），也異常低。這可能反映 LT 判定方法的特性，不一定是真實生理（見 C4）。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：年輕、未訓練的男性可以有限外推。女性、中老年人無法外推，因為荷爾蒙與粒線體反應不同。</li>
+<li><strong>特定病患族群（心臟病、代謝疾病）</strong>：<strong>不該外推</strong>。強度錨定方式（LT＋60%Δ）在低 LT 的病患身上可能進入 severe domain，也沒有任何安全性資料。</li>
+<li><strong>特殊族群（運動員、老年人）</strong>：不適用。已訓練者的反應曲線完全不同。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li><strong>沒有對照組，是最關鍵的缺陷</strong>：
+<ul>
+<li>研究問題是「MIIT 是否足以造成改變」，但沒有對照組，就無法排除時間、季節、學習效應與迴歸均值。</li>
+<li>同團隊過去的 <em>Physiol Res</em> 研究已採隨機對照設計，這次沒有沿用，原因沒有說明。</li>
+<li>偏差方向：<strong>使效果看起來變大</strong>。</li>
+</ul>
+</li>
+<li><strong>「中強度」的標籤可能名不副實</strong>：
+<ul>
+<li>60%Δ（LT 加上 60% 的 Δ）在多數人身上接近或高於 critical power，可能已進入 severe intensity domain。</li>
+<li>作者以心率分布（Figure 2：約 92% 時間 &lt;80% HRmax）來支持「中強度」。但 8 分鐘間歇中，心率反應有延遲，用心率分布會低估真正的代謝強度。</li>
+<li>這影響本文核心論點：「低於 HIIT 的強度也足夠」可能其實是「有一部分 HIIT 等級的刺激」。</li>
+</ul>
+</li>
+<li><strong>比較基準不對</strong>：作者用 HIIT/SIT 的文獻數字對照本文的單組結果，屬於跨研究比較，沒有共同對照組，不能支持「MIIT 不輸 HIIT」的暗示。</li>
+<li><strong>對照組適當性（Gyawali 框架）</strong>：本研究沒有對照組，無法回答「相較於什麼」的問題。如果目的是證明 MIIT 的價值，合理的比較組應是做功相等的 MICT 或 HIIT。</li>
+<li><strong>最可能造成偏差的 3 個設計點</strong>：
+<ol>
+<li>沒有對照組（迴歸均值＋學習效應）→ 高估效果。</li>
+<li>評估者沒有盲化，且 LT 是半主觀判讀 → 高估效果。</li>
+<li>冷凍 homogenate 呼吸與 TOM20 正規化比值 → 方向不定，但會放大離散度與極端值。</li>
+</ol>
+</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>LT 量測</strong>：
+<ul>
+<li>每階 30 W。基線 LT 只出現 30、60、120 W 三種值；後測只有 60、90、120、180 W 四種值 [圖讀，page_044 Figure 3A]。</li>
+<li>平均增加 43.6 W，本質上是「多數人往上移一階」。</li>
+<li>Lactate Scout 4 在低濃度的精度是 &lt;0.3 mmol/L，而 LT 的判定門檻是每階上升 ≥0.5 mmol/L，只有精度的約 1.7 倍。誤判一階（30 W）很可能發生。</li>
+<li>結論：LT「+80%」的數字，有相當比例可能是量測離散化加上雜訊的結果。</li>
+</ul>
+</li>
+<li><strong>Wmax</strong>：+19.5 W，小於一個測試階梯（30 W/min）。</li>
+<li><strong>VO2max</strong>：相對值增加 +2.3 mL/kg/min。VO2max 的日間 typical error 通常約 3–5%，本文增幅（6.6–7.7%）只是這個範圍的 1.5–2 倍 [推論]。</li>
+<li><strong>Homogenate 呼吸</strong>：這是機轉指標，不是臨床或表現終點。</li>
+<li><strong>「就算結果是真的，真實世界可能有多大用處？」</strong>：
+<ul>
+<li>7 週後 VO2max 約 +0.66 MET。</li>
+<li>在流行病學上，每增加 1 MET 常被引用為與死亡率下降約 10–15% 相關 [外部常識，未經本次搜尋驗證]。本文效果約為其三分之二。</li>
+<li>對年輕、健康族群而言，臨床意義有限。對運動表現則可能有意義，但本文沒有量測計時賽或耐力表現。標題說的「Exercise Tolerance」其實沒有被直接量測。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI＋MCID 框架）</h4>
+<p>本文沒有報告任何 CI，只能半定量分類。而且以下都是<strong>組內變化</strong>，沒有對照組，不能解讀為訓練的因果效應。</p>
+<p><strong>Step 1：MCID</strong></p>
+<ul>
+<li>文內沒有指定任何 MCID。</li>
+<li>VO2max 採 [推算] MCID = 1 MET（3.5 mL/kg/min）作為臨床門檻；或以 typical error 約 5% 作為「真實改變」的下限。</li>
+<li>PO at LT 沒有公認的 MCID。以量測解析度（30 W）作為最低可判讀變化 [推算]。</li>
+<li>HOMA-IR 有害門檻沒有標準，以 [推算] 上升 &gt;0.5 作參考。</li>
+</ul>
+<p><strong>Step 2：分類</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>分類</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PO at LT</td>
+<td><strong>IMPRECISE (+)</strong>（組內）</td>
+<td>方向一致（P 為地板值），但量測離散、CI 未報告、沒有對照可排除迴歸均值</td>
+</tr>
+<tr>
+<td>VO2max（相對值）</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>點估計 +2.3，小於 [推算] MCID 3.5；CI 未報告，不太可能完全超過 MCID</td>
+</tr>
+<tr>
+<td>Homogenate VO2max</td>
+<td>機轉指標，不套用 MCID</td>
+<td>方向一致，但量測效度有限（見 A1）</td>
+</tr>
+<tr>
+<td>空腹胰島素／HOMA-IR</td>
+<td><strong>INCONCLUSIVE ❓</strong></td>
+<td>p=0.11，中位數往不利方向移動約 20%；n=10 下 CI 必然同時包含 0 與可能有害的幅度。作者寫成「no adverse effect」犯了禁止的謬誤</td>
+</tr>
+<tr>
+<td>空腹血糖、HbA1c</td>
+<td><strong>INCONCLUSIVE／接近 NEUTRAL</strong></td>
+<td>點估計約 0；HbA1c 在 7 週內本來就不易變化（紅血球壽命約 120 天），而且是不敏感的終點</td>
+</tr>
+<tr>
+<td>TOM20</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>p=0.054，作者卻當作陽性結果使用</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Step 3：統計謬誤檢查</strong></p>
+<ul>
+<li>❌ 摘要與結論把「沒有顯著差異」寫成「沒有不良影響」（血糖恆定、胰島素訊號）。</li>
+<li>❌ 把 p=0.054（TOM20）與 p=0.067（MTCO1）寫成有增加。</li>
+<li>本文沒有使用 post-hoc power。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>粒線體呼吸與 OXPHOS 方向一致（P 為地板值），不屬於「僥倖跨過 0.05」的典型情境。但效果量（+50%）的精確度未知。</li>
+<li>NRF2、SOD2、catalase、AMPK、AKT 等 n=7–10，檢定力極低。n=7 的 exact 檢定，必須 7 人全部同向才可能 p&lt;0.05。這些「沒有變化」應全部歸為 <strong>INCONCLUSIVE</strong>，作者卻據此推論「不影響胰島素訊號」。</li>
+<li><strong>Winner's Curse 風險</strong>：如果後續研究以本文的「+50% 粒線體呼吸」作為效果量來估算樣本數，會嚴重低估所需樣本。原因是單組前後測的效果量包含了非訓練造成的變化。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>沒有執行。原始資料沒有公開，也沒有 CI 可供重建。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>Overpowered 評估</strong>：不適用（n=11）。</li>
+<li><strong>多重比較</strong>：約 30 個以上檢定，沒有校正。以 α=0.05 計，預期約 1.5 個偽陽性。</li>
+<li><strong>TOM20 比值的雜訊放大</strong>：Figure 5F 的後測值有幾位高達 600–800%，箱型圖在 0–1000% 的尺度上呈現 [圖讀，page_046]。這些極端值反映分母（TOM20）在部分人身上偏低。結果呈現「CI–CV/TOM20 全部 P=0.0010」，但相對於總蛋白，只有 CI、CIII 顯著。<strong>比值指標的顯著性大部分來自正規化方式</strong>。</li>
+<li><strong>圖表呈現</strong>：Figure 4A 的 y 軸從 1.5 L/min 起、4B 從 25 mL/kg/min 起，視覺上放大了 VO2max 變化 [圖讀，page_045]。Figure 3 的 y 軸從 0 起，沒有誇大。</li>
+<li><strong>集中趨勢與呈現方式混用</strong>：方法寫中位數，內文寫 mean ± SD，作者可以依需要挑選呈現。</li>
+<li><strong>HRmax 中位數 184 → 179，最低值 172 → 160</strong>：至少一位受試者後測可能沒有達到真正最大努力，使該人 VO2max 的變化被低估或高估 [推論]。</li>
+<li><strong>配對資訊不完整</strong>：圖中沒有連線，無法看到個體配對軌跡（例如誰是 homogenate 呼吸「幾乎不變」的那 1 人、相對 VO2max 後測最低值 27.2 是否代表退步）。</li>
+<li><strong>生物重複與技術重複</strong>：沒有說明 WB 或呼吸量測是否做了重複測定，也沒有說明 CV。</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<p>本文沒有次組分析，<strong>不適用</strong>。值得一提的是，作者觀察到 1 名受試者粒線體呼吸幾乎不變，卻沒有探討其特徵（基線、依從性、體重），錯過檢視個體反應差異的機會。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li>🚩 <strong>設計</strong>：單組前後測，沒有對照組、沒有登錄、沒有盲法，標題卻用「Is Sufficient」的因果語氣。</li>
+<li>🚩 <strong>設計</strong>：「中強度」標籤可能不正確。60%Δ 的 8 分鐘間歇可能進入 severe domain，用心率分布判斷會低估代謝強度。</li>
+<li>🚩 <strong>量測</strong>：LT 以 30 W 為階、乳酸門檻 0.5 mmol/L 接近儀器精度，「+80%」主要反映移動一階。</li>
+<li>🚩 <strong>量測</strong>：冷凍 homogenate、單一 CII 受質、去偶聯條件下的最大流量，被描述為「OXPHOS activity」；而且 SDHB 沒有變化，機轉沒有被解釋。</li>
+<li>🚩 <strong>統計</strong>：TOM20（P=0.054）與 MTCO1（P=0.067）被寫成有增加；摘要的「due to increased mitochondrial mass」沒有統計支持。</li>
+<li>🚩 <strong>統計</strong>：「沒有顯著差異＝沒有不良影響」的謬誤。胰島素中位數 +22%、HOMA-IR +20%，方向不利。</li>
+<li>🚩 <strong>統計</strong>：約 30 個以上檢定沒有多重比較校正，全部沒有 CI。</li>
+<li>🚩 <strong>資料完整性</strong>：分子分析 n 從 11 掉到 10 或 7，原因不明。</li>
+<li>🚩 <strong>時程矛盾</strong>：Figure 1 推算切片距最後訓練 ≥7 天，內文寫 46 小時。</li>
+<li>🚩 <strong>WB</strong>：使用 Rodent 抗體 cocktail；代表性 blot 只展示 3/11 人；總蛋白染色有污損；圖說漏字。</li>
+<li>🚩 <strong>敘事</strong>：結論延伸到「改善健康」「建議用於低體能者」，沒有任何健康終點或比較組支持。</li>
+<li>🚩 <strong>COI／立場</strong>：沒有財務 COI。但團隊長期主張 LT 導向的中強度訓練，存在確認偏差風險。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>迴歸均值＋學習效應，可以解釋大部分 LT 與 Wmax 的改善</strong>
+<ul>
+<li>支持：基線 LT 極低（4 人只有 30 W），沒有熟悉測試，LT 量測解析度 30 W。</li>
+<li>反對：homogenate 呼吸與 OXPHOS 蛋白同步上升，代表確實有生物學改變。</li>
+</ul>
+</li>
+<li><strong>粒線體指標的上升，部分來自實驗處理與正規化</strong>
+<ul>
+<li>支持：沒有盲化，前後樣本處理批次不明；OXPHOS/TOM20 比值有極端值；SDHB 沒變，CII 驅動的呼吸卻上升 50%。</li>
+<li>反對：CI、CIII 相對總蛋白也顯著，11 人方向一致。</li>
+</ul>
+</li>
+<li><strong>訓練刺激其實包含 heavy 到 severe 強度，效果來自這些段落，而不是「中強度」本身</strong>
+<ul>
+<li>支持：Protocol B 從第 2 週起，每週兩次、每次兩段 8 分鐘的 60%Δ；HR 分布在 85–95% HRmax 仍佔少量時間（Figure 2B）。</li>
+<li>反對：總體 Borg 評分 11.4（fairly light）。但這是整堂平均，不能反映間歇段的強度。</li>
+</ul>
+</li>
+<li><strong>胰島素與 HOMA-IR 的不利方向，是去訓練效應或採樣時點造成</strong>
+<ul>
+<li>支持：Figure 1 顯示訓練結束後至少 4 天才抽血，而運動改善胰島素敏感度的急性效應約在 48–72 小時內消退。</li>
+<li>反對：沒有直接證據。這也表示，本文其實無法評估「血糖恆定」這個終點。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>低</strong>（對作者的因果與「充分性」主張而言）。生理變化方向的可信度約為中等。</li>
+<li><strong>可採用的條件</strong>：當作「年輕未訓練男性在 7 週 LT 錨定間歇訓練後，LT 功率與粒線體 ETC 蛋白往上移動」的描述性與機轉性觀察，用來產生假說。</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>主張 MIIT 與 HIIT 同等有效或更安全。</li>
+<li>主張 MIIT 對血糖或胰島素中性。</li>
+<li>套用到心臟病人、女性、中老年人。</li>
+<li>引用「+50% 粒線體呼吸」作為臨床效益。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的 3 個改進</strong>：
+<ol>
+<li>隨機分派、做功相等的三臂設計（MIIT vs MICT vs HIIT，加上不運動對照組），事前登錄主要終點，評估者盲化。</li>
+<li>以新鮮 permeabilized fiber 做高解析呼吸量測（含 CI＋CII、ADP 刺激與去偶聯 protocol），並同時量 citrate synthase 活性與粒線體體積密度。</li>
+<li>用更精細的 LT 判定（例如 10–15 W 階梯，或以 critical power／MLSS 定錨），配合重複測試估計 typical error；胰島素敏感度改用 clamp 或 OGTT，並固定採樣時點。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：7 週中強度間歇騎車後，年輕男性的乳酸閾值與肌肉粒線體指標上升，但這個研究沒有對照組，還不能證明「這樣的強度就足夠」。</li>
+</ul>
+<hr />
+<h3>效果量總表（CONDITIONAL OUTPUT，單組前後測）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>訓練後</th>
+<th>訓練前</th>
+<th>效果量（組內）</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PO at LT</td>
+<td>98.2 W</td>
+<td>54.6 W</td>
+<td>+43.6 W [自行計算]</td>
+<td>未報告</td>
+<td>不適用</td>
+<td>無公認值（解析度 30 W）[推算]</td>
+<td>IMPRECISE (+)</td>
+<td>可能約為一個測試階梯的上移，真實幅度不確定</td>
+</tr>
+<tr>
+<td>VO2max（相對值）</td>
+<td>37.0</td>
+<td>34.7 mL/kg/min</td>
+<td>+2.3 [自行計算]</td>
+<td>未報告</td>
+<td>不適用</td>
+<td>3.5（1 MET）[推算]</td>
+<td>IMPRECISE (+)</td>
+<td>小於臨床常用門檻</td>
+</tr>
+<tr>
+<td>Wmax</td>
+<td>263.6 W</td>
+<td>244.1 W</td>
+<td>+19.5 W</td>
+<td>未報告</td>
+<td>不適用</td>
+<td>未定義</td>
+<td>IMPRECISE (+)</td>
+<td>小於一個測試階梯</td>
+</tr>
+<tr>
+<td>HOMA-IR</td>
+<td>2.02</td>
+<td>1.68</td>
+<td>+0.34（中位數）</td>
+<td>未報告</td>
+<td>不適用</td>
+<td>有害門檻 [推算] 約 +0.5</td>
+<td>INCONCLUSIVE ❓</td>
+<td>不能宣稱「沒有不良影響」</td>
+</tr>
+<tr>
+<td>Homogenate VO2max</td>
+<td>約 150%</td>
+<td>100%</td>
+<td>約 +50%</td>
+<td>未報告</td>
+<td>不適用</td>
+<td>機轉指標，不套用</td>
+<td>機轉性陽性（效度有限）</td>
+<td>不等於體內有氧能力</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h3>APPENDIX：因果推論框架（Target Trial 思維）</h3>
+<ul>
+<li><strong>理想的 target trial</strong>：未訓練的年輕成人隨機分到 MIIT、做功相等的 MICT、做功相等的 HIIT、或維持日常活動的對照組。主要終點事先指定（例如 LT 功率或 30 分鐘計時賽），評估者盲化，採樣時點固定。</li>
+<li><strong>本文無法滿足的條件</strong>：
+<ul>
+<li><strong>Exchangeability</strong>：沒有對照組。「訓練前的自己」不是可交換的對照，因為時間、季節、學習效應、迴歸均值都會一起變化。</li>
+<li><strong>Positivity</strong>：不適用（所有人都接受介入）。</li>
+<li><strong>Consistency</strong>：介入是以個人 LT 與 Δ 錨定，但 LT 量測的離散性讓「同一強度」在不同人身上代表不同的生理 domain，介入版本不一致。另外，依從性（完成堂數）沒有報告。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<p><strong>外部來源</strong>：</p>
+<ul>
+<li><a href="https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/11/moderate-intensity-interval-training-is-sufficient-to.pdf">fisiologiadelejercicio.com：本文 accepted manuscript PDF</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27748956/">MacInnis et al. J Physiol 2017（PubMed 27748956）</a></li>
+<li><a href="https://www.frontiersin.org/articles/10.3389/fphys.2021.660818/full">Frontiers in Physiology Opinion（訓練強度與粒線體呼吸）</a></li>
+<li><a href="https://doi.org/10.3390/ijms231810843">Zoladz 團隊 IJMS 2022</a></li>
+<li><a href="https://www.biomed.cas.cz/physiolres/pdf/prepress/933039.pdf">Zoladz 團隊 Physiol Res（20 週隨機對照訓練）</a></li>
+<li><a href="https://scijournal.org/med-sci-sport-exer">SciJournal：MSSE impact factor</a></li>
+<li><a href="https://www.acsm.org/education-resources/journals/medicine-science-in-sports-exercise">ACSM：MSSE 期刊頁</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：observational  ·  產出時間：2026-11-30 21:15 CST</footer>
+</main>
+</body>
+</html>
