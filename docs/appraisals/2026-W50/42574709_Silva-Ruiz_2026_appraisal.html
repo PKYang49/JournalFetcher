@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Influence of Fitness on Exercise Blood Pressure and Cardiac Structure: Data from the Exercise Stress Test Collaboration (EXERTION).</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Influence of Fitness on Exercise Blood Pressure and Cardiac Structure: Data from the Exercise Stress Test Collaboration (EXERTION).</h1>
+<h1>批判性評讀：Influence of Fitness on Exercise Blood Pressure and Cardiac Structure（EXERTION 子分析）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Influence of Fitness on Exercise Blood Pressure and Cardiac Structure: Data from the Exercise Stress Test Collaboration (EXERTION)</li>
+<li><strong>期刊／年份</strong>：<em>Medicine &amp; Science in Sports &amp; Exercise</em>（MSSE），2026；58(12):2617–2627</li>
+<li><strong>DOI</strong>：10.1249/MSS.0000000000004102；PMID 42574709</li>
+<li><strong>文章類型（路由判斷）</strong>：觀察性研究，屬於<strong>橫斷面分析</strong>。資料來自多中心 registry（EXERTION），但本分析只用其中<strong>單一私立醫院</strong>的 stress echo 子集。依路由走 SKILL-A，套用觀察性子模組與因果推論 Appendix。</li>
+<li><strong>注意</strong>：EXERTION 資料庫有連結行政健康紀錄，可追蹤結局，但本篇<strong>沒有使用任何結局資料</strong>。所有結論都來自單一時間點的結構與血壓相關性。[文內]</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Martin G. Schultz（University of Melbourne, Department of Rural Health；Menzies Institute, University of Tasmania）。研究主軸是運動血壓（exercise BP）與 hypertensive response to exercise（HRE）。[文內]</li>
+<li><strong>團隊構成</strong>：
+<ul>
+<li>以 Menzies Institute 的血壓／血流動力學團隊為核心：Sharman、Schultz、Otahal（統計）、Venn（流行病學）。[文內]</li>
+<li>搭配澳洲多家醫院的心臟影像與運動心臟學者：Marwick（Baker Heart and Diabetes Institute）、La Gerche（運動心臟學）、Hamilton-Craig、Selvanayagam（CMR）。[文內]</li>
+<li>文內<strong>沒有 Author Contributions 段落</strong>。[markdown 未保留]</li>
+</ul>
+</li>
+<li><strong>團隊過往研究</strong>：
+<ul>
+<li>Schultz 與同事發表過 exercise-induced hypertension 與心血管事件、死亡率的 meta-analysis，也寫過 exercise BP 臨床重要性的綜論。[外部: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4315351">PMC4315351</a>；<a href="https://doi.org/10.1016%2Fj.artres.2017.11.004">Artery Res review</a>]</li>
+<li>他們也研究過「早期 stage 運動血壓過高與高血壓」的關係。[外部: <a href="https://figshare.utas.edu.au/articles/journal_contribution/Exaggerated_blood_pressure_response_to_early_stages_of_exercise_stress_testing_and_presence_of_hypertension/22947257">UTAS figshare</a>]</li>
+<li>同一 EXERTION 資料庫已有一篇結局研究（約 12,700 人、6 家醫院）。該研究發現：不考慮 fitness 時，運動 SBP 與事件無關；把 fitness 納入考量後，事件風險呈階梯式上升。[外部: <a href="https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/01/20/18/24/EXERTION">ACC Journal Scan 2026</a>；<a href="https://www.escardio.org/news/news-room/exercise-blood-pressure-relative-to-fitness-and-cardiovascular-outcomes-the-exertion-study/">ESC news</a>]</li>
+<li>青少年族群已有類似設計的研究（Huang et al., <em>Scand J Med Sci Sports</em> 2020，約 4,800 人）：把 fitness 校正後，運動血壓與 LV mass 的關聯就消失了。[外部: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7239671">PMC7239671</a>]</li>
+<li>判斷：這是該領域的核心團隊，不是跨領域首次切入。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：團隊長期主張「判讀運動血壓時要考慮 fitness」，本篇結論與既有立場高度一致，存在<strong>確認偏差</strong>的風險。[推論：依據前述 EXERTION 結局研究與 ESC 報導的論述方向]</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>經費來源：Heart Foundation of Australia（Schultz 的 Fellowship 與 Vanguard grant）、Royal Hobart Hospital Research Foundation、Diabetes Australia。作者宣稱無 COI。[文內]</li>
+<li>評估：沒有商業贊助。主要偏差風險來自學術立場，不是財務利益。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>審查時程</strong>：Submitted June 2025、Accepted June 2026，審查期約 <strong>12 個月</strong>（文內只給到月份，無法精確計算天數）。[文內]</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。因此無法判斷本篇偏快或偏慢；約 12 個月算偏長，可能經過多輪修改。[推論]</li>
+<li><strong>期刊屬性</strong>：
+<ul>
+<li>ACSM 官方期刊，JIF 約 4.0–4.1（Sports Sciences 第 11/127 名），屬 Q1。[外部: <a href="https://acsm.org/education-resources/journals/medicine-science-in-sports-exercise/">ACSM</a>；<a href="https://www.wolterskluwer.com/en/solutions/ovid/medicine--science-in-sports--exercise-586">Wolters Kluwer</a>]</li>
+<li>Open Access 狀態：[無法取得]</li>
+</ul>
+</li>
+<li><strong>邀稿 vs 投稿</strong>：一般投稿（Clinical Sciences 欄）。[文內]</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>運動 SBP 過高與高血壓、未來 CVD、masked uncontrolled hypertension 有關。</li>
+<li>Meta-analysis 顯示，運動 SBP 與 LVM、LVMI、RWT 及 LVH 盛行率呈正相關。</li>
+<li>高 fitness 者可能出現生理性 LV 肥厚，也能達到更高的工作量與 peak SBP。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：fitness 是否修飾「運動 SBP 與 LV 結構」的關係，過去多在 prehypertension、健康年輕人或運動員族群中研究，臨床轉介族群的資料不足。</li>
+<li><strong>研究問題</strong>：在接受 stress echo 的臨床族群中，fitness 是否修飾 peak SBP 與 LV 結構的關聯？</li>
+<li><strong>預設假說</strong>：低 fitness 在相同 peak SBP 下，LVMI 與 RWT 較高。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：因臨床症狀（胸痛、喘等）轉介做 Bruce treadmill stress echo 的成人。單一私立醫院（Victoria），2008–2019，n=5,087，年齡 59.7±12.7 歲，男性 53.1%。</li>
+<li><strong>I／暴露</strong>：peak exercise SBP（每 5 mmHg）。效果修飾因子為 fitness 三分組。</li>
+<li><strong>C</strong>：不同 fitness 組別之間比較斜率。</li>
+<li><strong>O</strong>：靜態 echo 的 LVM、LVMI_BSA、LVMI_height^2.7、RWT。其他還有 LV geometry、resting CO 與 TPR，以及探索性的 ΔSBP/ΔVO2 slope。</li>
+</ul>
+</li>
+<li><strong>Fitness 定義</strong>：
+<ul>
+<li>由 Bruce 跑步機的速度與坡度，用 ACSM walking／running 公式估算 VO2max；完成到第 4 stage 用 walking 公式，第 5 stage 以上用 running 公式。</li>
+<li>再依 ACSM 年齡／性別百分位分為三組：低（≤39th）、中（40–79th）、高（≥80th）。</li>
+</ul>
+</li>
+<li><strong>Peak SBP 測量</strong>：運動中最高的一次血壓，<strong>或</strong>停止運動當下的測值。使用自動袖帶或人工聽診，兩者混用。</li>
+<li><strong>統計方法</strong>：
+<ul>
+<li>主要模型為多變項線性迴歸，納入 SBP×fitness 交互作用項，用 emmeans 估計各組斜率，組間比較做 Tukey 校正。</li>
+<li>校正變項：年齡、性別、運動前 SBP、CVD 病史；DM 另做補充校正。</li>
+<li>採 complete case 分析，結構變項缺失 &lt;4%。</li>
+<li>敏感度分析：(1) 有用藥資料的子集（n=438）；(2) 排除未達 85% 預測最大心跳者。</li>
+</ul>
+</li>
+<li><strong>CVD／危險因子定義</strong>：來自運動測試<strong>之前</strong>的住院與急診 ICD-10 碼，不是門診診斷。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（三組人數：低 n=924／中 n=1,502／高 n=2,661）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">低 fitness</th>
+<th style="text-align:right">中 fitness</th>
+<th style="text-align:right">高 fitness</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>估算 VO2max</strong>（ACSM 公式由跑步機速度與坡度推算，不是實測）</td>
+<td style="text-align:right">23.0 mL/kg/min（6.6 METs）</td>
+<td style="text-align:right">32.4（9.3 METs）</td>
+<td style="text-align:right">44.6（12.7 METs）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>有 52% 落在 ≥80 百分位，分組校準有疑問</td>
+</tr>
+<tr>
+<td><strong>Peak SBP</strong></td>
+<td style="text-align:right">181±28 mmHg</td>
+<td style="text-align:right">183±25.6</td>
+<td style="text-align:right">180±24.9</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>三組平均幾乎相同，但低 fitness 是在約 6 METs 就達到</td>
+</tr>
+<tr>
+<td><strong>% 預測最大心跳</strong></td>
+<td style="text-align:right">93.3%</td>
+<td style="text-align:right">97.1%</td>
+<td style="text-align:right">99.4%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>低 fitness 用力程度較低，peak SBP 可能並非真正最大值</td>
+</tr>
+<tr>
+<td>LVM（g）</td>
+<td style="text-align:right">176±48.7</td>
+<td style="text-align:right">161±42.9</td>
+<td style="text-align:right">151±40.0</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告（描述性）</td>
+<td>低 fitness 較重，但未經體型與年齡校正</td>
+</tr>
+<tr>
+<td><strong>RWT</strong>（relative wall thickness）：2×後壁厚度÷舒張末期內徑</td>
+<td style="text-align:right">0.406</td>
+<td style="text-align:right">0.392</td>
+<td style="text-align:right">0.369</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001（Kruskal–Wallis，未校正）</td>
+<td>差距約 0.04，三組平均都低於 0.42 門檻</td>
+</tr>
+<tr>
+<td><strong>Resting CO</strong>（SV×resting HR）</td>
+<td style="text-align:right">8.7±3.0 L/min</td>
+<td style="text-align:right">8.9±3.0</td>
+<td style="text-align:right">10.1±3.1</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001（未校正）</td>
+<td>靜態 CO 高達 9–10 L/min，生理上不合理（見 C4）；只有 n=2,853 有此資料</td>
+</tr>
+<tr>
+<td><strong>TPR</strong>（MAP÷CO）</td>
+<td style="text-align:right">12.6±4.6</td>
+<td style="text-align:right">12.0±4.1</td>
+<td style="text-align:right">10.1±3.4</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001（未校正）</td>
+<td>由上面 CO 推算而來，誤差會連帶傳遞</td>
+</tr>
+<tr>
+<td>LVH 盛行率</td>
+<td style="text-align:right">11.2%</td>
+<td style="text-align:right">9.0%</td>
+<td style="text-align:right">5.8%</td>
+<td style="text-align:right">低 vs 高差 5.4% [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>「高盛行率」是誇大說法，絕對值仍低</td>
+</tr>
+<tr>
+<td>整體 peak SBP→LVM 斜率（每 5 mmHg，多變項）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.62 g（0.40 to 0.84）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>每 50 mmHg 約 6 g，低於 echo 的測量誤差</td>
+</tr>
+<tr>
+<td><strong>各組 SBP→LVM 斜率</strong>（每 5 mmHg）</td>
+<td style="text-align:right">0.18 g（−0.23 to 0.59）</td>
+<td style="text-align:right">0.82（0.46 to 1.17）</td>
+<td style="text-align:right">0.94（0.65 to 1.24）</td>
+<td style="text-align:right">低 vs 高 −0.77（−1.36 to −0.18）</td>
+<td style="text-align:right">P_int 0.006</td>
+<td>斜率只在中、高組成立；表 4 的粗體標示有誤</td>
+</tr>
+<tr>
+<td>各組 SBP→LVMI_BSA 斜率</td>
+<td style="text-align:right">−0.07（−0.27 to 0.12）</td>
+<td style="text-align:right">0.17（0.005 to 0.33）</td>
+<td style="text-align:right">0.25（0.11 to 0.38）</td>
+<td style="text-align:right">低 vs 高 −0.32（−0.59 to −0.06）；低 vs 中 −0.24（−0.51 to 0.04）</td>
+<td style="text-align:right">P_int 0.02</td>
+<td>中 fitness 的 CI 下限幾乎貼到 0</td>
+</tr>
+<tr>
+<td>各組 SBP→LVMI_height^2.7 斜率</td>
+<td style="text-align:right">−0.03（−0.13 to 0.06）</td>
+<td style="text-align:right">0.14（0.06 to 0.22）</td>
+<td style="text-align:right">0.18（0.12 to 0.25）</td>
+<td style="text-align:right">低 vs 高 −0.20（−0.34 to −0.07）</td>
+<td style="text-align:right">P_int &lt;0.001</td>
+<td>模式與 LVM 一致</td>
+</tr>
+<tr>
+<td>各組 SBP→RWT 斜率</td>
+<td style="text-align:right">0.0008（0.0002 to 0.0015）</td>
+<td style="text-align:right">0.0011（0.0006 to 0.0017）</td>
+<td style="text-align:right">0.0013（0.0008 to 0.0017）</td>
+<td style="text-align:right">低 vs 高 −0.0004（−0.0013 to 0.0005）</td>
+<td style="text-align:right">P_int 未報告</td>
+<td>斜率三組相同；「低 fitness RWT 較高」來自截距差異</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>圖 2 的視覺訊息</strong>：
+<ul>
+<li>Panel A–C：低 fitness 的線幾乎是平的，CI 帶很寬。中、高 fitness 的線從低位起始，在 peak SBP 約 200–250 mmHg 時與低 fitness 交會。到 SBP &gt;230 時，高 fitness 的預測 LVMI_BSA 反而<strong>高於</strong>低 fitness。所以「相同 SBP 下低 fitness 結構較差」只在 SBP 較低的區間成立。</li>
+<li>Panel D：低 fitness 的截距較高（SBP 100 mmHg 處約 0.388 vs 0.36）。到 SBP 約 280 時，三組的 CI 帶大幅重疊。</li>
+<li>四個 panel 的 Y 軸都<strong>不從零起點</strong>（LVM 160–200 g；RWT 0.36–0.42），視覺上放大了組間差異。</li>
+<li>X 軸畫到 100–280 mmHg，兩端資料稀疏，屬外推區。</li>
+</ul>
+</li>
+<li><strong>Flow diagram（圖 1）</strong>：人數算得起來，7,821→5,228→5,087 前後一致。但「非生理數據 n=8」「第一階段不足 2 分鐘 n=16」這兩項在 Methods 內文中沒有描述；Methods 提到的「缺失 BP 資料」也沒有出現在圖中。</li>
+<li><strong>用藥敏感度分析</strong>（n=438，僅 8.6%）：LVM 結果大致相同。RWT 的型態改變：SBP &gt;180 mmHg 時，中 fitness 的 RWT 最高。</li>
+<li><strong>探索性 ΔSBP/ΔVO2 slope</strong>：與 LVM、RWT 正相關，四分組呈階梯式上升。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：在相同 peak SBP 下，低 fitness 呈現較「病理性」的表型：RWT 較高、concentric remodeling 較多、CO 低而 TPR 高。高 fitness 的 SBP–LVM 正相關則被解讀為生理性適應。</li>
+<li><strong>與文獻的比較</strong>：作者把高 fitness 的結果類比為運動員的 eccentric remodeling。但本研究資料中，高 fitness 組的 RWT <strong>同樣隨 SBP 上升</strong>，斜率與低 fitness 相同（0.0013 vs 0.0008，差異不顯著）。這與「正常 RWT、比例性肥厚」的說法並不完全吻合。</li>
+<li><strong>作者列出的限制</strong>：橫斷面設計、單一私立醫院、ICD 錯誤分類、用藥資料不足、缺乏次極量 BP、2D echo 的精準度、通用 LVH 切點、VO2max 為估算值。</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>作者聲稱測量誤差「影響各組相同，所以不影響比較」，這不成立。低 fitness 組的肥胖比例較高（42.3%），echo 影像品質較差，inconclusive 比例 7.9% vs 1.0%，這是<strong>差異性</strong>測量誤差。</li>
+<li>作者推論的「對 fitter 個體可減少追蹤」「早期運動血壓過高者應加強介入」，都<strong>超出橫斷面結構資料能支持的範圍</strong>。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>[無法取得]——PubMed 與網路搜尋都沒有找到針對本文的同期 editorial 或 commentary，因此沒有可擷取全文的 DOI。</li>
+<li>可參照的相關外部背景：
+<ul>
+<li>同一 EXERTION 資料庫的結局研究，經 ACC Journal Scan 與 ESC 報導，支持「運動 SBP 要相對於 fitness 解讀」的方向。但那是另一篇論文，不是對本文的評論。[外部: <a href="https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/01/20/18/24/EXERTION">ACC</a>；<a href="https://www.escardio.org/news/news-room/exercise-blood-pressure-relative-to-fitness-and-cardiovascular-outcomes-the-exertion-study/">ESC</a>]</li>
+<li>青少年研究的結論是「校正 fitness 後，運動血壓與 LVM 無關」，方向上與本文成人「高 fitness 才有斜率」的結果可以相互印證，也凸顯 fitness 是強混淆因子。[外部: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7239671">PMC7239671</a>]</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：判讀 treadmill 測試的 peak SBP 時，同時看達到的工作量（METs）。例如在 &lt;7 METs 就出現 SBP &gt;180 mmHg，比在 12 METs 才達到同樣數值更值得追蹤高血壓（如 ABPM）。這個做法本身合理、成本低，而且與既有生理學一致。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>不能依本研究就對「高 fitness 合併 HRE」的病人放寬追蹤。本研究沒有結局資料，而且高 fitness 組同樣出現 SBP 越高、LVMI 與 RWT 越高的現象。</li>
+<li>不能把本研究用 ACSM 公式估算的 fitness 分組，直接當成臨床切點。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>報告 stress test 時，把 peak SBP 與 METs 並列。低 METs 合併高 SBP 的病人，安排 ABPM 與 echo。</li>
+<li>高 fitness 但 peak SBP 很高（例如 &gt;220 mmHg）的病人，echo 上的 LVMI 與 RWT 仍可能偏高（圖 2 顯示兩端交會），不要直接當作良性反應。</li>
+<li>用估算 VO2max 時要知道它有系統性高估（Bruce 測試扶手、高估公式），百分位分組不可靠。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。理由：單中心橫斷面、暴露與修飾因子之間有數學耦合、混淆變項嚴重測量不足、效果量低於測量誤差、無結局資料。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：沒有事前 power calculation（secondary analysis of registry）。[文內未提供]</li>
+<li><strong>交互作用檢定</strong>：LVM、LVMI 有報告 P_int；<strong>RWT 沒有報告 P_int</strong>，但摘要卻把「RWT 低 fitness 最高」當成主要結論之一。</li>
+<li><strong>多重比較</strong>：4 個結構指標 × 3 組斜率 × 3 組 pairwise 比較，再加 CO、TPR、ΔSBP/ΔVO2 等探索分析。只有 pairwise 比較做了 Tukey 校正，跨終點沒有校正。</li>
+<li><strong>缺失資料</strong>：
+<ul>
+<li>結構變項缺失 &lt;4%。</li>
+<li><strong>CO 與 TPR 只有 n=2,853（56%）</strong>、LVEF n=3,100、LVEDV n=2,878，缺失機制未說明。摘要中的 CO/TPR 結論是建立在約一半的樣本上。</li>
+</ul>
+</li>
+<li><strong>用藥</strong>：只有 438 人（8.6%）有用藥資料，而且這個子集的代表性不明（Supplemental Table 1 [markdown 未保留]）。</li>
+<li><strong>模型設定</strong>：
+<ul>
+<li>LVM 絕對值的模型<strong>沒有校正 BMI 或 BSA</strong>，但三組 BMI 分別是 29.3、27.7、25.7。</li>
+<li>Fitness 以 mL/kg/min 表示，本身就和體重高度相關，等於把肥胖編碼進了暴露變項。</li>
+</ul>
+</li>
+</ul>
+<h4>觀察性研究混淆控制</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>本研究</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多變項迴歸</td>
+<td>有</td>
+<td>校正變項太少（年齡、性別、運動前 SBP、CVD）；沒有校正 BMI、降壓藥、缺血結果、吸菸、eGFR</td>
+</tr>
+<tr>
+<td>Propensity score／IV</td>
+<td>無</td>
+<td>—</td>
+</tr>
+<tr>
+<td>敏感度分析</td>
+<td>用藥子集、≥85% HRmax</td>
+<td>用藥子集 n=438 太小，RWT 的結果已經改變</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>時間序列</strong>：橫斷面設計，LV 結構可能反過來影響運動能力與運動血壓。有 concentric remodeling 或舒張功能異常的人，運動耐受度較差，自然被歸到低 fitness 組，這是<strong>反向因果</strong>的可能。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題 1：假說結果與預設方向不同，作者事後重新詮釋。</strong>
+<ul>
+<li>文內證據：Introduction 預設「低 fitness 在相同 SBP 下 LVMI 較高」。結果是低 fitness 的 LVMI 斜率為零，中、高 fitness 才有正斜率（表 4）。作者轉而把重點放在 RWT 截距與 CO/TPR。</li>
+<li>風險方向：讓「低 fitness 較病理」的敘事看起來比資料支持的更強。</li>
+<li>需要什麼才放心：事先註冊的分析計畫，以及 RWT 的交互作用檢定與截距差異的 CI。</li>
+</ul>
+</li>
+<li><strong>問題 2：高 fitness 的正斜率被解釋為「生理性」，缺乏資料佐證。</strong>
+<ul>
+<li>文內證據：高 fitness 的 SBP→RWT 斜率為 0.0013，與低 fitness 沒有差異（表 4）；LVEDD 三組相同（4.87、4.81、4.84 cm，表 2）。資料<strong>沒有</strong>呈現 eccentric 型態（腔室擴大），反而是 RWT 隨 SBP 上升，偏 concentric。</li>
+<li>風險方向：高 fitness 合併高 SBP 可能同樣是病理性的，但被敘事淡化。</li>
+</ul>
+</li>
+<li><strong>較合理的機轉</strong>：
+<ol>
+<li>Peak SBP 的意義取決於工作量，「同一個 SBP」在不同 fitness 下代表不同的血流動力負荷。</li>
+<li>低 fitness 組本身就混合了肥胖、高齡、CAD 與用藥等因素，LVM 已經被這些因素墊高，peak SBP 的額外解釋力被稀釋。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>由靜態 CO/TPR 推論「運動時 TPR 高導致低工作量就達到 peak SBP」，但本研究沒有任何運動中的血流動力學測量（Discussion）。</li>
+<li>由橫斷面結構資料推論「需要的追蹤強度不同」，沒有結局資料支持（Discussion 第 4 段）。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>受試者特性</strong>：私立醫院轉介做 stress echo 的病人，有 52% 被分到高 fitness（≥80 百分位）。這不是一般族群，fitness 分組也沒有校準到常模。</li>
+<li><strong>外推性</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：不可外推。這是症狀轉介族群，而且有選擇偏差（私立醫院、能完成 Bruce 測試）。</li>
+<li><strong>臨床轉介 stress test 病人</strong>：在相似 setting 中可作為「peak SBP 要搭配 METs 解讀」的弱支持；不適用於 cycle ergometer 或其他測試 protocol。</li>
+<li><strong>運動員、老年、慢性病族群</strong>：運動員不在樣本中。老年與 COPD 病人被排除或代表性不足；低血壓反應者（n=68）也被排除。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p>最可能造成偏差的三個設計點：</p>
+<ol>
+<li><strong>暴露與修飾因子的數學耦合，以及 peak SBP 的測量取決於運動終止時點</strong>
+<ul>
+<li>Fitness 是由跑步機的終止 stage 換算而來。Peak SBP 的定義是運動中最高值，或停止當下的測值。兩者都受到「何時停止運動」影響。</li>
+<li>低 fitness 組的 %HRmax 是 93.3%，有 14.3% 缺血陽性，可能因症狀提早停止，peak SBP 並不是生理上的最大值。暴露的測量誤差變大，會造成<strong>迴歸稀釋</strong>，讓低 fitness 組的斜率趨近於零。</li>
+<li>風險方向：人為製造「低 fitness 無斜率」的交互作用。</li>
+<li>排除 &lt;85% HRmax 的敏感度分析「結果相似（data not shown）」，無法查證。</li>
+</ul>
+</li>
+<li><strong>混淆變項的測量嚴重不足（residual confounding）</strong>
+<ul>
+<li>以住院 ICD 碼定義危險因子，高血壓盛行率只有 2.4–12.3%，高血脂只有 0.5–1.0%（表 1）。在平均 60 歲的心臟轉介族群中，這明顯嚴重低估。</li>
+<li>結果是校正「CVD 病史」幾乎等於沒有校正高血壓與用藥。降壓藥最可能集中在低 fitness 組，藥物會壓低 peak SBP，同時與既有的 LVH 相關，也會讓低 fitness 組的斜率變平。</li>
+<li>風險方向：交互作用被誇大。</li>
+</ul>
+</li>
+<li><strong>差異性測量誤差與選擇</strong>
+<ul>
+<li>低 fitness 組的肥胖較多，inconclusive 比例 7.9% vs 1.0%，M-mode LVM 的誤差可能較大，也會造成稀釋。</li>
+<li>排除低血壓反應者（n=68），移除了最高風險的表型。</li>
+<li>CO 與 TPR 缺失 44%。</li>
+</ul>
+</li>
+</ol>
+<ul>
+<li><strong>對照組適當性</strong>：組間比較基準是 fitness 分組。但分組依據 ACSM 百分位，在本族群中半數落在「高」組，分組本身失真。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>M-mode Devereux LVM</strong> 的 test-retest 變異約 10–20%（約 15–30 g）[推算，依一般 echo 再現性文獻]。
+<ul>
+<li>整體斜率是每 5 mmHg 0.62 g，<strong>每 50 mmHg 約 6 g</strong>。</li>
+<li>高 vs 低 fitness 的斜率差是每 5 mmHg 0.77 g，每 50 mmHg 約 7.7 g [自行計算]。</li>
+<li>兩者都低於單次 echo 的測量誤差。</li>
+</ul>
+</li>
+<li><strong>LVMI_BSA</strong>：中、高組斜率為每 5 mmHg 0.17–0.25 g/m²，每 50 mmHg 約 2 g/m²，相對於 LVH 門檻（95/115 g/m²）微不足道。</li>
+<li><strong>RWT</strong>：三組差距約 0.02–0.04，三組平均都低於 0.42 門檻。</li>
+<li><strong>就算結果是真的，真實世界的用處</strong>：對單一病人的 LV 結構判讀沒有可操作的意義。可用的訊息只有「同樣 peak SBP、METs 較低者整體風險表型較差」，而這主要反映 fitness 本身，不是 SBP 與 fitness 的交互作用。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>Step 1｜MCID</strong>：文內未指定。[推算] 以 echo 測量誤差作為最小有意義差異：LVM 約 15 g、LVMI_BSA 約 8 g/m²、RWT 約 0.03。</li>
+<li><strong>Step 2｜分類</strong>（把每 5 mmHg 的斜率換算成每 50 mmHg 的臨床尺度）：</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>低</th>
+<th>中</th>
+<th>高</th>
+<th>效果量（低 vs 高斜率差／5 mmHg）</th>
+<th>95% CI</th>
+<th>每 50 mmHg 換算</th>
+<th>MCID [推算]</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LVM</td>
+<td>0.18</td>
+<td>0.82</td>
+<td>0.94</td>
+<td>−0.77 g</td>
+<td>−1.36 to −0.18</td>
+<td>−7.7 g（−13.6 to −1.8）</td>
+<td>15 g</td>
+<td>IMPRECISE (+)，接近 NEGATIVE</td>
+<td>統計上有交互作用，但效果量的上界仍低於 MCID</td>
+</tr>
+<tr>
+<td>LVMI_BSA</td>
+<td>−0.07</td>
+<td>0.17</td>
+<td>0.25</td>
+<td>−0.32 g/m²</td>
+<td>−0.59 to −0.06</td>
+<td>−3.2 g/m²（−5.9 to −0.6）</td>
+<td>8 g/m²</td>
+<td>統計顯著、臨床上不重要</td>
+<td>CI 完全落在 MCID 以內</td>
+</tr>
+<tr>
+<td>LVMI_h^2.7</td>
+<td>−0.03</td>
+<td>0.14</td>
+<td>0.18</td>
+<td>−0.20</td>
+<td>−0.34 to −0.07</td>
+<td>−2.0 g/m^2.7</td>
+<td>約 4 g/m^2.7</td>
+<td>同上</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>RWT 斜率</td>
+<td>0.0008</td>
+<td>0.0011</td>
+<td>0.0013</td>
+<td>−0.0004</td>
+<td>−0.0013 to 0.0005</td>
+<td>−0.004（−0.013 to 0.005）</td>
+<td>0.03</td>
+<td><strong>NEUTRAL</strong></td>
+<td>三組斜率實質相同；作者並未過度主張斜率差異</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>RWT 截距差異</strong>：摘要寫的「低 fitness RWT 最高，P&lt;0.001」來自<strong>未校正</strong>的 Kruskal–Wallis 描述性比較。經多變項校正後的截距差，文內沒有報告點估計與 CI，無法分類。</li>
+<li><strong>Step 3｜統計謬誤檢查</strong>：
+<ul>
+<li>作者寫低 fitness 組「no association（P=0.42）」。低 fitness 的 LVM 斜率 CI 為 −0.23 至 0.59，換算每 50 mmHg 為 −2.3 至 5.9 g，雖窄但包含零，不等於「沒有關聯」的證明。比較精確的說法是：「在本研究測量精度下，未觀察到可偵測的斜率」。</li>
+<li>若考慮迴歸稀釋，真實斜率可能更大。</li>
+</ul>
+</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>主要交互作用的效果量都很小，樣本數大（n≈5,000）。這是典型的「<strong>大樣本把臨床上微小的差異推到顯著</strong>」，比較接近 overpowered 的情境，而不是 Winner's Curse。</li>
+<li>中 fitness 的 LVMI_BSA 斜率（CI 下限 0.005，p=0.03）屬於邊緣結果，重複驗證的穩健性存疑。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<ul>
+<li>不適用。主要結論的問題在於偏差與效果量，不在 p 值是否接近 0.05。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計紅旗</h4>
+<ol>
+<li><strong>Resting CO 生理上不合理</strong>：靜態 CO 8.7–10.1 L/min，約為正常值（約 5 L/min）的兩倍；TPR 10–12 mmHg·min/L 則偏低。可能是 SV 的計算方法（LVOT VTI vs Simpson）或心跳的時間點有問題。由此推得的 CO/TPR 結論，是摘要中的主要論點之一，可信度低。而且只有 56% 的樣本有這項資料。</li>
+<li><strong>摘要與表格數字不一致</strong>：高 fitness 的 CO SD，摘要寫 3.2、表 2 寫 3.1；TPR，摘要寫 10.2±3.4、表 2 寫 10.1±3.4。</li>
+<li><strong>表格錯誤</strong>：
+<ul>
+<li>表 4 中，中、高 fitness 的 LVM 斜率顯著，卻沒有標粗體。</li>
+<li>中 vs 高 LVMI_BSA 的 CI 為「−0.31, 1.14」，相對點估計 −0.09 明顯不對稱，很可能是筆誤。</li>
+<li>表 2 中，中 fitness 的 IVS 為 1.03（SD <strong>2.62</strong> cm），顯示有極端值，或資料清理不完全。</li>
+<li>LAVI 單位寫成「mL·g²」，單位錯誤。</li>
+<li>低 fitness 的 LVH 102 例 ≠ concentric 44 + eccentric 55（=99）。</li>
+</ul>
+</li>
+<li><strong>探索性 ΔSBP/ΔVO2 slope 有數學耦合</strong>：分母是「估算 VO2max − 靜態值」，fitness 越低，分母越小，slope 就越陡。所以這個指標與 LV 結構的關聯，在很大程度上只是 fitness 本身的再編碼。</li>
+<li><strong>Fitness 分組失準</strong>：52% 被分到 ≥80 百分位，代表 ACSM 公式在 Bruce 測試中系統性高估，或者常模不適用於本族群。分組臨界點因此缺乏外部意義。文內用 FRIEND 公式做的替代分析放在 Supplement [markdown 未保留]。</li>
+<li><strong>多處結果寫「data not shown」</strong>：包括 DM 校正與 ≥85% HRmax 的敏感度分析，無法查證。</li>
+<li><strong>Peak SBP 的測量方式不一致</strong>：自動袖帶與人工聽診混用；「運動中最高值」與「停止當下值」也混用。Stress echo 流程中，病人停止運動後要立刻躺下取像，血壓測量時點的變異大。</li>
+<li><strong>把三分組再拿來和連續暴露做交互作用</strong>：fitness 被分成三組，丟失資訊，而且臨界點是任意的。作者稱分組是為了「探索非線性」，但沒有用 spline 或連續交互作用確認。</li>
+</ol>
+<h3>D. 次組分析評估（fitness 分組的效果修飾）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>標準</th>
+<th>LVM／LVMI 交互作用</th>
+<th>RWT「低 fitness 較高」</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 有 interaction p？</td>
+<td>有（0.006、0.02、&lt;0.001）</td>
+<td><strong>沒有</strong>；斜率差異也不顯著</td>
+</tr>
+<tr>
+<td>2. 與其他研究一致？</td>
+<td>部分一致：青少年研究顯示 fitness 消除運動 BP 與 LVM 的關聯</td>
+<td>方向合理，但缺乏直接驗證</td>
+</tr>
+<tr>
+<td>3. 預先指定且有預期方向？</td>
+<td>有預先指定，但<strong>方向與假說相反</strong></td>
+<td>有預期方向</td>
+</tr>
+<tr>
+<td>4. 合理機轉？</td>
+<td>有，但同樣可以用迴歸稀釋或混淆解釋</td>
+<td>有</td>
+</tr>
+<tr>
+<td>5. Within-study？</td>
+<td>是</td>
+<td>是</td>
+</tr>
+<tr>
+<td><strong>可信度</strong></td>
+<td><strong>低至中</strong>：統計上存在，但很可能是人為產物</td>
+<td><strong>推測性</strong>：只有未校正的描述性差異</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：橫斷面設計；暴露（peak SBP）與修飾因子（fitness）都受運動終止時點影響，彼此耦合。</li>
+<li><strong>混淆</strong>：高血壓 ICD 盛行率 2–12%、高血脂 0.5–1%，危險因子明顯被嚴重低估。降壓藥資料只有 8.6% 的人有。LVM 絕對值模型沒有校正體型。</li>
+<li><strong>測量</strong>：靜態 CO 約 9–10 L/min，生理上不合理；CO/TPR 缺失 44%。</li>
+<li><strong>統計</strong>：效果量（每 50 mmHg 約 6–8 g）低於 echo 的測量誤差。RWT 沒有 P_int，主要論點建立在未校正比較上。</li>
+<li><strong>報告</strong>：多處表格錯誤與摘要數字不一致；關鍵敏感度分析「data not shown」。</li>
+<li><strong>分組</strong>：52% 被歸為 ≥80 百分位，fitness 分組失準。</li>
+<li><strong>敘事</strong>：結果方向與預設假說相反，作者事後重新詮釋；臨床追蹤建議沒有結局資料支持。</li>
+<li><strong>圖表</strong>：Y 軸不從零起點，外推到 SBP 100 或 280 mmHg 等資料稀疏的區間。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>迴歸稀釋</strong>：低 fitness 組的 peak SBP 因症狀或用力不足而低估、變異大，echo 誤差也較大，導致斜率趨近於零。
+<ul>
+<li>支持：%HRmax 93% vs 99%；inconclusive 7.9%；缺血陽性 14.3%。</li>
+<li>反對：排除 &lt;85% HRmax 後結果「相似」（但未呈現數據）。</li>
+</ul>
+</li>
+<li><strong>用藥混淆</strong>：低 fitness 組服用降壓藥或 β-blocker 的比例較高。藥物壓低 peak SBP 與 peak HR，同時對應既有的 LV 重塑，使斜率變平。
+<ul>
+<li>支持：低 fitness 組 peak HR 為 146，較低。</li>
+<li>反對：用藥子集的 LVM 結果大致相同（但只有 n=438）。</li>
+</ul>
+</li>
+<li><strong>肥胖與體型混淆</strong>：mL/kg/min 的 fitness 在很大程度上反映體重；LVM 絕對值隨體型增加；LVMI_BSA 在肥胖者中低估 LVM。
+<ul>
+<li>支持：低 fitness 組 BMI 29.3、肥胖 42.3%。</li>
+<li>反對：LVMI_height^2.7 呈現相同模式。</li>
+</ul>
+</li>
+<li><strong>反向因果與疾病篩選</strong>：既有的 LV 重塑或 CAD 造成運動耐受度下降，病人因此被歸到低 fitness 組。
+<ul>
+<li>支持：低 fitness 組 CVD 18.6%、缺血陽性 14.3%。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>低</strong></li>
+<li><strong>可採用的條件</strong>：
+<ul>
+<li>作為「peak SBP 要搭配達到的工作量判讀」的假說生成與生理學佐證。</li>
+<li>搭配同一資料庫的結局研究，支持在報告中並列 METs 與 SBP。</li>
+</ul>
+</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>依 fitness 調整 HRE 病人的追蹤強度。</li>
+<li>把低 fitness 組「SBP 與 LVM 無關」解讀成生物學事實。</li>
+<li>引用文中 CO/TPR 的數據。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的三個改進</strong>：
+<ol>
+<li>以固定次極量工作量的 SBP，或真正獨立的 fitness 測量（CPET 實測 VO2），取代 peak SBP 與估算 VO2max，解開數學耦合。</li>
+<li>完整的用藥與門診診斷資料（PBS 連結、eGFR、BMI），並用連續 fitness 交互作用（spline）重新分析。</li>
+<li>連結 EXERTION 的結局資料，檢驗「fitness 修飾的運動 SBP」是否真的能預測事件與 LV 結構的縱向變化。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：同樣的運動血壓在體能較差者身上可能代表較差的心血管狀態，但本研究的組間差異微小且偏差多，還不足以改變臨床處置。</li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：observational  ·  產出時間：2026-12-06 18:08 CST</footer>
+</main>
+</body>
+</html>
