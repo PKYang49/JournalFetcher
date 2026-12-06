@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wearable Heart Rate Variability Monitoring, Autonomic Dysfunction and Post-exertional Malaise in Long COVID: An Observational Study.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Wearable Heart Rate Variability Monitoring, Autonomic Dysfunction and Post-exertional Malaise in Long COVID: An Observational Study.</h1>
+<h1>批判性評讀：Wearable HRV Monitoring, Autonomic Dysfunction and Post-exertional Malaise in Long COVID（Sports Med 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章基本資料</h3>
+<ul>
+<li><strong>標題</strong>：Wearable Heart Rate Variability Monitoring, Autonomic Dysfunction and Post-exertional Malaise in Long COVID: An Observational Study</li>
+<li><strong>期刊</strong>：Sports Medicine（Auckland, N.Z.）2026;56:3141–3153</li>
+<li><strong>DOI</strong>：10.1007/s40279-026-02487-4；PMID 42501245</li>
+<li><strong>文章類型</strong>：單一門診的<strong>回溯性觀察性研究</strong>（橫斷面比較加上同一人內的縱貫比較）。依路由屬 SKILL-A 主流程，加上觀察性子模組與因果推論附錄。</li>
+<li><strong>與預印本的落差</strong> [外部: medRxiv 10.1101/2025.03.18.25320115]：2025 年 3 月的預印本標題是 &quot;...identifies autonomic dysfunction <strong>and thresholds for post-exertional malaise</strong>&quot;，樣本寫 <strong>127</strong> 名病人。正式版標題拿掉了 &quot;thresholds&quot;，樣本變成 <strong>121</strong> 名，但正文沒有交代少掉的 6 人是怎麼排除的。</li>
+</ul>
+<h3>1. 作者團隊</h3>
+<ul>
+<li><strong>通訊作者</strong>：Rob C. I. Wüst（VU Amsterdam，人體運動科學系，研究運動生理與骨骼肌粒線體）與 Kasper W. Janssen（DeSportarts 運動醫學診所，Utrecht）[文內]。</li>
+<li><strong>過往研究</strong> [外部: VU news / Nature Communications]：
+<ul>
+<li>Wüst 團隊 2024 年在 <em>Nature Communications</em> 發表 long COVID 誘發 PEM 前後的骨骼肌切片研究：25 名病人、21 名對照。結果顯示 PEM 後出現肌病變、類澱粉沉積、代謝異常惡化（Appelman et al., 2024）。</li>
+<li>2024 年在 <em>Trends Endocrinol Metab</em> 發表 PEM 機轉回顧。</li>
+<li>2026 年在 <em>Nature Communications</em> 發表與 60 天臥床者比較的研究，結論是病人的肌肉問題不是單純去適能（deconditioning）。</li>
+<li>整體來看，這是 long COVID／ME/CFS 運動生理領域的核心團隊之一。</li>
+</ul>
+</li>
+<li><strong>作者立場</strong>：團隊長期主張 PEM 有生物學基礎、病人不應被當成單純去適能。本篇結論與這個立場高度一致，有確認偏差的風險。這個風險在本篇特別要注意，因為本篇<strong>完全沒有測量 PEM</strong>，卻在摘要中推論「VT1 以上 PEM 風險升高」。</li>
+<li><strong>利益揭露</strong> [文內]：作者宣告無利益衝突。經費來自 DeSportarts、VU 內部經費與 ZonMw 兩項 post-COVID／ME/CFS 計畫。</li>
+<li><strong>[評估]</strong>：DeSportarts 既是資料來源，也是在臨床上提供「CPET + Firstbeat HRV 監測 + 心率 pacing」服務的診所。結論「wearable 適合用來管理 overexertion」直接支持這項服務的臨床價值。這不算典型的產業 COI，但屬於<strong>機構層面的非財務利益</strong>，文內沒有討論。</li>
+</ul>
+<h3>2. 文獻 Metadata</h3>
+<ul>
+<li><strong>Received date</strong>：markdown 沒有保留 [無法取得]。Accepted 2026-06-18，Online 2026-07-25 [文內]。</li>
+<li><strong>從預印本算起</strong>：2025-03 預印本到 2026-06 接受，約 15 個月 [外部: medRxiv]。中間可能經過多輪審查或轉投，[推論]。</li>
+<li><strong>期刊</strong>：Springer 運動醫學旗艦刊。官網列 2022 年 IF 9.8、5 年 IF 12.6，首次決定中位數 17 天 [外部: springer.com/40279；數據年份較舊]。最新 JCR [無法取得]。屬 Q1。本篇為 CC-BY Open Access。</li>
+<li><strong>邀稿或投稿</strong>：[無法取得]，看起來是一般投稿。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>Long COVID 常見疲勞、自律神經失調（POTS）與 PEM。</li>
+<li>有研究報告 HRV 偏低，也有研究報告偏高（ref 8, 19 vs 20, 21）。</li>
+<li>一篇系統性回顧指出既有研究方法學品質差，例如只量 1 分鐘、沒有結合日常活動或睡眠。</li>
+<li>ME/CFS 病人運動後 HRV 持續偏低。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：缺乏多日連續 HRV、按日常活動分類的資料；也不清楚 long COVID 病人運動後 HRV 怎麼恢復。</li>
+<li><strong>研究問題</strong>：用多日穿戴式 ECG 記錄的 HRV，描述 long COVID 病人在睡眠、日常活動與 VT1 附近運動後的自律神經功能與恢復。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：2024/1/1–9/11 轉介到 DeSportarts 的 long COVID 病人 121 名（由 GP 診斷，症狀含 PEM），與健康對照 21 名。對照的來源與招募方式描述不清，只寫「referred to a sports and exercise medicine clinic」。</li>
+<li><strong>I／暴露</strong>：long COVID 狀態；以及日常生活中心率達 VT1 心率 80–90%、90–100%、≥100%，持續 ≥20 分鐘（定義為「運動」）。</li>
+<li><strong>C</strong>：健康對照；病人自己的低強度或短時間日子。</li>
+<li><strong>O</strong>：
+<ul>
+<li>日常各類活動的 RMSSD（Firstbeat 以 5 分鐘平均）。</li>
+<li>白天 HRV 的標準差。</li>
+<li>運動結束後 24 小時每小時的 15 分鐘 RMSSD。</li>
+<li>運動當晚夜間 HRV（絕對值，以及相對於「個人最佳夜晚」的 % 變化）。</li>
+<li><strong>沒有任何症狀或 PEM 結局指標</strong>。</li>
+</ul>
+</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li><strong>裝置</strong>：Firstbeat Bodyguard 3 單導程 ECG，配戴 5–7 天，實際 3–7 天。活動以 Firstbeat Life app 日誌紀錄，之後重新歸成 12 類加上「其他」。</li>
+<li><strong>CPET</strong>：在 HRV 監測前 3–6 週做，時間沒有標準化。病人大多做到 VT1 就停止；VT1 由兩位專家用 V-slope 與 VE/VO₂ 判定。</li>
+<li><strong>對照組的 VT1</strong>：只有 9/21 人做 CPET，其餘 12 人（57%）用年齡預測最大心率的 75% 推估。</li>
+<li><strong>病人在監測期間被指示用心率 pacing 留在 VT1 以下</strong>；對照組沒有這項指示。</li>
+<li><strong>嚴重度分組</strong>：事後探索性分析，用 VT1 時 VO₂ 15 ml/kg/min 切成 mild（n=87）與 moderate（n=34）。</li>
+<li><strong>統計</strong>：
+<ul>
+<li>日常 HRV：Rfit 等級迴歸，校正年齡、性別。</li>
+<li>HR：線性模型。</li>
+<li>運動後恢復：rank-transformed 混合模型。</li>
+<li>夜間 HRV：線性混合模型。</li>
+<li>事後比較用 emmeans + Bonferroni。</li>
+<li>沒有事前樣本數估算，沒有事前登錄。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">健康對照（n=21）</th>
+<th style="text-align:right">Long COVID（n=121）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>VO₂ at VT1</strong>（第一換氣閾值的攝氧量）（對照只 n=9）</td>
+<td style="text-align:right"><strong>28.6 ± 6.1 ml/kg/min</strong></td>
+<td style="text-align:right"><strong>19.2 ± 5.8 ml/kg/min</strong></td>
+<td style="text-align:right">−9.4 [自行計算]；CI 未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>病人有氧能力差很多，這本身也是 HRV 的強混淆因子</td>
+</tr>
+<tr>
+<td>VT1 時功率（對照 n=9）</td>
+<td style="text-align:right"><strong>183 ± 59 W</strong></td>
+<td style="text-align:right"><strong>100 ± 44 W</strong></td>
+<td style="text-align:right">−83 [自行計算]</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>同上</td>
+</tr>
+<tr>
+<td><strong>睡眠 RMSSD</strong>：夜間迷走調控的指標</td>
+<td style="text-align:right"><strong>45.2 [28.6–61.0] ms</strong></td>
+<td style="text-align:right"><strong>32.6 [24.3–46.9] ms</strong></td>
+<td style="text-align:right">B <strong>−8.82（−16.58 to −1.06）</strong></td>
+<td style="text-align:right">0.027</td>
+<td>病人較低，但 CI 上界接近 0；配對 n=21 的敏感度分析 p=0.052</td>
+</tr>
+<tr>
+<td>進食時 RMSSD</td>
+<td style="text-align:right">29.4 [19.3–41.7]</td>
+<td style="text-align:right">22.5 [17.2–29.8]</td>
+<td style="text-align:right">−6.19（−10.45 to −1.92）</td>
+<td style="text-align:right">0.005</td>
+<td>病人較低；沒有多重比較校正</td>
+</tr>
+<tr>
+<td>交通時 RMSSD</td>
+<td style="text-align:right">29.6 [20.6–37.5]</td>
+<td style="text-align:right">22.4 [16.0–28.4]</td>
+<td style="text-align:right">−6.63（−11.38 to −1.88）</td>
+<td style="text-align:right">0.007</td>
+<td>同上</td>
+</tr>
+<tr>
+<td><strong>「其他」活動 RMSSD</strong>：占所有紀錄的 45%</td>
+<td style="text-align:right">32.2 [19.7–43.5]</td>
+<td style="text-align:right">24.2 [18.8–32.8]</td>
+<td style="text-align:right">−5.82（−10.50 to −1.14）</td>
+<td style="text-align:right">0.016</td>
+<td>異質性很高的雜類</td>
+</tr>
+<tr>
+<td>運動時 RMSSD</td>
+<td style="text-align:right">12.4 [8.9–17.1]</td>
+<td style="text-align:right">13.4 [10.5–18.0]</td>
+<td style="text-align:right">＋1.52（−1.07 to 4.11）</td>
+<td style="text-align:right">0.25</td>
+<td>沒有明確組間差異，而且對照運動心率較高</td>
+</tr>
+<tr>
+<td>睡眠心率</td>
+<td style="text-align:right">55.4 [52.7–64.0] bpm</td>
+<td style="text-align:right">63.8 [59.1–70.5] bpm</td>
+<td style="text-align:right">＋5.21（1.49 to 8.92）</td>
+<td style="text-align:right">0.006</td>
+<td>病人夜間心率較高，可能部分解釋 RMSSD 較低</td>
+</tr>
+<tr>
+<td>運動時心率</td>
+<td style="text-align:right">114.6 bpm</td>
+<td style="text-align:right">102.7 bpm</td>
+<td style="text-align:right">−13.33（−19.13 to −7.53）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>對照運動得比較用力</td>
+</tr>
+<tr>
+<td><strong>白天 HRV 標準差</strong>：一天內 RMSSD 的波動幅度</td>
+<td style="text-align:right">約 10（讀圖）</td>
+<td style="text-align:right">約 7（讀圖）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.0455</td>
+<td>處於邊緣；SD 會隨平均值等比例縮小</td>
+</tr>
+<tr>
+<td>運動後 24 h HRV（組別主效應）</td>
+<td style="text-align:right">讀圖約 25→40–50 ms</td>
+<td style="text-align:right">讀圖約 20–30 ms</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.010</td>
+<td>組間差在約 4 h 後才拉開，與「夜晚到來」的時間重疊</td>
+</tr>
+<tr>
+<td>運動後 HRV 上升速度</td>
+<td style="text-align:right">3–6 h 顯著上升</td>
+<td style="text-align:right">mild 5–9 h、moderate 10–13 h</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.002</td>
+<td>「延遲恢復」可能其實是時鐘時間（入睡）效應</td>
+</tr>
+<tr>
+<td>夜間 HRV：時長 × 強度交互作用（病人）</td>
+<td style="text-align:right">不顯著</td>
+<td style="text-align:right">顯著</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">P_int 0.010（絕對）/ 0.018（相對）</td>
+<td>只報 p 值，沒有效果量</td>
+</tr>
+<tr>
+<td>夜間 HRV：組別主效應</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.059</td>
+<td>夜間的組間差在此模型不顯著</td>
+</tr>
+<tr>
+<td>心率 pacing 遵從率</td>
+<td style="text-align:right">不適用</td>
+<td style="text-align:right"><strong>57%</strong>（43% 曾超過 VT1）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>「超過 VT1」的病人是自我選擇出來的一群</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>配對子樣本</strong>（n=21 vs 21，配對年齡、性別、BMI）[Supplement eFig 3B, eTable 3]：
+<ul>
+<li>睡眠 HRV <strong>p=0.052</strong>，主結果之一在配對 BMI 後失去顯著性。正文卻寫 &quot;similar results were obtained&quot;。</li>
+<li>睡眠心率 p=0.040、運動心率 p=0.003 仍顯著。</li>
+<li>中強度運動後恢復曲線 p=0.021；對照 5 h、病人 10 h 才顯著上升。</li>
+</ul>
+</li>
+<li><strong>CPET 不良事件</strong>：3 名病人 CPET 後自述 PEM 超過 5 天 [文內 3.1]。</li>
+<li><strong>Fig 3 的 n 標示問題</strong>：Fig 3 圖例三個面板都寫 mild n=87、moderate n=34、controls n=21。但正文說只有 43% 病人曾超過 VT1，所以 intense 面板不可能是全數病人。每個強度面板的實際 n 沒有報告。</li>
+<li><strong>數字不一致</strong>：
+<ul>
+<li>性別：Table 1 寫 35/121，標示為 31.0%，實際應為 28.9%。摘要寫 32% 男性。用兩個亞組回推（34×24% + 87×36% ≈ 39 人）也對不上 35。</li>
+<li>年齡：摘要 43 ± 11 歲，Table 1 為 42 ± 11 歲。</li>
+<li>同一活動在 eTable 1（HR）與 eTable 2（HRV）的病人 n 不同，例如進食 105 vs 110、交通 86 vs 99。</li>
+<li>正文 3.2 說「其他」活動的心率 &quot;significantly higher&quot;，但 Table 2 為 p=0.06（eTable 1 的未校正值為 0.019）。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與限制</h3>
+<ul>
+<li><strong>作者主要訊息</strong>：
+<ul>
+<li>long COVID 病人日常與睡眠 HRV 較低。</li>
+<li>運動後 HRV 恢復延遲，夜間 HRV 隨運動強度與時長下降。</li>
+<li>因此 VT1 可作為 PEM 風險區的實用替代指標，穿戴式裝置適合用來做 pacing。</li>
+</ul>
+</li>
+<li><strong>作者列出的限制</strong> [文內 4.4]：
+<ul>
+<li>真實世界情境，無法標準化。</li>
+<li>部分活動樣本小。</li>
+<li>沒有誘發 PEM。</li>
+<li>運動時段沒有控制。</li>
+<li>姿勢性心搏過速可能干擾。</li>
+<li>缺乏病前體能、生活品質、症狀問卷。</li>
+<li>不知道感染時間與嚴重度。</li>
+<li>有完成 CPET 的對照太少。</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：作者列出的限制相當誠實，但有幾項<strong>沒提或輕描淡寫</strong>：
+<ul>
+<li>藥物（β-blocker、ivabradine 等 POTS 常用藥）完全沒有紀錄，而這直接影響 HR 與 RMSSD。</li>
+<li>病人與對照的心肺適能差距本身就能解釋 HRV 差異。</li>
+<li>時鐘時間（circadian）與運動後時間互相混淆。</li>
+<li>病人被指示 pacing、對照沒有，造成暴露分布結構性不同。</li>
+<li>「最佳夜晚」當作參考值，會造成回歸平均的假象。</li>
+</ul>
+</li>
+<li><strong>最關鍵的落差</strong>：結論與摘要都在推論 PEM，但全文沒有任何 PEM 資料。</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>[無法取得]——搜尋後沒有發現針對本文的同期 editorial 或 commentary，因此沒有可擷取全文的 DOI。</li>
+<li>預印本階段只有病友論壇（s4me）討論，不列為專業意見。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可以參考的情境</strong>：
+<ul>
+<li>在已確診的 long COVID 病人，用穿戴式 ECG 描述個人 HRV 的日間與夜間型態，作為 pacing 衛教的<strong>輔助、教育性回饋</strong>。</li>
+<li>作為「運動後當晚 HRV 下降」的個人化觀察工具。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>把 VT1 心率當成<strong>經過驗證的 PEM 閾值</strong>。本研究沒有量 PEM；而且 80–90% VT1 的輕度運動後，病人 HRV 同樣偏低。</li>
+<li>用 HRV 當作 long COVID 的診斷或嚴重度生物標記。</li>
+<li>正在使用 β-blocker 或 ivabradine 的病人，HRV 解讀會被藥物扭曲。</li>
+<li>推廣到 ME/CFS 或 PAIS 族群。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>可以沿用 VT1 心率上限作為保守的 pacing 起點，但要向病人說明這是<strong>未經症狀驗證的經驗值</strong>，仍須搭配症狀日誌（例如 DSQ-PEM）個人化調整。</li>
+<li>解讀個人 HRV 時，要看自己的趨勢與夜間型態，不要和族群值比較；同時記錄心率、睡眠時間與用藥。</li>
+<li>CPET 本身會誘發 PEM（本研究 3/121 持續超過 5 天），送檢前應評估風險並採次極量方案。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。單中心回溯、對照只有 21 人、混淆因子多（適能、BMI、藥物、時鐘時間）、沒有臨床結局、敏感度分析結果不穩。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數</strong>：沒有事前 power calculation。對照組 21 人，有 CPET 的只有 9 人；夜間與運動後分析的每格人數沒有報告。</li>
+<li><strong>配對</strong>：Results 寫「age- and sex-matched healthy controls」，但對照男性 47.6%、病人 31%（或 28.9%），BMI 也有差（p=0.02）。實際上<strong>並未配對</strong>，只有 eTable 3 的 21 對子樣本有配對。</li>
+<li><strong>缺失資料</strong>：配戴天數 3–7 天不等，原因是度假、皮膚刺激，可能與疾病嚴重度有關。每人有效天數、夜數、活動紀錄缺失都沒有報告。</li>
+<li><strong>多重比較</strong>：
+<ul>
+<li>13 類活動 × HR／HRV，共 26 組檢定，沒有校正。</li>
+<li>Fig 3 是 3 強度 × 3 組 × 24 時點的組內比較。正文雖說用 Bonferroni，但分母是什麼沒有說明。</li>
+</ul>
+</li>
+<li><strong>重複測量處理</strong>：「若多天都有運動，取該人跨日平均」。這樣同一人可能同時落在 Fig 4 的多個時長或強度格子，獨立性假設與混合模型的結構描述不清。</li>
+<li><strong>HRV 處理</strong>：
+<ul>
+<li>日常活動用 Firstbeat 黑盒的 5 分鐘 RMSSD。</li>
+<li>運動後分析用 HRVTool 自行濾波，300 個 RR 間期，依心率調整閾值。</li>
+<li>兩套流程不一致；也沒有報告 artefact 比例與各組資料捨棄率。</li>
+</ul>
+</li>
+</ul>
+<h4>觀察性研究：混淆控制</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>混淆因子</th>
+<th>是否處理</th>
+<th>預期偏差方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年齡、性別</td>
+<td>有，進入迴歸</td>
+<td>eFig 1A 顯示對照的年齡斜率較陡（R² 0.44 vs 0.11），兩條線在 60 歲以上幾乎交會。<strong>模型沒有放 group × age 交互作用</strong>，「組間差 −8.8 ms」其實隨年齡變化，主要來自年輕族群</td>
+</tr>
+<tr>
+<td>BMI</td>
+<td>沒有</td>
+<td>BMI 較高時 HRV 較低，會<strong>放大</strong>病人與對照的差距；配對 BMI 後睡眠 HRV p 升到 0.052</td>
+</tr>
+<tr>
+<td>心肺適能 / 去適能</td>
+<td>沒有</td>
+<td>VO₂ at VT1 相差 9.4 ml/kg/min；適能本身與迷走張力強相關，會<strong>放大</strong>差距，使人難以歸因到「疾病特異的自律神經失調」</td>
+</tr>
+<tr>
+<td>藥物（β-blocker、ivabradine、SSRI、抗組織胺等）</td>
+<td>沒有紀錄</td>
+<td>方向不定；β-blocker 通常會讓 RMSSD 上升，可能反而低估差距</td>
+</tr>
+<tr>
+<td>心率本身</td>
+<td>沒有校正</td>
+<td>RMSSD 對心率有數學上的依賴性；病人睡眠心率高 5.2 bpm。作者說運動後 HRV 上升「independent of heart rate」，但沒有提供任何心率校正分析</td>
+</tr>
+<tr>
+<td>時鐘時間（circadian）</td>
+<td>沒有</td>
+<td>運動後第 X 小時與是否入睡高度共線，詳見 B3</td>
+</tr>
+<tr>
+<td>運動當日情境（pacing 指示、自我選擇）</td>
+<td>沒有</td>
+<td>詳見 B3</td>
+</tr>
+</tbody>
+</table></div>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題：撒網式分析</strong>。
+<ul>
+<li><strong>文內證據</strong>：13 類活動都檢定，只有 4 類顯著（sleep、eating、traveling、other），正文只呈現這 4 類加上 exercise（Fig 2）。</li>
+<li><strong>風險方向</strong>：選擇性呈現會誇大「多種日常活動 HRV 都較低」的印象。</li>
+<li><strong>需要什麼才放心</strong>：預先指定主要結局（例如夜間 RMSSD），其他列為探索性，並報告全部活動的效果量。</li>
+</ul>
+</li>
+<li><strong>問題：機轉敘事的跳躍</strong>。
+<ul>
+<li><strong>跳躍 1</strong>：從「VT1 以上 HRV 恢復較慢」跳到「VT1 以上 PEM 風險上升」[摘要 Conclusion]。全文沒有任何 PEM 症狀資料。而且依 Fig 3A，80–90% VT1 的輕度運動後，病人 HRV 同樣全天偏低（p=0.037 / 0.008）。資料其實<strong>沒有顯示 VT1 附近有閾值性轉折</strong>。</li>
+<li><strong>跳躍 2</strong>：作者寫「VT1 marks the limit between aerobic and anaerobic exercise」[2.3]、「heart rates above the anaerobic threshold」[3.3]。這是運動生理學上的錯誤概念：VT1 不是無氧閾值。用這種說法替「VT1 = PEM 閾值」提供生理學合理性，基礎並不穩固。</li>
+<li><strong>跳躍 3</strong>：從 eFig 2 推論「long COVID 的 HR–HRV 耦合較緊密，代表疾病相關的自律神經失調」[4.1]。這只是 R² 0.34 vs 0.20 的目測比較（對照 n=21），沒有做斜率或相關係數的正式比較。</li>
+</ul>
+</li>
+<li><strong>較合理的機轉</strong>：
+<ol>
+<li>病人整體迷走調控較低，可能來自自律神經病變、去適能，或兩者都有。</li>
+<li>夜間心率較高（POTS 傾向或交感張力增加），連帶使 RMSSD 降低。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>病人族群</strong>：
+<ul>
+<li>轉介到運動醫學診所、能夠做 CPET 並至少騎到 VT1，代表<strong>相對輕到中度</strong>的病人。臥床或居家的重度病人不在內。</li>
+<li>long COVID 由 GP 診斷，沒有採用 WHO、NASEM 或 ME/CFS 的 PEM 標準，也沒有記錄感染時間。</li>
+</ul>
+</li>
+<li><strong>對照族群</strong>：只有 21 人，來源不明。用排除「精英運動員」的方式篩選；VO₂ at VT1 28.6 ml/kg/min 對 42 歲族群屬中等偏好。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：不適用。</li>
+<li><strong>long COVID 族群</strong>：只能外推到「能做 CPET、到運動醫學門診就醫、多數人有 pacing 指導」的輕中度病人。重度病人、ME/CFS、有在服用心率控制藥物者不宜外推。</li>
+<li><strong>特殊族群</strong>（運動員、老年、兒童）：無資料，不應外推。</li>
+</ol>
+</li>
+<li><strong>儀器</strong>：使用研究級 ECG 貼片（Bodyguard 3）。但作者在臨床意涵中延伸到「Garmin、Fitbit 等穿戴式裝置」。腕帶 PPG 的 RMSSD 準確度不同，本研究沒有驗證，這個外推過度。</li>
+</ul>
+<h4>B3. 研究設計與偏差（最可能造成偏差的 3 點）</h4>
+<p><strong>1. 時鐘時間與「運動後恢復時間」完全混淆</strong>（偏差方向：讓「延遲恢復」看起來比實際更明顯）</p>
+<ul>
+<li><strong>文內證據</strong>：作者自承 &quot;we could not control the timing of the exercise during the day&quot; [4.4]。</li>
+<li><strong>讀圖所見</strong> [Fig 3, page 008]：
+<ul>
+<li>三個強度面板中，<strong>第 1 小時三組 HRV 幾乎重疊</strong>（約 20–27 ms），組間差在第 4–8 小時後才拉開。</li>
+<li>對照組在 8–16 小時達到高原（約 40–50 ms），這段時間與典型睡眠時段相符。</li>
+<li>所謂的「恢復」很可能主要是<strong>入睡後的夜間 HRV 上升</strong>，而病人本來就有較低的睡眠 HRV（Table 2）。</li>
+</ul>
+</li>
+<li><strong>結論</strong>：「病人 HRV 恢復延遲」與「病人夜間 HRV 較低」很可能是同一件事被重複計算。</li>
+<li><strong>需要的分析</strong>：以時鐘時間或睡眠狀態為共變項、只取清醒時段，或在相同時段比較「運動日 vs 非運動日」。</li>
+</ul>
+<p><strong>2. 暴露分配的自我選擇與指示偏差</strong>（方向：不確定，但結構上不可比較）</p>
+<ul>
+<li>病人被指示留在 VT1 以下，對照沒有。</li>
+<li>43% 曾超過 VT1 的病人，可能是當下感覺較好、症狀較輕、比較不遵從，或心率反應異常（POTS 站立就超標）的人。</li>
+<li>對照組 12/21 人的 VT1 用 75% 年齡預測最大心率推估，但有做 CPET 的 9 人實測中位數是 0.80。代表對照的「intense」閾值被<strong>系統性設低</strong>，一部分其實是中等強度的活動被歸到 intense，使對照組的「intense 後恢復」看起來比較好，屬於<strong>差異性誤分類</strong>。</li>
+<li>作者說「falls within the limits of agreement」，但沒有提供 Bland–Altman 或相關數據。</li>
+</ul>
+<p><strong>3. 「運動」以心率定義，夾帶非運動因素的心率上升</strong>（方向：在病人中把非運動性心率上升誤當運動，可能放大病人「運動後 HRV 下降」）</p>
+<ul>
+<li>病人靜息與睡眠心率較高、VT1 心率較低，達到 80% VT1 所需的活動量遠小於對照。</li>
+<li>姿勢性心搏過速、焦慮、發燒或症狀發作都可能讓心率持續升高 ≥20 分鐘。</li>
+<li>作者自己提到「cognitive exertion could have contributed」[2.4.1]。這時「運動 → HRV 下降」與「症狀惡化 → 心率上升且 HRV 下降」無法區分（共同原因或反向因果）。</li>
+</ul>
+<p><strong>其他設計問題</strong></p>
+<ul>
+<li><strong>夜間相對 HRV 以「個人最佳夜」為參考</strong>：
+<ul>
+<li>取 3–7 夜的最大值當分母，在數學上必然讓其他夜晚顯示「下降」（regression to the mean）。夜數越多，最大值越極端，下降幅度越大。</li>
+<li>各組夜數沒有報告。</li>
+<li>讀 Fig 4B [page 009]：對照組的相對下降中位數約 −10 至 −15%，病人約 −10 至 −23%，兩組分布高度重疊。正文 Fig 4 的敘述稱 &quot;only in patients&quot;，但沒有報告 group × condition 交互作用的檢定。</li>
+</ul>
+</li>
+<li><strong>沒有非運動日作為參照</strong>：Fig 4 只在運動日之間比較長短與強度，缺乏「同一人、沒有運動的夜晚」作為基準。</li>
+<li><strong>對照組不明確</strong>：健康對照的納入流程、是否也是門診病人、HRV 量測期間是否有工作或生活差異，都沒有說明。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>RMSSD 的信度</strong>：
+<ul>
+<li>單日間變異大，Firstbeat 5 分鐘平均的 test-retest 沒有報告。</li>
+<li>組間差 −8.8 ms（睡眠），只占病人中位數的約 27%，而個體間 IQR 寬達 24–47 ms。從 Fig 2A 的 dot plot [page 007] 看，兩組分布<strong>大幅重疊</strong>。即使差異是真的，HRV 也不可能在個人層次區分病人與對照。</li>
+</ul>
+</li>
+<li><strong>白天 HRV 的 SD</strong>（Fig 1C [page 005]）：p=0.0455 處於邊緣。對照有幾位 SD 20–30 的離群值；SD 會隨平均 RMSSD 等比例縮小，應改報變異係數（CV）。</li>
+<li><strong>Surrogate 與臨床結局</strong>：本篇所有結局都是 HRV，是生理替代指標，沒有症狀、功能或 PEM 發作的資料。</li>
+<li><strong>就算結果是真的，真實世界的用處有多大？</strong>
+<ul>
+<li>HRV 夜間下降可以作為個人「當天可能過度負荷」的回饋訊號。</li>
+<li>但它能否預測 PEM、用 HRV 引導 pacing 能否改善症狀或功能，本研究完全無法回答，需要前瞻性設計，最好是 RCT。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>MCID</strong>：文內沒有指定。群組層級的 RMSSD 沒有公認的臨床 MCID。運動科學在個人層級常用 smallest worthwhile change（約 0.5 × ln RMSSD 的個人日間 SD），但這不適用於組間比較 [推算]。</li>
+<li><strong>分類</strong>：
+<ul>
+<li><strong>睡眠 HRV</strong>：B −8.82（−16.58 to −1.06），<strong>IMPRECISE (+)</strong>。CI 下界是大差異，上界幾乎為 0。在配對子樣本中 p=0.052，結果脆弱。</li>
+<li><strong>進食、交通、其他活動 HRV</strong>：同樣是 IMPRECISE (+)，且未做多重比較校正。若把 26 組檢定做 Bonferroni 校正（α≈0.002），<strong>全部 HRV 差異都不顯著</strong> [自行計算]。</li>
+<li><strong>運動時 HRV</strong>：＋1.52（−1.07 to 4.11），屬 <strong>INCONCLUSIVE／NEUTRAL 邊界</strong>，而且兩組的運動強度不同（對照 HR 高 13 bpm），無法比較。</li>
+<li><strong>夜間 HRV 組別主效應 p=0.059</strong>：沒有報告效果量與 CI，<strong>無法分類</strong>。不能寫成「沒有差異」，也不能當作支持證據。</li>
+<li><strong>運動後恢復與夜間交互作用</strong>：全部只有 p 值，<strong>沒有效果量與 CI</strong>，屬嚴重報告缺漏。</li>
+</ul>
+</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>對照組 n=21，運動後分析中每個強度 × 時長格子的人數可能只有個位數到十幾人（Fig 4 讀圖：對照每格約 10–20 點）。</li>
+<li>在這種低 power 下仍然報告大量 p&lt;0.05，**效果量被高估（Type M error）**的風險高。後續研究若用本篇的效果量估算樣本數，會低估所需人數。</li>
+<li>配對子樣本的結果（睡眠 HRV p 從 0.027 變成 0.052）正好呈現這種脆弱性。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>本研究以描述性生理指標為主，沒有預先指定的臨床決策閾值，因此不執行正式 Bayesian 重分析。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ol>
+<li><strong>多重比較沒有校正</strong>：26 組活動檢定、Fig 3 的 24 時點 × 9 曲線組內比較，Bonferroni 的分母不明。</li>
+<li><strong>效果量缺失</strong>：Fig 3、Fig 4 的所有主效應與交互作用都只有 p 值。</li>
+<li><strong>正文、表格與 supplement 數字不一致</strong>：
+<ul>
+<li>「其他」活動心率：正文說顯著，Table 2 為 0.06，eTable 1 為 0.019。</li>
+<li>交通心率：Table 2 為 0.47，eTable 1 為 0.142。</li>
+<li>同一活動的 HR 與 HRV 病人 n 不同。</li>
+<li>男性比例 31.0% 與 35/121 的計算不符。</li>
+<li>eTable 1 交通心率「83.6 [78.0–9.2]」是打字錯誤。</li>
+</ul>
+</li>
+<li><strong>Fig 3 圖例的 n 誤導</strong>：三個強度面板都標 n=87／34／21，但 intense 面板不可能納入全部病人。</li>
+<li><strong>事後分組</strong>：mild 與 moderate 以 VO₂ 15 ml/kg/min 切點事後分組。正文說兩組「no differences observed」，卻又在討論中強調「most notably in the moderately impaired group」[4.2]，前後矛盾。</li>
+<li><strong>模型設定不明</strong>：混合模型的隨機效應結構、rank transform 後係數的解釋、「每人多天平均」的處理，都沒有充分描述，無法重現。</li>
+<li><strong>報告的 HRV 指標單一</strong>：只報 RMSSD，沒有 SDNN、頻域指標或 HR 校正後的 HRV，無法判斷差異是否只是心率差異的反映。</li>
+<li><strong>樣本流失</strong>：預印本 127 人、正式版 121 人；配戴不足天數的人數；被剔除的資料片段，都沒有說明。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>有 interaction p？</th>
+<th>與其他研究一致？</th>
+<th>事前指定？</th>
+<th>生物機轉合理？</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mild vs moderate impaired（VO₂ 15 ml/kg/min）</td>
+<td>沒有（只說兩組無差異）</td>
+<td>無可比較資料</td>
+<td>否，作者自稱 exploratory post hoc</td>
+<td>15 ml/kg/min 是「日常活動需求」的粗略推論，切點任意</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>性別（eFig 1B：病人女性 HRV 較低，p=0.0243）</td>
+<td>沒有</td>
+<td>HRV 性別差異的既有文獻方向不一致</td>
+<td>否</td>
+<td>可能</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>年齡 × 組別（eFig 1A）</td>
+<td>沒有正式檢定</td>
+<td>—</td>
+<td>否</td>
+<td>合理</td>
+<td><strong>低</strong>，但值得注意：組間差可能只存在於年輕族群</td>
+</tr>
+<tr>
+<td>運動強度 × 時長（病人夜間 HRV）</td>
+<td>有，P_int 0.010／0.018</td>
+<td>與 ME/CFS 運動後 HRV 文獻方向一致</td>
+<td>部分</td>
+<td>合理</td>
+<td><strong>低到中</strong>：沒有非運動日參照，存在「最佳夜」分母假象與自我選擇</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li>🚩 <strong>標題、摘要結論推論 PEM，但全文沒有任何 PEM 或症狀資料</strong></li>
+<li>🚩 預印本 127 人 → 正式版 121 人，排除原因未說明</li>
+<li>🚩 對照僅 21 人，其中 57% 的 VT1 用 75% 年齡預測最大心率推估（實測中位數 0.80），造成差異性誤分類</li>
+<li>🚩 宣稱「age- and sex-matched」，實際性別與 BMI 並未配對</li>
+<li>🚩 心肺適能、BMI、藥物、心率沒有校正</li>
+<li>🚩 運動後時間與時鐘時間、睡眠完全混淆（Fig 3 第 1 小時三組重疊）</li>
+<li>🚩 夜間相對 HRV 用「最佳夜」作分母，存在數學假象</li>
+<li>🚩 26 組活動檢定未校正；Fig 3 有大量組內比較</li>
+<li>🚩 運動後與夜間分析沒有任何效果量或 CI</li>
+<li>🚩 配對敏感度分析中睡眠 HRV p=0.052，正文卻寫「similar results」</li>
+<li>🚩 正文、Table 2、eTable 的 p 值與 n 不一致；男性比例計算錯誤</li>
+<li>🚩 VT1 被描述成有氧／無氧分界，屬生理學錯誤</li>
+<li>🚩 從研究級 ECG 貼片外推到 Garmin、Fitbit</li>
+<li>🚩 資料來源診所提供同類臨床服務，機構利益未討論</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>去適能與體組成，而非疾病特異的自律神經失調</strong>
+<ul>
+<li>支持：VO₂ at VT1 相差 9.4 ml/kg/min、BMI 較高；配對 BMI 後睡眠 HRV p=0.052。</li>
+<li>反對：作者團隊 2026 年臥床研究顯示肌肉表現不同於去適能。但那是肌肉層面的研究，不能直接推及 HRV。</li>
+</ul>
+</li>
+<li><strong>「延遲恢復」其實是時鐘時間或睡眠效應</strong>
+<ul>
+<li>支持：Fig 3 第 1 小時三組 HRV 相近，差異在 4–16 小時（睡眠時段）擴大；作者承認沒有控制運動時段。</li>
+<li>反對：配對子樣本中，對照 5 h、病人 10 h 才顯著上升，時間差可能不完全由時段解釋。但沒有時段資料就無法判定。</li>
+</ul>
+</li>
+<li><strong>反向因果：症狀惡化 → 心率上升且 HRV 下降，被誤歸為「運動後 HRV 下降」</strong>
+<ul>
+<li>支持：「運動」以心率持續 ≥20 分鐘定義；病人有姿勢性心搏過速；作者承認認知負荷可能是原因。</li>
+<li>反對：多數片段附有日誌註記（但沒有量化比例）。</li>
+</ul>
+</li>
+<li><strong>藥物效應</strong>
+<ul>
+<li>支持：POTS 病人常用 β-blocker 或 ivabradine，可能改變心率與 RMSSD 的關係。</li>
+<li>反對：沒有資料，方向不定。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>低</strong></li>
+<li><strong>可以採用的條件</strong>：
+<ul>
+<li>作為「long COVID 輕中度病人在群組層級，夜間與部分日常 RMSSD 可能偏低」的<strong>假說產生型描述</strong>。</li>
+<li>作為臨床上用穿戴式 ECG 觀察個人 HRV 型態的<strong>可行性證據</strong>：121 人中位 3–7 天的資料可以收集。</li>
+</ul>
+</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>以 VT1 作為經過驗證的 PEM 閾值。</li>
+<li>以 HRV 診斷 long COVID 或分級。</li>
+<li>以本研究支持「HRV 引導 pacing 可預防 PEM」。</li>
+<li>外推到消費級 PPG 手錶。</li>
+</ul>
+</li>
+<li><strong>要改變判斷，最需要的 3 項改進</strong>：
+<ol>
+<li><strong>前瞻性設計並同步測量 PEM</strong>，例如 DSQ-PEM 或每日症狀量表，檢驗 HRV 下降能否預測 24–72 小時後的症狀惡化。</li>
+<li><strong>以運動日 vs 非運動日、同一時段的個人內比較為主分析</strong>，並校正時鐘時間、睡眠、心率、藥物與 VO₂。</li>
+<li><strong>擴大並真正配對對照組</strong>（含適能配對或 sedentary 對照），全數做 CPET 實測 VT1；預先登錄主要結局並報告效果量與 CI。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：長新冠病人在部分情境下 HRV 偏低，但本研究無法證明 VT1 是誘發 PEM 的閾值，也無法證明 HRV 能預防 PEM。</li>
+</ul>
+<hr />
+<h3>效果量整理表（臨床研究格式）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組（LC）</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>睡眠 RMSSD</td>
+<td>32.6 ms</td>
+<td>45.2 ms</td>
+<td>B −8.82 ms</td>
+<td>−16.58 to −1.06</td>
+<td>−8.8 ms</td>
+<td>未定義</td>
+<td>IMPRECISE (+)，配對後 p=0.052</td>
+<td>群組差異；個體分布大幅重疊</td>
+</tr>
+<tr>
+<td>進食 RMSSD</td>
+<td>22.5</td>
+<td>29.4</td>
+<td>−6.19</td>
+<td>−10.45 to −1.92</td>
+<td>−6.2</td>
+<td>未定義</td>
+<td>IMPRECISE (+)，未校正多重比較</td>
+<td>有限</td>
+</tr>
+<tr>
+<td>交通 RMSSD</td>
+<td>22.4</td>
+<td>29.6</td>
+<td>−6.63</td>
+<td>−11.38 to −1.88</td>
+<td>−6.6</td>
+<td>未定義</td>
+<td>IMPRECISE (+)</td>
+<td>有限</td>
+</tr>
+<tr>
+<td>其他 RMSSD</td>
+<td>24.2</td>
+<td>32.2</td>
+<td>−5.82</td>
+<td>−10.50 to −1.14</td>
+<td>−5.8</td>
+<td>未定義</td>
+<td>IMPRECISE (+)</td>
+<td>雜類，解讀困難</td>
+</tr>
+<tr>
+<td>運動 RMSSD</td>
+<td>13.4</td>
+<td>12.4</td>
+<td>＋1.52</td>
+<td>−1.07 to 4.11</td>
+<td>＋1.5</td>
+<td>未定義</td>
+<td>INCONCLUSIVE（強度不同，無法比較）</td>
+<td>無</td>
+</tr>
+<tr>
+<td>睡眠 HR</td>
+<td>63.8 bpm</td>
+<td>55.4 bpm</td>
+<td>＋5.21</td>
+<td>1.49 to 8.92</td>
+<td>＋5.2</td>
+<td>未定義</td>
+<td>IMPRECISE (+)</td>
+<td>可能部分解釋 RMSSD 差異</td>
+</tr>
+<tr>
+<td>運動後 24 h HRV、夜間 HRV 交互作用</td>
+<td>—</td>
+<td>—</td>
+<td>未報告</td>
+<td>未報告</td>
+<td>—</td>
+<td>—</td>
+<td>無法分類（缺效果量）</td>
+<td>嚴重報告缺漏</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>Sources</strong></p>
+<ul>
+<li><a href="https://link.springer.com/article/10.1007/s40279-026-02487-4">Springer: s40279-026-02487-4</a></li>
+<li><a href="https://www.medrxiv.org/content/10.1101/2025.03.18.25320115.full.pdf">medRxiv preprint 10.1101/2025.03.18.25320115</a></li>
+<li><a href="https://vu.nl/en/news/2026/muscle-problems-in-post-covid-and-me-cfs-are-not-caused-by-prolonged-inactivity">VU news 2026: muscle problems in post-COVID and ME/CFS not caused by inactivity</a></li>
+<li><a href="https://link.springer.com/article/10.1038/s41467-023-44432-3">Nature Communications 2024 (s41467-023-44432-3)</a></li>
+<li><a href="https://research.vu.nl/en/publications/explaining-fatigue-and-post-exertional-malaise-in-long-covid-and-/">VU research portal: Explaining fatigue and PEM in long COVID</a></li>
+<li><a href="https://www.springer.com/40279/">Sports Medicine journal page (Springer)</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：observational  ·  產出時間：2026-12-06 18:33 CST</footer>
+</main>
+</body>
+</html>
