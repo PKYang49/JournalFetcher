@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial.</h1>
+<h1>ACASA-TAVI 批判性評讀報告</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial</li>
+<li><strong>期刊</strong>：JAMA 2026;336(21):1922-1931；DOI: 10.1001/jama.2026.17036；PMID 42669043</li>
+<li><strong>線上發表</strong>：2026-08-30，與 ESC Congress 2026（Munich）同步發表 [文內]</li>
+<li><strong>文章類型（路由結果）</strong>：RCT（研究者發起、多中心、PROBE 設計：前瞻性、隨機、開放標籤、終點盲性判定）。採 co-primary 設計：療效終點檢定 superiority，安全性終點檢定 non-inferiority。依 SKILL-A 主流程加 A1 的非劣性子模組評讀。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Øyvind H. Lie（MD, PhD, MSc），Oslo University Hospital Rikshospitalet 心臟科介入心臟學資深主治醫師 [外部: OUS research group page; HCPLive]。他在 OUH 研究群組頁列出的 2023–2025 年發表以 arrhythmogenic cardiomyopathy、冠狀動脈栓塞為主，沒有列出 HALT 相關研究 [外部: OUS research page]。也就是說，他在 TAVI 抗血栓領域的系統性臨床試驗經驗主要就是這個試驗。</li>
+<li><strong>團隊構成</strong>：概念與設計由 Aaberge、Lunde、Bendz、Lie 負責；統計分析由 Eek、Cunen、Bendz 負責 [文內 Author Contributions]。Cunen 是 Oslo Centre for Biostatistics 的試驗統計師，SAP 上有其簽名 [SAP p.2]。</li>
+<li><strong>作者立場史</strong>：Lie 在 2023 年挪威 <em>Hjerteforum</em> 撰文說明 ACASA-TAVI 的立論，主張以抗凝預防 HALT [外部: Legeforeningen Hjerteforum 1-2023]。Protocol 寫明「依其他適應症的 DOAC 資料，DOAC 單一療法不太可能劣於 ASA」[Protocol p.24]，ethics 段寫「若假說正確，一半病人會被分到 superior treatment」[Protocol p.60]。研究團隊事前就有明確的方向性預期，詮釋上有確認偏差風險。</li>
+<li><strong>終點判定的獨立性（重要）</strong>：Endpoint Adjudication Committee 由 Broch（臨床事件）、Eek（valvular cardiac CT）、Beitnes（心超）組成，三人都是共同作者，也都是 OUH 同科成員 [Protocol p.59]。其中 Eek 同時列在「Statistical analysis」與「Drafting of the manuscript」[文內]。Protocol 規定「One investigator will perform all analyses」，CT 判讀只報告 intra-observer variability，沒有 inter-observer agreement [Protocol p.37]。判讀時雖然盲化，但「核心實驗室」實際上就是研究團隊內部的單一判讀者。</li>
+<li><strong>利益揭露</strong>：Lie 接受 Edwards Lifesciences、Medtronic、Abbott 的個人費用（三家都是 TAVI 瓣膜廠商）；Herstad 接受 Abbott 講師費；Beitnes、Broch 接受 AstraZeneca、Pfizer、Bayer、BI 等講者費。資金來自南東挪威衛生局的公共研究補助 [文內]。
+<ul>
+<li><strong>評估</strong>：資助者不是 NOAC 廠商，屬公共資金，產業直接影響低。瓣膜廠商顧問關係與「DOAC 或 ASA」的比較方向沒有直接利害衝突。Protocol 曾寫「will not apply for funding from industry outside of provided tablets」[Protocol p.61]，但正文沒有交代藥品是否由廠商提供 [限制：無法確認]。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received date</strong>：[markdown 未保留]。<strong>Accepted</strong>：2026-08-05 [文內]。</li>
+<li><strong>審查速度推論</strong>：SAP 簽署與資料庫鎖定都在 2026-07-03 [SAP p.2；Lock Approval Form]，可推得從資料鎖定到 JAMA 接受最多約 33 天，到線上發表約 58 天 [推論]。這符合「學會會議同步發表」的快速審查模式。</li>
+<li><strong>JAMA 平均審查天數</strong>：[無法取得]</li>
+<li><strong>期刊屬性</strong>：JAMA，Journal Impact Factor 65.4 [外部: JAMA About page；年份標示來自第三方彙整，未經 Clarivate 直接確認]，Q1。本篇是 Original Investigation，非邀稿。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>TAVI 每年全球超過 20 萬例，適應症正往較年輕、低風險族群擴展，瓣膜耐久性的重要性隨之上升。</li>
+<li>HALT（hypoattenuated leaflet thickening，CT 上的瓣葉低密度增厚）發生率 12–38%。觀察性資料顯示 HALT 與 TIA、中風、血流動力學惡化、死亡相關。</li>
+<li>抗凝可以預防並逆轉 HALT。</li>
+<li>現行指引對沒有其他抗凝適應症的病人建議單一抗血小板治療（SAPT），並把常規口服抗凝列為 Class III。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：過去的 RCT（如 GALILEO、ATLANTIS）比較的是「抗凝 ± 抗血小板」的各種組合，沒有直接比較 NOAC 單一療法與抗血小板單一療法。</li>
+<li><strong>Research question</strong>：在沒有其他抗凝或抗血小板適應症、成功接受 TAVI 的 65–80 歲病人中，12 個月 anti-Xa NOAC 單一療法是否比 ASA 單一療法更能預防 HALT，同時在出血、血栓栓塞與死亡的複合終點上不劣於 ASA？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：65–80 歲、因嚴重 AS 成功接受 TAVI（VARC-3 定義）、沒有慣常的抗凝或抗血小板適應症者。可納入 bicuspid 與 valve-in-valve。挪威 3 家中心，篩檢 1983 人，隨機 360 人（18.2%）。</li>
+<li><strong>I</strong>：anti-Xa NOAC 標準劑量，依仿單減量。由醫師與病人共同選藥：apixaban 51%、edoxaban 41%、rivaroxaban 8%。TAVI 後 72 小時內開始，治療 12 個月後改為終生 ASA。</li>
+<li><strong>C</strong>：ASA 75 mg 終生；ASA 不耐受或入組前已用 clopidogrel 者可改用 clopidogrel（11 人）。</li>
+<li><strong>O</strong>：
+<ul>
+<li>Co-primary 療效終點：12 個月 4D cardiac CT 上的 HALT，以 composite strategy 處理死亡（死亡計為 HALT）。</li>
+<li>Co-primary 安全終點：12 個月內 VARC-3 type 1–4 出血、MI、任何原因中風、全死因死亡的複合終點。</li>
+<li>次要終點：clinical efficacy composite、各組成、hemodynamic valve deterioration（HVD）stage 2–3、加入 TIA 的擴大安全終點、AE/SAE。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>隨機化</strong>：Viedoc 中央 web 系統，balanced permuted block，未分層，有分派隱藏 [文內]。</li>
+<li><strong>致盲</strong>：病人與臨床醫師未盲。CT 與心超判讀者盲化，臨床事件由研究護理師依病歷與訪談填 CRF 後交盲化委員會判定 [Protocol p.53]。</li>
+<li><strong>統計</strong>：
+<ul>
+<li>療效：未調整 logistic 模型，以 g-computation 推估 RR，delta method 求 CI。</li>
+<li>安全：調整 7 個基線共變量的 logistic 模型，g-computation 推估 RD。</li>
+<li>缺失資料以 MICE 處理。</li>
+<li>採 ICH E9(R1) estimand 架構，主分析為 treatment policy。</li>
+<li>兩個 null hypothesis 都被拒絕才宣稱成功，不做 multiplicity 校正 [文內；SAP §2.3]。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">NOAC</th>
+<th style="text-align:right">ASA</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HALT</strong>（hypoattenuated leaflet thickening）：12 個月 CT 上至少一片瓣葉低密度增厚，影像替代指標</td>
+<td style="text-align:right"><strong>27/167（16.2%）</strong></td>
+<td style="text-align:right"><strong>48/168（28.6%）</strong></td>
+<td style="text-align:right">RR <strong>0.55（0.37–0.82）</strong></td>
+<td style="text-align:right">.004</td>
+<td>相對降低約 45%；表中比例是有 CT 者的觀察值，RR 已把死亡計入並做插補</td>
+</tr>
+<tr>
+<td>HALT（hypothetical strategy：死亡改以插補處理）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">RR 0.61（0.40–0.92）；RD <strong>−12.1%</strong>（−21.1 to −3.2）</td>
+<td style="text-align:right">未報告</td>
+<td>不把 ASA 組 10 例死亡當成 HALT 後，效果略縮小但仍顯著</td>
+</tr>
+<tr>
+<td><strong>HALT grade ≥3</strong>：瓣葉受累 &gt;50%</td>
+<td style="text-align:right"><strong>1</strong></td>
+<td style="text-align:right"><strong>15</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>重度 HALT 差距最大（約 0.6% vs 8.9% [自行計算]）；grade 1 兩組相近</td>
+</tr>
+<tr>
+<td><strong>主要安全複合終點</strong>：VARC-3 出血、MI、中風、全死因死亡</td>
+<td style="text-align:right"><strong>13/174（7.5%）</strong></td>
+<td style="text-align:right"><strong>19/180（10.6%）</strong></td>
+<td style="text-align:right">RD <strong>−3.3%</strong>（−9.5 to 2.8）</td>
+<td style="text-align:right">NI &lt;.001</td>
+<td>事前 margin 11.9% 下達非劣性；差異主要來自死亡</td>
+</tr>
+<tr>
+<td><strong>全死因死亡</strong>（探索性）</td>
+<td style="text-align:right"><strong>2/180（1.1%）</strong></td>
+<td style="text-align:right"><strong>10/180（5.6%）</strong></td>
+<td style="text-align:right">RD −4.4%（−8.9 to −0.6）；RR 0.20（0.05–0.84）</td>
+<td style="text-align:right">未報告</td>
+<td>只有 12 個事件，CI 上界貼近 0，作者自己也標為 exploratory</td>
+</tr>
+<tr>
+<td><strong>VARC-3 出血</strong>（任何等級）</td>
+<td style="text-align:right">4/176（2.3%）</td>
+<td style="text-align:right">7/176（4.0%）</td>
+<td style="text-align:right">RD −1.7%（−5.8 to 2.2）</td>
+<td style="text-align:right">未報告</td>
+<td>沒有明確組間差異；type 3–4 出血 0 vs 4 例</td>
+</tr>
+<tr>
+<td><strong>血栓栓塞事件</strong>（中風 + MI）</td>
+<td style="text-align:right">7/173（4.0%）</td>
+<td style="text-align:right">5/175（2.9%）</td>
+<td style="text-align:right">RD +1.1%（−3.0 to 5.3）</td>
+<td style="text-align:right">未報告</td>
+<td>數值上 NOAC 略多（中風 5 vs 3），CI 寬</td>
+</tr>
+<tr>
+<td><strong>擴大安全終點</strong>（再加入 TIA）</td>
+<td style="text-align:right">19/174（10.9%）</td>
+<td style="text-align:right">21/180（11.7%）</td>
+<td style="text-align:right">RD −0.7%（−7.5 to 6.0）</td>
+<td style="text-align:right">未報告</td>
+<td>加入 TIA（6 vs 4）後兩組幾乎相同</td>
+</tr>
+<tr>
+<td><strong>HVD stage 2–3</strong>（hemodynamic valve deterioration）：心超上中度以上血流動力學惡化，不是臨床瓣膜衰敗</td>
+<td style="text-align:right">21/167（12.6%）</td>
+<td style="text-align:right">25/168（14.9%）</td>
+<td style="text-align:right">RR 0.71（0.44–1.15）；RD −5.7%（−13.6 to 2.2）</td>
+<td style="text-align:right">未報告</td>
+<td>沒有明確差異；stage 3 兩組皆 0</td>
+</tr>
+<tr>
+<td><strong>Clinical efficacy composite</strong>：存活、無中風、無瓣膜相關住院、KCCQ 未惡化的比例</td>
+<td style="text-align:right">130/169（76.9%）</td>
+<td style="text-align:right">128/178（71.9%）</td>
+<td style="text-align:right">RD +5.0%（−4.3 to 14.3）</td>
+<td style="text-align:right">未報告</td>
+<td>數值偏 NOAC，但 CI 跨越 0</td>
+</tr>
+<tr>
+<td><strong>SAE</strong>：至少 1 件嚴重不良事件的人數</td>
+<td style="text-align:right">64（35.6%）</td>
+<td style="text-align:right">75（41.7%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>數值上 ASA 較多</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充重點：</p>
+<ul>
+<li><strong>死因組成</strong>：ASA 組 10 例死亡中有 3 例被歸為瓣膜相關，分別是二尖瓣心內膜炎、主動脈瓣血栓栓塞造成急性冠狀動脈阻塞（屍檢確認）、4D-CT 確認的 TAVI 瓣膜血栓；另 1 例腦出血、3 例「在家被發現死亡」原因不明 [Supplement eTable 4]。NOAC 組 2 例都是心因性猝死。</li>
+<li><strong>治療偏離</strong>：47 人有治療偏離，兩組各 18 人交叉。ASA→NOAC 的 18 人全部是新發心房顫動或撲動，等於 ASA 組 10% 在追蹤期間暴露到抗凝。NOAC→ASA 的原因包括 PCI 4 人、出血或貧血 6 人、amaurosis fugax 2 人等 [Supplement eTable 2]。</li>
+<li><strong>缺失資料不對稱</strong>：HALT 缺失 NOAC 11 人 vs ASA 2 人（NOAC 組 7 人自願退出）；安全終點缺失 NOAC 6 人 vs ASA 0 人 [文內 Figure 1、Table 2]。</li>
+<li><strong>圖表與計數</strong>：
+<ul>
+<li>[Figure 2A 圖像] 柱狀圖顯示的是含插補與死亡計入後的比例，約 32.5% vs 18%，和摘要的 28.6% vs 16.2% 不同。後者是只計有 CT 者的觀察比例，讀者容易混淆。縱軸從 0 開始，沒有誇大。</li>
+<li>[Figure 2C 圖像] 點估計 −3.3%，CI 上界 2.8% 落在事後 3.7% margin 線左側，離事前 11.9% margin 很遠。</li>
+<li>[Figure 1 圖像] 流程圖中 NOAC「11 did not complete」，但療效分析缺失 11 + 死亡 2 = 13 人（多出 protocol nonadherence 1 與 CT 無法判讀 1），和摘要寫的「336 completed（168 in each group）」在算術上不完全一致，屬小型報告瑕疵。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：NOAC 單一療法讓 HALT 減少約一半，尤其是 grade ≥2 的 HALT，且安全終點非劣。作者認為這挑戰了指引的 Class III 建議，因為該建議來自「抗凝 + 抗血小板」合併治療的試驗。</li>
+<li><strong>與既有文獻</strong>：HALT 降幅與既往報告一致；死亡率方向與 GALILEO、ATLANTIS 的合併治療資料「形成強烈對比」。作者以「合併 vs 單一療法」解釋差異。</li>
+<li><strong>作者列出的限制</strong>：
+<ol>
+<li>只納入較年輕族群，不能外推到高齡者；</li>
+<li>開放標籤可能影響行為與事件報告；</li>
+<li>安全複合終點混合出血與血栓；</li>
+<li>安全事件率低，導致 margin 過大。</li>
+</ol>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>作者承認 margin 過寬，但仍以「robust to alternative strategies」支撐非劣性。這只在對照寬鬆的 11.9% margin 時成立。若改用作者自己提出的事後 3.7% margin，worst-case 插補與 composite-strategy 的敏感度分析 CI 上界（6.2%、6.8%）都超過 3.7%（見 C4）。</li>
+<li>結論寫「anticoagulation therapy can be beneficial after TAVI」，用了臨床效益語言，但支撐它的只有影像替代終點，臨床終點都不顯著，已超出數據支持範圍。</li>
+<li>未討論 NOAC 停藥後 HALT 是否反彈（NOTION-4 正是這樣的結果）。也未討論單一 CT 判讀者、判讀者兼統計作者的問題，以及 protocol 到 SAP 之間的多項變更。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>
+<p><strong>JAMA Comment &amp; Response（Rahman Shah, MD；JAMA 2026-12-03；doi:10.1001/jama.2026.23090）</strong>[外部: JAMA Comment &amp; Response 全文]：</p>
+<ol>
+<li>NOTION-4 中 3 個月 DOAC 的 HALT 降低效果在 1 年時消失，ACASA-TAVI 作者沒有處理停藥後效果能否持續的問題；</li>
+<li>各試驗都顯示 DOAC 降低 HALT，但都沒有伴隨臨床事件減少，效益停留在影像；</li>
+<li>NOTION-4、GALILEO-4D、ATLANTIS 與 Cochrane network meta-analysis 都提示抗凝可能有害；ACASA-TAVI 的樣本數是依 HALT 計算，臨床結局 underpowered，不能排除 type II error。</li>
+</ol>
+<p>因此他主張抗血小板治療仍是首選。作者回覆內容 [無法取得全文]（擷取結果只含來函）。</p>
+</li>
+<li>
+<p><strong>ESC 2026 討論人 Stephan Windecker</strong>（來源為新聞報導，非 editorial）[外部: TCTMD]：安全事件數很少、CI 寬，同時相容於利益與傷害；整體證據「overall nonconclusive」；SAPT 仍是預設策略；不建議常規篩檢 HALT。報導也引述 Lie 本人的說法：事前 non-inferiority margin「way too lenient」。</p>
+</li>
+<li>
+<p><strong>同期對照試驗 NOTION-4</strong>（JACC，n=352，中位年齡 79.6 歲，3 個月 DOAC 後改 SAPT）[外部: TCTMD]：</p>
+<ul>
+<li>HALT 3 個月 12.1% vs 31.8%，1 年 28.3% vs 32.2%（差異消失）；</li>
+<li>死亡、中風或重大出血 8.2% vs 2.3%（不利 DOAC）。</li>
+</ul>
+</li>
+<li>
+<p>同期 JAMA editorial：搜尋未發現 [無法取得]。</p>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可考慮採用的情境</strong>：
+<ul>
+<li>65–80 歲、成功 TAVI、出血風險低、沒有其他抗栓適應症的病人，若追蹤 CT 已發現 HALT（尤其 grade ≥2）或合併 RLM、梯度上升，以 NOAC 治療 HALT 本來就是可接受的做法。</li>
+<li>本試驗補充的是：在此族群中，12 個月 NOAC 單一療法的短期出血風險看起來不高。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>以「預防 HALT」為目的，對所有 TAVI 病人常規使用 NOAC；</li>
+<li>80 歲以上、虛弱、高出血風險（eTable 1 中沒有任何病人被歸為 frail）、近期 PCI 或需要抗血小板者；</li>
+<li>使用 rivaroxaban 者（只佔 8%，資料不足）。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>維持 SAPT 作為預設，不因本試驗改成常規 NOAC。</li>
+<li>不要被「死亡率 5.6% vs 1.1%」說服。該數字來自 12 個事件，且和 NOTION-4、GALILEO 方向相反，應視為假說。</li>
+<li>對已出現 HALT 合併血流動力學惡化的年輕 TAVI 病人，可依本試驗的安全訊號，較放心地使用 12 個月 anti-Xa NOAC 單一療法治療，並安排停藥後 CT 或心超追蹤是否復發。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>對「NOAC 降低 12 個月 HALT」：<strong>中至強</strong>。隨機、盲化判讀、效果在 worst-case 下仍成立。</li>
+<li>對「NOAC 單一療法臨床上安全且有益」：<strong>弱</strong>。margin 寬鬆、事件少、事後重設 margin、敏感度分析不穩、結果和其他試驗相矛盾。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li>
+<p><strong>樣本數估算</strong>：</p>
+<ul>
+<li>療效假設 ASA 組 HALT 20%、RR 0.50；安全假設 ASA 34% vs NOAC 31%，事前 margin 為 35% 相對值，換算絕對 11.9%。估算 n=310，加 10–15% 流失後收 360 人 [Protocol p.52]。</li>
+<li>SAP 揭露 protocol 的療效樣本數<strong>誤用單尾 5%</strong>，實際 power 只有 76%。這個錯誤在進入 end-of-trial 時才發現，無法再補收 [SAP §6]。</li>
+<li>結果是 HALT 實際發生率較高（盲性彙總 22%，計入死亡後 25%），power 反而足夠；安全事件率只有 9%，遠低於假設的 32.5%，使得 11.9% 的 margin 在相對尺度上變得極寬 [SAP §7.3]。</li>
+</ul>
+</li>
+<li>
+<p><strong>分派隱藏</strong>：中央 web 系統，permuted block，未分層 [文內]，屬充分。</p>
+</li>
+<li>
+<p><strong>致盲</strong>：PROBE。CT 由一位判讀者讀取去識別化、去日期的影像，只在判讀不確定時找第二位 [Protocol p.54]。未報告 inter-reader κ [限制]。</p>
+</li>
+<li>
+<p><strong>Estimand 與 protocol 的偏離（關鍵）</strong>：</p>
+<ul>
+<li>Protocol 規定安全終點以 <strong>per-protocol 族群</strong>做非劣性檢定 [Protocol p.55, v2.5 p.56]。SAP 依 ICH E9(R1) 改為 <strong>treatment policy（相當於 ITT）</strong> 並取消 PP 族群 [SAP §5]。</li>
+<li>SAP 自己承認 treatment policy 在非劣性設計下「could be considered non-conservative」[SAP §1.1.2]。</li>
+<li>替代的敏感度分析是 principal stratification（排除 55 名偏離者，剩 305 人、22 個事件）與 composite strategy（偏離計為失敗）。</li>
+</ul>
+</li>
+<li>
+<p><strong>其他 protocol → SAP 變更</strong>：</p>
+<ul>
+<li>統計方法由 chi-square 改為 logistic + g-computation；</li>
+<li>安全分析由未調整改為調整 7 個共變量；</li>
+<li>缺失資料由固定比例 hot-deck 改為 MICE；</li>
+<li>key secondary endpoints 由階層檢定改為只報估計值；</li>
+<li>HVD 由 exploratory 升為 secondary；</li>
+<li>新增「含 TIA 的安全複合終點」[SAP §5]。</li>
+</ul>
+<p>SAP 在 2026-07-03 簽署，聲明簽署時未接觸非盲結果 [SAP p.2]，但當時已經知道盲性的彙總事件率（安全 9%、HALT 22%）[SAP §7.3]。這些決定理論上不受組別資訊影響，但部分選擇（例如是否調整、插補模型）是在已知整體事件率下做的。</p>
+</li>
+<li>
+<p><strong>多重比較</strong>：兩個 null 都需拒絕，邏輯上等同 intersection-union test，不需額外校正，處理合理。次要終點未校正，作者也已註明。</p>
+</li>
+<li>
+<p><strong>缺失資料處理</strong>：療效插補模型的共變量用 blinded Lasso 選出（BMI、Na、K、ALT、TG、albumin、bilirubin），刻意不放治療組別「以保守」[SAP §4.2.3]。這種做法在兩組缺失比例懸殊（11 vs 2）時，會讓 NOAC 組缺失者以全體平均插補，方向偏向 null，屬可接受。</p>
+</li>
+<li>
+<p><strong>比例風險假設</strong>：不適用，終點為二元。</p>
+</li>
+<li>
+<p><strong>A1 非劣性子模組</strong>：</p>
+<ul>
+<li><strong>Margin 的依據</strong>：ASA 沒有 placebo 對照試驗，無法用 effect-preservation 法訂 margin，只能訴諸臨床判斷 [Protocol p.52]。JAMA Users' Guide 指出 margin 應以標準治療的最小可信效益與保留比例來訂，否則容易得出不當的非劣性結論 [參考: jug120004_2605_2611.md Box 1 與 &quot;Did the Investigators Guard Against an Unwarranted Conclusion of Noninferiority?&quot; 節]。本試驗 11.9% 的絕對 margin，對照實際 10.6% 的 ASA 事件率，相當於容許<strong>相對增加 112%</strong> [自行計算]，臨床上難以接受。</li>
+<li><strong>Active comparator 劑量</strong>：ASA 75 mg 是標準劑量，合理。</li>
+<li><strong>ITT 與 PP 並報</strong>：已有 principal stratification 替代 PP，RD −4.8%（−10.6 to 1.1）。</li>
+<li><strong>觀察差異相對 margin 的意義</strong>：見 C1。</li>
+</ul>
+</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題：HALT 作為療效主要終點的效度。</strong> 文內 Introduction 自己承認「there is uncertainty about the causal role of subclinical leaflet thrombosis and poor outcomes」。抗凝讓 HALT 減少的機轉幾乎是同義反覆：HALT 本身就是血栓，抗凝能抑制血栓。真正需要證明的是 HALT 減少能轉成耐久性或臨床效益。<strong>風險方向</strong>：高估臨床價值。<strong>需要什麼才放心</strong>：5 年與 10 年 MACE、bioprosthetic valve failure 的資料。這部分 protocol 已預先規劃，但 n=360 的 power 有限。</li>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>Anti-Xa 抑制瓣葉 sinus 低流速區的纖維蛋白血栓；</li>
+<li>減少重度 HALT 可能延緩纖維化與 SVD；</li>
+<li>ASA 組有 1 例屍檢確認瓣膜血栓栓塞、1 例 CT 確認瓣膜血栓致死 [Supplement eTable 4]，提供「瓣膜血栓→臨床事件」的個案級支持。</li>
+</ol>
+</li>
+<li><strong>可疑的敘事跳躍</strong>：
+<ol>
+<li>從 HALT 減少跳到結論「anticoagulation therapy can be beneficial」（Conclusions）。</li>
+<li>把死亡差異以「單一 vs 合併療法」解釋成與 GALILEO 的「stark contrast」，但 NOTION-4 同樣是單一 DOAC 後接 SAPT，死亡方向仍相反 [外部: TCTMD]。</li>
+<li>Discussion 只強調「life-threatening and lethal bleeding only occurring in ASA group」，但只有 4 個事件，其中 1 例是 TAVI 前就存在的出血風險或疾病相關狀況，無法判定 [Supplement eTable 5 僅列出血部位]。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>選樣</strong>：1983 人中只有 360 人（18%）入組。931 人因 &gt;80 歲排除，436 人因已有抗凝或抗血小板適應症排除 [Figure 1 圖像]。受試者沒有任何 frail，EuroSCORE II 中位數 1.7–1.8 [Table 1；eTable 1]，是相當健康的族群。</li>
+<li><strong>基線不平衡</strong>：女性 41.7% vs 32.8%、CAD 17.2% vs 28.9%、糖尿病 31.1% vs 23.9%、COPD 16.7% vs 10.0% [Table 1]。ASA 組 CAD 較多，可能讓 ASA 組 MI 或心因性死亡較多，偏向有利 NOAC 的安全結果；事後調整分析的結果相近 [eTable 3]。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：不適用（研究對象是 TAVI 術後病人）。</li>
+<li><strong>65–80 歲、低風險、沒有其他適應症的 TAVI 病人</strong>：HALT 效果可外推；安全結論只能有條件外推（挪威 3 家中心、以白人為主 [推論]、balloon-expandable 佔 72%）。</li>
+<li><strong>&gt;80 歲、frail、高出血風險、亞洲族群</strong>：不應外推。出血風險與 NOTION-4 的高齡族群較接近，而 NOTION-4 的安全結果不利 DOAC。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li><strong>分派隱藏、隨機化</strong>：充分。</li>
+<li><strong>致盲</strong>：開放標籤。HALT 是影像終點且判讀盲化，受影響低。輕度出血（type 1）需要「medical evaluation」才算，open-label 下服用 NOAC 者可能更傾向就醫，這個偏差方向不利 NOAC（作者在 protocol 中也這樣論證）[Protocol p.27]；死亡則不受影響。</li>
+<li><strong>提早停止</strong>：沒有，也沒有 interim efficacy analysis [SAP §4.7]。</li>
+<li><strong>對照組適當性（Gyawali）</strong>：ASA 單一療法正是現行 SoC，屬適當對照。</li>
+<li><strong>Crossover</strong>：ASA 組 10% 因新發 AF 交叉到抗凝，會稀釋 HALT 差異（偏向 null，使療效估計保守）。但在非劣性安全終點上，treatment policy 加上雙向交叉會讓兩組趨同，偏向宣稱非劣性。</li>
+<li><strong>最可能造成偏差的設計點</strong>：
+<ol>
+<li><strong>安全複合終點的組成</strong>：NOAC 可能降低血栓事件，也可能增加出血。Protocol 自己承認把血栓事件放進非劣性終點「could bias … towards non-inferiority」[Protocol p.15]。再加上全死因死亡（本試驗剛好 2 vs 10），會讓複合終點偏向有利 NOAC，<strong>使安全效果看起來變好</strong>。</li>
+<li><strong>非劣性族群由 PP 改為 treatment policy</strong>：偏向宣稱非劣性，使效果看起來變好。</li>
+<li><strong>缺失資料不對稱</strong>：NOAC 組安全終點缺失 6 人，全部插補為「依共變量預測」的事件率。若這些自願退出者其實是因為副作用或出血才退出，則<strong>低估</strong> NOAC 組風險；worst-case 分析 RD −0.3%（−6.8 to 6.2）[eTable 3]。</li>
+</ol>
+</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>HALT 判讀</strong>：單一判讀者，只報 intra-observer 變異 [Protocol p.37]，正文未報告其數值 [限制：markdown 與 supplement 讀到的頁面中未找到 κ 值]。HALT 有動態變化，可能自發消退，12 個月單一時間點無法反映病程。</li>
+<li><strong>HVD 的基線時點</strong>：VARC-3 要求以術後 1–3 個月心超為基準，本試驗用術後第 1 天 [SAP §8.1.6]。術後早期壓力梯度受容積狀態、心輸出量影響，會增加 HVD 分類的雜訊。</li>
+<li><strong>實務價值</strong>：HALT 降低約 12–15 個百分點（NNT 約 7–8 [自行計算]），但這是「每治療 7–8 人，12 個月時少 1 例影像 HALT」，不是少 1 例臨床事件。真實世界中，若 HALT 停藥後反彈（如 NOTION-4），淨效益可能接近零；而 12 個月抗凝的藥費、追蹤與出血風險是確實存在的成本。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID 框架）</h4>
+<p><strong>Step 1 — MCID 確認</strong></p>
+<ul>
+<li><strong>HALT</strong>：文內沒有 MCID。設計假設 RR 0.50 是「clinically relevant」[Protocol p.52]。HALT 是替代指標，沒有公認 MCID；本評讀以絕對 RD 5 個百分點或 RR 0.75 作為「影像上有意義」的參考 [推算]。</li>
+<li><strong>安全複合終點</strong>：
+<ul>
+<li>事前 margin 為絕對 +11.9%；</li>
+<li>事後 margin 為絕對 +3.7%（對實際 10.6% 事件率取 35% 相對）[文內 Figure 2C]；</li>
+<li>臨床上較合理的參考是 +3%～+4% [推算：相當於約 1/3 相對增加]。</li>
+</ul>
+</li>
+</ul>
+<p><strong>Step 2 — CI 位置判讀</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>效果量（95% CI）</th>
+<th>參考 MCID 或 margin</th>
+<th>結果分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HALT（主分析）</td>
+<td>RR 0.55（0.37–0.82）</td>
+<td>RR 0.75</td>
+<td><strong>IMPRECISE (+)</strong>：統計顯著，CI 上界 0.82 跨過 0.75；以替代指標而言屬確定有效，臨床意義未知</td>
+</tr>
+<tr>
+<td>HALT（hypothetical）</td>
+<td>RD −12.1%（−21.1 to −3.2）</td>
+<td>−5%</td>
+<td><strong>IMPRECISE (+)</strong></td>
+</tr>
+<tr>
+<td>安全複合（事前 margin）</td>
+<td>RD −3.3%（−9.5 to 2.8）</td>
+<td>+11.9%</td>
+<td><strong>非劣性成立</strong>（CI 上界遠在 margin 內）</td>
+</tr>
+<tr>
+<td>安全複合（事後 margin）</td>
+<td>同上</td>
+<td>+3.7%</td>
+<td>主分析非劣性成立，但餘裕只有 0.9 個百分點</td>
+</tr>
+<tr>
+<td>安全複合 worst-case</td>
+<td>RD −0.3%（−6.8 to 6.2）</td>
+<td>+3.7%</td>
+<td><strong>非劣性不成立</strong>（上界 6.2% &gt; 3.7%）</td>
+</tr>
+<tr>
+<td>安全複合（偏離計為失敗）</td>
+<td>RD −1.8%（−10.4 to 6.8）</td>
+<td>+3.7%</td>
+<td><strong>非劣性不成立</strong></td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td>RD −4.4%（−8.9 to −0.6）</td>
+<td>—</td>
+<td><strong>IMPRECISE (+)</strong>，探索性，事件少</td>
+</tr>
+<tr>
+<td>血栓栓塞</td>
+<td>RD +1.1%（−3.0 to 5.3）</td>
+<td>+3%</td>
+<td><strong>INCONCLUSIVE</strong>：同時涵蓋利益與有意義的傷害</td>
+</tr>
+<tr>
+<td>VARC-3 出血</td>
+<td>RD −1.7%（−5.8 to 2.2）</td>
+<td>+3%</td>
+<td><strong>INCONCLUSIVE 偏中性</strong></td>
+</tr>
+<tr>
+<td>Clinical efficacy</td>
+<td>RD +5.0%（−4.3 to 14.3）</td>
+<td>5%</td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>HVD stage 2–3</td>
+<td>RR 0.71（0.44–1.15）</td>
+<td>—</td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>最重要的方法學觀察</strong>：作者在 Discussion 寫「using the actual observed event rate, a 35% relative margin would translate to 3.7% … This result was robust to alternative strategies for handling treatment deviations」。但 eTable 3 顯示，偏離計為失敗的 composite strategy 上界是 6.8%，worst-case 插補上界是 6.2%，都超過作者自己提出的 3.7%。作者只在 Table 2 列出結果最有利的 principal stratification（上界 1.1%）。在合理的 margin 下，非劣性結論對缺失與偏離的處理方式<strong>並不穩健</strong>。</p>
+<p><strong>Step 3 — 統計謬誤檢查</strong></p>
+<ul>
+<li>作者沒有使用 post-hoc power。</li>
+<li>Results 寫「There were no other distinct differences between treatment groups in the secondary end point measures」，措辭接近「no difference」謬誤；實際上多數次要終點的 CI 都很寬，屬 INCONCLUSIVE，不是 NEUTRAL。</li>
+</ul>
+<h4>C2. Underpowered 判斷與 Winner's Curse</h4>
+<ul>
+<li><strong>HALT</strong>：ASA 組實際發生率 28.6%，高於假設的 20%，power 充足；觀察 RR 0.55 也接近假設的 0.50。Winner's Curse 風險低，worst-case RR 0.67 仍顯著。</li>
+<li><strong>全死因死亡（2 vs 10）</strong>：屬典型「underpowered positive」。RR 0.20 的效果量在生物學上不合理：12 個月 anti-Xa 單一療法減少 80% 死亡，遠超過任何抗栓試驗。ASA 組 10 例中 4 例是非心血管或原因不明。若有人用這個效果量去計算後續試驗的樣本數，將嚴重低估所需人數。Type M error 的可能性極高。</li>
+<li><strong>ASA 組死亡率 5.6% 偏高</strong>：低風險、EuroSCORE II 1.8 的族群，12 個月死亡率通常約 1–3% [推論，未查證具體數值]。這比較像是 ASA 組的隨機偏高，不像 NOAC 帶來的利益。</li>
+</ul>
+<h4>C3. Bayesian 補充分析（平坦 prior 的近似，[推算]）</h4>
+<p>以常態近似、flat prior，並以 CI 回推 SE：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>指標</th>
+<th>機率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HALT</td>
+<td>log RR = −0.60，SE ≈ 0.20</td>
+<td>Pr(RR&lt;1) ≈ 99.8%；Pr(RR&lt;0.75) ≈ 94%</td>
+</tr>
+<tr>
+<td>安全複合（主分析）</td>
+<td>RD −3.3%，SE ≈ 3.1%</td>
+<td>Pr(RD &gt; +3.7%) ≈ 1.3%；Pr(RD &gt; 0) ≈ 15%</td>
+</tr>
+<tr>
+<td>安全複合（worst-case）</td>
+<td>RD −0.3%，SE ≈ 3.3%</td>
+<td>Pr(RD &gt; +3.7%) ≈ 11%</td>
+</tr>
+</tbody>
+</table></div>
+<p>在 skeptical prior 下，例如以 NOTION-4 或 GALILEO 的傷害訊號作為先驗，安全結論的機率會明顯往不利 NOAC 的方向移動。資料本身不足以壓過一個合理的懷疑性先驗 [推論]。</p>
+<h4>C4. 報告完整性與其他問題</h4>
+<ul>
+<li><strong>統計紅旗</strong>：
+<ol>
+<li>Protocol 的樣本數計算錯誤（單尾 5%），試驗結束時才發現 [SAP §6]。</li>
+<li>非劣性族群由 PP 改為 treatment policy，這是對非劣性不保守的方向 [SAP §5]。</li>
+<li>事後把 margin 由 11.9% 重設為 3.7%，同時選擇性呈現最有利的敏感度分析（見 C1）。</li>
+<li>安全複合終點有 30%（35 個事件中的 11 例）是全死因死亡，主導了整體方向 [Table 2]。</li>
+<li>缺失資料不對稱（HALT 11 vs 2；安全 6 vs 0），而且集中在 NOAC 組自願退出者。</li>
+<li>摘要報告的 HALT 比例（16.2% vs 28.6%）和主分析 estimand（含死亡與插補，Figure 2A 約 18% vs 32.5%）不一致，容易誤導。</li>
+<li>Protocol 的 key secondary 階層檢定被取消，改為只報估計值。</li>
+</ol>
+</li>
+<li><strong>小型計數不一致</strong>：Table 3 中 ASA 組 VARC-3 出血的分母是 176，但 ASA 組安全終點缺失為 0 [Table 2 vs Table 3]；Figure 1 的完成人數也有前述落差。</li>
+<li><strong>Subgroup</strong>：eFigure 2 的森林圖在 supplement 轉檔中只保留圖說，沒有數值 [限制：無法判讀點估計、CI 與 interaction p]。</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<p>文內只寫「consistent across predefined subgroup analyses (eFigure 2)」，共 9 個事前指定的次組 [SAP §4.6.2]。圖像未保留，無法逐條檢驗 JAMA 的 5 項次組可信度標準，可信度判定為<strong>無法評估</strong>。死亡、出血等安全組成的事件數很少（≤12），任何次組估計都只能算推測性。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：HALT 替代終點；安全複合終點納入了可能偏向 NOAC 的血栓事件與全死因死亡；單一 CT 判讀者，且判讀委員兼任統計與撰稿作者。</li>
+<li><strong>統計</strong>：樣本數計算錯誤；非劣性分析族群由 PP 改為 treatment policy；margin 事後重設；敏感度分析選擇性呈現；缺失資料集中在 NOAC 組。</li>
+<li><strong>敘事</strong>：從影像結果推到「beneficial」；把 12 個事件的死亡差異當成和其他試驗的「stark contrast」；強調嚴重出血只發生在 ASA 組（4 個事件）。</li>
+<li><strong>COI</strong>：通訊作者是 TAVI 廠商顧問（和比較方向無直接關聯）；作者事前有明確立場。</li>
+<li><strong>外推</strong>：只有 18% 被篩檢者入組，沒有 frail 病人，&gt;80 歲者排除，3 家挪威中心。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>ASA 組死亡偏高屬隨機事件</strong>：
+<ul>
+<li>支持：10 例中 4 例原因不明或非心血管；效果量不合理；NOTION-4 方向相反。</li>
+<li>反對：ASA 組有 2 例確認的瓣膜血栓相關死亡。</li>
+</ul>
+</li>
+<li><strong>安全非劣性是 margin 與終點組成造成的假象</strong>：
+<ul>
+<li>支持：11.9% margin 相當於 112% 相對增加；worst-case 分析上界 6.2%；血栓事件與 TIA 數值上 NOAC 較多。</li>
+<li>反對：principal stratification 與完全病例分析的結果一致。</li>
+</ul>
+</li>
+<li><strong>HALT 降低只是治療期間的暫時抑制</strong>：
+<ul>
+<li>支持：NOTION-4 停藥後 9 個月內 HALT 回升到與對照組相同；HALT 本身是動態病變。</li>
+<li>反對：本試驗治療 12 個月，比 NOTION-4 長；停藥後的資料尚未發表。</li>
+</ul>
+</li>
+<li><strong>ASA 組 CAD 比例較高造成心因性事件較多</strong>：
+<ul>
+<li>支持：Table 1 顯示 28.9% vs 17.2%。</li>
+<li>反對：事後調整分析的安全 RD 不變（−3.3%，−9.5 to 2.9）[eTable 3]。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：
+<ul>
+<li>HALT 療效結論：<strong>高</strong>；</li>
+<li>安全與臨床效益結論：<strong>低</strong>。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：65–80 歲、低出血風險、沒有其他抗栓適應症的 TAVI 病人，已出現 HALT（尤其 grade ≥2 或合併血流動力學變化）時，可依本試驗的安全資料使用 12 個月 anti-Xa NOAC 單一療法。</li>
+<li><strong>不建議的情境</strong>：作為常規預防策略；用在 &gt;80 歲、frail 或高出血風險者；以本試驗的死亡差異作為用藥理由。</li>
+<li><strong>改觀所需的 3 項關鍵證據</strong>：
+<ol>
+<li>停藥後 HALT 復發資料，以及 5 年、10 年 BVF 與 MACE；</li>
+<li>以臨床硬終點為主要終點、margin 合理（約 +3%）的大型 RCT；</li>
+<li>獨立核心實驗室重新判讀 CT 並報告 inter-reader κ，同時公開 eFigure 2 的次組數值。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：TAVI 後 NOAC 確實讓瓣葉影像上的血栓減半，但能否真的讓病人活得更好、更安全，目前證據不足。</li>
+</ul>
+<hr />
+<h3>CONDITIONAL OUTPUT：效果量總表</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID/margin</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HALT</td>
+<td>16.2%（觀察）</td>
+<td>28.6%（觀察）</td>
+<td>RR 0.55</td>
+<td>0.37–0.82</td>
+<td>−12.1%（hypothetical）</td>
+<td>RR 0.75 [推算]</td>
+<td>IMPRECISE (+)</td>
+<td>影像 NNT 約 8，臨床意義未知</td>
+</tr>
+<tr>
+<td>安全複合</td>
+<td>7.5%</td>
+<td>10.6%</td>
+<td>RD −3.3%</td>
+<td>−9.5 to 2.8</td>
+<td>−3.3%</td>
+<td>+11.9%（事前）/+3.7%（事後）</td>
+<td>非劣性（敏感度分析不穩健）</td>
+<td>短期安全訊號尚可，但不能排除 +3～6% 的傷害</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td>1.1%</td>
+<td>5.6%</td>
+<td>RR 0.20</td>
+<td>0.05–0.84</td>
+<td>−4.4%</td>
+<td>—</td>
+<td>IMPRECISE (+)，探索性</td>
+<td>高度懷疑 Winner's Curse</td>
+</tr>
+<tr>
+<td>血栓栓塞</td>
+<td>4.0%</td>
+<td>2.9%</td>
+<td>RR 1.40</td>
+<td>0.47–4.16</td>
+<td>+1.1%</td>
+<td>+3% [推算]</td>
+<td>INCONCLUSIVE</td>
+<td>不能排除停用 ASA 增加中風</td>
+</tr>
+<tr>
+<td>VARC-3 出血</td>
+<td>2.3%</td>
+<td>4.0%</td>
+<td>RR 0.57</td>
+<td>0.18–1.85</td>
+<td>−1.7%</td>
+<td>+3% [推算]</td>
+<td>INCONCLUSIVE</td>
+<td>在此低風險族群中出血不高</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>資料來源</strong></p>
+<ul>
+<li><a href="https://jamanetwork.com/journals/jama/article-abstract/2857406">JAMA Comment &amp; Response: Anticoagulation Monotherapy After TAVI（Shah R, doi:10.1001/jama.2026.23090）</a></li>
+<li><a href="https://www.tctmd.com/news/acasa-tavi-and-notion-4-trials-give-mixed-messages-doacs-after-tavi">TCTMD: ACASA-TAVI and NOTION-4 Trials Give Mixed Messages on DOACs After TAVI</a></li>
+<li><a href="https://www.escardio.org/news/press/press-releases/what-is-the-best-approach-to-reduce-clots-on-the-new-heart-valve-after-tavi/">ESC press release</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2026/09/21/17/24/accel-lite-22sep2026">ACC ACCEL Lite: Antithrombotic Therapy After TAVI</a></li>
+<li><a href="https://www.hcplive.com/view/acasa-tavi-noac-monotherapy-cuts-leaflet-thrombosis">HCPLive: ACASA-TAVI NOAC Monotherapy Cuts Leaflet Thrombosis</a></li>
+<li><a href="https://www.ous-research.no/home/oyvlie/Group-members/18799">OUS Research: Øyvind Haugen Lie</a></li>
+<li><a href="https://www.legeforeningen.no/contentassets/e6055c1bfb444d76a4aa3239e8892ae4/hjerteforum_1-2023_blodfortynnende-etter-tavi-hva-vet-vi-og-hva-trenger-vi-a-vite.pdf">Hjerteforum 1-2023: Blodfortynnende etter TAVI</a></li>
+<li><a href="https://jamanetwork.com/journals/jama/pages/about">About JAMA</a></li>
+<li>According to PubMed, a related pre-trial editorial (Shah AH, Can J Cardiol 2026) was found but does not address this trial: <a href="https://doi.org/10.1016/j.cjca.2025.12.054">DOI</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-06 08:07 CST</footer>
+</main>
+</body>
+</html>

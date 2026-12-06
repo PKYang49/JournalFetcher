@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Definition and Prognosis of Mitral Regurgitation in Transthyretin Amyloid Cardiomyopathy: A Multicenter International Cohort Study.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Definition and Prognosis of Mitral Regurgitation in Transthyretin Amyloid Cardiomyopathy: A Multicenter International Cohort Study.</h1>
+<h1>批判性評讀：ATTR-CM 合併二尖瓣逆流（MR）的定義與預後（Hauptmann et al., <em>Circulation</em> 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Definition and Prognosis of Mitral Regurgitation in Transthyretin Amyloid Cardiomyopathy: A Multicenter International Cohort Study</li>
+<li><strong>期刊／年份</strong>：<em>Circulation</em> 2026;154:2233–2247（December 1, 2026）</li>
+<li><strong>DOI</strong>：10.1161/CIRCULATIONAHA.125.079085；PMID 42866868</li>
+<li><strong>文章類型（路由判斷）</strong>：多中心觀察性世代研究，屬於預後標記與閾值推導研究（prognostic factor / threshold derivation–validation）。走 SKILL-A 觀察性子模組，並補用預後模型的觀點：區辨力、校準、過度擬合。</li>
+<li><strong>混血文章警示</strong>：本文自稱 cohort study，但核心產出是「疾病專屬的 MR 分級系統」，本質上是<strong>預後分類工具的開發與驗證</strong>。這類研究應有的 TRIPOD 要素（校準、絕對風險、模型樂觀度校正）文中<strong>完全沒有呈現</strong> [文內]。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Christian Nitsche（MD, PhD），Medical University of Vienna 心臟科 [文內]。共同資深作者 Philipp E. Bartko 也在同一單位 [文內]。</li>
+<li><strong>團隊過往研究</strong> [外部: PubMed]：維也納團隊長期研究「心臟類澱粉沉積症（CA）× 瓣膜疾病」，代表作包括：
+<ul>
+<li>Donà, Nitsche et al. 研究接受 M-TEER 的 MR 病人中 CA 的盛行率與預後，<em>JACC Cardiovasc Interv</em> 2022（<a href="https://doi.org/10.1016/j.jcin.2022.06.009">DOI</a>）</li>
+<li>Duca…Nitsche，CA 與瓣膜疾病綜論，<em>J Clin Med</em> 2023（<a href="https://doi.org/10.3390/jcm13010221">DOI</a>）</li>
+<li>Autherith, Hauptmann…Nitsche，瓣膜性心肌病變 state-of-the-art review，<em>Heart Fail Rev</em> 2026（<a href="https://doi.org/10.1007/s10741-026-10660-0">DOI</a>）</li>
+<li>同團隊個案報告：ATTR-CM 同時接受二尖瓣與三尖瓣 TEER，<em>JACC Case Rep</em> 2026（<a href="https://doi.org/10.1016/j.jaccas.2026.111415">DOI</a>）</li>
+</ul>
+</li>
+<li><strong>關鍵發現：同一世代的姊妹研究</strong> [外部: PubMed]。Hauptmann…Nitsche 在 <em>JAMA Cardiology</em> 2026 發表〈Prognostic Thresholds of Tricuspid Regurgitation in ATTR-CM〉（<a href="https://doi.org/10.1001/jamacardio.2026.3803">DOI</a>）。同樣是 8 中心，n=1124（推導 745／驗證 379），方法完全相同（spline 閾值、與指引比較），結論也同為「疾病專屬閾值低於指引」。兩篇幾乎共用同一個世代與分析框架。這會帶來兩個問題：
+<ol>
+<li>多重發表與分析彈性（researcher degrees of freedom）</li>
+<li>兩篇的多變量模型都沒有把另一個瓣膜的逆流納入主要調整（見 B3）</li>
+</ol>
+</li>
+<li><strong>作者立場史</strong>：團隊長期主張「CA 病人的瓣膜病被低估、應考慮經導管治療」，並參與 ATTR-CM 的 M-TEER 個案與研究。本篇結論「指引閾值低估 MR」與團隊既有立場高度一致，有確認偏差的風險 [推論]。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>Nitsche：Pfizer、Bayer、Prothena、Boehringer Ingelheim 的演講／顧問費；Pfizer 與 AstraZeneca 研究合約</li>
+<li>Merlo：Pfizer 費用與 Pfizer 無限制研究補助</li>
+<li>Schwarting、Tomasoni、Porcari：Pfizer／Alnylam 等費用</li>
+<li>本篇的<strong>研究經費來源（Sources of Funding）在 markdown 中未保留</strong> [限制：PDF 轉檔 markdown 未保留 funding 段]</li>
+<li>評估：COI 主要與 ATTR 疾病修飾藥物（tafamidis、RNAi）有關，和「MR 分級」沒有直接商業利益。間接來說，「擴大高風險 MR 族群」對經導管瓣膜介入的推廣有利，作者群中有 TEER 中心（LMU、Brescia）。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received 2025-12-20 / Accepted 2026-08-04</strong> [文內] → 審查約 <strong>227 天</strong>（自行計算）</li>
+<li><strong>期刊指標</strong> [外部: ACC 新聞稿、Manusights]：2025 JIF 約 41.3；Q1；接受率約 8%；首次決定中位數約 17 天（第三方彙整，未經 AHA 官方頁面確認）。找不到「投稿到接受」的平均天數 [無法取得]。</li>
+<li><strong>比較</strong>：227 天屬於偏長，代表經過多輪修稿 [推論]。Supplement 裡大量看起來是審稿人要求的分析也支持這個推論：center-stratified、70:30 重新切分、complete-case、AFMR proxy、Table S23 巢式模型比較。</li>
+<li><strong>邀稿／投稿</strong>：屬一般 Original Research Article，沒有邀稿跡象 [文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：ATTR-CM 是限制型生理，每搏量低。MR 常見，機轉混合（瓣葉浸潤＋瓣環擴張）。已有研究顯示「臨床顯著 MR」能獨立預測 CA 死亡率，但沒有任何研究報告定量 MR 參數。</li>
+<li><strong>知識缺口</strong>：現行指引的 MR 閾值（如 EROA ≥0.40 cm²、RegVol ≥60 mL；sMR 為 EROA ≥0.30 cm²、低流量 RegVol ≥45 mL）是從非類澱粉族群推導出來的。在低流量狀態下，小的 RegVol 可能已占每搏量很大比例。</li>
+<li><strong>研究問題</strong>：在 ATTR-CM 中評估定量 MR 指標的預後意義，推導並驗證疾病專屬的風險閾值，再和指引定義比較。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>P</strong>：8 家歐洲三級轉診中心（奧地利、義大利、德國、荷蘭），新診斷 ATTR-CM 成人 1101 人。排除：曾接受二尖瓣介入、重度 AS 或 AR。</li>
+<li><strong>I（暴露）</strong>：core lab 盲性判讀的 VCW、EROA（PISA 法）、RegVol、RegFrac（RegVol／global stroke volume）。</li>
+<li><strong>C</strong>：AHA/ACC 2020、ESC/EACTS 2025（含 sMR 定義）、ASE 2017 的 MR 分級。</li>
+<li><strong>O</strong>：主要終點為全因死亡；次要終點為第一次心衰住院（HFH），以 cause-specific hazard 分析，死亡時設限。</li>
+<li><strong>設計細節</strong>：
+<ul>
+<li>推導世代 = 奧地利＋德國（n=722）；驗證世代 = 義大利＋荷蘭（n=379）[Supplement Methods]</li>
+<li>收案期間在本文<strong>未陳述</strong>。姊妹 TR 研究寫的是 2016-01 至 2026-02 [外部: PubMed]，推測本文也是長期回溯性收案 [推論]</li>
+<li>ClinicalTrials.gov NCT06836011 的號碼段約對應 2025 年初登錄，相對於 2016 起的收案屬<strong>回溯性登錄</strong> [推論]</li>
+<li>中位追蹤 24.9 個月；死亡與 HFH 由各中心自行裁定（非盲性中央裁定）</li>
+</ul>
+</li>
+<li><strong>統計方法</strong>：
+<ul>
+<li>限制性三次樣條（RCS），4 個 knot 放在第 5、35、65、95 百分位；參考值設在各指標的<strong>第 10 百分位</strong></li>
+<li>風險分層依「相對風險下 95% CI」切分：&lt;1.0 為低風險；1.0–1.5 為中風險；&gt;1.5 為高風險 [Supplement Methods]</li>
+<li>Composite 採 <strong>worst-of-4</strong> 規則：任一指標達中／高風險即歸入該層</li>
+<li>Cox 模型的 HR 以「每 1-SD」呈現，分類型分級也是如此</li>
+<li>五個逐步調整模型</li>
+<li>區辨力用 time-dependent AUC 與 IDI</li>
+<li>缺失的定量 MR 值，<strong>以同一「本地 MR 分級」病人的中位數做單一插補</strong> [Supplement Methods]</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（依 composite MR 分層；總事件：死亡 314/1101〔28.5%〕、HFH 244〔22.2%〕）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">低風險（n=576）</th>
+<th style="text-align:right">中風險（n=294）</th>
+<th style="text-align:right">高風險（n=231）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>RegFrac</strong>（regurgitant fraction）：逆流量占總每搏量的比例</td>
+<td style="text-align:right"><strong>0.09</strong></td>
+<td style="text-align:right"><strong>0.23</strong></td>
+<td style="text-align:right"><strong>0.44</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001（三組）</td>
+<td>分層本來就依它定義，梯度屬必然</td>
+</tr>
+<tr>
+<td><strong>RegVol</strong>（regurgitant volume）：每搏逆流量</td>
+<td style="text-align:right"><strong>8 mL</strong></td>
+<td style="text-align:right"><strong>12 mL</strong></td>
+<td style="text-align:right"><strong>29 mL</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>高風險組中位數仍遠低於指引 45–60 mL</td>
+</tr>
+<tr>
+<td><strong>EROA</strong>（PISA 法有效逆流口面積）</td>
+<td style="text-align:right"><strong>0.06 cm²</strong></td>
+<td style="text-align:right"><strong>0.08 cm²</strong></td>
+<td style="text-align:right"><strong>0.18 cm²</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>IQR 下緣與中位數相同，疑為插補造成堆疊</td>
+</tr>
+<tr>
+<td><strong>SVi</strong>（LVOT 前向每搏量指數）</td>
+<td style="text-align:right">29 mL/m²</td>
+<td style="text-align:right"><strong>31 mL/m²</strong></td>
+<td style="text-align:right"><strong>26 mL/m²</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>中風險組前向流量反而最高，梯度不單調</td>
+</tr>
+<tr>
+<td>臨床顯著 TR（≥中度）</td>
+<td style="text-align:right">16.0%</td>
+<td style="text-align:right">48.0%</td>
+<td style="text-align:right"><strong>71.4%</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>高 MR 組幾乎都合併 TR，主要模型卻未調整 TR</td>
+</tr>
+<tr>
+<td>NT-proBNP</td>
+<td style="text-align:right">1720 pg/mL</td>
+<td style="text-align:right">2621 pg/mL</td>
+<td style="text-align:right"><strong>3687 pg/mL</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>疾病嚴重度梯度明顯</td>
+</tr>
+<tr>
+<td>NAC stage III–IV</td>
+<td style="text-align:right">11.5%</td>
+<td style="text-align:right">23.8%</td>
+<td style="text-align:right"><strong>32.0%</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>高 MR 組本身就是較晚期病人</td>
+</tr>
+<tr>
+<td>年齡</td>
+<td style="text-align:right">79 歲</td>
+<td style="text-align:right">81 歲</td>
+<td style="text-align:right">82 歲</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>年齡未納入任何調整模型</td>
+</tr>
+<tr>
+<td>基線使用 ATTR 特異藥物</td>
+<td style="text-align:right">55.9%</td>
+<td style="text-align:right">44.2%</td>
+<td style="text-align:right"><strong>33.3%</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>用藥差異可能干擾死亡率</td>
+</tr>
+<tr>
+<td><strong>全因死亡</strong>（composite 分層，KM，Figure 1）</td>
+<td style="text-align:right">參考</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">中 vs 低 HR <strong>1.72（1.30–2.28）</strong>；高 vs 低 HR <strong>3.00（2.30–3.91）</strong></td>
+<td style="text-align:right">log-rank &lt;0.0001</td>
+<td>未調整；只出現在 Figure 1，正文沒有報告</td>
+</tr>
+<tr>
+<td><strong>Composite 分級</strong>，每 1-SD 死亡 HR（full model）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>1.20（1.07–1.36）</strong></td>
+<td style="text-align:right">0.002</td>
+<td>調整後效應大幅縮小（未調整 1.55）</td>
+</tr>
+<tr>
+<td><strong>Composite 分級</strong>，每 1-SD HFH HR（full model）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>1.21（1.05–1.38）</strong></td>
+<td style="text-align:right">0.006</td>
+<td>與死亡結果一致</td>
+</tr>
+<tr>
+<td>ASE 分級，每 1-SD 死亡 HR（full model）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">1.09（0.98–1.22）</td>
+<td style="text-align:right">0.095</td>
+<td>CI 跨 1，屬不確定，不等於「無關」</td>
+</tr>
+<tr>
+<td>連續 <strong>RegFrac</strong>，每 1-SD 死亡 HR（full model）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">1.12（1.01–1.23）</td>
+<td style="text-align:right">0.026</td>
+<td>連續值仍有獨立預後訊號</td>
+</tr>
+<tr>
+<td>Time-dependent AUC，24 個月（composite vs ASE）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.605 vs 0.548</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>兩者區辨力都偏弱（0.6 左右）</td>
+</tr>
+<tr>
+<td><strong>ΔC-index</strong>（composite vs 連續 RegFrac，full model）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>＋0.0017</strong></td>
+<td style="text-align:right">未報告</td>
+<td>相對連續 RegFrac 幾乎沒有增益</td>
+</tr>
+<tr>
+<td>被歸為「重度／高風險」的比例</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">21.0%</td>
+<td style="text-align:right">vs 指引 12–13%</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>等於把高風險標籤擴大約 1.7 倍</td>
+</tr>
+</tbody>
+</table></div>
+<p>表格補充：</p>
+<ul>
+<li><strong>推導世代 vs 驗證世代</strong>：組成差異很大 [Supplement Table S5]。
+<ul>
+<li>基線 ATTR 特異藥物 63.9% vs 17.9%；SGLT2i 28.5% vs 7.9%；variant ATTR 5.7% vs 12.9%</li>
+<li>驗證世代死亡比例較高：131/379（34.6%）vs 183/722（25.3%）[Table S25]</li>
+<li>驗證世代 MR 也較重：EROA 中位數 0.10 vs 0.08 [Table S6]</li>
+</ul>
+</li>
+<li><strong>HFH 的世代間異質性大</strong>：composite 在推導世代 HR 1.33（1.15–1.55），驗證世代 HR 1.83（1.49–2.25），CI 幾乎不重疊 [Table S22]。交互作用檢定只做了死亡（P_int 0.82），HFH 沒有報告。</li>
+<li><strong>驗證失敗的閾值</strong>：RegFrac 中風險閾值（≥20%）在驗證世代沒有顯著性，HR 1.40（0.86–2.30），p=0.179 [Table S17]。最終方案仍保留這個閾值。</li>
+<li><strong>二尖瓣介入極少</strong>：追蹤期間只有 14 人（1.3%）接受介入，治療意涵完全無法從本資料推論。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：ATTR-CM 的 MR 預後閾值遠低於指引。Composite 方案的風險分層較佳，可作為疾病專屬 MR 分級的基礎，並可能影響介入策略。</li>
+<li><strong>與現有文獻的關係</strong>：作者把本文類比為缺血性與 sMR 領域「較低 EROA 閾值」的研究（Grigioni、Bartko 等），並承認 COAPT/MITRA-FR 的經驗顯示，預後閾值不等於治療獲益閾值。</li>
+<li><strong>作者自承的限制</strong>：
+<ul>
+<li>2D 定量的幾何假設與複合誤差</li>
+<li>原發與續發機轉混合，影響 PISA 的形狀假設</li>
+<li>容積狀態的影響</li>
+<li>AFMR 難以獨立分析</li>
+</ul>
+</li>
+<li><strong>[評估] 作者避重就輕的部分</strong>：
+<ol>
+<li>RegFrac 在數學上與每搏量連動，作者雖承認，但只用「SVi 調整後仍顯著」處理。這不足以排除 RegFrac 主要反映低流量（見 B4）。</li>
+<li>主要模型沒有調整年齡與 TR，文中完全沒有提及。</li>
+<li>沒有報告校準與絕對風險。</li>
+<li>插補方法（以本地分級中位數插補）可能把非盲性資訊帶進 core lab 指標，文中沒有討論。</li>
+<li>摘要與結論把「預後風險分層」寫成「重度 MR 的定義」（&quot;classified … as severe MR&quot;），措辭超出資料能支持的範圍。</li>
+</ol>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>以 PubMed 與網路搜尋<strong>未發現針對本文的同期 editorial 或公開評論</strong> [無法取得]。因為沒有取得任何 editorial/comment 的 DOI，所以沒有執行全文擷取。</li>
+<li>相關的外部脈絡：
+<ul>
+<li>同一團隊同一世代的 TR 研究，在 <em>JAMA Cardiology</em> 有評論與讀者來函，作者已回覆（<a href="https://doi.org/10.1001/jamacardio.2026.4496">DOI</a>）[外部: PubMed，僅有書目資訊，未取得內容]</li>
+<li>AJMC 新聞（2026-09）報導了 TR 研究 [外部: AJMC]。屬一般新聞，不作為專業意見。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：在 ATTR-CM 病人的超音波報告中，若 RegFrac ≥35%（或 EROA &gt;0.25 cm²、RegVol &gt;38 mL），即使依指引只是「中度」，也應視為<strong>預後較差的標記</strong>：加強追蹤、優化心衰與疾病修飾治療、更積極評估 TR 與右心功能。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ol>
+<li><strong>不可</strong>用這組閾值作為 M-TEER 或手術適應症。本資料沒有任何治療效果證據，介入只有 14 例，MILLENNIAL 試驗尚未完成。</li>
+<li>不適用於 AL 類澱粉、非歐洲族群、非三級中心，或沒有 core lab 品質的定量超音波。</li>
+<li>RegFrac 依賴 LVOT 每搏量與 RegVol 兩個都有誤差的量測（CV 19%），單次量測接近 35% 時不宜據以分類。</li>
+</ol>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>ATTR-CM 病人做超音波時應報告 RegFrac 與 SVi，不要只寫半定量分級。</li>
+<li>RegFrac 高但 RegVol 小時，要先想到「低流量放大分母效應」，再判斷 MR 本身是否為主要問題。</li>
+<li>若考慮介入，仍依現行指引與心臟團隊評估，並優先轉介 MILLENNIAL 等試驗。</li>
+</ol>
+</li>
+<li><strong>證據強度分級</strong>：<strong>中（作為預後標記）／弱（作為分級定義或治療決策依據）</strong>。理由：樣本大、core lab 盲判、多中心、有地理分割驗證；但閾值由資料驅動、沒有校準、主要模型漏掉年齡與 TR、驗證世代組成差異大、沒有介入證據。</li>
+</ul>
+<hr />
+<h2>SKILL-A：原始研究批判性評讀（觀察性／預後研究）</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：沒有事前樣本數或事件數計算 [文內未提供]。314 死亡事件對 full model（約 15 個共變項加 MR 指標）而言 EPV 約 20，尚可。但 spline 閾值推導只用推導世代（183 死亡），用 4-knot spline 在資料稀疏的上端（例如 EROA &gt;0.25 只有 75 人）找閾值，CI 很寬（Figure 2）。</li>
+<li><strong>致盲</strong>：core lab 判讀者對結果盲性 [文內]。<strong>終點裁定是各中心自行處理</strong>，沒有說明裁定者是否知道 MR 分級。</li>
+<li><strong>缺失資料處理</strong>：
+<ul>
+<li>VCW、EROA 各缺 14.6%；RegVol 缺 17.9%；RegFrac 缺 18.8% [Table S4]</li>
+<li>缺失集中在本地判為 none/trace/mild 的病人（RegFrac 缺 29.5%）</li>
+<li>以「同一本地 MR 分級中位數」做單一插補，並把無 MR 者記為 0</li>
+<li>問題一：單一插補低估變異，CI 偏窄</li>
+<li>問題二：本地（非盲性）分級進入了 core lab 指標</li>
+<li>問題三：產生資料堆疊。Table 2 高風險組 EROA 0.18（0.18–0.28）、RegVol 29（29–37）；Table S8 推導世代 EROA 0.08（0.05–0.08），中位數等於 IQR 端點的情況反覆出現</li>
+<li>Complete-case 分析（Table S29/S30）方向一致，但<strong>沒有報告樣本數</strong></li>
+</ul>
+</li>
+<li><strong>共變項缺失</strong>：NYHA 只有 1062 人有資料，COPD 約 870 人。多變量模型實際納入多少人沒有報告。</li>
+<li><strong>比例風險假設</strong>：作者稱以 Schoenfeld 殘差檢驗，「全部符合」，但沒有提供數據。Figure 3 的 RegVol 曲線在 12–36 個月中、高風險交錯，值得懷疑。</li>
+<li><strong>競爭風險</strong>：HFH 使用 cause-specific hazard，適合病因推論。若目的是<strong>預測</strong>（本文宣稱的 risk stratification），應報告累積發生率（Fine-Gray 或 Aalen-Johansen）。高 MR 組死亡較多，cause-specific HR 不能直接解讀為 HFH 的絕對風險。</li>
+<li><strong>Composite 的 HR 尺度</strong>：把 3 級（composite、ASE）與看起來只有 2 級的方案（AHA/ACC、ESC 在 Figure 1 長條圖中只有低與高兩色）都換算成「每 1-SD」比較。不同類別數的方案「每 SD」意義不同，這樣的 HR 比較沒有直觀的臨床意義。</li>
+</ul>
+<h4>觀察性研究的混淆控制</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>本文使用</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多變量 Cox 迴歸（逐步擴增 5 模型）</td>
+<td>是</td>
+<td>遺漏年齡、性別、TR（主要模型）、NT-proBNP 與 eGFR 只以 NAC stage 間接納入</td>
+</tr>
+<tr>
+<td>Propensity score</td>
+<td>否</td>
+<td>預後研究可以不用</td>
+</tr>
+<tr>
+<td>Instrumental variable</td>
+<td>否</td>
+<td>不適用</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>殘餘混淆</strong>：有做 center-stratified 分析（Table S24），結果穩健。但沒有 E-value 或其他未測混淆的敏感度分析。</li>
+<li><strong>時間序列</strong>：MR 在診斷時測量，結局在之後發生，時序正確。ATTR 特異藥物以時間依變共變項處理，避免 immortal time bias，是優點 [Supplement Methods]。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題：假說在概念上混淆了「嚴重度定義」與「預後關聯」</strong>。
+<ul>
+<li>文內證據：摘要結論寫「Quantitative MR thresholds … are substantially lower than current guideline cutoffs」，並把高風險組稱為 &quot;severe MR&quot;。</li>
+<li>風險方向：指引閾值本來就是<strong>嚴重度（血流動力學量）的定義</strong>，不是單純的預後切點。拿「死亡風險開始上升的點」去和嚴重度定義比較，必然得到「比指引低」，這是類別錯誤。</li>
+<li>需要什麼才放心：證明在這些閾值以上，MR 改善（介入）能改變結局；或用 CMR 等獨立參考標準證明血流動力學嚴重度確實被低估。</li>
+</ul>
+</li>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>低流量下，固定的 RegVol 占前向流量比例較高，RegFrac 較能反映有效流量的損失（Discussion）。</li>
+<li>MR 造成左房壓上升與肺高壓，進而影響右心。高風險組 sPAP 45 vs 35 mmHg、TR 71% vs 16% 支持這條路徑 [Table 2]。</li>
+<li>MR 本身是瓣膜類澱粉浸潤的嚴重度標記。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>從「MR 指標與死亡有關」跳到「MR 驅動預後」。高風險組同時年齡較大、NAC 分期較晚、TR 較多、用藥較少 [Table 1/2]，MR 很可能只是疾病負荷的標記。</li>
+<li>從「RegFrac 有預後價值」跳到「MR 嚴重度被低估」。RegFrac 的分母就是每搏量，在低流量下它可能是<strong>流量指標</strong>而不是<strong>瓣膜指標</strong>（Discussion 自承，但沒有充分處理）。</li>
+<li>從「預後分層較好」跳到「可能影響介入策略」（Conclusion）。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>族群：中位年齡 80 歲、76.9% 男性、91.8% wild-type、NAC I–II 81% [Table 1]，符合歐洲三級中心的 ATTR-CM 族群。</li>
+<li><strong>中心間異質性極大</strong> [Table S13]：
+<ul>
+<li>死亡率從 4.5%（中心 3）到 51.9%（中心 1）</li>
+<li>中心 6 女性占 42.7%，遠高於其他中心（約 8.5%–21.7%）</li>
+<li>這可能反映轉診型態、追蹤時間或資料完整度的差異</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般 ATTR-CM（歐洲三級中心）</strong>：可外推作為預後標記，條件是超音波有 PISA 與 RegFrac 的標準化量測。</li>
+<li><strong>非三級中心、亞洲／非裔族群（如 V142I 為主）</strong>：不宜直接外推。V142I 只有 11 人 [Table S2]；台灣常見的 A97S 只有 1 人（Ser97Tyr 也只有 1 人）。</li>
+<li><strong>AL 類澱粉、HFpEF 非類澱粉、AFMR 一般族群</strong>：不能外推。AFMR proxy 次群只做單變量分析，也沒有和非類澱粉 AFMR 比較。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ol>
+<li><strong>主要多變量模型遺漏年齡與 TR</strong>（讓 MR 效應變大）。
+<ul>
+<li>文內證據：Table 3/4 footnote 列出的 clinical 與 full model 都<strong>沒有年齡、性別、TR</strong>。只有 Table S23 的 footnote 把 significant TR 納入 full model，模型定義前後不一致。</li>
+<li>年齡三組梯度 79→81→82 歲；TR 16%→48%→71% [Table 1/2]。</li>
+<li>同團隊姊妹研究已證明 TR 在 ATTR-CM 有強烈獨立預後力（mortality HR 1.41）[外部: PubMed, <a href="https://doi.org/10.1001/jamacardio.2026.3803">DOI</a>]。</li>
+<li>結論：MR 的「獨立」HR 1.20 很可能部分是 TR 與年齡的效應。</li>
+<li>需要什麼才放心：在 Table 4 的 full model 中加入年齡、性別、TR 分級（或 TR RegVol），重新比較所有方案。</li>
+</ul>
+</li>
+<li><strong>調整集合混入可能的中介變項</strong>（讓 MR 效應變小，方向相反）。
+<ul>
+<li>sPAP、TAPSE、S′RV、SVi 都可能位於「MR → 肺高壓 → 右心衰竭」的路徑上。以預後研究而言可以接受，但「MR 獨立預測」的意義就變得模糊。</li>
+</ul>
+</li>
+<li><strong>閾值推導與比較標準不對等，評比結構偏向 composite</strong>（讓 composite 看起來更好）。
+<ul>
+<li>Composite 是在推導世代用相同終點最佳化出來的。指引閾值是嚴重度定義，在本族群中只把約 12% 歸為重度，而且 AHA/ACC 與 ESC 在 Figure 1 長條圖中只呈現兩色（低／高，132 vs 969）。</li>
+<li>三級、已依結局最佳化的分類，對上近乎二元、未最佳化的分類，前者在 AUC 與 HR 上占優勢幾乎是必然。</li>
+<li>整體世代的 AUC 比較（Figure 1、Table S20）<strong>包含推導資料</strong>，有樂觀偏差。</li>
+<li>公平的比較應是：與指引參數的<strong>連續值</strong>比較，或與同樣在推導世代最佳化的指引式切點比較。Table S23 顯示 composite 相對連續 RegFrac 的 ΔC 只有 ＋0.0013 至 ＋0.0027，增益可以忽略。</li>
+</ul>
+</li>
+</ol>
+<p><strong>對照組適當性</strong>：比較對象是「指引分級」。對臨床醫師而言，真正的問題是「composite 能否比單看 RegFrac、NT-proBNP、NAC stage 提供更多資訊」。Table S23 與 S27 顯示，composite 對 RegFrac 沒有實質增益（AUC 差 0.001–0.014，p 不顯著）。</p>
+<p><strong>Crossover／後續治療</strong>：不適用（觀察性研究）。但 ATTR 特異藥物在追蹤中新開始的比例三組相近（19.3–21.8%），且已用時間依變共變項處理。</p>
+<h3>B4. 測量工具與實務意義</h3>
+<ul>
+<li><strong>信度</strong>：ICC 0.95–0.97 看似極佳，但抽樣刻意選「15 重度／20 中度／15 輕度」，擴大了組間變異，ICC 因此被抬高。真正的臨床判讀問題在 CV 與 LoA [Table S3]：
+<ul>
+<li>EROA LoA ±0.09 cm²，CV 21%</li>
+<li>RegFrac LoA −18.5% 至 ＋13.5%</li>
+<li>對 RegFrac 中風險閾值 20% 與高風險閾值 35% 而言，量測誤差寬度約 30 個百分點，比兩個閾值的間距（15 個百分點）還寬。<strong>單一病人的分類穩定度很差</strong>。</li>
+</ul>
+</li>
+<li><strong>RegFrac 與流量的數學耦合</strong>：
+<ul>
+<li>RegFrac = RegVol／(前向 SV＋RegVol)。前向 SV 下降時，即使 RegVol 不變，RegFrac 也會上升。</li>
+<li>中風險組 SVi 31，反而高於低風險組的 29；高風險組 26 [Table 2]。高風險組的特徵很可能是「低流量」本身。</li>
+<li>作者用「SVi 單獨調整後仍顯著」（Model 5）回應，但只調整 SVi 的線性項，無法消除比例變數的結構相依（ratio variable 問題）。</li>
+<li>需要什麼才放心：在同一模型中同時放 RegVol 與前向 SV（或其交互作用），或以 CMR 量化做外部驗證。</li>
+</ul>
+</li>
+<li><strong>臨床實用性</strong>：
+<ul>
+<li>Composite 的 AUC 0.60–0.64，屬於弱區辨力。</li>
+<li>IDI 只有 0.011–0.036 [Table S20]。</li>
+<li>就算結果為真，它在臨床上的用處主要是「把一群高風險病人貼上 MR 標籤」，不會改變處置（沒有治療證據）。</li>
+<li>推導世代內，composite 相對 AHA/ESC 的 IDI 在所有時間點都不顯著 [Table S21]。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI＋MCID 框架，調整為預後研究版本）</h4>
+<p>本研究不是介入試驗，HR 沒有公認的 MCID。以下用「具臨床意義的區辨力增益」作為參照：ΔC 或 ΔAUC ≥0.02–0.03 [推算：預後模型文獻常用的最小有意義增益]。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>問題</th>
+<th>點估計與 CI</th>
+<th>分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Composite 與死亡的獨立關聯（full model，每 SD）</td>
+<td>HR 1.20（1.07–1.36）</td>
+<td><strong>IMPRECISE (+)</strong>：方向確定，但幅度從臨床上很小（1.07）到中等（1.36）都有可能，而且可能被遺漏的年齡與 TR 解釋</td>
+</tr>
+<tr>
+<td>指引分級與死亡（full model）</td>
+<td>1.07（0.97–1.17）至 1.09（0.98–1.22）</td>
+<td><strong>INCONCLUSIVE</strong>：CI 同時涵蓋無效與輕度有害，<strong>不能</strong>解讀為「指引分級失去預後價值」。作者寫「lost significance」，屬於 p 值二分化的誤用</td>
+</tr>
+<tr>
+<td>Composite vs 指引的 AUC 差（12–24 個月）</td>
+<td>0.605–0.643 vs 0.524–0.591</td>
+<td>統計上正向；但比較本身結構不公平（見 B3）</td>
+</tr>
+<tr>
+<td>Composite vs 連續 RegFrac 的增益</td>
+<td>ΔC ＋0.0013 至 ＋0.0027</td>
+<td><strong>NEUTRAL（實質等效）</strong>：增益遠低於有意義門檻</td>
+</tr>
+<tr>
+<td>RegFrac 中風險閾值的外部驗證</td>
+<td>HR 1.40（0.86–2.30）</td>
+<td><strong>INCONCLUSIVE</strong>：驗證世代不足以確認，但最終方案仍保留此閾值</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>禁止謬誤檢查</strong>：作者在 Table 4 的敘述中把 guideline 的 p &gt;0.05 寫成「lost significance」，並據此宣稱 composite「是唯一保持獨立的方案」。這實際上是<strong>比較兩個 p 值</strong>，不是比較兩個效果。正確做法是對兩個 HR 做差異檢定，或做巢式模型比較。</p>
+<h4>C2. Winner's Curse 與過度擬合</h4>
+<ul>
+<li>閾值由推導世代中 spline 的 CI 下界與 1.0、1.5 交叉點決定，屬於資料驅動的切點，<strong>通常會高估切點的預後區辨力</strong>。</li>
+<li>參考值設在第 10 百分位，也影響相對風險的絕對水準。換一個參考點，「CI 下界跨 1.0」的位置就會移動，閾值不是 MR 的生物學常數。</li>
+<li>推導世代的 AUC 反而<strong>低於</strong>驗證世代（12 個月 0.618 vs 0.697），不是典型的過度擬合模式。比較合理的解釋是驗證世代的 MR 更重、事件更多、疾病修飾治療更少（17.9% vs 63.9%）[Table S5/S6]。這種病例組成差異會抬高區辨力，也代表「外部驗證」主要反映病例組成的差異，不能證明模型具有遷移性。</li>
+</ul>
+<h4>C3. Bayesian 補充分析</h4>
+<p>不適用。沒有 p 值接近 0.05、且影響臨床決策的主要結論。</p>
+<h4>C4. 報告完整性與其他問題</h4>
+<p><strong>Kaplan-Meier 判讀</strong>（Figure 1、Figure 3 圖頁）：</p>
+<ul>
+<li><strong>Figure 1 composite KM 沒有附 number at risk</strong>，60 個月處曲線尾端的可信度無法評估。</li>
+<li><strong>Figure 3 的後期人數銳減</strong>：
+<ul>
+<li>EROA 高風險組 75 → 6 人（60 個月）</li>
+<li>RegVol 高風險組 46 → 5 人</li>
+<li>RegFrac 高風險組 219 → 18 人</li>
+<li>48 個月以後的尾段（例如 RegVol 高風險組約 0.23）不可靠</li>
+</ul>
+</li>
+<li><strong>RegVol 中、高風險曲線在 0–48 個月大致交錯重疊</strong>（Figure 3C）：高風險 HR 2.11 與中風險 1.95 的 CI 大幅重疊，RegVol 高風險閾值（&gt;38 mL）幾乎沒有額外分層能力。</li>
+<li>VCW 只有兩層，沒有高風險閾值。</li>
+<li>曲線分離時點：RegFrac 高風險組自約 6–12 個月開始分離，持續擴大；EROA 高風險組早期即分離，但人數少、階梯明顯。</li>
+</ul>
+<p><strong>Spline 圖</strong>（Figure 2）：</p>
+<ul>
+<li>RegFrac 曲線在 0.45–0.50 以上<strong>呈平台甚至略降</strong>，35% 以上沒有劑量反應梯度。這和「高 RegFrac 代表更重的 MR 負荷」的機轉敘事不完全一致。</li>
+<li>VCW 與 RegVol 的上端 CI 極寬（上界約 3.7–3.9）。</li>
+<li>圖中的切點虛線落點：VCW 約 3.3 mm、RegFrac 約 0.21，文內報告為 3.0 mm、0.20，應是經過四捨五入的實用值。</li>
+</ul>
+<p><strong>區辨力圖</strong>（Figure 1 下左）：</p>
+<ul>
+<li>AUROC 的 y 軸從 <strong>0.45 起跳</strong>到 0.70，視覺上放大了 0.05–0.09 的差距。</li>
+<li>圖上有 <strong>6 個月</strong>的資料點，圖說也宣稱「6, 12, 24, 36, 48 months 均優越」。但正文與 Table S20 只報告 12–48 個月，而且 36、48 個月並非對所有指引都顯著（ASE 48 個月 p=0.163）。<strong>圖說的敘述超出統計結果</strong>。</li>
+</ul>
+<p><strong>數字不一致清單</strong>：</p>
+<ol>
+<li>RegFrac 整體中位數：Table 2 為 0.17（0.09–0.33），Table S6/S12 為 0.15（0.08–0.32）。</li>
+<li>RegFrac 分層人數：Figure 4 中風險 204、低風險 678；Table S28 為 205／677。</li>
+<li>高風險組成：正文寫「9 by EROA、3 by RegVol、219 by RegFrac，以及 72 by multiple measures」。前三者相加已等於 231，「72 人多重指標」與前述互斥分類的關係沒有交代清楚。</li>
+<li>Table S11「No EMB」欄的 ATTR 特異藥物數字（68〔17.9〕、74〔19.5〕）是驗證世代數字的誤植。</li>
+<li>Figure S7 圖說引用 Table S26 的 p 值，實際應為 Table S27。</li>
+<li><strong>STROBE checklist 宣稱 Figure 1 為流程圖並列出未參與原因</strong>，但 Figure 1 圖頁中<strong>沒有任何篩選、排除人數或流程</strong>，無法評估選擇偏差。</li>
+</ol>
+<p><strong>統計紅旗</strong>（≥5 點）：</p>
+<ol>
+<li>資料驅動閾值，沒有 bootstrap 樂觀度校正，也沒有報告閾值的 CI。</li>
+<li>沒有校準（calibration）與絕對風險預測。</li>
+<li>單一中位數插補，且插補依據是非盲性的本地分級。</li>
+<li>主要模型遺漏年齡、性別、TR。</li>
+<li>以 p 值顯著與否宣稱一個方案優於另一個方案。</li>
+<li>不同類別數的分級方案以「每 SD HR」比較。</li>
+<li>HFH 的世代間異質性沒有做交互作用檢定。</li>
+<li>驗證失敗的閾值（RegFrac 20%）仍保留在最終方案中。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>交互作用 p</th>
+<th>方向一致</th>
+<th>預先指定</th>
+<th>生物機轉</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>推導 vs 驗證世代（死亡）</td>
+<td>0.82</td>
+<td>是</td>
+<td>是（設計）</td>
+<td>—</td>
+<td><strong>中</strong>：HFH 未檢定且 HR 差異大</td>
+</tr>
+<tr>
+<td>EMB vs 非 EMB（Figure S6）</td>
+<td>0.787</td>
+<td>是</td>
+<td>否（sensitivity）</td>
+<td>弱</td>
+<td><strong>中</strong>：EMB 只有 145 人</td>
+</tr>
+<tr>
+<td>隨機 70:30 重新切分</td>
+<td>0.506</td>
+<td>是</td>
+<td>否</td>
+<td>—</td>
+<td>中：只證明內部穩定，不代表可外推</td>
+</tr>
+<tr>
+<td>AFMR proxy（n=239，65 死亡）</td>
+<td>未報告</td>
+<td>—</td>
+<td>否（審稿後加入的可能性高 [推論]）</td>
+<td>有</td>
+<td><strong>低／推測性</strong>：只有單變量分析，沒有和非 AFMR 次組做交互作用檢定，不能支持「適用於 AFMR」</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：疾病專屬分級在同一團隊、同一 core lab、同一 SOP 下推導與「外部」驗證，實際是內部-外部（geographic split）驗證，不是真正獨立的外部驗證。</li>
+<li><strong>設計</strong>：沒有流程圖，篩選與排除人數不明；收案期間沒有陳述；臨床試驗登錄屬回溯性 [推論]。</li>
+<li><strong>統計</strong>：遺漏年齡與 TR；單一插補；沒有校準；以 p 值二分法比較方案；Figure 1 的 AUC 軸不從零起、圖說宣稱超出正文結果。</li>
+<li><strong>敘事</strong>：把「預後分層」寫成「重度 MR 定義」；暗示這組閾值可引導介入，但介入只有 14 例。</li>
+<li><strong>COI／發表</strong>：同一世代以相同方法拆成 MR、TR 兩篇高影響力論文，兩篇互不調整對方的瓣膜。Pfizer 與介入中心背景存在，但與本題的直接利益有限。</li>
+<li><strong>外推</strong>：歐洲白人、wild-type 為主；台灣常見的 variant 幾乎沒有代表。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>RegFrac 主要反映低前向流量與疾病晚期，而不是 MR 本身</strong>。
+<ul>
+<li>支持：高風險組 SVi 最低、NAC III–IV 32%、NT-proBNP 最高；RegFrac 在 35% 以上沒有梯度。</li>
+<li>反對：調整 SVi 與 NAC 後仍有關聯（HR 1.12–1.20）。</li>
+</ul>
+</li>
+<li><strong>MR 是 TR 與右心衰竭的標記</strong>。
+<ul>
+<li>支持：高風險組 TR 71.4%；主要模型沒有調整 TR；姊妹研究證實 TR 有強烈預後力。</li>
+<li>反對：Table S23 加入 TR 的 full model 中，composite 仍有預後力（HR 1.40）。但該模型是把 composite 加到 RegFrac 之上的比較，不是 Table 4 的同一個模型。</li>
+</ul>
+</li>
+<li><strong>年齡與共病的殘餘混淆</strong>。
+<ul>
+<li>支持：年齡沒有調整，而 80 歲以上族群的全因死亡受年齡影響極大。</li>
+<li>反對：三組年齡差距不大（中位數 3 歲）。</li>
+</ul>
+</li>
+<li><strong>分類方案的優勢主要來自「三級且依結局最佳化」vs「近二元且未最佳化」的結構差異</strong>。
+<ul>
+<li>支持：相對連續 RegFrac 沒有增益（ΔC ≈ 0.002）。</li>
+<li>反對：在驗證世代仍優於指引。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>中</strong>（作為 ATTR-CM 的預後標記）；<strong>低</strong>（作為「重度 MR」的重新定義或介入依據）。</li>
+<li><strong>可採用的條件</strong>：歐洲型 ATTR-CM、具標準化定量超音波，用於風險溝通與追蹤強度的判斷。</li>
+<li><strong>不建議採用的情境</strong>：作為 M-TEER 或手術適應症；用於非類澱粉 HFpEF 或 AL；基層或非標準化超音波。</li>
+<li><strong>若要改觀，最需要的 3 項改進</strong>：
+<ol>
+<li>在 full model 中加入年齡、性別、TR，並以同樣在推導世代最佳化的指引參數切點作公平比較。</li>
+<li>報告校準、閾值的 bootstrap CI、多重插補結果，並由真正獨立的團隊（例如英國 NAC、美國中心）做外部驗證，最好加上 CMR 參考標準。</li>
+<li>以 MILLENNIAL 等 RCT 檢驗「在 composite 高風險的人中，減少 MR 是否改善結局」。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：ATTR-CM 病人即使只有「中度」MR，RegFrac 偏高也代表預後較差；但這組新閾值目前只能拿來分層風險，不能用來決定是否修補瓣膜。</li>
+</ul>
+<hr />
+<h3>效果量整理表</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>高風險（composite）</th>
+<th>低風險（composite）</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全因死亡（未調整，KM）</td>
+<td>約 0.70 → 0.42 存活率（24 → 48 個月）[圖讀估計]</td>
+<td>約 0.86 → 0.73 [圖讀估計]</td>
+<td>HR 3.00</td>
+<td>2.30–3.91</td>
+<td>48 個月約 30 個百分點 [圖讀估計，精度有限；Figure 1 無 number at risk]</td>
+<td>預後研究無公認 MCID</td>
+<td>正向（未調整，有混淆）</td>
+<td>絕對風險差大，但主要反映疾病負荷</td>
+</tr>
+<tr>
+<td>全因死亡（full model，每 SD）</td>
+<td>—</td>
+<td>—</td>
+<td>HR 1.20</td>
+<td>1.07–1.36</td>
+<td>無法計算</td>
+<td>—</td>
+<td>IMPRECISE (+)</td>
+<td>獨立效應小至中等</td>
+</tr>
+<tr>
+<td>HFH（full model，每 SD）</td>
+<td>—</td>
+<td>—</td>
+<td>HR 1.21</td>
+<td>1.05–1.38</td>
+<td>無法計算</td>
+<td>—</td>
+<td>IMPRECISE (+)</td>
+<td>屬 cause-specific，不能直接推絕對風險</td>
+</tr>
+<tr>
+<td>區辨力增益 vs 連續 RegFrac</td>
+<td>—</td>
+<td>—</td>
+<td>ΔC ＋0.0017</td>
+<td>未報告</td>
+<td>—</td>
+<td>ΔC ≥0.02 [推算]</td>
+<td>NEUTRAL</td>
+<td>用 composite 不比直接看 RegFrac 更好</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.ajmc.com/view/lower-tr-thresholds-better-predict-mortality-in-cardiac-amyloidosis">AJMC: Lower TR thresholds better predict mortality in cardiac amyloidosis (2026-09)</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2026/06/17/17/26/just-announced">ACC: 2025 Journal Impact Factor Scores Announced</a></li>
+<li><a href="https://manusights.com/journals/circulation">Manusights: Circulation journal guide</a></li>
+<li><a href="https://casrai.org/guides/circulation-journal">CASRAI: Circulation journal guide</a></li>
+<li><a href="https://www.scijournal.org/circulation">SciJournal: Circulation（其 IF 數值疑有誤，未採用）</a></li>
+<li>作者背景與姊妹研究資料取自 PubMed：<a href="https://doi.org/10.1001/jamacardio.2026.3803">10.1001/jamacardio.2026.3803</a>、<a href="https://doi.org/10.1001/jamacardio.2026.4496">10.1001/jamacardio.2026.4496</a>、<a href="https://doi.org/10.1016/j.jcin.2022.06.009">10.1016/j.jcin.2022.06.009</a>、<a href="https://doi.org/10.3390/jcm13010221">10.3390/jcm13010221</a>、<a href="https://doi.org/10.1007/s10741-026-10660-0">10.1007/s10741-026-10660-0</a>、<a href="https://doi.org/10.1016/j.jaccas.2026.111415">10.1016/j.jaccas.2026.111415</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：observational  ·  產出時間：2026-12-06 13:07 CST</footer>
+</main>
+</body>
+</html>

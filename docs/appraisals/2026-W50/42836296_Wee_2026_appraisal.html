@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lipid Burden and Efficacy of Preventive PCI of Vulnerable Atherosclerotic Coronary Plaques: Post Hoc Analysis From the PREVENT Trial.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Lipid Burden and Efficacy of Preventive PCI of Vulnerable Atherosclerotic Coronary Plaques: Post Hoc Analysis From the PREVENT Trial.</h1>
+<h1>批判性評讀：PREVENT 試驗事後分析——NIRS 定義的富脂斑塊（LRP）與預防性 PCI 療效</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Lipid Burden and Efficacy of Preventive PCI of Vulnerable Atherosclerotic Coronary Plaques: Post Hoc Analysis From the PREVENT Trial</li>
+<li><strong>期刊</strong>：<em>Circulation</em>，2026;154(22):2204–2214；線上發表 2026-10-06，紙本 2026-12-01 [外部: PubMed]</li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1161/CIRCULATIONAHA.126.080384">10.1161/CIRCULATIONAHA.126.080384</a>；PMID 42836296</li>
+<li><strong>文章類型（路由判斷）</strong>：RCT 的事後次族群分析，走 SKILL-A 主流程。性質上是「在 RCT 內依基線特徵分層的療效修飾分析」。研究以基線 NIRS 結果分組，各層內仍保有隨機分派，但作者另外疊加了 IPTW 調整。</li>
+<li><strong>用語提醒</strong>：摘要寫「LRP was prespecified as maxLCBI4mm &gt;315」。這個門檻在母試驗中是<strong>收案的易損斑塊判定標準之一</strong>（Supplement Section A），並不是事前登錄、用來檢驗療效修飾的 subgroup 假說。讀者容易把「prespecified 門檻」誤讀成「prespecified 次族群分析」[文內 + Supplement Section A]。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Jung-Min Ahn, MD，Asan Medical Center 心臟科（首爾，University of Ulsan）[文內]</li>
+<li><strong>資深作者</strong>：Seung-Jung Park、Duk-Woo Park（Asan/CVRF）。生物統計由 Jung-Bok Lee（Asan Division of Biostatistics）負責 [外部: PubMed]。另有 Gary S. Mintz（CVRF, New York）、Gregg W. Stone（Mount Sinai）[文內]。</li>
+<li><strong>團隊過往研究</strong> [外部: PubMed]：
+<ul>
+<li>PREVENT 母試驗：Park SJ et al. <em>Lancet</em> 2024;403:1753–65（<a href="https://doi.org/10.1016/S0140-6736(24)00413-6">DOI</a>）</li>
+<li>BEST：Park SJ et al. <em>N Engl J Med</em> 2015;372:1204–12（<a href="https://doi.org/10.1056/NEJMoa1415447">DOI</a>）</li>
+<li>PRECOMBAT：Park SJ et al. <em>N Engl J Med</em> 2011;364:1718–27（<a href="https://doi.org/10.1056/NEJMoa1100452">DOI</a>）</li>
+<li>本團隊是東亞冠狀動脈介入大型 RCT 的核心研究群，不是跨領域首次切入。</li>
+</ul>
+</li>
+<li><strong>作者立場史（關鍵）</strong>：母試驗摘要的結論寫明「these findings support consideration to expand indications for PCI to include non-flow-limiting, high-risk vulnerable plaques」[外部: PubMed, Lancet 2024 abstract]。本篇延續同一主張，由同一團隊用同一資料庫再次切分。這構成**確認偏差（prior commitment bias）**的結構性風險，而且目前沒有獨立團隊的再現。</li>
+<li><strong>利益揭露與資金</strong> [文內]：
+<ul>
+<li>資金來源：CVRF、Abbott（Absorb BVS 與 Xience 的製造商，即本試驗介入裝置）、Yuhan、CAH-Cordis、Philips、<strong>Infraredx（Nipro 旗下，NIRS-IVUS 導管製造商）</strong>。</li>
+<li>本篇的主要訊息「NIRS 能挑出該做 PCI 的病灶」，直接有利於 NIRS 導管銷售與 PCI 適應症擴張。</li>
+<li>Mintz 揭露 SpectraWave 的酬勞；Stone 揭露 SpectraWave 股權（SpectraWave 為血管內影像公司 [推論：依公司業務，非文內陳述]）。</li>
+<li>markdown 未呈現資助者在設計、分析、撰寫中的角色聲明（CONSORT 5a 指向 p.4、19，但正文段落未見）[限制]。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received / Accepted date</strong>：[markdown 未保留]；出版社頁面回傳 403 [無法取得]。審查天數無法計算。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>期刊屬性</strong>：2025 JIF 41.3（2026 JCR）[外部: Manusights / BioxBio 二手來源，未取得 Clarivate 原始頁]。屬心血管 Q1 頂級期刊。Open Access 狀態：[無法取得]；文末為 © AHA，未見 CC 授權 [推論：非 OA]。</li>
+<li><strong>邀稿或投稿</strong>：Original Research Article，未見邀稿標示 [文內]。由 Joseph Hill 團隊處理，Bradley Maron 團隊共同受理 [文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>斑塊破裂加血栓是 MI 與心因性猝死的主要機轉。</li>
+<li>PROSPECT II 與 LRP study 顯示 maxLCBI4mm 越高，病灶日後事件越多。</li>
+<li>PREVENT 母試驗顯示，對 FFR &gt;0.80 的易損斑塊做預防性 PCI，可降低以 2 年為主分析的複合終點。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：PREVENT 的病灶有 &gt;95% 是靠 PB &gt;70% 或 MLA &lt;4 mm² 入選，只有約 27% 是 LRP。目前不知道哪些病灶能從預防性 PCI 得到最大效益。</li>
+<li><strong>研究問題</strong>：在 PB &gt;70% 且 MLA &lt;4 mm² 的非血流限制病灶中，NIRS 定義的 LRP 是否修飾預防性 PCI 相對於單純 OMT 的效果？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：PREVENT 1606 人中，接受 NIRS-IVUS 且病灶 PB &gt;70%、MLA &lt;4.0 mm² 者，共 598 人、632 個病灶。平均 64.1 歲，女性 27.9%，ACS 僅 4.3% [文內 + eTable 1]。</li>
+<li><strong>I</strong>：預防性 PCI（BVS 或 Xience EES）加 OMT。</li>
+<li><strong>C</strong>：單純 OMT。</li>
+<li><strong>分層變項</strong>：core lab 判定的 maxLCBI4mm &gt;315（LRP）與 ≤315（non-LRP）。病人只要有任一病灶為 LRP，就歸入 LRP 組。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：心因性死亡、target-vessel MI（TV-MI）、ischemia-driven TVR、因不穩定或進展性心絞痛住院的複合終點，涵蓋<strong>整段追蹤期</strong>。母試驗主要終點則是 2 年。</li>
+<li>次要終點：各組成、全死因、任何 MI、任何再血管化、支架血栓、中風、出血、patient-oriented composite outcome（POCO）。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>設計細節</strong>：
+<ul>
+<li>母試驗：15 中心（韓、日、台、紐），open-label，1:1 隨機，block size 4 或 6，依糖尿病與 non-target PCI 分層 [外部: PubMed, Lancet 2024 abstract]。</li>
+<li>追蹤：中位數 5.6 年（IQR 4.1–6.6）。</li>
+<li>統計：
+<ul>
+<li>ITT。</li>
+<li>Cox 以 penalized maximum likelihood 估計。</li>
+<li>另以 generalized boosted model 估計 propensity score，做 IPTW。</li>
+<li>Figure 4 與 eTable 9 的註腳卻寫「adjusted for age, sex, diabetes, non-target PCI」。<strong>究竟主結果來自哪一個模型，文內敘述不一致</strong>。</li>
+<li>有交互作用檢定；完整個案分析；以多個 LCBI 門檻做敏感度分析。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>主要變項定義</strong>：
+<ul>
+<li>LCBI = 脂質機率 &gt;0.6 的像素比例 × 1000。</li>
+<li>maxLCBI4mm = 病灶內任一 4 mm 區段的最大 LCBI。</li>
+<li>315 的門檻來自早期 pilot study，作者自承是「arbitrarily adopted」[文內 Discussion]。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（KM 估計為 7 年累積發生率；aHR 為 PCI vs OMT）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">預防性 PCI</th>
+<th style="text-align:right">單純 OMT</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>maxLCBI4mm</strong>（4 mm 區段最大脂核負荷指數）：LRP 組</td>
+<td style="text-align:right">中位 <strong>429</strong></td>
+<td style="text-align:right">中位 <strong>445</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.09</td>
+<td>兩臂基線脂質負荷相當</td>
+</tr>
+<tr>
+<td>maxLCBI4mm：non-LRP 組</td>
+<td style="text-align:right">中位 <strong>116</strong></td>
+<td style="text-align:right">中位 <strong>133</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.15</td>
+<td>同上</td>
+</tr>
+<tr>
+<td><strong>最後追蹤 LDL-C</strong>：LRP 組</td>
+<td style="text-align:right"><strong>65 mg/dL</strong></td>
+<td style="text-align:right"><strong>67 mg/dL</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>兩臂皆未達 &lt;55 mg/dL</td>
+</tr>
+<tr>
+<td><strong>高強度 statin 或 statin＋ezetimibe</strong>：LRP 組，最長追蹤時</td>
+<td style="text-align:right"><strong>52.0%</strong></td>
+<td style="text-align:right"><strong>67.8%</strong></td>
+<td style="text-align:right">＋15.8 個百分點 [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>OMT 臂降脂較積極，與正文「comparable」不符</td>
+</tr>
+<tr>
+<td><strong>主要複合終點</strong>（心因性死亡＋TV-MI＋TVR＋UA 住院）：LRP 組</td>
+<td style="text-align:right"><strong>4 例，7.3%</strong></td>
+<td style="text-align:right"><strong>14 例，17.6%</strong></td>
+<td style="text-align:right">aHR <strong>0.23（0.13–0.41）</strong></td>
+<td style="text-align:right">&lt;0.001</td>
+<td>只有 18 個事件，CI 窄得不合理（見 C4）</td>
+</tr>
+<tr>
+<td>主要複合終點：non-LRP 組</td>
+<td style="text-align:right"><strong>7 例，5.5%</strong></td>
+<td style="text-align:right"><strong>7 例，4.2%</strong></td>
+<td style="text-align:right">aHR <strong>1.00（0.54–1.86）</strong></td>
+<td style="text-align:right">0.97；P_int &lt;0.001</td>
+<td>CI 同時含 25% 利益與 86% 傷害：屬無法下結論</td>
+</tr>
+<tr>
+<td>主要終點 2 年 KM：LRP 組</td>
+<td style="text-align:right"><strong>0.9%</strong></td>
+<td style="text-align:right"><strong>7.5%</strong></td>
+<td style="text-align:right">ARD −6.6%，NNT 15.2</td>
+<td style="text-align:right">未報告</td>
+<td>早期差異主要來自 OMT 臂的 TVR 與心絞痛住院</td>
+</tr>
+<tr>
+<td>主要終點 2 年 KM：non-LRP 組</td>
+<td style="text-align:right"><strong>0%</strong></td>
+<td style="text-align:right"><strong>1.5%</strong></td>
+<td style="text-align:right">ARD −1.5%</td>
+<td style="text-align:right">未報告</td>
+<td>2 年時方向仍有利於 PCI，之後曲線交叉</td>
+</tr>
+<tr>
+<td><strong>心因性死亡或 TV-MI</strong>（硬終點）：LRP 組</td>
+<td style="text-align:right"><strong>3 例，2.8%</strong></td>
+<td style="text-align:right"><strong>5 例，5.8%</strong></td>
+<td style="text-align:right">aHR 0.63（0.29–1.35）</td>
+<td style="text-align:right">0.24；P_int 0.91</td>
+<td>硬終點無法判定，沒有療效修飾證據</td>
+</tr>
+<tr>
+<td><strong>TVR</strong>（target-vessel revascularization）：LRP 組</td>
+<td style="text-align:right"><strong>1 例，4.5%</strong></td>
+<td style="text-align:right"><strong>11 例，14.2%</strong></td>
+<td style="text-align:right">aHR <strong>0.08（0.03–0.21）</strong></td>
+<td style="text-align:right">&lt;0.001；P_int &lt;0.001</td>
+<td>效益主要來源；open-label 下屬軟終點</td>
+</tr>
+<tr>
+<td><strong>UA 住院</strong>（不穩定或進展性心絞痛住院）：LRP 組</td>
+<td style="text-align:right"><strong>0 例</strong></td>
+<td style="text-align:right"><strong>6 例，9.0%</strong></td>
+<td style="text-align:right">aHR 0.02（0.01–0.41）</td>
+<td style="text-align:right">0.010；P_int 0.31</td>
+<td>0 事件，由 penalized 估計得出</td>
+</tr>
+<tr>
+<td><strong>全死因死亡</strong>：non-LRP 組</td>
+<td style="text-align:right"><strong>2 例，1.2%</strong></td>
+<td style="text-align:right"><strong>5 例，3.3%</strong></td>
+<td style="text-align:right">aHR <strong>0.21（0.07–0.57）</strong></td>
+<td style="text-align:right">0.002；P_int 0.026</td>
+<td>7 個事件卻 p=0.002，作者未討論</td>
+</tr>
+<tr>
+<td><strong>POCO</strong>（全死因＋任何 MI＋任何再血管化）：LRP 組</td>
+<td style="text-align:right"><strong>11 例，14.8%</strong></td>
+<td style="text-align:right"><strong>18 例，22.9%</strong></td>
+<td style="text-align:right">aHR 0.48（0.33–0.71）</td>
+<td style="text-align:right">&lt;0.001；P_int 0.07</td>
+<td>交互作用不顯著</td>
+</tr>
+<tr>
+<td><strong>minor bleeding</strong>（BARC 1–2）：LRP 組</td>
+<td style="text-align:right"><strong>6 例，6.4%</strong></td>
+<td style="text-align:right"><strong>0 例</strong></td>
+<td style="text-align:right">aHR 43.9（2.47–781.4）</td>
+<td style="text-align:right">0.010</td>
+<td>PCI 臂 DAPT 較長</td>
+</tr>
+<tr>
+<td><strong>敏感度：LCBI 324.7 門檻</strong>（PROSPECT II 門檻），主要終點</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">LRP aHR <strong>0.23（0.07–0.70）</strong></td>
+<td style="text-align:right">0.01；P_int <strong>0.06</strong></td>
+<td>點估計相同，CI 卻寬約一倍</td>
+</tr>
+<tr>
+<td>敏感度：LCBI 400 門檻（LRP study 門檻）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">LRP aHR 0.29（0.08–1.07）</td>
+<td style="text-align:right">0.06；P_int 0.27</td>
+<td>CI 跨 1，交互作用不成立</td>
+</tr>
+</tbody>
+</table></div>
+<p>[出處：Table S9、Figure 2–4、Figure S2、eTable 4、Figure S6]</p>
+<ul>
+<li><strong>預後分析（不分治療臂）</strong>：LRP 組與 non-LRP 組的主要終點 12.5% vs 4.7%，未調整 HR 2.08（1.03–4.19），p=0.039。全死因 7.9% vs 2.3%，HR 2.66（1.09–6.43）。POCO 19.0% vs 9.8%，HR 1.66（0.99–2.78），p=0.055 [Table S8、Figure S4]。</li>
+<li><strong>事件數極少</strong>：全體 32 個主要事件，其中 TVR 24 個、心因性死亡 9 個、TV-MI 4 個。主要終點的組成以 TVR 為主 [文內]。</li>
+<li><strong>追蹤</strong>：
+<ul>
+<li>LRP 組最終完整追蹤率 92.2%（PCI）與 92.5%（OMT）。</li>
+<li>PCI 臂有 7/116（6.0%）與 11/173（6.4%）交叉到 OMT [Figure 1]。</li>
+<li>7 年時 number at risk 只剩 20/10（LRP）與 34/26（non-LRP）[Figure 2]。</li>
+</ul>
+</li>
+<li><strong>與正文不一致處</strong>：
+<ul>
+<li>正文稱 statin 使用「comparable」，但 LRP 組最長追蹤時 PCI 52.0%、OMT 67.8% [Figure S2]。</li>
+<li>正文稱 Table S3 加權後「well-balanced」，但年齡與性別的 max SDM 為 0.12，超過作者自訂的 ≤0.10 門檻。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：LRP 是「形態學之外」的必要條件。LRP 合併高 PB 與小 MLA 時 PCI 有效；non-LRP 用 OMT 預後就很好，PCI 無益。作者主張把 NIRS 納入預防性 PCI 的選擇標準。</li>
+<li><strong>與文獻比較</strong>：與 PROSPECT II 一致，即 LRP 具預後意義。作者也說 315 門檻與後來大型研究的門檻接近。</li>
+<li><strong>作者列出的限制</strong> [文內]：
+<ol>
+<li>事後分析，未依脂質負荷分層，且非全員接受 NIRS</li>
+<li>open-label 可能造成 ascertainment bias，使 OMT 臂再血管化較多</li>
+<li>以東亞男性為主</li>
+<li>以慢性冠心症為主，事件率低</li>
+<li>fibrous cap thickness 資料不足</li>
+</ol>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>限制段承認了 ascertainment bias，但結論仍寫「Preventive PCI appeared to be highly effective」。</li>
+<li>拿 NNT 與 PCSK9 inhibitor 相比<strong>不恰當</strong>：那是不同終點（本文以 TVR 與心絞痛住院為主，PCSK9 試驗用硬 MACE）、不同族群、事後挑出的次族群。這明顯超出數據支持範圍。</li>
+<li>作者另外寫「indicating that preventive PCI confers no significant clinical benefit」於 non-LRP 組。但該組 HR 的 CI 為 0.54–1.86，屬 INCONCLUSIVE，不能說成「無益」。</li>
+<li>作者完全沒有提到兩個自身數據中的異常：non-LRP 組全死因死亡 p=0.002，以及統計精度問題（見 C4）。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>同期 editorial / comment</strong>：在 PubMed、AHA 頁面（403 無法存取）與網路搜尋中，<strong>未發現針對本篇的同期 editorial 或 commentary</strong> [無法取得]。因此沒有可供 <code>fetch_editorial.py</code> 下載的 DOI。</li>
+<li><strong>ACC Journal Scan（2026-10-14）</strong>：僅轉述作者結論，沒有獨立批判，也未提及 editorial [外部: ACC.org]。</li>
+<li><strong>母試驗相關評論（不是針對本篇）</strong>：David J. Cohen 在 NEJM Journal Watch 評論 PREVENT 母試驗，指出「many of the events that were 'prevented' by PCI were simply later PCI procedures」，death 與 MI 並未顯著減少 [外部: NEJM JW 2024]。這項批評<strong>對本篇更為適用</strong>：本篇 LRP 組的效益幾乎全部來自 TVR（1 vs 11）與心絞痛住院（0 vs 6）。</li>
+<li>Medscape 報導為付費牆 [無法取得]。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可參考本研究的情境</strong>：在 FFR &gt;0.80、IVUS PB &gt;70%、MLA &lt;4 mm² 的病灶上，若已做 NIRS 且 maxLCBI4mm &gt;315，可把 LRP 視為<strong>預後較差的標記</strong>，作為加強二級預防的理由。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>以 NIRS 結果作為「應置放支架」的決策依據。</li>
+<li>ACS 病人（本族群 ACS 只有 4%）。</li>
+<li>非東亞族群、女性。</li>
+<li>沒有 NIRS 或改用 CT 斑塊判讀的場域。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>對 NIRS 定義的 LRP 合併高 PB 病灶，優先把 LDL-C 壓到 &lt;55 mg/dL。本研究兩臂最後 LDL 約 65 mg/dL，OMT 並未達到現行目標。</li>
+<li>跟病人說明預防性 PCI 時，要講清楚：本研究顯示它主要減少的是「日後再做 PCI 或因心絞痛住院」，<strong>沒有證據顯示能減少死亡或 MI</strong>。</li>
+<li>對 non-LRP 的高 PB 病灶，OMT 加追蹤是合理預設，因為 7 年事件率約 4–5%，絕對效益上限本來就低。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。理由：事後次族群分析、主要事件 18 個、效益由 open-label 下的軟終點驅動、統計精度可疑、沒有外部再現。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數與 power</strong>：本分析沒有自己的 power 計算 [CONSORT 16a: Not applicable]。母試驗的 power 是針對 2 年主要終點設計，不是針對次族群交互作用。以 32 個主要事件檢定交互作用，power 嚴重不足。</li>
+<li><strong>隨機化</strong>：母試驗為 block 4/6，依糖尿病與 non-target PCI 分層 [外部: PubMed]。NIRS 的使用由術者決定，但 NIRS 結果屬基線變項，各層內理論上仍保有隨機性。
+<ul>
+<li><strong>但 eTable 4 出現值得警覺的系統性差異</strong>：兩層內 PCI 臂的 QCA 狹窄程度都較重，IVUS 指標卻相近。</li>
+</ul>
+</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>LRP：PCI vs OMT</th>
+<th>non-LRP：PCI vs OMT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>QCA 直徑狹窄</td>
+<td>56.9% vs 51.7%（p&lt;0.001）</td>
+<td>57.0% vs 51.2%（p&lt;0.001）</td>
+</tr>
+<tr>
+<td>QCA 病灶長度</td>
+<td>25.9 vs 20.3 mm</td>
+<td>23.3 vs 18.9 mm</td>
+</tr>
+<tr>
+<td>IVUS 病灶長度</td>
+<td>26.1 vs 25.7 mm（p=0.70）</td>
+<td>23.6 vs 23.2 mm（p=0.64）</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>兩個獨立分層出現同方向、同幅度的 QCA 差異，用隨機誤差解釋的可能性低。較可能是 PCI 臂與 OMT 臂的 QCA 判讀條件不同，例如 core lab 未對分組盲化，或影像取得方式不同 [推論]。</li>
+<li>LRP 層另有 FFR 0.85 vs 0.87（p=0.045）、RCA 17.5% vs 28.1% 的差異。</li>
+<li><strong>分派隱藏</strong>：引用母試驗文獻，markdown 未描述 [無法判定]。</li>
+<li><strong>盲法</strong>：open-label；CEC 對分組盲化。但<strong>決定做 TVR 與收住院的臨床醫師未盲化</strong>，這正是主要終點組成的來源。</li>
+<li><strong>ITT vs per-protocol</strong>：只報 ITT，沒有 as-treated 的療效分析。eTable 6 的 as-treated 只是血管攝影結果。</li>
+<li><strong>多重比較</strong>：沒有任何校正。共 14 個終點 × 2 層 × 交互作用 × 4 個門檻 × ROC 再推導門檻。</li>
+<li><strong>比例風險假設</strong>：方法提到用 Schoenfeld 殘差檢定，但<strong>沒有報告結果</strong>。non-LRP 組 KM 曲線在約 2–3 年交叉（Figure 2B），PH 假設很可能不成立，單一 HR 1.00 會掩蓋「早期有利、晚期不利」的時間依存效應。</li>
+<li><strong>缺失資料</strong>：完整個案分析，未填補。LVEF 只有 43.5% 的人有資料。HbA1c 在入院時只有 18/20 人有值（Figure S3-1E）。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li>
+<p><strong>假說未事前指定</strong>：標題自稱 post hoc，LCBI 門檻也沒有被事前登錄為療效修飾因子 [Supplement Section A；CONSORT 21d 未區分 prespecified 與 post hoc]。</p>
+</li>
+<li>
+<p><strong>機轉與觀察結果不匹配（最關鍵的敘事跳躍）</strong>：</p>
+<ul>
+<li>LRP 假說的核心是「富脂核 → 破裂 → 急性血栓 → MI 或猝死」。若 PCI 透過封住易破裂斑塊而產生療效，應該主要表現在 TV-MI 與心因性死亡下降。</li>
+<li>實際觀察到的是：TV-MI 0 vs 2、心因性死亡 3 vs 4，硬終點 P_int 0.91；效益集中在 TVR（1 vs 11）與心絞痛住院（0 vs 6）。</li>
+<li>這個模式更符合「<strong>狹窄進展到出現症狀，然後被再血管化</strong>」，而非「破裂事件被預防」[Table S9]。</li>
+</ul>
+</li>
+<li>
+<p><strong>LRP 與病灶嚴重度共線</strong>：LRP 病灶有幾個不利特徵 [Table 2]。</p>
+<ul>
+<li>較常在 LAD（61.5% vs 49.3%）</li>
+<li>較長（IVUS 26.0 vs 23.5 mm）</li>
+<li>參考血管較細（3.0 vs 3.2 mm）</li>
+<li>PB 較大（78.3% vs 76.9%）</li>
+<li>正向重塑較多（25.6% vs 13.6%）</li>
+<li>FFR 較低（0.86 vs 0.87）</li>
+</ul>
+<p>交互作用模型沒有調整這些病灶特徵。「脂質」可能只是「病灶嚴重度或進展潛力」的代理變項。</p>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>選擇性子樣本</strong>：只佔母試驗的 37%。與未納入者相比 [eTable 1]：
+<ul>
+<li>ACS 4.3% vs 23.1%</li>
+<li>曾做 PCI 7.4% vs 14.9%</li>
+<li>BVS 使用 23.6% vs 10.7%。BVS 在 2017 年 9 月後停用，提示本子樣本集中在收案早期與特定中心 [推論]。</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>：</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>族群</th>
+<th>判斷</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一般穩定冠心症</td>
+<td>不應外推：NIRS 由術者選擇使用、病人高度篩選、東亞族群、男性 72%</td>
+</tr>
+<tr>
+<td>ACS 病人</td>
+<td>不應外推：本族群幾乎沒有 ACS</td>
+</tr>
+<tr>
+<td>女性、非東亞族群</td>
+<td>資料不足</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>介入裝置不具當代代表性</strong>：PCI 臂有 43–49% 使用已下市的 Absorb BVS [eTable 5]。non-LRP 組 PCI 臂晚期事件增加（KM 交叉），可能部分反映 BVS 的晚期失效 [推論]，無法外推到當代 DES。</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ol>
+<li>
+<p><strong>open-label 加軟終點，造成偏向 PCI 的 ascertainment bias（偏差方向：使效益變大）</strong></p>
+<ul>
+<li>OMT 臂病人知道自己有一個未處理、MLA 約 2.7 mm²、直徑狹窄約 52% 的病灶。只要出現胸痛，就容易被安排導管檢查。</li>
+<li>檢查時若發現「significant epicardial stenosis」，即符合 UA 住院定義；接著被做 PCI，就計為 ischemia-driven TVR。</li>
+<li>PCI 臂的同一病灶已置放支架，結構上不會再發生同類事件。這是「PCI 預防了 PCI」的設計性偏差。</li>
+<li>KM 圖（Figure 2A）顯示 OMT 臂在第 1 年內就累積約 5% 事件，2 年 7.5%。在穩定病人身上，這麼早出現的事件以再血管化為主。</li>
+</ul>
+</li>
+<li>
+<p><strong>統計方法與分析單位</strong></p>
+<ul>
+<li>在已隨機的分層內再疊加 4 組 IPTW，而且 Table S3 是對 LRP 組與 non-LRP 組一起加權。這等於改變了各層的目標族群。</li>
+<li>加權後年齡、性別的 SDM 仍為 0.12。</li>
+<li>模型描述前後不一致（Methods 寫 IPTW，表格註腳寫 covariate adjustment）。</li>
+<li>這些問題引出 C4 的精度問題。</li>
+</ul>
+</li>
+<li>
+<p><strong>追蹤期內的共同治療差異</strong></p>
+<ul>
+<li>LRP 組追蹤期吸菸率：PCI 臂 3.6–3.8%，OMT 臂 9.9–12.5%；基線為 17.2% vs 21.5% [Figure S3-1F]。這是隨機分派後才出現的差異，方向有利於 PCI 臂。</li>
+<li>高強度降脂則是 OMT 臂較多（52.0% vs 67.8%），方向有利於 OMT 臂。</li>
+<li>兩者相反，淨效應無法判定。</li>
+</ul>
+</li>
+</ol>
+<p><strong>對照組適當性（Gyawali 框架）</strong>：</p>
+<ul>
+<li>OMT 是合理的對照。</li>
+<li>但出院時高強度 statin 只有約 70%，最後 LDL-C 約 65 mg/dL，未達 ESC 的 &lt;55 mg/dL。與「最佳」藥物治療仍有距離。</li>
+<li>更強的降脂治療可能縮小 LRP 組 OMT 臂的事件率。外部觀察性資料顯示，maxLCBI4mm ≥324.7 的病人若 LDL &lt;55 mg/dL，MACE 顯著較低：REASSURE-NIRS，aHR 0.23 [外部: PubMed, Kataoka et al. <em>Eur Heart J Cardiovasc Imaging</em> 2026, <a href="https://doi.org/10.1093/ehjci/jeag057">DOI</a>]。</li>
+</ul>
+<p><strong>crossover</strong>：PCI 臂約 6% 交叉到 OMT，會稀釋 ITT 效果。OMT 臂後續的 target-lesion PCI 本身就是終點事件。</p>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>NIRS 測量</strong>：
+<ul>
+<li>maxLCBI4mm 由 core lab 判定，屬於好的做法。</li>
+<li>但 315 門檻是任意選定。ROC 的 AUC 只有 0.66（0.53–0.79），鑑別力屬中下 [Figure S5]。</li>
+<li>ROC 曲線在 1−specificity 約 22–28% 處陡升，最佳切點 350 的敏感度約 70%、特異度約 72%（圖上可辨識）。</li>
+<li>而且這個切點是<strong>從 OMT 臂資料推導後，再回到同一資料檢驗</strong>，屬循環驗證（overfitting）。</li>
+</ul>
+</li>
+<li><strong>終點的臨床意義</strong>：TVR 與心絞痛住院對病人有意義（減少再次導管與住院），但嚴重度遠不及死亡或 MI。複合終點各組成的重要性不等，效益又集中在最輕的組成。</li>
+<li><strong>就算結果是真的，真實世界用處有多大？</strong>
+<ul>
+<li>2 年 NNT 15.2、7 年 NNT 9.7，是「為了少做一次日後 PCI 或少一次心絞痛住院，現在先做一次 PCI」[文內]。</li>
+<li>換算下來，實際上是用 100% 的立即 PCI，換取約 10–14% 的延後 PCI [推論]。</li>
+<li>代價是較長的 DAPT 與 minor bleeding（6.4% vs 0%），以及 BVS 時代的裝置風險。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>MCID</strong>：文內未指定。以穩定冠心症介入策略試驗的慣例推算，利益端 HR ≤0.75、傷害端 HR ≥1.25 [推算]。</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>報告的 HR（95% CI）</th>
+<th>依報告 CI 分類</th>
+<th>以事件數重估 CI [自行計算]</th>
+<th>重估後分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要終點：LRP 組</td>
+<td>0.23（0.13–0.41）</td>
+<td>POSITIVE ✅</td>
+<td>約 0.08–0.70</td>
+<td>POSITIVE，但不精確，且由軟終點驅動</td>
+</tr>
+<tr>
+<td>主要終點：non-LRP 組</td>
+<td>1.00（0.54–1.86）</td>
+<td>INCONCLUSIVE ❓</td>
+<td>約 0.35–2.85</td>
+<td>INCONCLUSIVE ❓</td>
+</tr>
+<tr>
+<td>心因性死亡或 TV-MI：LRP 組</td>
+<td>0.63（0.29–1.35）</td>
+<td>INCONCLUSIVE ❓</td>
+<td>約 0.15–2.6</td>
+<td>INCONCLUSIVE ❓</td>
+</tr>
+<tr>
+<td>POCO：LRP 組</td>
+<td>0.48（0.33–0.71）</td>
+<td>POSITIVE ✅</td>
+<td>約 0.23–1.02</td>
+<td>IMPRECISE 到 INCONCLUSIVE</td>
+</tr>
+<tr>
+<td>全死因：non-LRP 組</td>
+<td>0.21（0.07–0.57）</td>
+<td>POSITIVE（未討論）</td>
+<td>約 0.04–1.08</td>
+<td>INCONCLUSIVE ❓</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>non-LRP 組不能稱為「no benefit」</strong>。它的 CI 同時含括有意義的利益（HR 0.54）與有意義的傷害（HR 1.86），屬 INCONCLUSIVE。比較精確的說法是：OMT 下 7 年絕對風險只有 4.2%，即使 PCI 有 25% 相對效益，絕對效益也只有約 1%，<strong>臨床上不值得</strong>。這是「低基線風險讓絕對效益上限很低」的論證，不是「證明無效」。</li>
+<li><strong>禁止謬誤檢查</strong>：作者把 non-LRP 組 p=0.97 寫成「no benefit of preventive PCI was observed」「confers no significant clinical benefit」，觸犯 p&gt;0.05 = no effect 的謬誤。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>本分析是事後挑出的次族群，LRP 組只有 18 個主要事件，屬典型 low-power 情境。</li>
+<li>在這種情境下，能跨過顯著門檻的點估計傾向被高估（Type M error）。</li>
+<li>若後續前瞻試驗以 HR 0.23 估算樣本數，會嚴重低估所需人數。比較保守的設計應以 HR 0.5–0.7 為假設，並以硬終點為主要終點 [推論]。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<ul>
+<li>報告的 p 值不在 0.05 附近，所以不正式執行。</li>
+<li>但若依 C4 的重估，交互作用 p 約 0.06，正好落入「頻率學派模糊區」。</li>
+<li>若以母試驗整體效果作為 skeptical prior，LRP 與 non-LRP 的差異會被明顯收縮（shrinkage）[推論]。這進一步支持把結果視為假說生成。</li>
+</ul>
+<h4>C4. 報告完整性與統計紅旗</h4>
+<p><strong>最重要的發現：預先指定門檻的 CI 窄得與事件數不相容。</strong></p>
+<p>Cox 模型中 log HR 標準誤的下限約為 √(1/d₁ + 1/d₂)，d₁、d₂ 為兩臂事件數。這是近似值，penalized 估計與共變數調整只會小幅改變，不可能讓 CI 縮小一半 [自行計算]。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>分析</th>
+<th>事件數</th>
+<th>預期最小 SE</th>
+<th>報告 CI 推回的 SE</th>
+<th>落差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LRP 主要終點（門檻 315）</td>
+<td>4 vs 14</td>
+<td>0.57</td>
+<td>ln(0.41/0.13)/3.92 ≈ <strong>0.29</strong></td>
+<td>約小一半</td>
+</tr>
+<tr>
+<td>non-LRP 主要終點</td>
+<td>7 vs 7</td>
+<td>0.53</td>
+<td><strong>0.32</strong></td>
+<td>偏小</td>
+</tr>
+<tr>
+<td>LRP 的 TVR</td>
+<td>1 vs 11</td>
+<td>≥1.04</td>
+<td>ln(0.21/0.03)/3.92 ≈ <strong>0.50</strong></td>
+<td>約小一半</td>
+</tr>
+<tr>
+<td>non-LRP 全死因</td>
+<td>2 vs 5</td>
+<td>0.84</td>
+<td>p=0.002 不可能成立</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>對照：LRP 主要終點（門檻 324.7）</strong></td>
+<td>相近</td>
+<td>—</td>
+<td>0.23（0.07–0.70），SE ≈ <strong>0.58</strong></td>
+<td><strong>與預期相符</strong></td>
+</tr>
+<tr>
+<td><strong>對照：LRP 的 POCO（門檻 350）</strong></td>
+<td>相近</td>
+<td>—</td>
+<td>0.48（0.22–1.08）</td>
+<td><strong>與重估值 0.23–1.02 幾乎相同</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>315 與 324.7 兩個門檻之間的病人極少，同一個點估計 0.23 不可能出現一倍的 CI 差異。</li>
+<li><strong>最可能的解釋</strong>：主分析的加權 Cox 沒有使用 robust（sandwich）變異數，或權重被當作頻率權重處理，使有效樣本被灌大；敏感度分析則用一般共變數調整 [推論]。</li>
+<li><strong>對交互作用的影響</strong>：以合理 SE 重估，log HR 差 = 1.47，SE 約 √(0.57² + 0.53²) ≈ 0.78，z ≈ 1.88，<strong>P_int 約 0.06</strong> [自行計算，近似]。這與 324.7 門檻報告的 P_int 0.06 吻合。</li>
+<li><strong>結論</strong>：「P_interaction &lt;0.001」很可能是變異數低估造成的假象。真實證據強度接近邊緣顯著。這是本文最需要作者澄清的問題。</li>
+</ul>
+<p><strong>其他報告問題</strong>：</p>
+<ul>
+<li><strong>Table 3 與 eTable 5 的裝置數字互相矛盾</strong>：
+<ul>
+<li>LRP 組 PCI 有 113 個病灶、109 人，同一人最多多出 4 個病灶。</li>
+<li>Table 3 寫 DES 51 個病灶、BVS 62 個病灶；eTable 5 寫 DES 59 人、BVS 50 人。</li>
+<li>DES 病灶數少於人數，BVS 病灶數比人數多 12，兩者在數學上都不可能成立。</li>
+</ul>
+</li>
+<li><strong>Figure S1-1 與 S1-2 的標題疑似對調</strong>：
+<ul>
+<li>標為「LRP」的 S1-1，出院時觀察人數是 173/202（這是 non-LRP 的人數）。</li>
+<li>標為「non-LRP」的 S1-2 是 116/107（這是 LRP 的人數）。</li>
+</ul>
+</li>
+<li><strong>Table S9 第一個門檻的 aHR 與 Figure S6 數值一致</strong>（0.23、1.00），但 S6 其他門檻的 CI 寬度型態不同，支持上述「不同模型」的推論。</li>
+<li><strong>KM 尾端不可靠</strong>：
+<ul>
+<li>LRP 組 7 年 number at risk 為 20/10。</li>
+<li>PCI 臂 7.3% 這個數字來自約 6.9 年時的單一跳升（Figure 2A）。</li>
+<li>4.5 年後 OMT 臂的階梯上升，number at risk 只剩 62→38。</li>
+<li>「7 年 NNT 9.7」建立在極少數存活樣本上。</li>
+</ul>
+</li>
+<li><strong>時間點選擇</strong>：母試驗主要終點是 2 年，本篇改用全追蹤期 KM，並同時強調 2 年與 7 年 NNT。作者沒有說明 7 年是否事先指定。</li>
+<li><strong>Overpowered 檢查</strong>：不適用。</li>
+<li><strong>統計面紅旗清單</strong>：
+<ol>
+<li>CI 與事件數不相容</li>
+<li>P_int &lt;0.001 很可能被高估</li>
+<li>沒有校正多重比較</li>
+<li>比例風險檢定結果未報告，且 non-LRP 曲線交叉</li>
+<li>模型描述不一致（IPTW 或共變數調整）</li>
+<li>循環推導 ROC 門檻</li>
+<li>表格之間數字矛盾</li>
+</ol>
+</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<p>依 JAMA Users' Guide 的次族群可信度標準 [參考: jug130002.md「Can Chance Explain the Subgroup Difference?」節]：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>標準</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 機率能否解釋？（交互作用檢定）</td>
+<td>報告 P_int &lt;0.001，但依 C4 很可能被高估，重估約 0.06。其他門檻為 0.06、0.08、0.27；硬終點 0.91</td>
+</tr>
+<tr>
+<td>2. 跨研究是否一致？</td>
+<td>沒有其他 RCT 檢驗「LRP 修飾 PCI 療效」。PROSPECT II 與 LRP study 只支持預後價值，不支持療效修飾</td>
+</tr>
+<tr>
+<td>3. 是否為少數事前假說之一、方向是否預先設定？</td>
+<td>否。事後分析，且同時檢驗多個終點與門檻</td>
+</tr>
+<tr>
+<td>4. 是否有生物學合理性？</td>
+<td>有部分合理性，但效益落在 TVR 與心絞痛，而非 MI，與「防止破裂」的機轉不一致</td>
+</tr>
+<tr>
+<td>5. 是否為試驗內比較？</td>
+<td>是，屬單一試驗內的比較</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>可信度：低到中。</strong> 屬假說生成，不能作為臨床決策依據。</p>
+<p>另外：non-LRP 組全死因 P_int 0.026（PCI 看似降低死亡）在相同框架下若照單全收，結論會變成「non-LRP 才有死亡效益」。這反向說明本資料中的「顯著交互作用」容易由機率產生。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>統計</strong>：
+<ul>
+<li>18 個事件卻得到 HR 0.23（0.13–0.41），CI 窄得不合理</li>
+<li>交互作用 p 值很可能被高估</li>
+<li>7 個死亡事件卻 p=0.002</li>
+<li>沒有校正多重比較</li>
+</ul>
+</li>
+<li><strong>設計</strong>：
+<ul>
+<li>open-label，效益集中在醫師主導的 TVR 與心絞痛住院</li>
+<li>事後分層</li>
+<li>NIRS 由術者選擇使用，僅涵蓋母試驗 37%</li>
+</ul>
+</li>
+<li><strong>敘事</strong>：
+<ul>
+<li>「highly effective」與「NNT 優於 PCSK9i」超出數據支持</li>
+<li>把 non-LRP 的 INCONCLUSIVE 說成「no benefit」</li>
+<li>摘要用「prespecified」容易誤導</li>
+</ul>
+</li>
+<li><strong>報告</strong>：
+<ul>
+<li>Table 3 與 eTable 5 裝置數字矛盾</li>
+<li>Figure S1 標題疑似對調</li>
+<li>Figure S2 與正文「comparable」不符</li>
+<li>Table S3 的 SDM 超過門檻卻稱平衡</li>
+</ul>
+</li>
+<li><strong>COI</strong>：NIRS 製造商與 PCI 裝置商共同資助；同一團隊持續推動擴大預防性 PCI 適應症。</li>
+<li><strong>外推</strong>：東亞、男性、慢性冠心症、Absorb BVS 時代。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>「PCI 預防了 PCI」，而不是「PCI 預防了事件」</strong>
+<ul>
+<li>支持：LRP 病灶較長、較細、PB 較大、FFR 較低、較常在 LAD，較容易進展到出現症狀；open-label 下 OMT 臂容易接受再血管化；效益只見於 TVR 與心絞痛住院。</li>
+<li>反對：TV-MI 0 vs 2 在方向上有利 PCI，但事件數太少，無法判定。</li>
+</ul>
+</li>
+<li><strong>統計假象</strong>
+<ul>
+<li>支持：C4 的變異數不相容；P_int 依門檻在 0.06–0.27 之間漂移；硬終點 P_int 0.91。</li>
+<li>反對：各門檻的點估計方向一致。</li>
+</ul>
+</li>
+<li><strong>non-LRP 組 PCI 臂的晚期裝置失效抵銷了效益</strong>
+<ul>
+<li>支持：2 年時 PCI 0% vs OMT 1.5%，之後曲線交叉；non-LRP 組 PCI 臂 BVS 佔 48.6%；TVR 6 vs 6。</li>
+<li>反對：沒有逐病灶的事件機轉資料。</li>
+</ul>
+</li>
+<li><strong>LRP 是嚴重度的代理變項，而不是獨立的療效修飾因子</strong>
+<ul>
+<li>支持：Table 2 多項形態學差異；交互作用模型未調整 PB、MLA、病灶長度、血管位置。</li>
+<li>反對：形態學差異的絕對幅度不大（PB 差 1.4 個百分點）。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：
+<ul>
+<li>作為「LRP 修飾預防性 PCI 療效」的證據：<strong>低</strong></li>
+<li>作為「LRP 合併高 PB 病灶預後較差」的證據：<strong>中</strong></li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：只把 LRP 當作風險分層與強化降脂的依據；在教學與研究上作為假說。</li>
+<li><strong>不建議採用的情境</strong>：以 NIRS 的 LCBI &gt;315 作為預防性置放支架的適應症；拿來和病人說明可降低死亡或 MI。</li>
+<li><strong>若要改觀，最需要的 3 項改進</strong>：
+<ol>
+<li>作者公開主分析的變異數估計方法，以 robust SE 或未加權 Cox 重算 HR 與 P_int，並一併報告 PH 檢定結果</li>
+<li>以盲化或硬終點（心因性死亡、TV-MI）為主要終點、事先指定 LCBI 分層的前瞻 RCT</li>
+<li>對照組採用當代強化降脂（LDL &lt;55 mg/dL），並在交互作用模型中調整病灶形態學變項</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：富脂斑塊確實是較危險的病灶，但「有脂質就該放支架」的證據，目前主要建立在減少日後再做 PCI，而且統計精度可疑。</li>
+</ul>
+<hr />
+<h2>效果量表（CONDITIONAL OUTPUT）</h2>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組（PCI）</th>
+<th>對照組（OMT）</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要終點：LRP 組（7 年）</td>
+<td>7.3%</td>
+<td>17.6%</td>
+<td>aHR 0.23</td>
+<td>0.13–0.41（重估約 0.08–0.70）</td>
+<td>−10.3%（NNT 9.7）</td>
+<td>HR 0.75 [推算]</td>
+<td>POSITIVE，但不精確</td>
+<td>主要是少做日後 PCI、少因心絞痛住院</td>
+</tr>
+<tr>
+<td>主要終點：LRP 組（2 年）</td>
+<td>0.9%</td>
+<td>7.5%</td>
+<td>—</td>
+<td>未報告</td>
+<td>−6.6%（NNT 15.2）</td>
+<td>—</td>
+<td>—</td>
+<td>早期差異同樣以軟終點為主</td>
+</tr>
+<tr>
+<td>主要終點：non-LRP 組</td>
+<td>5.5%</td>
+<td>4.2%</td>
+<td>aHR 1.00</td>
+<td>0.54–1.86</td>
+<td>＋1.3%</td>
+<td>HR 0.75</td>
+<td>INCONCLUSIVE</td>
+<td>基線風險低，絕對效益上限約 1%</td>
+</tr>
+<tr>
+<td>心因性死亡或 TV-MI：LRP 組</td>
+<td>2.8%</td>
+<td>5.8%</td>
+<td>aHR 0.63</td>
+<td>0.29–1.35</td>
+<td>−3.0%</td>
+<td>HR 0.75</td>
+<td>INCONCLUSIVE</td>
+<td>硬終點效益未證實</td>
+</tr>
+<tr>
+<td>POCO：LRP 組</td>
+<td>14.8%</td>
+<td>22.9%</td>
+<td>aHR 0.48</td>
+<td>0.33–0.71（重估約 0.23–1.02）</td>
+<td>−8.1%</td>
+<td>HR 0.75</td>
+<td>IMPRECISE 到 INCONCLUSIVE</td>
+<td>P_int 0.07</td>
+</tr>
+<tr>
+<td>minor bleeding：LRP 組</td>
+<td>6.4%</td>
+<td>0%</td>
+<td>aHR 43.9</td>
+<td>2.47–781.4</td>
+<td>＋6.4%</td>
+<td>—</td>
+<td>HARMFUL（輕度）</td>
+<td>DAPT 的代價</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h3>Sources</h3>
+<ul>
+<li>PubMed: Wee SB et al. <em>Circulation</em> 2026 — <a href="https://doi.org/10.1161/CIRCULATIONAHA.126.080384">DOI</a></li>
+<li>PubMed: Park SJ et al. PREVENT, <em>Lancet</em> 2024 — <a href="https://doi.org/10.1016/S0140-6736(24)00413-6">DOI</a></li>
+<li>PubMed: Park SJ et al. BEST, <em>NEJM</em> 2015 — <a href="https://doi.org/10.1056/NEJMoa1415447">DOI</a></li>
+<li>PubMed: Park SJ et al. PRECOMBAT, <em>NEJM</em> 2011 — <a href="https://doi.org/10.1056/NEJMoa1100452">DOI</a></li>
+<li>PubMed: Kataoka Y et al. REASSURE-NIRS, <em>Eur Heart J Cardiovasc Imaging</em> 2026 — <a href="https://doi.org/10.1093/ehjci/jeag057">DOI</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/journal-scans/2026/10/14/09/58/prevent-analysis">ACC Journal Scan: PREVENT Analysis (2026-10-14)</a></li>
+<li><a href="https://clinician.nejm.org/nejm-jw.NA57347">NEJM Journal Watch: PREVENT commentary (D.J. Cohen, 2024)</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/clinical-trials/2024/04/05/14/07/prevent">ACC PREVENT trial summary</a></li>
+<li><a href="https://manusights.com/blog/circulation-impact-factor">Manusights: Circulation impact factor</a>；<a href="https://www.bioxbio.com/journal/CIRCULATION">BioxBio: Circulation</a></li>
+<li><a href="https://www.medscape.com/viewarticle/preventive-percutaneous-coronary-intervention-associated-2026a10012l2">Medscape 報導（付費牆，未取得內容）</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-06 08:30 CST</footer>
+</main>
+</body>
+</html>

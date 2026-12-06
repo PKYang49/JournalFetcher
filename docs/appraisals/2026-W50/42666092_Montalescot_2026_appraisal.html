@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.</h1>
+<h1>AMUNDSEN 試驗批判性評讀：急性心肌梗塞 PCI 前先打 evolocumab</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章基本資料</h3>
+<ul>
+<li><strong>標題</strong>：LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial</li>
+<li><strong>期刊／年份</strong>：JAMA. 2026;336(21):1913-1921，2026 年 8 月 29 日線上發表，與 ESC Congress 2026 同步 [文內]</li>
+<li><strong>DOI</strong>：10.1001/jama.2026.17302；PMID 42666092；NCT04951856</li>
+<li><strong>文章類型（路由結果）</strong>：原始研究 → <strong>SKILL-A（RCT）</strong>。設計為第 4 期、國際多中心、1:1 隨機、開放標示、終點盲性判定（PROBE），屬實用性優越性試驗（pragmatic superiority trial）。</li>
+<li><strong>一句話定位</strong>：這篇論文的主要終點是一個由設計幾乎保證會達成的 LDL-C 替代指標。真正有臨床意義的問題（臨床事件有沒有減少）在試驗中途才被升格為第二順位，而且只用 1 年追蹤去回答。</li>
+</ul>
+<h3>1. 作者團隊</h3>
+<ul>
+<li><strong>通訊作者</strong>：Gilles Montalescot（ACTION Study Group 主席，Pitié-Salpêtrière/AP-HP，Sorbonne Université）[文內]。ESC 2026 年度金質獎章得主，領導 ACS 抗栓與 PCI 試驗約三十年 [外部: ESC news；cor2ed]。</li>
+<li><strong>團隊構成</strong>：以 ACTION Group 法國中心為主，加上義大利、德國、西班牙、瑞士、波蘭的各國主要研究者。統計由 Eric Vicaut（AP-HP Fernand Widal 臨床研究單位）負責 [文內]。所有分析都由學術研究組織 ACTION Group 自行完成。</li>
+<li><strong>過往代表性研究</strong> [外部: cor2ed / exaly / Thieme 二手來源整理]：
+<ul>
+<li>ACCOAST（NEJM 2013，NSTE-ACS 的 prasugrel 預先給藥，結果為陰性）</li>
+<li>ATOLL（primary PCI 的 enoxaparin 對比 UFH。主要終點不顯著，但 per-protocol 分析顯著）</li>
+<li>ANTARCTIC（以血小板功能檢測指引老年 ACS 用藥，結果為陰性）</li>
+<li>ALPHEUS（Lancet 2020，擇期 PCI 的 ticagrelor 對比 clopidogrel）</li>
+<li>ATLANTIC（院前給 ticagrelor）</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：這個團隊長期研究「急性期提前給藥能否帶來早期好處」，屬於該領域核心研究者，不是跨領域初次切入。值得注意的是，ATOLL 也出現過「ITT 中性、per-protocol 顯著」的模式 [外部]。本篇在正文 Results 與 Limitations 也特別寫出 per-protocol 的 P=.04，敘事路徑與 ATOLL 相似。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>經費：Amgen 提供不限制用途的補助，ACTION Group 自籌。Amgen 同時供藥 [Protocol p.27]。</li>
+<li>文中聲明 funder 不參與設計、執行與分析。但 Additional Contributions 感謝兩位 Amgen 醫師在試驗執行期間提供「expertise and support」，兩者之間有張力。</li>
+<li>多位作者與 Amgen、Sanofi 等 PCSK9 抑制劑廠商有個人收費關係（Montalescot、Patti、Duband、Jukema 等）。</li>
+</ul>
+</li>
+<li><strong>評估</strong>：經費與關係不太可能改變硬終點數據，但可能影響主要終點的選擇與敘事。藥廠支持的試驗挑一個「必然成功」的 LDL 達標率作為主要終點，對產品定位有利。</li>
+</ul>
+<h3>2. 文獻基本資訊</h3>
+<ul>
+<li><strong>收稿／接受日期</strong>：接受日 2026-08-07；markdown 未保留收稿日 → 審查天數 [無法取得]。最後一次追蹤是 2026-05-22，接受距離最後追蹤僅約 11 週，再過 3 週就與 ESC 同步發表，屬典型的「大會同步發表」快速審查 [推論]。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。查到 JAMA 首次分流決定中位數約 2 天、整體接受率約 10% [外部: Manusights]，但沒有投稿到接受的中位數。</li>
+<li><strong>期刊屬性</strong>：2025 JIF 65.4（2026 JCR），Medicine, General &amp; Internal 類 Q1 [外部: Manusights；JAMA About 頁]。</li>
+<li><strong>邀稿或投稿</strong>：原始研究，非邀稿。同期刊有配套 editorial（p.1906）。</li>
+</ul>
+<h3>3. 研究背景（僅根據文內）</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>早期高強度 statin 在 ACS 有效（MIRACL、PROVE IT）。</li>
+<li>PCSK9 抑制劑在穩定 ASCVD 與 ACS 後已證實可改善預後。</li>
+<li>指引採階梯式治療（statin → ezetimibe → PCSK9i），導致 LDL-C 長時間未達標。</li>
+<li>急性 MI 期間 PCSK9 濃度上升，PCSK9 被推論有促血栓、促發炎作用。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：過去沒有試驗以足夠規模檢驗「在導管室、PCI 前就開始 PCSK9i」對 1 年 LDL-C 控制與臨床事件的影響。</li>
+<li><strong>研究問題</strong>：在接受 PCI 的高風險急性 MI 病人，PCI 前起始 evolocumab 加上標準治療，與指引式階梯標準治療相比，能否提高 1 年 LDL-C 達標率並改善 1 年臨床事件。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：
+<ul>
+<li>STEMI：年齡 &gt;55 歲，24 小時內，具 primary PCI 適應症。</li>
+<li>NSTEMI：72 小時內血管攝影確認有 PCI 適應症，且至少具一項高風險特徵（糖尿病、PAD、多支血管病變、MI 或中風病史、eGFR 15–45）。</li>
+<li>排除：Killip III–IV、LVEF &lt;30%、計畫 CABG、已接受溶栓、曾用 PCSK9i [Supplement eTable 1–2]。</li>
+</ul>
+</li>
+<li><strong>I</strong>：evolocumab 140 mg 皮下注射每 2 週一次，持續 1 年（protocol 原寫最長 36 個月）。第一劑在導管室、PCI 前給予，另加最大耐受劑量 statin 的標準治療。</li>
+<li><strong>C</strong>：依 ESC 指引的標準治療。追蹤期間若口服藥未達標，可依各國給付條件加用 PCSK9i（實際僅 3.8% 使用）。</li>
+<li><strong>O</strong>：
+<ul>
+<li><strong>主要終點</strong>：12 個月 LDL-C 較基線下降 ≥50% <strong>且</strong> &lt;55 mg/dL。</li>
+<li><strong>主要臨床終點</strong>（階層檢定第二順位）：全死因死亡或任何非計畫性心血管住院。</li>
+<li><strong>次要終點</strong>依序為：LDL-C &lt;40 mg/dL → 死亡/MI/中風/非計畫血管再通 → 死亡/MI/中風 → 死亡/MI → 全死因死亡 → 心血管死亡 [Supplement eTable 3]。</li>
+</ul>
+</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li>48 個中心、6 國（protocol 原計畫 7 國，荷蘭未參與）[Protocol p.16]。收案 2021-09-29 至 2025-05-22。</li>
+<li>以 IWRS 中央隨機，依中心與 STEMI/NSTEMI 分層，區塊大小不等，有分派隱藏 [文內 p.1914–1915]。</li>
+<li>病人與醫師均未盲，臨床事件由獨立的盲性 CEC 判定。LDL-C 由各院實驗室量測，採 Martin/Hopkins 公式計算。</li>
+<li><strong>分析</strong>：
+<ul>
+<li>ITT 主分析。</li>
+<li>混合效應 logistic 迴歸：國家為隨機效應，固定效應為 8 個共變項。</li>
+<li>缺失資料：死亡或因 SAE 無法量測者用 LOCF；其他缺失先取 ±6 個月內最接近的數值，再用 jump-to-reference（J2R）多重插補。</li>
+<li>階層式檢定控制 type I error。</li>
+</ul>
+</li>
+</ul>
+<p><strong>變項定義的隱藏細節</strong></p>
+<ul>
+<li>Protocol §8.1 [Protocol p.29] 寫明：入組時已在接受降脂治療者，主要終點<strong>只要求 &lt;55 mg/dL，不要求下降 ≥50%</strong>（因為無法取得未治療的基線值）。</li>
+<li>SAP 則改寫為「沒有基線 LDL-C 才不計算百分比」[SAP p.31]。</li>
+<li>正文完全未說明最終採用哪一種定義。eTable 5 的「≥50% 下降」分母（957/911）比「&lt;55」分母（970/934）各少 13 與 23 人，顯示確實有部分病人沒有計算下降比例。約 29% 病人有治療中的血脂異常（Table 1），定義不同可能影響控制組達標率 [推論]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（ITT，除非另註）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">Evolocumab + 標準治療</th>
+<th style="text-align:right">標準治療</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LDL-C 第 6 週</strong>（中位數）</td>
+<td style="text-align:right">116 → <strong>16 mg/dL</strong>（IQR 9–28）</td>
+<td style="text-align:right">114 → <strong>56 mg/dL</strong>（42–71）</td>
+<td style="text-align:right">約 <strong>−40 mg/dL</strong> [自行計算，中位數相減]</td>
+<td style="text-align:right">未報告（文內僅稱 significant）</td>
+<td>降脂幅度極大，幾乎是控制組的 1/3</td>
+</tr>
+<tr>
+<td><strong>LDL-C 12 個月</strong>（中位數）</td>
+<td style="text-align:right"><strong>22 mg/dL</strong>（12–38）</td>
+<td style="text-align:right"><strong>53 mg/dL</strong>（42–65）</td>
+<td style="text-align:right">約 <strong>−31 mg/dL</strong> [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>差距縮小，因控制組逐步加藥</td>
+</tr>
+<tr>
+<td><strong>主要終點</strong>：12 個月 LDL-C 下降 ≥50% 且 &lt;55 mg/dL</td>
+<td style="text-align:right"><strong>792/970（81.6%）</strong></td>
+<td style="text-align:right"><strong>370/934（39.6%）</strong></td>
+<td style="text-align:right"><strong>＋42.4%（37.2 to 47.7）</strong>；OR 5.54（4.50–6.82）</td>
+<td style="text-align:right"><strong>&lt;.001</strong></td>
+<td>達標率加倍，但這幾乎由設計決定</td>
+</tr>
+<tr>
+<td>LDL-C 下降 ≥50%（單一條件）</td>
+<td style="text-align:right">826/957（86.3%）</td>
+<td style="text-align:right">498/911（54.7%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>控制組一半人連一半都沒降到</td>
+</tr>
+<tr>
+<td><strong>LDL-C &lt;40 mg/dL</strong></td>
+<td style="text-align:right"><strong>742/970（76.5%）</strong></td>
+<td style="text-align:right"><strong>192/934（20.6%）</strong></td>
+<td style="text-align:right">＋56.3%（51.3 to 61.2）；OR 9.71</td>
+<td style="text-align:right">未正式檢定（階層中斷）</td>
+<td>數字醒目，但只能描述</td>
+</tr>
+<tr>
+<td><strong>主要臨床終點</strong>：全死因死亡或非計畫心血管住院</td>
+<td style="text-align:right"><strong>159/1087（14.6%）</strong></td>
+<td style="text-align:right"><strong>165/1074（15.4%）</strong></td>
+<td style="text-align:right"><strong>−0.9%（−4.7 to 2.8）</strong>；OR 0.94（0.73–1.19）；HR 0.96（0.76–1.20）</td>
+<td style="text-align:right"><strong>.59</strong>（KM：.70）</td>
+<td>1 年內沒有可偵測的差異，CI 寬</td>
+</tr>
+<tr>
+<td>死亡/MI/中風或 TIA/非計畫血管再通（MACE 型）</td>
+<td style="text-align:right">109（10.0%）</td>
+<td style="text-align:right">117（10.9%）</td>
+<td style="text-align:right">−1.0%（−4.1 to 2.2）；OR 0.90（0.68–1.19）</td>
+<td style="text-align:right">未正式檢定</td>
+<td>點估計接近 LDL 機轉的預期效果</td>
+</tr>
+<tr>
+<td>死亡/MI/中風或 TIA</td>
+<td style="text-align:right">78（7.2%）</td>
+<td style="text-align:right">71（6.6%）</td>
+<td style="text-align:right">＋0.4%（−1.5 to 2.2）；OR 1.07（0.75–1.51）</td>
+<td style="text-align:right">未正式檢定</td>
+<td>點估計反而略偏不利</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td style="text-align:right">38（3.5%）</td>
+<td style="text-align:right">36（3.4%）</td>
+<td style="text-align:right">＋0.4%（−1.3 to 2.2）；OR 1.01（0.61–1.67）</td>
+<td style="text-align:right">未正式檢定</td>
+<td>事件太少，無法判斷</td>
+</tr>
+<tr>
+<td>心血管死亡</td>
+<td style="text-align:right">26（2.4%）</td>
+<td style="text-align:right">23（2.1%）</td>
+<td style="text-align:right">＋0.2%（−1.2 to 1.6）；OR 1.10（0.61–1.98）</td>
+<td style="text-align:right">未正式檢定</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>中風或 TIA</td>
+<td style="text-align:right">15（1.4%）</td>
+<td style="text-align:right">9（0.8%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>數字偏向 evolocumab 不利，但事件極少</td>
+</tr>
+<tr>
+<td>非計畫血管再通</td>
+<td style="text-align:right">53（4.9%）</td>
+<td style="text-align:right">63（5.9%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>數字差距很小</td>
+</tr>
+<tr>
+<td>非心血管 SAE（有發生的病人數）</td>
+<td style="text-align:right">141（13.0%）[自行計算 %]</td>
+<td style="text-align:right">122（11.4%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>沒有明確安全訊號，但未檢定</td>
+</tr>
+<tr>
+<td><strong>Per-protocol 主要臨床終點</strong></td>
+<td style="text-align:right">84/820（10.2%）</td>
+<td style="text-align:right">130/909（14.3%）</td>
+<td style="text-align:right">−3.0%（−6.1 to 0.0）；OR 0.69（0.49–0.97）</td>
+<td style="text-align:right">.04（eFigure 4 KM HR 0.72，P=.02）</td>
+<td>選擇偏差高，只能作假說</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表格之外的重點</strong></p>
+<ul>
+<li><strong>追蹤流失</strong>：12 個月前退出試驗者 137（12.6%）對 145（13.5%），其中撤回同意 57 對 56 [Figure 1]。
+<ul>
+<li>主要臨床終點 worst-case 分析中，事件率升到 23.1% 對 25.0%（OR 0.90，0.68–1.18）[Supplement eTable 9]。</li>
+<li>相較 ITT 的約 15%，表示每組約 9% 病人的臨床狀態是靠插補決定的 [自行計算：251−159=92；268−165=103]。以臨床終點試驗而言，這個不確定比例不低。</li>
+</ul>
+</li>
+<li><strong>eTable 6 細項</strong>：evolocumab 組有較多「冠狀動脈攝影但未血管再通」（32 對 19）、restenosis MI type 4c（8 對 0）、中風（15 對 9）。控制組則有較多心衰竭住院（30 對 24）與 VT/VF（7 對 1）。全部是小數字，未檢定 [Supplement eTable 6]。</li>
+<li><strong>數字不一致</strong>：
+<ul>
+<li>Table 2 的「中風或 TIA」為 15 對 9；eTable 6 拆開為中風 15＋TIA 1 對 9＋0，合計應為 16 對 9。</li>
+<li>Figure 1 控制組欄位寫「1087 Included in the main clinical end point analysis」，與該組 n=1074 不符（圖頁實際可見同樣錯誤，應為誤植）。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>作者主要訊息</strong>：在導管室起始 evolocumab 可讓 &gt;80% 病人在 1 年時達到指引目標；1 年內沒有臨床好處，「不支持 PCSK9i 有具臨床意義的急性多效性作用」。</li>
+<li><strong>與文獻比較</strong>：作者以 VESALIUS-PCI 的好處主要在 2–3 年後才出現來解釋本試驗的中性結果，並推論延長追蹤後可能出現好處。</li>
+<li><strong>作者列出的限制</strong> [文內 p.1919]：
+<ol>
+<li>開放標示（以生化終點與盲性 CEC 回應）。</li>
+<li>各國標準治療不同，控制組 PCSK9i 使用僅 3.8%。</li>
+<li>臨床終點「檢定力足夠」（觀察事件率 15% 對預期 12%）。</li>
+<li>per-protocol 顯著，但承認可能有選擇偏差。</li>
+</ol>
+</li>
+<li><strong>評估：限制段有避重就輕之處</strong>
+<ul>
+<li>宣稱「adequately powered」，卻沒說明檢定力是針對 OR 0.68 這種不切實際的大效果。</li>
+<li>沒有討論主要臨床終點納入心衰竭、心律不整、單純攝影等 LDL 無法改變的軟性住院。</li>
+<li>沒有報告控制組追蹤期間的 ezetimibe／bempedoic acid 加藥率。</li>
+<li>沒有交代 protocol 修正（2024-03）把臨床終點升格的時點與理由。</li>
+<li>作者說「evolocumab 遵從性良好」，但 per-protocol 分析中 evolocumab 組有 195 人（18%）因遵從率 &lt;80% 被排除 [Supplement eTable 8 註]，兩者自相矛盾。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p><strong>同期 JAMA editorial</strong>：Ray KK, Stevens CAT. <em>A Marathon, Not a Sprint—AMUNDSEN and LDL-C Lowering After Myocardial Infarction.</em> JAMA 2026;336(21):1906-1908. doi:10.1001/jama.2026.16837 [外部: JAMA editorial 全文]</p>
+<ul>
+<li><strong>肯定之處</strong>：
+<ul>
+<li>稱本試驗是 well-conducted 的實用性試驗。</li>
+<li>優點包括沒有 LDL-C 入組門檻（目前 PCSK9i 使用的主要障礙），以及全體病人都接受 PCI。</li>
+</ul>
+</li>
+<li><strong>對中性結果的四個解釋</strong>：
+<ol>
+<li><strong>沒有可測得的多效性作用</strong>：試驗以 OR 0.68 設計檢定力，這麼大的效果必須有 LDL 以外的獨立好處，因此可推論沒有有意義的多效性作用。</li>
+<li><strong>1 年太短</strong>：PROVE IT 與 PCSK9 試驗的 landmark 分析都顯示好處在第 2 年以後擴大。</li>
+<li><strong>終點選擇不當</strong>：心衰竭與心律不整住院無法被 LDL 降低所改變。若改用死亡/MI/中風/緊急血管再通，OR 為 0.90，正好符合降 38 mg/dL 一年的預期效果。</li>
+<li><strong>檢定力不足</strong>：依 time-dependent 模型推估，要在 1 年偵測 LDL 機轉的效果需 50,135–129,450 人；若追蹤 3.5 年只需 2,304–5,070 人。若 AMUNDSEN 再追蹤 2.5 年，可能就會顯著。</li>
+</ol>
+</li>
+<li><strong>結論</strong>：結果不改變現行指引，早期達標只是「the end of the beginning」。關鍵在 EVOLVE-MI（6,019 人，預計 2027 年發表）。另主張更早介入初級預防。</li>
+<li><strong>評者自身 COI</strong>：Ray 與多家 PCSK9／降脂藥廠（含 Amgen、Sanofi、Novartis）有財務關係。</li>
+</ul>
+<p><strong>其他</strong> [外部: TCTMD]：Robert Giugliano（未參與本試驗，與 Amgen 有關係）同樣把中性結果歸因於 1 年追蹤太短與事件率低。TCTMD 報導也指出，Montalescot 本人稱 per-protocol 結果只是 hypothesis-generating。</p>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>急性 MI 接受 PCI、預期口服藥難以達標（基線 LDL-C 高，例如 &gt;100 mg/dL 已在 statin 下；或已知 statin 不耐受），且給付許可時。</li>
+<li>早期加 PCSK9i 可大幅加快達標（第 6 週 91% 對 34%），這點證據堅實。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>以「急性期多效性作用、減少 PCI 相關或早期事件」為理由，在 PCI 前常規施打。本試驗不支持這樣做。</li>
+<li>Killip III–IV、LVEF &lt;30%、計畫 CABG 的病人，未被納入研究。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>不必為了 PCSK9i 延遲或改變 PCI 流程。「在導管室 PCI 前打針」本身沒有證據顯示有額外好處。</li>
+<li>出院前就啟動 statin＋ezetimibe 的合併治療，4–6 週內回測 LDL-C 並積極加藥。本試驗控制組 1 年只有 40% 達標，主要反映階梯式治療的執行落差。</li>
+<li>若給付允許，在住院期間或早期加 PCSK9i 是合理的「達標策略」，但要向病人說明預期的事件好處需要數年才會累積。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>「早期 PCSK9i 提高 LDL-C 達標率」：<strong>強</strong>。效果巨大、CI 窄、可重現。</li>
+<li>「1 年內不減少臨床事件」：<strong>中</strong>。可以排除大效果（OR ≤0.68），但無法排除 LDL 機轉預期的約 10% 相對減少。</li>
+<li>「長期臨床好處」：<strong>本研究無法提供證據</strong>。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong> [文內 p.1915；Protocol p.9, p.48；SAP p.13–14]：
+<ul>
+<li>主要終點假設達標率 80% 對 60%，每國每組 108 人、10% 流失 → 每國 238 人、共 1,666 人，檢定力 90%，同時支撐各國分析。</li>
+<li>2024-03-18 protocol v3.0 加收 500 人到 2,166 人，<strong>官方主要理由是讓開案較晚的德國與波蘭各自達到 238 人</strong>。臨床終點在此時才被升格為第二順位，並重新以 14% 對 10%（OR 0.683）、每組 1,035 人、檢定力 80% 估算。</li>
+<li><strong>實際結果</strong>：依 supplement 中心名單加總 [自行計算]，法國約 1,743 人、義大利約 305 人、德國 33、波蘭 37、西班牙 39、瑞士 13。名單合計 2,170，與 ITT 的 2,161 差 9 人，推測是反對資料使用而被剔除者。</li>
+<li><strong>擴充樣本的官方理由完全沒有實現</strong>：德國與波蘭遠低於 238 人。SAP 規定各國少於 258 人不分析 [SAP p.24]，所以實際只有法國與義大利能做國別分析，正文卻寫「results were consistent in secondary analyses by country」。法國約占 80%，外推到其他歐洲國家以外的醫療體系受限。</li>
+</ul>
+</li>
+<li><strong>隨機化與分派隱藏</strong>：充分（IWRS、研究者無法看到序列）。</li>
+<li><strong>盲法</strong>：PROBE。LDL-C 量測不受盲法影響。但「非計畫心血管住院」這種軟性終點的<strong>發生本身</strong>（是否送醫、是否收住院、是否安排攝影）在開放標示下會受影響，CEC 盲性只能保證判定一致，無法保證事件被發現的機會相同。
+<ul>
+<li>追蹤接觸密度不對等：evolocumab 組在 W38、M16、M20 有到院或電話領藥訪視，控制組這些時點只有電話 [Protocol p.19]。</li>
+</ul>
+</li>
+<li><strong>ITT 與 per-protocol</strong>：ITT 為主。per-protocol 排除 24.6% 對 15.4%，不平衡的主因是「遵從率 &lt;80%」這條只能套用在 evolocumab 組 [Supplement eTable 8 註]。</li>
+<li><strong>多重比較</strong>：階層檢定在第二順位就中斷，後續所有終點的 CI 只能描述 [文內]。</li>
+<li><strong>比例風險假設</strong>：以 Schoenfeld 殘差圖檢查，聲稱全部成立 [Supplement Methods 3]。但 Figure 3A/C/D 的 KM 曲線明顯交叉（見 C 節），單一 HR 的摘要意義有限。</li>
+<li><strong>缺失資料</strong>：
+<ul>
+<li>LDL：12 個月有值 970 對 934，插補 117 對 140。</li>
+<li>Table 2 註腳稱 OR 是在「missing-not-at-random 假設下多重插補」所得，supplement Methods 3 則強調「除了 J2R 之外不援引一般 MNAR 假設」，兩者說法不一致。</li>
+<li>Protocol 原規定撤回同意者以 MCMC 多重插補；SAP v3.0（2026-03-05）刪除這條例外 [SAP p.3]，改為一律 J2R。</li>
+</ul>
+</li>
+<li><strong>SAP 偏離</strong>：
+<ul>
+<li>Protocol 的共變項原本包含入院時 statin 使用、單支或多支病變、血管再通方式，SAP v2.0（2026-01）以「資料未收集」為由刪除 [SAP p.3]。這三個變項都是 protocol 明列的臨床基本資料，「未收集」本身就顯示資料管理有缺口。</li>
+<li>腎功能切點由 30 改為 60 mL/min。</li>
+<li>SEST3（扣除控制組加用 PCSK9i 後的資料）未執行。</li>
+<li>SAP 最終版在最後一次追蹤前約 2 個月簽署，時序上可接受，但修改發生在開放標示試驗的收案後期。</li>
+</ul>
+</li>
+<li><strong>DSMB</strong>：開會 7 次，均建議照常進行；protocol 寫明無期中療效分析。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題 1：雙重假說混在同一個「時機」設計裡</strong>
+<ul>
+<li>文內證據：Introduction 同時主張兩件事：(a) 早期達標可減少早期復發事件；(b) PCSK9i 有抗血小板、抗凝血、抗發炎的多效性作用 [p.1914]。</li>
+<li>風險方向：只用 1 年臨床終點，無法區分「沒有多效性作用」與「LDL 機轉尚未累積足夠時間」。</li>
+<li>需要什麼才放心：以 time-dependent LDL 效益模型事先估算 1 年的預期效果，並據此設定檢定力。</li>
+</ul>
+</li>
+<li><strong>問題 2：「PCI 前」這個時點缺乏可驗證的機轉終點</strong>
+<ul>
+<li>文內證據：本試驗沒有測量 periprocedural MI、TIMI flow、梗塞面積，也沒有任何 PCSK9 濃度、發炎或血栓標記。eTable 4 甚至把 type 4a periprocedural MI 排除在終點之外。</li>
+<li>風險方向：「PCI 前施打」的獨特價值完全沒有被檢驗。結論「arguing against acute pleiotropic effects」只能針對 1 年的大效果，對圍術期效果無話可說。</li>
+</ul>
+</li>
+<li><strong>合理的機轉</strong>：
+<ol>
+<li>LDL-C 暴露量降低 → 斑塊穩定 → 數年後減少 MI。</li>
+<li>加速達標可避免階梯式治療的延遲。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>由「OR 0.68 被排除」推論「沒有具臨床意義的急性多效性作用」：較小但仍有臨床意義的效果（例如 HR 0.85）並未被排除。</li>
+<li>由 VESALIUS-PCI 推論「延長追蹤後會出現類似好處」[p.1917]：屬推測，本試驗資料無法支持。</li>
+<li>由控制組 40% 達標推論「階梯式策略本身無效」[Conclusions]：控制組追蹤期間的加藥資料沒有報告，無法區分是策略本身不足還是執行不足。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>問題</strong>：族群經過篩選。STEMI 必須 &gt;55 歲；NSTEMI 必須有高風險特徵；排除休克、LVEF &lt;30%、計畫 CABG；而且沒有中央篩選紀錄，無法知道被篩選者與入組者的比例 [Figure 1 註 a]。
+<ul>
+<li>風險方向：入組者可能比真實世界的急性 MI 病人穩定，事件率偏低。</li>
+</ul>
+</li>
+<li><strong>基線平衡</strong>：大致平衡。evolocumab 組女性較多（23.2% 對 19.2%）、高血壓略多（55.4% 對 51.9%），已納入調整，影響不大 [Table 1]。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般急性 MI＋PCI 族群（歐洲高資源體系）</strong>：可外推 LDL-C 結果；臨床終點的外推意義有限。</li>
+<li><strong>特定族群</strong>：高基線 LDL、statin 不耐受者，最可能因早期 PCSK9i 獲益（LDL 差距更大），但本試驗沒有以 LDL 分層的結果呈現 [Supplement eFigure 3 未能讀取，見 D 節]。</li>
+<li><strong>特殊族群</strong>：休克、嚴重 LV 功能不全、需 CABG、亞洲族群（未納入），不應外推。</li>
+<li><strong>台灣情境</strong>：健保 PCSK9i 給付有 LDL 門檻與階梯條件，「導管室常規施打」在現行給付下不可行 [推論]。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p><strong>對照組適當性（Gyawali 框架）</strong></p>
+<ul>
+<li>控制組是「依指引的標準治療」，回答了「這是不是我日常會給的治療」這個問題，<strong>符合 SoC</strong>。</li>
+<li>但 SoC 的執行品質沒有被報告：控制組追蹤期間的 ezetimibe／bempedoic acid 加藥率不明；PCSK9i 只有 3.8%。主要終點 82% 對 40% 的差距中，有多少來自「藥物本身」、多少來自「開放標示下控制組醫師不積極加藥」，無法分離。</li>
+<li>在開放標示、主要終點為達標率的設計下，控制組醫師的加藥積極度會直接影響結果，偏差方向是<strong>放大</strong>主要終點的效果。</li>
+</ul>
+<p><strong>Protocol 修正與終點升格</strong></p>
+<ul>
+<li>臨床終點在收案約 2.5 年後（2024-03）才以 amendment 升格為第二順位 [文內 p.1915；Protocol p.9]。PROBE 試驗的研究者可以看到各組用藥，雖然沒有證據顯示看過分組的事件率，但終點在收案期間變更本身就是方法學紅旗。</li>
+<li>這次升格對結果的方向剛好不利於試驗組（結果中性），所以不太可能是為了製造陽性結果。但它暴露了一個事實：<strong>原始設計是一個純替代指標的試驗</strong>。</li>
+</ul>
+<p><strong>偵測偏差（detection / ascertainment bias）</strong></p>
+<ul>
+<li>主要臨床終點包含「任何非計畫心血管住院」，涵蓋心衰竭、AF、單純冠狀動脈攝影、「其他心血管事件」[Supplement eTable 4, eTable 6]。</li>
+<li>evolocumab 組訪視接觸較多，且實際有較多「攝影但未血管再通」（32 對 19）。這個方向的偏差<strong>不利於</strong> evolocumab，可能稀釋真實效果。</li>
+<li>這也部分解釋了 KM 曲線前 6 個月 evolocumab 組反而略高的現象（見 C4）。</li>
+</ul>
+<p><strong>其他</strong></p>
+<ul>
+<li>沒有提早停止。</li>
+<li>沒有交叉治療問題（控制組 PCSK9i 僅 3.8%）。</li>
+<li>11 位 evolocumab 組病人未接受分派的介入。</li>
+</ul>
+<p><strong>最可能造成偏差的設計點</strong></p>
+<ol>
+<li><strong>開放標示加上控制組加藥不積極</strong>：放大主要終點的效果。</li>
+<li><strong>軟性住院終點加上接觸密度不對等</strong>：稀釋或扭曲臨床終點，方向偏向不利於 evolocumab。</li>
+<li><strong>Per-protocol 不對稱排除</strong>（遵從率條件只用在一組）：誇大 per-protocol 的臨床效果。</li>
+</ol>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>LDL-C 測量</strong>：
+<ul>
+<li>各院實驗室，Martin/Hopkins 公式。LDL 極低（中位數 16 mg/dL）時計算值誤差較大，但 Martin/Hopkins 在 PCSK9i 族群有外部驗證 [SAP p.29]。</li>
+<li>數值 ≤0 被設為 0.1 mg/dL [Figure 2 註]，顯示有些病人出現負值或零值，計算式的可靠性在極低值區間有限。</li>
+</ul>
+</li>
+<li><strong>終點層級</strong>：主要終點是替代指標，而且是一個<strong>幾乎由藥理學必然決定</strong>的替代指標。PCSK9i 加 statin 可使 LDL 再降約 60%，達標率差異在設計時就可預期。它回答的是「藥有沒有效」，不是「病人有沒有獲益」。</li>
+<li><strong>主要臨床終點的組成</strong>：
+<ul>
+<li>硬終點（死亡、MI、中風）只占一部分。</li>
+<li>「非計畫血管再通」（4.9% 對 5.9%）與「其他心血管住院」（6.7% 對 6.6%）是最大的組成部分，而且後者大多無法被 LDL 降低所改變。</li>
+<li>對病人的重要性高低不一。</li>
+</ul>
+</li>
+<li><strong>實務意義</strong>：即使真實效果等於 CI 下界（ARD −4.7%），1 年 NNT 約 21；若真實效果等於 MACE 型點估計（−1.0%），1 年 NNT 約 100 [自行計算]。在長期 PCSK9i 成本與每 2 週注射的負擔下，「1 年內」的實務價值很有限；真正的價值要看 3–5 年。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI 加 MCID）</h4>
+<p><strong>Step 1：MCID 設定</strong></p>
+<ul>
+<li>文內設計假設：ARD −4%（14% → 10%），OR 0.68 [p.1915]。</li>
+<li>依 CTT 與 editorial 的 time-dependent 模型，1 年、LDL 差 31–40 mg/dL 的合理預期效果約 HR 0.90–0.94 [外部: editorial Table]。</li>
+<li>本評讀並列兩個 MCID：
+<ul>
+<li>「設計 MCID」：OR 0.68／ARD −4%。</li>
+<li>「生物學合理 MCID」：OR 約 0.90，ARD 約 −1.5% [推算]。</li>
+</ul>
+</li>
+</ul>
+<p><strong>Step 2：主要終點與臨床終點的分類</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>點估計（95% CI）</th>
+<th>相對於設計 MCID</th>
+<th>相對於合理 MCID</th>
+<th>結果分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要終點（LDL 達標）</td>
+<td>ARD ＋42.4%（37.2–47.7）</td>
+<td>遠超出設計假設的＋20%</td>
+<td>—</td>
+<td><strong>POSITIVE ✅</strong>（替代指標）</td>
+</tr>
+<tr>
+<td>主要臨床終點</td>
+<td>OR 0.94（0.73–1.19）；ARD −0.9%（−4.7 to 2.8）</td>
+<td>OR 尺度：0.68 被排除（CI 下界 0.73）；ARD 尺度：CI 下界 −4.7% 剛好越過 −4%</td>
+<td>0.90 落在 CI 中段</td>
+<td>對設計效果：<strong>NEGATIVE ❌</strong>（大效果被排除，傷害 OR ≤1.19 仍開放）；對合理效果：<strong>INCONCLUSIVE ❓</strong></td>
+</tr>
+<tr>
+<td>MACE 型次要終點</td>
+<td>OR 0.90（0.68–1.19）</td>
+<td>0.68 未被排除</td>
+<td>點估計與合理預期一致</td>
+<td><strong>INCONCLUSIVE ❓</strong>（且未正式檢定）</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>OR 尺度與 ARD 尺度對「設計效果是否被排除」的答案剛好分歧（OR 下界 0.73 &gt; 0.68，但 ARD 下界 −4.7% &lt; −4%），再次說明這個結果處在可排除大效果的邊緣，而且只能排除大效果。</li>
+</ul>
+<p><strong>Step 3：統計謬誤檢查</strong></p>
+<ul>
+<li>作者寫「no clinical benefit was detected」，措辭可接受。</li>
+<li>但 Abstract 結論「arguing against clinically meaningful acute pleiotropic effects」，以及 Results「absence of an early clinical effect … was consistent across all clinical end points」，都隱含把「不顯著」等同於「沒有效果」。後續終點的 CI 寬到 0.61–1.98，不能說是「一致地沒有效果」。</li>
+<li>本文沒有使用 post-hoc power。但作者在 Limitations 以「觀察事件率 15% 高於預期 12%」主張檢定力足夠，這只回應了事件率，沒有回應效果量假設。</li>
+</ul>
+<h4>C2. 檢定力不足與贏家詛咒</h4>
+<ul>
+<li><strong>主要臨床終點</strong>：屬於「針對不切實際的大效果設計檢定力」。對 OR 0.90 的合理效果，2,161 人、1 年的檢定力估計低於 15% [推論，依 editorial 估算 1 年需 50,135 人才達 80%]。這不是作者所說的「adequately powered」。</li>
+<li><strong>Per-protocol 的 OR 0.69</strong>：檢定力低、加上選擇偏差，又剛好跨過 p&lt;0.05，是典型的贏家詛咒情境。這個效果量約等於 ITT 點估計的 5 倍相對減少，<strong>不應</strong>用來推論真實效果，也不應作為後續試驗樣本數估算的依據。</li>
+<li><strong>主要終點</strong>：沒有贏家詛咒疑慮（效果巨大，CI 窄）。</li>
+</ul>
+<h4>C3. Bayesian 補充分析 [自行計算，非文內分析]</h4>
+<ul>
+<li><strong>方法</strong>：以主要臨床終點 OR 0.94（0.73–1.19）做對數常態近似，log OR = −0.062，SE ≈ 0.125；使用平坦先驗。</li>
+<li><strong>結果</strong>：
+<ul>
+<li>Pr(OR &lt; 1，任何好處) ≈ <strong>69%</strong></li>
+<li>Pr(OR &lt; 0.90，達到 LDL 機轉的合理好處) ≈ <strong>36%</strong></li>
+<li>Pr(OR &lt; 0.68，設計假設的大好處) ≈ <strong>0.5%</strong></li>
+<li>Pr(OR &gt; 1.10，有意義的傷害) ≈ <strong>10%</strong></li>
+</ul>
+</li>
+<li><strong>解讀</strong>：資料幾乎排除了「大幅急性好處」（支持作者關於多效性作用的論點），但對「LDL 機轉預期的小好處」約一半一半，資訊量很低。</li>
+<li>若採懷疑先驗，Pr(OR &lt; 0.90) 會更低；若採以 CTT 為基礎的樂觀先驗，則會上升。結論對先驗敏感，表示資料本身不足以回答「1 年小效果」這個問題。</li>
+<li>文內沒有提供三組先驗的分析，因此無法計算各先驗結果之間的 I²。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<p><strong>Kaplan-Meier 圖判讀</strong>（實際讀取 Figure 3 圖頁）</p>
+<ul>
+<li><strong>Panel A（主要臨床終點）</strong>：
+<ul>
+<li>evolocumab 組曲線在前約 6 個月<strong>高於</strong>標準治療組（數值上事件較多）。</li>
+<li>約第 6 個月交叉，之後標準治療組略高，12 個月時約 15.3% 對 16.2%（目測）。</li>
+</ul>
+</li>
+<li><strong>Panel C（死亡/MI/中風或 TIA）與 Panel D（死亡/MI）</strong>：evolocumab 組在前約 7–9 個月持續偏高，到 12 個月才收斂。</li>
+<li><strong>解讀</strong>：
+<ul>
+<li>這個型態與「急性期多效性保護」的假說<strong>方向相反</strong>，與作者結論一致。</li>
+<li>後期出現的交叉方向，與 LDL 機轉需要時間累積的說法吻合，但都只是目測、未經檢定。</li>
+<li>曲線交叉代表比例風險假設可疑，supplement 卻宣稱「全部終點都滿足 PH 假設」[Supplement Methods 3]。單一 HR 0.96 掩蓋了前後期方向相反的時間型態，應補充 landmark 分析（例如 0–6 個月與 6–12 個月）。</li>
+</ul>
+</li>
+<li><strong>Number at risk</strong>：12 個月時 839 對 810（Panel A）、883 對 853（Panel B），沒有尾端驟降，尾端估計可信。</li>
+<li><strong>Censoring</strong>：退出原因中撤回同意約 5%、「Other」31 對 37，屬於可能的資訊性設限，原因未說明。</li>
+</ul>
+<p><strong>Figure 2（LDL 箱型圖）</strong></p>
+<ul>
+<li>Y 軸從 0 起算，沒有誇大。</li>
+<li>但第 38 週控制組只有 <strong>370 人</strong>有 LDL 值（evolocumab 組 854 人）[Figure 2 圖下數字]，原因是 protocol 規定控制組在 W38 只做電話訪視 [Protocol p.19]。</li>
+<li>因此第 38 週控制組 37% 達標是嚴重選擇性的樣本，不應與其他時點作趨勢比較。eFigure 2 的長條圖把四個時點並列且只標一個「P&lt;.0001」，同樣隱藏了這個問題（實際讀取 eFigure 2 圖頁）。</li>
+</ul>
+<p><strong>Per-protocol 數字不一致</strong></p>
+<ul>
+<li>正文寫 P=.04（logistic OR 0.69），eFigure 4 的 KM 圖則顯示 HR 0.72（0.55–0.96），P=0.02（實際讀取圖頁）。</li>
+<li>eTable 8 的 ARD 為 −3.0（−6.1 to 0.0），CI 上界剛好碰到 0，卻伴隨 P=.04，兩種尺度的推論在邊界上並不一致。</li>
+</ul>
+<p><strong>其他報告缺漏</strong></p>
+<ul>
+<li>控制組追蹤期間的降脂藥物使用（ezetimibe 加用率、statin 強度變化）完全沒有報告。這是解讀主要終點最關鍵的資訊。</li>
+<li>evolocumab 組的 statin 有沒有被減量，也沒有報告。</li>
+<li>各國結果、LDL 基線分層結果沒有數字（eFigure 3 未能讀取）。</li>
+<li>主要終點的「已在降脂治療者不要求下降 ≥50%」規則 [Protocol p.29] 是否被套用，沒有說明。</li>
+</ul>
+<p><strong>統計面紅旗（7 點）</strong></p>
+<ol>
+<li>臨床終點的檢定力是針對 OR 0.68 這種不切實際的效果，「adequately powered」的說法誤導讀者。</li>
+<li>Per-protocol 分析不對稱排除，卻被放進正文 Results 與 Limitations。</li>
+<li>KM 曲線交叉，卻宣稱 PH 假設全部成立。</li>
+<li>缺失資料假設的描述，在 Table 2 註腳與 supplement 之間互相矛盾（MNAR 對 J2R）。</li>
+<li>第 38 週控制組 LDL 樣本選擇性高（370 對 854），仍被並列呈現。</li>
+<li>SAP 在收案後期刪除 3 個 protocol 指定的共變項，並更改腎功能切點。</li>
+<li>國別分析名義上一致，但實際只有法國與義大利達到可分析人數。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<ul>
+<li><strong>限制</strong>：Supplement eFigure 3（主要終點與主要臨床終點的次組森林圖）在 markdown 中僅以「picture omitted」標示，<strong>提供的圖頁 PNG 也不含 eFigure 3</strong> [限制：無法判讀次組點估計、CI 與 interaction p 值]。</li>
+<li><strong>文內只有一句</strong>：「Results were consistent … across prespecified subgroups」[p.1916]。</li>
+<li><strong>可評估的部分</strong>：
+<ol>
+<li><strong>Interaction p 值</strong>：SAP 有預先規定以交互作用項分析 [SAP p.25]，但正文沒有報告任何 interaction p。</li>
+<li><strong>方向一致性</strong>：無法判定。</li>
+<li><strong>事前指定</strong>：是（年齡、性別、糖尿病、BMI、MI 類型、腎功能、LVEF、過去血管再通、國家）。但「基線 LDL-C 高低」這個最有生物學意義的分層<strong>沒有被列為事前次組</strong>。</li>
+<li><strong>生物機轉</strong>：無法評估。</li>
+<li>不適用（非統合分析）。</li>
+</ol>
+</li>
+<li><strong>可信度</strong>：<strong>推測性</strong>，因為沒有可檢視的數據。</li>
+</ul>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：主要終點是由藥理學預先決定的替代指標；臨床終點在收案期間才被升格；開放標示加上軟性住院終點。</li>
+<li><strong>統計</strong>：臨床終點檢定力針對不切實際的效果；KM 交叉卻用單一 HR 摘要；per-protocol 不對稱排除。</li>
+<li><strong>報告</strong>：控制組加藥資料缺漏；protocol 中 statin 已治療者的主要終點定義未交代；Figure 1 有人數誤植；中風/TIA 在正文與 supplement 之間不一致。</li>
+<li><strong>敘事</strong>：「adequately powered」「consistent across all clinical end points」過度推論；「good adherence」與 18% evolocumab 組因遵從率不足被 PP 排除互相矛盾。</li>
+<li><strong>COI</strong>：Amgen 出資並供藥，Amgen 醫師在試驗執行期間提供「支援」；多位作者與 PCSK9i 廠商有財務關係。</li>
+<li><strong>外推</strong>：法國約占 80%；德國、波蘭、西班牙、瑞士人數極少；沒有亞洲族群；排除高風險血行動力學不穩定者。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>檢定力不足，而非真的沒有效果</strong>：效果確實存在（約 HR 0.90），但 1 年、2,161 人偵測不到。
+<ul>
+<li>支持：MACE 型 OR 0.90；KM 曲線 6–9 個月後的交叉方向；editorial 的模型估算。</li>
+<li>反對：死亡/MI/中風的 OR 1.07，點估計偏向不利。</li>
+</ul>
+</li>
+<li><strong>終點組成稀釋了效果</strong>：心衰竭、心律不整、單純攝影住院占比高，而且無法被 LDL 改變。
+<ul>
+<li>支持：「其他心血管住院」73 對 71；拆除這些成分後 OR 由 0.94 降到 0.90。</li>
+</ul>
+</li>
+<li><strong>偵測偏差掩蓋效果</strong>：evolocumab 組接觸較多，發現較多需住院的事件。
+<ul>
+<li>支持：攝影但未血管再通 32 對 19；W38 訪視型態不對等；前 6 個月 evolocumab 組曲線較高。</li>
+<li>反對：硬終點（死亡）的偵測不受影響，而死亡數也相近（38 對 36）。</li>
+</ul>
+</li>
+<li><strong>主要終點的差距部分是「控制組醫師不積極加藥」的產物，而非藥物本身的極限</strong>。
+<ul>
+<li>支持：控制組 PCSK9i 僅 3.8%，加藥資料未報告；歐洲當代資料顯示積極使用 ezetimibe 可達 40–50% 達標 [外部: editorial]，本試驗控制組 40% 恰好落在這個範圍的下緣。</li>
+<li>反對：evolocumab 組第 6 週就達到 91%，任何口服策略都很難做到。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：
+<ul>
+<li>LDL-C 結果：<strong>高</strong>。</li>
+<li>1 年臨床結果「排除大效果」：<strong>中高</strong>。</li>
+<li>1 年臨床結果「排除小效果」：<strong>低</strong>（無法排除）。</li>
+<li>Per-protocol 臨床好處：<strong>低</strong>。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：作為「早期加 PCSK9i 能快速、大幅、持續地提高達標率」的證據；用於預期口服藥難以達標的急性 MI 病人，在住院期間或出院後早期加用。</li>
+<li><strong>不建議的情境</strong>：以「PCI 前施打可帶來急性保護、減少 1 年事件」為理由常規使用；引用 per-protocol 結果作為臨床好處的證據；外推到休克、嚴重 LV 功能不全、需 CABG 或非歐洲族群。</li>
+<li><strong>最需要的三項改進</strong>：
+<ol>
+<li>完成 protocol 原本規劃的 3 年追蹤，以硬終點 MACE（死亡/MI/缺血性中風/緊急血管再通）為主要臨床分析，並與 EVOLVE-MI 做個別病人資料統合分析（SAP 已預告此計畫）。</li>
+<li>報告控制組追蹤期間的降脂藥物加用細節、evolocumab 組 statin 劑量變化，以及以基線 LDL-C 分層的結果。</li>
+<li>補充 0–6 個月與 6–12 個月的 landmark 分析，並澄清主要終點對已接受降脂治療者的定義。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：PCI 前就打 evolocumab 能讓 LDL 很快降到目標，但一年內並沒有減少心臟事件；真正的好處可能要等好幾年才看得到。</li>
+</ul>
+<hr />
+<h2>臨床研究效果量摘要表</h2>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LDL-C 達標（≥50% 下降且 &lt;55 mg/dL，12 個月）</td>
+<td>81.6%</td>
+<td>39.6%</td>
+<td>OR 5.54</td>
+<td>4.50–6.82</td>
+<td>＋42.4%（37.2–47.7）</td>
+<td>設計假設＋20%</td>
+<td>POSITIVE ✅（替代指標）</td>
+<td>每 2.4 人治療就多 1 人達標 [自行計算 NNT]</td>
+</tr>
+<tr>
+<td>主要臨床終點（死亡或非計畫心血管住院，12 個月）</td>
+<td>14.6%</td>
+<td>15.4%</td>
+<td>OR 0.94；HR 0.96</td>
+<td>0.73–1.19；0.76–1.20</td>
+<td>−0.9%（−4.7 to 2.8）</td>
+<td>設計 −4%（OR 0.68）；合理約 −1.5%（OR 約 0.90）</td>
+<td>對設計效果 NEGATIVE ❌；對合理效果 INCONCLUSIVE ❓</td>
+<td>排除了大的急性好處，無法排除小的 LDL 機轉好處</td>
+</tr>
+<tr>
+<td>死亡/MI/中風或 TIA/非計畫血管再通</td>
+<td>10.0%</td>
+<td>10.9%</td>
+<td>OR 0.90</td>
+<td>0.68–1.19</td>
+<td>−1.0%（−4.1 to 2.2）</td>
+<td>同上</td>
+<td>INCONCLUSIVE ❓（未正式檢定）</td>
+<td>點估計與預期效果一致，但資訊量不足</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td>3.5%</td>
+<td>3.4%</td>
+<td>OR 1.01</td>
+<td>0.61–1.67</td>
+<td>＋0.4%（−1.3 to 2.2）</td>
+<td>—</td>
+<td>INCONCLUSIVE ❓（未正式檢定）</td>
+<td>事件太少</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>非顯著結果的說明</strong>：主要臨床終點的 CI 下界（OR 0.73）剛好排除了設計假設的 OR 0.68，但同時包含無效值與生物學合理的好處（OR 約 0.90），上界則保留了最高約 19% 的相對風險增加。因此它<strong>不是</strong> neutral（等效未被證明），對於臨床上真正相關的小效果屬於 <strong>inconclusive</strong>。</p>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://jamanetwork.com/journals/jama/fullarticle/2853275">Ray &amp; Stevens. A Marathon, Not a Sprint—AMUNDSEN and LDL-C Lowering After MI. JAMA 2026 (editorial)</a></li>
+<li><a href="https://www.tctmd.com/news/amundsen-early-pcsk9-inhibition-provides-big-drop-ldl-after-acute-mi">TCTMD: AMUNDSEN: Early PCSK9 Inhibition Provides Big Drop in LDL After Acute MI</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2026/10/09/15/06/AMUNDSEN">ACC: AMUNDSEN — Does Early Evolocumab Improve Outcomes in Acute MI?</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2026/08/24/12/30/sat-amundsen-esc-2026">ACC: AMUNDSEN ESC 2026 summary</a></li>
+<li><a href="https://www.escardio.org/news/press/press-releases/immediate-evolocumab-after-a-heart-attack-improves-ldl-cholesterol-goals-but-not-early-cardiovascular-outcomes/">ESC press release: Immediate evolocumab after a heart attack</a></li>
+<li><a href="https://www.escardio.org/news/news-room/congress-news/2026-esc-gold-medal-prof-montalescot/">ESC 2026 Gold Medal — Prof Montalescot</a></li>
+<li><a href="https://cor2ed.com/experts/prof-dr-gilles-montalescot/">cor2ed: Prof. Gilles Montalescot</a></li>
+<li><a href="https://thieme-connect.de/products/all/doi/10.1055/s-0040-1722188">Thromb Haemost 2021 review (ARCTIC/ANTARCTIC context)</a></li>
+<li><a href="https://exaly.com/author-pdf/7575716/gilles-montalescot-publications-by-year.pdf">exaly: Montalescot publications</a></li>
+<li><a href="https://manusights.com/blog/jama-impact-factor">Manusights: JAMA Impact Factor</a></li>
+<li><a href="https://jamanetwork.com/journals/jama/pages/about">About JAMA</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-06 08:22 CST</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients.</h1>
+<h1>文獻批判性評讀：A-CLOSE 試驗（NEJM 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients</li>
+<li><strong>期刊／年份</strong>：N Engl J Med 2026;395:2213-24（線上 2026/8/29，與 ESC Congress 2026 同步發表）[文內]</li>
+<li><strong>DOI</strong>：10.1056/NEJMoa2608533；PMID 42670964；NCT03947229</li>
+<li><strong>文章類型</strong>：研究者發起、open-label、多中心、隨機分派的<strong>非劣性 RCT</strong>（路由：SKILL-A 主流程＋A1 non-inferiority 子模組）</li>
+<li><strong>評讀依據</strong>：主文 PDF→markdown、7 張主文頁面圖、Supplementary Appendix（含 6 張 eFigure 圖頁）、Protocol／SAP（v1.0 至 v4.1 與修訂摘要）</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Byeong-Keuk Kim，Severance Hospital, Yonsei University College of Medicine（首爾）[文內]。研究執行委員會由 B.-K. Kim、Seung-Jun Lee、Yong-Joon Lee 三人組成，全部來自 Severance [Supplement S1B]。</li>
+<li><strong>團隊過往研究</strong> [外部: PubMed]：
+<ul>
+<li>TICO（JAMA 2020）：ACS 病人在 3 個月 DAPT 後改用 ticagrelor 單一治療，不用 aspirin。</li>
+<li>IVUS-XPL（JAMA 2015）</li>
+<li>RACING（Lancet 2022）、LODESTAR（JAMA 2023）、LDL 強化目標試驗（NEJM 2026）</li>
+<li>Ticagrelor 單一治療的 IPD meta-analysis（Lancet 2024）</li>
+<li>延長 DAPT 死亡率 network meta-analysis（Lancet 2015），結論為延長 DAPT「與死亡率增加相關」。</li>
+<li>這是韓國 PCI 抗血小板與降脂試驗的核心團隊之一。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：團隊長期推動「不用 aspirin」的 P2Y12 單一治療（TICO）。本篇卻報告了<strong>不利於</strong>單一治療的缺血訊號，討論段也主張「不應常規降階」[文內 Discussion]。這和既有立場相反，反而降低了確認偏誤的疑慮。但他們 2015 年的 meta-analysis 指向延長 DAPT 會增加死亡，與本篇「延長 DAPT 死亡較少」方向相反，這點值得注意（見 B4、C2）。</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>經費來自 Cardiovascular Research Center，透過與 <strong>Chong Kun Dang 及 Samjin</strong> 的合約提供。Supplement 明確寫出這兩家公司「都生產抗血小板藥物」[Supplement S1C]；主文只寫 funder，未提這一點。</li>
+<li>主文聲明 funder 不參與設計、分析與撰稿 [文內]。個別作者的 disclosure 表單未提供於本次輸入 [無法取得]。</li>
+<li>評估：廠商若同時販售 clopidogrel 與 aspirin，商業方向並不明確；結果也不利於「單一藥物」。實質影響結論的可能性低，但主文對廠商性質的揭露不夠透明。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received／Accepted date</strong>：markdown 未呈現 [無法取得]；審查天數無法計算。</li>
+<li><strong>該期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>發表型態</strong>：與 ESC 2026 Hotline 同步線上發表 [外部: ESC press release / ACC]。這類同步發表通常走快速審查。</li>
+<li><strong>期刊屬性</strong>：
+<ul>
+<li>NEJM，Q1，Medicine, General &amp; Internal。</li>
+<li>2025 JIF 約 84.5，但來源為非 Clarivate 的轉載頁，各網站數字互相矛盾 [外部: Wolters Kluwer Ovid listing；未經 JCR 原始頁驗證]。</li>
+</ul>
+</li>
+<li><strong>邀稿 vs 投稿</strong>：原始研究，非邀稿。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>指引建議 PCI 後 6–12 個月 DAPT，之後長期單一抗血小板治療。</li>
+<li>HOST-EXAM、SMART-CHOICE 3 與 meta-analysis 顯示，clopidogrel 單一治療優於 aspirin 單一治療。</li>
+<li>DAPT trial 顯示，12 個月後延長 DAPT 可減少缺血事件但增加出血，效益集中在高缺血風險者。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：缺乏「clopidogrel 單一治療 vs 延長 DAPT（clopidogrel + aspirin）」的直接比較，特別是高缺血風險族群、12 個月以後的長期維持期。OPT-BIRISK 收的是「高缺血＋高出血風險」病人，且治療期只有 9 個月。</li>
+<li><strong>研究問題</strong>：DES 植入約 12 個月後的高缺血風險病人，clopidogrel 單一治療在 24 個月 NACE 上是否不劣於延長 DAPT？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：
+<ul>
+<li>收案：年齡 &gt;19 歲、DES 植入 11–17 個月前、至少一項高風險臨床或病灶特徵（ACS、藥物治療的糖尿病、CKD、HF、中風史、周邊血管再通史、左主幹、分叉、CTO、ISR、繞道血管、支架總長 ≥28 mm、旋磨、多支病變多支架、支架直徑 ≤2.5 mm）。</li>
+<li>排除：&gt;80 歲、3 個月內大出血、長期口服抗凝血劑。</li>
+</ul>
+</li>
+<li><strong>I</strong>：clopidogrel 75 mg QD 單一治療 24 個月。</li>
+<li><strong>C</strong>：clopidogrel 75 mg + aspirin 100 mg QD 共 24 個月。</li>
+<li><strong>O（主要）</strong>：24 個月 NACE（全死因、MI、支架血栓、中風、BARC 2/3/5 出血）。</li>
+<li><strong>O（關鍵次要，階層檢定）</strong>：
+<ul>
+<li>①缺血複合終點（全死因、MI、支架血栓、中風）</li>
+<li>②BARC 2/3/5 出血</li>
+</ul>
+</li>
+</ul>
+<p><strong>設計細節</strong></p>
+<ul>
+<li><strong>隨機化</strong>：網路系統、permuted block（4 或 6 混合），依 index PCI 是否為 ACS 與年齡（&lt;75／≥75）分層。</li>
+<li><strong>盲法</strong>：open-label；臨床事件由盲化 CEC 判定。</li>
+<li><strong>非劣性設定</strong>：margin 2.3 個百分點（絕對差，KM 估計），單尾 α 0.05，以雙尾 90% CI 判定；敏感度分析用單尾 α 0.025。</li>
+<li><strong>樣本數</strong>：假設兩組事件率都是 7%，power 80%，流失 5%，N = 3200。</li>
+<li><strong>分析族群</strong>：主要分析為 ITT；per-protocol 只排除隨機後未開始用藥者；非致命次要終點另做 Fine–Gray 競爭風險分析；不做缺失值填補，流失者在最後接觸日 censor。</li>
+<li><strong>轉換用藥</strong>：原本用 ticagrelor 者改 clopidogrel 前建議給 loading dose，原本用 prasugrel 者直接改 75 mg [Supplement S3]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">Clopidogrel 單一（n=1601）</th>
+<th style="text-align:right">延長 DAPT（n=1602）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>依從性（24 個月仍用指定方案的比例）</td>
+<td style="text-align:right"><strong>95.3%</strong></td>
+<td style="text-align:right"><strong>94.5%</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>依從性極高，ITT 與實際用藥幾乎一致</td>
+</tr>
+<tr>
+<td><strong>NACE</strong>（net adverse clinical events）：死亡、MI、支架血栓、中風＋BARC 2/3/5 出血</td>
+<td style="text-align:right">80 例，<strong>5.0%</strong></td>
+<td style="text-align:right">81 例，<strong>5.1%</strong></td>
+<td style="text-align:right">RD <strong>−0.1（90% CI −1.3 to 1.2）</strong>；HR 0.99（0.72–1.34）</td>
+<td style="text-align:right">0.001（非劣性）</td>
+<td>上界 1.2 遠低於 margin 2.3，達非劣性</td>
+</tr>
+<tr>
+<td>NACE 敏感度分析（單尾 α 0.025）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">RD −0.1（95% CI −1.6 to 1.5）</td>
+<td style="text-align:right">未報告</td>
+<td>用較嚴格的 α 仍然達非劣性</td>
+</tr>
+<tr>
+<td>NACE，per-protocol</td>
+<td style="text-align:right">80 例，5.0%</td>
+<td style="text-align:right">78 例，4.9%</td>
+<td style="text-align:right">RD ＋0.1（90% CI −1.2 to 1.4）</td>
+<td style="text-align:right">未報告</td>
+<td>與 ITT 一致</td>
+</tr>
+<tr>
+<td><strong>缺血複合終點</strong>：全死因、MI、支架血栓、中風</td>
+<td style="text-align:right">60 例，<strong>3.7%</strong></td>
+<td style="text-align:right">26 例，<strong>1.6%</strong></td>
+<td style="text-align:right">ARD <strong>＋2.1（1.0 to 3.2）</strong>；HR <strong>2.33（1.47–3.69）</strong></td>
+<td style="text-align:right">&lt;0.001（階層檢定）</td>
+<td>單一治療缺血事件約增為 2.3 倍，NNH 47</td>
+</tr>
+<tr>
+<td><strong>BARC 2/3/5 出血</strong>：需醫療處置以上的出血</td>
+<td style="text-align:right">28 例，<strong>1.8%</strong></td>
+<td style="text-align:right">65 例，<strong>4.1%</strong></td>
+<td style="text-align:right">ARD <strong>−2.3（−3.5 to −1.1）</strong>；HR <strong>0.43（0.27–0.67）</strong></td>
+<td style="text-align:right">&lt;0.001（階層檢定）</td>
+<td>單一治療出血減少過半，NNT 43</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td style="text-align:right">21 例，1.3%</td>
+<td style="text-align:right">7 例，0.4%</td>
+<td style="text-align:right">＋0.9（0.2 to 1.5）；HR 3.01（1.28–7.09）</td>
+<td style="text-align:right">未報告（未校正多重比較）</td>
+<td>死亡增為 3 倍，屬探索性訊號，NNH 114</td>
+</tr>
+<tr>
+<td>心血管死亡</td>
+<td style="text-align:right">14 例，0.9%</td>
+<td style="text-align:right">3 例，0.2%</td>
+<td style="text-align:right">＋0.7（0.2 to 1.2）；HR 4.68（1.35–16.30）</td>
+<td style="text-align:right">未報告</td>
+<td>事件數極少，CI 很寬</td>
+</tr>
+<tr>
+<td>心肌梗塞</td>
+<td style="text-align:right">23 例，1.4%</td>
+<td style="text-align:right">6 例，0.4%</td>
+<td style="text-align:right">＋1.1（0.4 to 1.7）；HR 3.86（1.57–9.49）</td>
+<td style="text-align:right">未報告</td>
+<td>缺血差異的主要來源之一</td>
+</tr>
+<tr>
+<td>支架血栓（definite／probable）</td>
+<td style="text-align:right">12 例，0.8%</td>
+<td style="text-align:right">3 例，0.2%</td>
+<td style="text-align:right">＋0.6（0.1 to 1.0）；HR 4.02（1.13–14.24）</td>
+<td style="text-align:right">未報告</td>
+<td>方向一致；definite 只有 5 比 1</td>
+</tr>
+<tr>
+<td>中風（全部）</td>
+<td style="text-align:right">19 例，1.2%</td>
+<td style="text-align:right">15 例，0.9%</td>
+<td style="text-align:right">＋0.3（−0.5 to 1.0）；HR 1.27（0.65–2.51）</td>
+<td style="text-align:right">未報告</td>
+<td>缺血性 14 比 6、出血性 5 比 9，互相抵銷</td>
+</tr>
+<tr>
+<td>BARC 3/5 出血：大出血或致命出血</td>
+<td style="text-align:right">15 例，0.9%</td>
+<td style="text-align:right">35 例，2.2%</td>
+<td style="text-align:right">−1.3（−2.1 to −0.4）；HR 0.42</td>
+<td style="text-align:right">未報告</td>
+<td>大出血確實減少</td>
+</tr>
+<tr>
+<td>BARC 5 致命出血</td>
+<td style="text-align:right">3 例，0.2%</td>
+<td style="text-align:right">2 例，0.1%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>致命出血<strong>沒有減少</strong></td>
+</tr>
+<tr>
+<td>BARC 2 出血：需處置但非大出血</td>
+<td style="text-align:right">13 例，0.8%</td>
+<td style="text-align:right">30 例，1.9%</td>
+<td style="text-align:right">−1.1（−1.9 to −0.3）；HR 0.43</td>
+<td style="text-align:right">未報告</td>
+<td>出血差異約一半來自非大出血</td>
+</tr>
+<tr>
+<td>NACE 只計 BARC 3/5（事後分析）</td>
+<td style="text-align:right">68 例，4.3%</td>
+<td style="text-align:right">51 例，3.2%</td>
+<td style="text-align:right">＋1.1（−0.3 to 2.4）；HR 1.33（0.93–1.92）</td>
+<td style="text-align:right">未報告</td>
+<td>去掉 BARC 2 後方向轉為偏向 DAPT（見 B4）</td>
+</tr>
+<tr>
+<td>嚴重不良事件</td>
+<td style="text-align:right">181 例，11.3%</td>
+<td style="text-align:right">179 例，11.2%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>整體 SAE 相近；心臟類 SAE 75 比 52</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>CONSORT</strong>：
+<ul>
+<li>4857 人篩選，排除 1654 人（各項相加正好 1654），隨機 3203 人；人數一致 [Figure 1 圖]。</li>
+<li>24 個月追蹤未完成：14 比 13 人（&lt;1%）。</li>
+<li>KM number at risk 到 24 個月仍有 1521 比 1521 人，沒有尾端銳減 [Figure 2 圖]。</li>
+</ul>
+</li>
+<li><strong>事件時序</strong> [Figure 2 圖]：
+<ul>
+<li>缺血曲線（2B）從隨機後<strong>第一個月就開始分離</strong>，之後持續擴大。</li>
+<li>出血曲線（2C）約 3 個月後才分離。</li>
+<li>NACE 兩條曲線全程交纏，約 12–18 個月時 DAPT 略高。</li>
+<li>三個 panel 的 inset 把 y 軸放大到 0–10%，但主圖 y 軸從 0 到 100% 也同時呈現，沒有誤導性截斷。</li>
+</ul>
+</li>
+<li><strong>隨機時已在用 aspirin + clopidogrel 的子集</strong>（n=2186）[Supplement Figure S4]：
+<ul>
+<li>NACE RD ＋0.7（90% CI −0.8 to <strong>2.2</strong>），上界非常接近 margin 2.3。</li>
+<li>缺血 HR 2.49（1.42–4.37），出血 HR 0.53（0.31–0.91）。</li>
+<li>這表示缺血訊號不是由「ticagrelor／prasugrel 換成 clopidogrel」造成的。</li>
+</ul>
+</li>
+<li><strong>死因</strong> [Supplement Table S5]：
+<ul>
+<li>單一治療組心血管死亡 14 例中，<strong>11 例為心臟停止</strong>（7 例急救失敗）；DAPT 組只有 1 例。</li>
+<li>單一治療組另有 2 例死因不明。</li>
+</ul>
+</li>
+<li><strong>PPI 使用</strong>：DAPT 組較多（12 個月時 42.0% vs 33.4%）[Supplement Table S2]。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：主要終點非劣，但缺血與出血兩個組成方向相反。作者主張高缺血風險病人「不應只為了減少出血而常規降階為 clopidogrel 單一治療」。</li>
+<li><strong>與既有文獻比較</strong>：
+<ul>
+<li>與 OPT-BIRISK（單一治療兩種事件都減少）不同。作者歸因於族群差異（OPT-BIRISK 收高出血風險者）與治療期較短（9 個月）。</li>
+<li>HOST-EXAM／SMART-CHOICE 3 比較的是單一治療 vs aspirin，不是 vs DAPT。</li>
+</ul>
+</li>
+<li><strong>作者自承的限制</strong>：
+<ul>
+<li>open-label</li>
+<li>事件率低於預期</li>
+<li>單尾 α 0.05</li>
+<li>NACE 混合兩種方向相反的事件</li>
+<li>個別組成事件數少</li>
+<li>族群經過選擇</li>
+<li>未系統評估完全再血管化</li>
+<li>只在韓國收案</li>
+<li>沒有常規做 CYP2C19 基因型或血小板功能檢測</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>限制列得算完整，但沒有討論：BARC 2 出血在 open-label 下的偵測偏差、死亡差異在生物學上的合理性與過去證據不一致、subgroup 的 SAP 是在收案結束後才細化。</li>
+<li>「高出血風險者單一治療可維持整體效益」這句建議，只根據 n=290 的 PRECISE-DAPT ≥25 subgroup，而且沒有 interaction 檢定；真正的高出血風險者（近期大出血、需抗凝血）又被排除。<strong>這句超出數據的支持範圍。</strong></li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>NEJM 同期 editorial</strong>：經 PubMed 與網路搜尋，<strong>未找到</strong>針對 A-CLOSE 的 NEJM 同期 editorial 或正式 commentary [無法取得]。同期 NEJM 有一篇 editorial（Park KW, Kang J）評論的是 DAPT-MVD，不是本篇。</li>
+<li><strong>ACC Expert Analysis</strong>（Edjimbi JAC, Bakhshi H, 2026/11/2）[外部: ACC.org 網頁全文]：
+<ul>
+<li>指出 composite 主要終點「掩蓋了方向相反的缺血與出血事件率」：減少約 2.3 個百分點出血，代價是增加約 2.1 個百分點缺血事件。</li>
+<li>對比 OPT-BIRISK，認為兩者族群不同。</li>
+<li>批評只在韓國收案、沒有 CYP2C19 或血小板功能檢測。</li>
+<li>結論是長期抗血小板治療應依缺血與出血風險個別化。</li>
+<li>這屬學會網站專家分析，不是同儕審查的 editorial。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可套用的情境</strong>：
+<ul>
+<li>DES 植入約 1 年、無事件、出血風險不高（ARC-HBR／PRECISE-DAPT 低）、年齡 ≤80 歲的高缺血風險病人。</li>
+<li>本篇支持<strong>維持 clopidogrel + aspirin</strong>，而不是常規改成 clopidogrel 單一治療。</li>
+<li>病人若出現需處置的出血（BARC 2 以上）或出血風險上升，改用 clopidogrel 單一治療是合理的降階選項，可減少約一半出血。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>需長期抗凝血者、近期大出血者、&gt;80 歲者（均被排除）。</li>
+<li>非東亞族群：CYP2C19 失功能等位基因的盛行率不同，缺血訊號的大小可能不同。</li>
+<li>用 ticagrelor 或 prasugrel 為基礎的長期策略。</li>
+<li>不能據此推論「clopidogrel 單一治療不如 aspirin 單一治療」。本篇比較的是加不加 aspirin。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>不要把「NACE 非劣」解讀成「兩種策略等價」。這是用較多死亡、MI 與支架血栓（約 2.1 個百分點）去換較少出血（約 2.3 個百分點，其中一半是 BARC 2）。</li>
+<li>決策時把病人的出血風險（PRECISE-DAPT、ARC-HBR）與缺血風險一起評估，並與病人討論他們願意怎麼取捨。</li>
+<li>若選擇 clopidogrel 單一治療，可考慮 CYP2C19 基因型檢測；這是 [推論]，本試驗並未驗證。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>主要終點非劣性：<strong>中</strong>。設計嚴謹、依從性高、CI 窄；但 margin 偏寬、單尾 α 0.05，且 NACE 的權重設計有問題。</li>
+<li>缺血 vs 出血取捨的方向：<strong>中</strong>。有階層控制的關鍵次要終點、方向一致。</li>
+<li>效果大小，尤其死亡 HR 3：<strong>弱</strong>。事件少、與過去證據不一致，可能被高估。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：
+<ul>
+<li>假設 NACE 為 7%，實際 5.0–5.1%。</li>
+<li>事件率降低會使 RD 的變異變小，所以 CI 反而更窄。主要終點沒有 underpowered 問題，但 margin 的相對意義因此改變（見 A1）。</li>
+</ul>
+</li>
+<li><strong>分派隱藏</strong>：網路系統隨機，分派隱藏應屬充分。</li>
+<li><strong>致盲</strong>：病人與醫師不盲；CEC 盲化。
+<ul>
+<li>對 hard endpoint（死亡、MI、支架血栓）影響小。</li>
+<li>對 <strong>BARC 2 出血</strong>（「需醫療處置」或「促使評估」）影響大。DAPT 組病人與醫師對出血警覺較高，可能就醫與記錄較多 [推論]。</li>
+<li>沒有盲法成功度檢查。</li>
+</ul>
+</li>
+<li><strong>ITT vs per-protocol</strong>：
+<ul>
+<li>per-protocol 只排除 23 名從未開始用藥者，沒有做 on-treatment（停藥或換藥即 censor）分析。</li>
+<li>好在 24 個月時依從性約 95%，交叉約 2–4% [Supplement Table S3]，ITT 稀釋效應有限。</li>
+</ul>
+</li>
+<li><strong>多重比較</strong>：
+<ul>
+<li>主要終點與兩個關鍵次要終點採 fixed-sequence gatekeeping。</li>
+<li><strong>查證</strong>：階層檢定在 <strong>V2.0（2019/5/8）</strong> 加入，早於首例收案（2019/8），確屬事先指定 [Protocol 修訂摘要 p.50–53]。</li>
+<li>其他次要終點未校正，文內也自承。</li>
+</ul>
+</li>
+<li><strong>比例風險假設</strong>：作者聲稱以 Schoenfeld residuals 檢驗，全部通過 [文內]。</li>
+<li><strong>缺失資料</strong>：&lt;1% 流失，censor 處理，影響小。</li>
+<li><strong>Protocol 修訂與時序</strong>：
+<ul>
+<li>V3.0（2020/1）：收案開始 5 個月後才加入「需長期抗凝血」與「3 個月內大出血」兩項排除條件（依 DSMB 建議）。早期少數受試者可能適用舊條件，影響小。</li>
+<li>V4.0（2022/10）：新增含 TVR 的次要終點。</li>
+<li><strong>V4.1（2024/10/24）</strong>：收案結束（2023/8）後、追蹤仍在進行（最後追蹤約 2025/8）時，SAP 才列出具體 subgroup 清單，並新增 DAPT score 與 HBR「風險分層探索分析」[SAP v4.1 §4.4–4.5]。原始 SAP v1.0 的 subgroup 只寫「臨床相關基線特徵」，沒有具體清單 [SAP v1.0 §4.4]。</li>
+<li>正文把 PRECISE-DAPT／DAPT score subgroup 標為「prespecified」，嚴格說是<strong>收案後才指定</strong>。</li>
+</ul>
+</li>
+<li><strong>Primary outcome switching</strong>：主要終點的定義從 v1.0 到 v4.1 都沒有變動 [Protocol v1.0 §3.1 vs v4.1]，沒有 outcome switching。</li>
+</ul>
+<h4>A1. Non-inferiority 子模組</h4>
+<ul>
+<li><strong>Margin 的依據</strong>：
+<ul>
+<li>2.3 個百分點約等於預期事件率 7% 的 1/3 [Supplement S6]。</li>
+<li>沒有依據歷史對照的 M1（aspirin 加上去的效益）推導，也沒有說明「臨床上可接受的取捨」。</li>
+<li>以實際對照組 5.1% 換算，margin 允許的相對風險上限約 <strong>(5.1+2.3)/5.1 ≈ 1.45</strong> [自行計算]。對一個包含死亡的複合終點而言，這個 margin 相當寬鬆。</li>
+<li>JAMA Users' Guide 指出，非劣性 margin 應反映病人願意以多大的療效損失換取其他好處 [參考: jug120004_2605_2611.md「margin 是否適當」段]。本篇的 margin 沒有這樣的論證。</li>
+</ul>
+</li>
+<li><strong>對照組是否給到最佳劑量</strong>：aspirin 100 mg + clopidogrel 75 mg，屬標準劑量。</li>
+<li><strong>ITT 在非劣性設計中的保守性</strong>：依從性高，ITT 與 per-protocol 一致（RD −0.1 vs ＋0.1）。</li>
+<li><strong>單尾 α 0.05</strong>：比慣例的 0.025 寬鬆。但 95% CI 上界 1.5 仍低於 margin，統計上穩健 [Supplement Figure S2 圖]。</li>
+<li><strong>核心問題：NACE 做非劣性終點的邏輯</strong>：
+<ul>
+<li>兩種策略在缺血與出血上的效果方向相反，加總起來的「非劣」只代表事件<strong>總數</strong>相近，不代表<strong>臨床損失</strong>相近。</li>
+<li>作者在限制段承認這一點，但摘要的 Conclusions 只寫非劣性，沒有提到缺血增加。</li>
+</ul>
+</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題</strong>：假說預設單一治療「整體不劣」。但 protocol V2.0 已承認兩種效果可能方向相反，才把缺血與出血列為關鍵次要終點 [Protocol 修訂摘要 p.50：依 DSMB 建議]。
+<ul>
+<li>文內證據：Protocol V2.0 rationale。</li>
+<li>風險方向：主要終點的設計本質上就容易得到「非劣」，讓單一治療看起來比較好。</li>
+<li>需要什麼才放心：以加權 NACE、win ratio 或 DOOR 分析（依事件嚴重度排序）作為主要或敏感度分析。</li>
+</ul>
+</li>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>拿掉 aspirin 後，COX-1 路徑的血小板抑制消失。</li>
+<li>東亞人 CYP2C19 失功能等位基因盛行率高，部分病人 clopidogrel 單一治療等於只有很弱的抗血小板作用 [Supplement Table S9]。</li>
+<li>aspirin 可能有額外的抗發炎或斑塊穩定作用 [推論]。</li>
+</ol>
+</li>
+<li><strong>可疑的敘事跳躍</strong>：
+<ol>
+<li>討論段說「高出血風險者單一治療可維持整體效益」，依據只有 n=290 的 subgroup，且沒有 interaction p 值 [文內 Discussion；Figure 3]。</li>
+<li>作者把死亡差異（HR 3.01）列為「extended DAPT 與較少死亡相關」，寫進最後結論段 [文內 Discussion 末段]。這是未校正的探索性終點，卻用了接近確認性的語氣。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>受試者與宣稱的對象大致一致：79% 為 ACS、40% 糖尿病、69% 長病灶。</li>
+<li><strong>但「高缺血風險」的定義相當寬鬆</strong>：
+<ul>
+<li>只要支架總長 ≥28 mm 就符合（68.6% 的人有這項）。</li>
+<li>中位 DAPT score 只有 1，<strong>DAPT score ≥2 的病人僅 1440/3203（45%）</strong> [Supplement Table S1；Figure 3]。</li>
+<li>依 DAPT score 的標準，多數人不算高缺血風險。即便如此，DAPT score &lt;2 者的缺血 HR 仍有 2.01（1.12–3.59），這點值得注意。</li>
+</ul>
+</li>
+<li>基線平衡良好 [Table 1 圖]。女性占 18.4%；75–80 歲占 11.3%。</li>
+</ul>
+<p><strong>外推性分級</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>族群</th>
+<th>判定</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一般 PCI 後族群</td>
+<td>中等</td>
+<td>收案條件寬鬆，接近真實世界 1 年後的 PCI 病人。但排除了 &gt;80 歲、抗凝血、近期大出血者，且只有東亞人</td>
+</tr>
+<tr>
+<td>高出血風險病人</td>
+<td><strong>不該外推</strong></td>
+<td>被系統性排除；PRECISE-DAPT ≥25 的子群只有 290 人</td>
+</tr>
+<tr>
+<td>非東亞族群</td>
+<td>謹慎</td>
+<td>西方人 CYP2C19 失功能盛行率較低，clopidogrel 單一治療的缺血代價可能較小；但東亞人基線出血傾向較高，出血效益也可能不同（[推論]，方向不確定）</td>
+</tr>
+</tbody>
+</table></div>
+<h4>B3. 研究設計與偏差</h4>
+<ol>
+<li><strong>Open-label 加上 BARC 2 主觀出血終點</strong>
+<ul>
+<li>BARC 2 是「需處置、住院或促使評估」的出血，是否記錄高度依賴病人求醫與醫師判斷。</li>
+<li>DAPT 組 PPI 用量較高（42% vs 33%），代表醫師對出血較警覺 [Supplement Table S2]。</li>
+<li>偏差方向：讓 DAPT 組出血<strong>看起來更多</strong> → 讓單一治療在 NACE 上<strong>看起來更好</strong>。</li>
+<li>BARC 2 占出血差異的一半（1.1 vs 1.3 個百分點）。</li>
+</ul>
+</li>
+<li><strong>轉換用藥</strong>
+<ul>
+<li>約 31% 病人隨機前在用 ticagrelor 或 prasugrel，兩組都改為 clopidogrel。</li>
+<li>單一治療組等於同時「降低 P2Y12 強度」與「停 aspirin」，可能放大早期缺血事件。缺血曲線第一個月就分離 [Figure 2B 圖]，與此相容。</li>
+<li>但只看原本用 aspirin + clopidogrel 的子集（n=2186），缺血 HR 仍是 2.49 [Supplement Figure S4 圖]。轉換<strong>不是</strong>主因。</li>
+</ul>
+</li>
+<li><strong>Subgroup 分析時點</strong>：SAP v4.1 在收案結束後才指定具體 subgroup 與 DAPT score／HBR 分析，正文卻標為 prespecified（見 D）。
+<ul>
+<li>偏差方向：可能讓「高出血風險者受益」的敘事看起來更有根據。</li>
+</ul>
+</li>
+</ol>
+<p><strong>對照組適當性（Gyawali 框架）</strong></p>
+<ul>
+<li>延長 DAPT 在高缺血風險者屬指引可考慮的選項，<strong>是合理的臨床對照</strong>。</li>
+<li>但多數臨床醫師在 1 年後實際最常用的是<strong>單一抗血小板治療</strong>（aspirin 或 clopidogrel）。所以本試驗回答的是「該不該從 DAPT 拿掉 aspirin」，不是「1 年後的最佳策略」。</li>
+<li>前期研究：本試驗之前沒有直接的 Phase II；OPT-BIRISK 屬平行證據。</li>
+</ul>
+<p><strong>Crossover</strong></p>
+<ul>
+<li>交叉比例低（24 個月時 DAPT 組 3.9% 改用單一治療，單一治療組 1.8% 改回 DAPT）。對 ITT 的稀釋有限。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>NACE 中各組成的臨床權重差距懸殊</strong>：
+<ul>
+<li>單一治療組多了 14 例死亡、17 例 MI、9 例支架血栓。</li>
+<li>DAPT 組多了 20 例 BARC 3/5 出血與 17 例 BARC 2 出血。致命出血反而是單一治療組較多（3 vs 2）。</li>
+<li>以臨床嚴重度排序，<strong>這個取捨明顯不利於單一治療</strong>。</li>
+</ul>
+</li>
+<li><strong>事後分析的 NACE（只計 BARC 3/5）</strong>：
+<ul>
+<li>RD ＋1.1（95% CI −0.3 to 2.4）。換算 90% CI 上界約 2.2 [自行推算：SE ≈ 2.7/3.92 ≈ 0.69；1.1 + 1.645 × 0.69 ≈ 2.23]。</li>
+<li>換句話說，<strong>只要把 BARC 2 拿掉，非劣性就幾乎貼在 margin 邊緣</strong>。「非劣」高度依賴把 BARC 2 與死亡同等計分。</li>
+</ul>
+</li>
+<li><strong>真實世界效益估算</strong>：
+<ul>
+<li>每 1000 名高缺血風險病人改用 clopidogrel 單一治療 2 年：約少 23 例 BARC 2/3/5 出血（其中約 13 例大出血），但多約 21 例死亡、MI、支架血栓或中風（其中約 9 例死亡）。</li>
+<li>若死亡訊號為真，這個淨效果對多數病人而言不可接受。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>MCID／margin</th>
+<th>CI 位置</th>
+<th>分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NACE（非劣性）</td>
+<td>margin ＋2.3 pp [文內]</td>
+<td>90% CI −1.3 to 1.2，完全落在 ±2.3 內</td>
+<td><strong>非劣性成立，且接近 NEUTRAL</strong></td>
+</tr>
+<tr>
+<td>缺血複合終點</td>
+<td>推定 MCID ＋1.0 pp [推算：約為對照組率的 60%，參考 DAPT trial 的絕對差 1.6 pp]</td>
+<td>ARD 95% CI ＋1.0 to ＋3.2，下界剛好碰到 MCID</td>
+<td><strong>HARMFUL</strong>（單一治療）；下界貼近 MCID，嚴格說屬「HARMFUL，但幅度不精確」</td>
+</tr>
+<tr>
+<td>BARC 2/3/5 出血</td>
+<td>推定 MCID −1.0 pp [推算]</td>
+<td>ARD 95% CI −3.5 to −1.1，完全超越 MCID</td>
+<td><strong>POSITIVE</strong>（單一治療有利）</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td>推定 MCID ＋0.5 pp [推算]</td>
+<td>＋0.2 to ＋1.5，同時涵蓋 null 附近與 MCID 兩側</td>
+<td><strong>IMPRECISE（傷害方向）</strong>，未校正，屬探索性</td>
+</tr>
+<tr>
+<td>中風</td>
+<td>—</td>
+<td>−0.5 to ＋1.0，跨 null</td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>禁止謬誤檢查：</p>
+<ul>
+<li>本評讀沒有把中風、ISR 等 p&gt;0.05 的結果解讀為「沒有差異」。</li>
+<li>沒有使用 post-hoc power。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>主要終點沒有 underpowered 問題。</li>
+<li><strong>關鍵次要與個別組成有 Type M 誇大的風險</strong>：
+<ul>
+<li>缺血複合終點 86 例事件、死亡 28 例、心血管死亡 17 例。</li>
+<li>HR 3.0–4.7 遠大於生物學上的預期：DAPT trial 中延長 DAPT 對死亡、MI、中風的 HR 為 0.71 [Supplement Table S8]，DES-LATE 為 1.06。</li>
+<li>團隊自己 2015 年的 Lancet meta-analysis 結論是延長 DAPT <strong>增加</strong>死亡 [外部: PubMed 摘要]。</li>
+<li>以懷疑性 prior 來看，真實的缺血 HR 很可能明顯小於 2.33，死亡差異尤其可能被高估。</li>
+<li>單一治療組心臟停止死亡 11 例 vs DAPT 組 1 例 [Table S5]，比例懸殊，也值得懷疑是否有隨機成分。</li>
+</ul>
+</li>
+<li>但缺血方向在幾乎所有 subgroup 與 Figure S4 子集都一致，<strong>方向本身</strong>可信度較高。</li>
+</ul>
+<h4>C3. Bayesian 補充（定性）</h4>
+<ul>
+<li>本試驗沒有報告 Bayesian 分析，以下為定性推論。</li>
+<li>主要終點 p=0.001，不在「接近 0.05」的灰色地帶。</li>
+<li>若以 DAPT trial 及 meta-analysis 形成的懷疑性 prior 分析缺血終點，Pr(單一治療有害) 仍可能很高，但 Pr(HR &gt; 2) 會大幅下降 [推論，未實際計算]。</li>
+<li>建議日後以 IPD 合併 OPT-BIRISK 與 A-CLOSE 做 Bayesian 分析。</li>
+</ul>
+<h4>C4. 報告完整性與其他</h4>
+<ul>
+<li><strong>Overpowered 檢查</strong>：不適用（非劣性設計）。</li>
+<li><strong>KM 判讀</strong>：
+<ul>
+<li>number at risk 沒有尾端銳減。</li>
+<li>沒有 informative censoring 的跡象，流失極少。</li>
+<li>NACE 曲線在 12–18 個月短暫分開後又合攏 [Figure 2A 圖；PP 版 Figure S3 圖類似]，沒有曲線交叉的問題。</li>
+</ul>
+</li>
+<li><strong>Interaction p 值缺漏</strong>：SAP 明訂以交互作用項評估異質性 [SAP v4.1 §4.4]，但 Figure 3 與 Figure S5 都<strong>沒有報告 interaction p 值</strong>。屬報告缺漏。</li>
+<li><strong>數字一致性</strong>：
+<ul>
+<li>正文與 Supplement Table S7 的出血率 1.8% vs 1.7% 差異來自競爭風險估計，作者已說明。</li>
+<li>Figure S2 的 95% CI（−1.6 to 1.5）與正文的「上界 1.5」一致。</li>
+</ul>
+</li>
+<li><strong>統計紅旗</strong>：
+<ol>
+<li>NACE 把 BARC 2 與死亡等權；去掉 BARC 2 後，非劣性就貼近 margin。</li>
+<li>margin 2.3 pp 以實際事件率換算，等於允許約 45% 的相對增加；且只以「預期率的 1/3」設定，缺乏臨床依據。</li>
+<li>單尾 α 0.05 寬鬆（雖然敏感度分析通過）。</li>
+<li>死亡、MI、支架血栓的 HR 3–5 建立在極少事件上，有 Type M 誇大風險，也與過去證據不一致。</li>
+<li>subgroup 與 DAPT score／HBR 分析在收案結束後的 SAP v4.1 才細化，卻標為 prespecified；也沒有報告 interaction p 值。</li>
+<li>open-label 下 BARC 2 出血有偵測偏差，方向有利於單一治療。</li>
+</ol>
+</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>1. 有 interaction p？</th>
+<th>2. 與其他研究一致？</th>
+<th>3. 事先指定並有方向？</th>
+<th>4. 機轉合理？</th>
+<th>5. 研究內比較？</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PRECISE-DAPT ≥25（n=290）：NACE HR 0.64（0.36–1.15）；出血 HR 0.26（0.11–0.60）；缺血 HR 1.91（0.81–4.50）</td>
+<td>否（未報告）</td>
+<td>部分（與 OPT-BIRISK 方向相近）</td>
+<td>否：v4.1 才加入「HBR 狀態」，收案後；未事先指定方向</td>
+<td>是</td>
+<td>是</td>
+<td><strong>低／推測性</strong></td>
+</tr>
+<tr>
+<td>DAPT score ≥2 vs &lt;2：缺血 HR 2.94 vs 2.01；NACE HR 1.23 vs 0.86</td>
+<td>否</td>
+<td>與 DAPT trial 分析方向一致</td>
+<td>收案後的 SAP v4.1 才加入</td>
+<td>是</td>
+<td>是</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>ACS vs 穩定型 CAD：缺血 HR 2.06 vs 3.47</td>
+<td>否</td>
+<td>無明確一致性</td>
+<td>是（屬原分層因子）</td>
+<td>不明</td>
+<td>是</td>
+<td>低，可能為隨機變異</td>
+</tr>
+<tr>
+<td>多支病變多支架：NACE HR 1.41（0.85–2.33）vs 0.79</td>
+<td>否</td>
+<td>—</td>
+<td>有（v4.1 清單）</td>
+<td>合理（缺血負擔大）</td>
+<td>是</td>
+<td>低</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Forest plot 圖判讀 [Figure 3 圖]：
+<ul>
+<li>缺血 HR 幾乎所有 subgroup 點估計都 &gt;1。CI 跨越 1 的有：女性、左主幹病變、無分叉病變、PRECISE-DAPT ≥25。</li>
+<li>出血 HR 全部 &lt;1。CI 跨越 1 的有：女性、CKD、左主幹、DAPT score ≥2。</li>
+</ul>
+</li>
+<li>整體結論：效果<strong>方向</strong>高度一致，沒有可信的效果修飾因子。</li>
+<li>討論段「高出血風險者可受益」的說法<strong>不應作為臨床依據</strong>。</li>
+</ul>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：NACE 等權計分，加上方向相反的組成；margin 寬鬆（相對約 1.45 倍）；單尾 α 0.05。</li>
+<li><strong>偏差</strong>：open-label 下 BARC 2 出血有偵測偏差，有利於單一治療。</li>
+<li><strong>統計</strong>：死亡與缺血 HR 有 Type M 誇大風險；沒有報告 subgroup interaction p 值。</li>
+<li><strong>SAP</strong>：subgroup 與 DAPT score／HBR 分析在收案結束後（2024/10）才細化，卻標為 prespecified。</li>
+<li><strong>敘事</strong>：摘要 Conclusions 只寫「非劣」，沒有提到缺血增加 2.3 倍；討論段又用未校正的死亡差異下結論，並對高出血風險 subgroup 過度推論。</li>
+<li><strong>COI</strong>：主文沒有說明兩家資助廠商生產抗血小板藥物（只在 Supplement 揭露）。</li>
+<li><strong>外推</strong>：只在韓國；CYP2C19 背景特殊；排除了真正的高出血風險病人。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>缺血訊號被機率放大（Winner's Curse）</strong>
+<ul>
+<li>支持：事件數少（死亡 21 比 7）；HR 遠大於 DAPT trial 與 DES-LATE；團隊 2015 年的 meta-analysis 方向相反。</li>
+<li>反對：缺血訊號通過了有 α 控制的階層檢定（p&lt;0.001）；各 subgroup 與 Figure S4 子集方向一致。</li>
+</ul>
+</li>
+<li><strong>CYP2C19 失功能造成的「東亞特有」效應</strong>
+<ul>
+<li>支持：東亞人盛行率高；作者自承無法區分 [文內 Limitations]。</li>
+<li>反對：HOST-EXAM、SMART-CHOICE 3 同為韓國族群，clopidogrel 單一治療仍優於 aspirin。由此推論，問題可能是「少了第二個藥」，而不是 clopidogrel 本身。</li>
+</ul>
+</li>
+<li><strong>出血差異部分來自偵測偏差</strong>
+<ul>
+<li>支持：open-label；BARC 2 定義主觀；DAPT 組 PPI 用量較高。</li>
+<li>反對：BARC 3/5 與 TIMI major 這些客觀出血也明顯減少（HR 0.40–0.42）。</li>
+</ul>
+</li>
+<li><strong>轉換用藥（ticagrelor／prasugrel → clopidogrel 單一）造成早期缺血事件</strong>
+<ul>
+<li>支持：缺血曲線第一個月就分離。</li>
+<li>反對：在原本即用 aspirin + clopidogrel 的子集，HR 仍為 2.49。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>中</strong>。
+<ul>
+<li>主要終點的內部效度良好：依從性高、流失少、CI 窄。</li>
+<li>但主要終點的臨床意義被 NACE 的設計削弱。真正有臨床價值的是兩個關鍵次要終點揭露的取捨。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：
+<ul>
+<li>作為「高缺血、非高出血風險者維持 DAPT」的支持證據。</li>
+<li>作為「出血事件發生後降階為 clopidogrel 單一治療」可減少出血的證據。</li>
+</ul>
+</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>以「非劣」為由，把高缺血風險病人常規降階為 clopidogrel 單一治療。</li>
+<li>根據 PRECISE-DAPT subgroup 推論高出血風險者的淨效益。</li>
+<li>直接外推到非東亞族群或需抗凝血者。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的 3 項改進</strong>：
+<ol>
+<li>以嚴重度加權的分析（win ratio、DOOR，或以 BARC 3/5 為出血組成的 NACE）作為主要敏感度分析。</li>
+<li>在非東亞族群做重複驗證，或以 CYP2C19 基因型分層、基因型導向的試驗。</li>
+<li>與 OPT-BIRISK 等試驗做 IPD Bayesian 合併，並事先指定以出血風險分層、報告 interaction 檢定。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：clopidogrel 單一治療的「總事件數」與延長 DAPT 相近，但這是用較多的死亡、心肌梗塞與支架血栓，去換較少的出血。高缺血風險者不宜常規停用 aspirin。</li>
+</ul>
+<hr />
+<h3>效果量總表</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>單一治療</th>
+<th>DAPT</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NACE</td>
+<td>5.0%</td>
+<td>5.1%</td>
+<td>HR 0.99</td>
+<td>0.72–1.34</td>
+<td>−0.1（90% CI −1.3 to 1.2）</td>
+<td>margin ＋2.3</td>
+<td>非劣性成立／接近 Neutral</td>
+<td>總事件數相近，但內容組成不同</td>
+</tr>
+<tr>
+<td>缺血複合終點</td>
+<td>3.7%</td>
+<td>1.6%</td>
+<td>HR 2.33</td>
+<td>1.47–3.69</td>
+<td>＋2.1（1.0 to 3.2）</td>
+<td>＋1.0 [推算]</td>
+<td>Harmful（幅度不精確）</td>
+<td>NNH 47</td>
+</tr>
+<tr>
+<td>BARC 2/3/5 出血</td>
+<td>1.8%</td>
+<td>4.1%</td>
+<td>HR 0.43</td>
+<td>0.27–0.67</td>
+<td>−2.3（−3.5 to −1.1）</td>
+<td>−1.0 [推算]</td>
+<td>Positive</td>
+<td>NNT 43，其中約一半為 BARC 2</td>
+</tr>
+<tr>
+<td>BARC 3/5 出血</td>
+<td>0.9%</td>
+<td>2.2%</td>
+<td>HR 0.42</td>
+<td>0.23–0.78</td>
+<td>−1.3（−2.1 to −0.4）</td>
+<td>—</td>
+<td>有利單一治療（未校正）</td>
+<td>每 1000 人約少 13 例大出血</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td>1.3%</td>
+<td>0.4%</td>
+<td>HR 3.01</td>
+<td>1.28–7.09</td>
+<td>＋0.9（0.2 to 1.5）</td>
+<td>＋0.5 [推算]</td>
+<td>Imprecise（傷害方向，探索性）</td>
+<td>NNH 114；有 Type M 誇大風險</td>
+</tr>
+<tr>
+<td>NACE（BARC 3/5，事後分析）</td>
+<td>4.3%</td>
+<td>3.2%</td>
+<td>HR 1.33</td>
+<td>0.93–1.92</td>
+<td>＋1.1（−0.3 to 2.4）</td>
+<td>margin ＋2.3</td>
+<td>90% CI 上界約 2.2 [推算]，貼近 margin</td>
+<td>非劣性依賴 BARC 2 的計入</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2026/11/02/15/18/A-CLOSE">ACC Expert Analysis: A-CLOSE</a></li>
+<li><a href="https://www.healio.com/news/cardiology/20260830/antiplatelet-deescalation-after-des-may-not-benefit-patients-at-high-ischemic-risk">Healio: Antiplatelet deescalation after DES may not benefit patients at high ischemic risk</a></li>
+<li><a href="https://www.escardio.org/news/press/press-releases/new-insights-on-the-optimal-duration-of-antiplatelet-therapy-after-stent-implantation/">ESC press release: New insights on the optimal duration of antiplatelet therapy after stent implantation</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT03947229">ClinicalTrials.gov NCT03947229</a></li>
+<li><a href="https://www.wolterskluwer.com/en/solutions/Ovid/new-england-journal-of-medicine-624">Wolters Kluwer Ovid: NEJM journal listing</a></li>
+<li>PubMed（作者過往研究：TICO JAMA 2020、IVUS-XPL JAMA 2015、RACING Lancet 2022、LODESTAR JAMA 2023、Lancet 2024 IPD meta-analysis、Lancet 2015 延長 DAPT 死亡率 NMA；DOI 依 PubMed metadata）</li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-06 08:13 CST</footer>
+</main>
+</body>
+</html>
