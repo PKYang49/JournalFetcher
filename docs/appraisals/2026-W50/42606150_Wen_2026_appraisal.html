@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Age-Specific Signatures of Exercise-Induced Muscle Damage and the Neuromodulatory Efficacy of Standardized Foam Rolling.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Age-Specific Signatures of Exercise-Induced Muscle Damage and the Neuromodulatory Efficacy of Standardized Foam Rolling.</h1>
+<h1>評讀報告：Age-Specific Signatures of Exercise-Induced Muscle Damage and the Neuromodulatory Efficacy of Standardized Foam Rolling（Med Sci Sports Exerc 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Age-Specific Signatures of Exercise-Induced Muscle Damage and the Neuromodulatory Efficacy of Standardized Foam Rolling [文內]</li>
+<li><strong>期刊／卷期</strong>：<em>Medicine &amp; Science in Sports &amp; Exercise</em> 58(12):2794–2807, 2026 年 12 月；電子版 2026-08-17 [外部: PubMed]</li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1249/MSS.0000000000004109">10.1249/MSS.0000000000004109</a>；PMID 42606150</li>
+<li><strong>文章類型（路由判斷）</strong>：人體隨機、交叉平衡（counterbalanced crossover）試驗。介入是泡棉滾筒放鬆（foam rolling, FR）對比被動休息（CON）。試驗內另外嵌入「年輕 vs 中年」這個<strong>非隨機的分層比較</strong>。PubMed 標為 Randomized Controlled Trial。
+<ul>
+<li>→ 套用 SKILL-A 主流程與 A1 的 crossover 設計考量。<strong>年齡比較部分本質上是觀察性比較</strong>，因果推論須另行把關。</li>
+</ul>
+</li>
+<li><strong>未見試驗註冊</strong>：文內沒有試驗註冊號。以 ClinicalTrials.gov 搜尋「muscle damage + foam rolling + Taiwan」無結果 [外部: ClinicalTrials.gov]。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：溫蕙甄（Huei-Jhen Wen, PhD），慈濟大學體育教學中心、花蓮慈濟醫院運動醫學中心 [文內]。</li>
+<li><strong>作者構成</strong> [文內]：
+<ul>
+<li>王柏凱（麻醉科）</li>
+<li>王廷耀（體育教學中心）</li>
+<li>劉冠麟（骨科）</li>
+<li>文內<strong>沒有 Author Contributions</strong>，無法判定 SWE 判讀、抽血、統計分析分別由誰執行，也無法判定執行者是否致盲。</li>
+</ul>
+</li>
+<li><strong>團隊過往研究</strong>：PubMed 上的代表作如下 [外部: PubMed]：
+<ul>
+<li>停經後婦女 step aerobics 對骨代謝的影響（Osteoporos Int 2017, <a href="https://doi.org/10.1007/s00198-016-3759-4">DOI</a>）</li>
+<li>停經後婦女運動對 T-wave alternans／HRV 的影響（Int J Sports Med 2013, <a href="https://doi.org/10.1055/s-0033-1343408">DOI</a>）</li>
+<li>肥胖女性有氧合併阻力運動與神經認知（J Exerc Sci Fit 2022, <a href="https://doi.org/10.1016/j.jesf.2022.07.001">DOI</a>；Brain Sci 2020, <a href="https://doi.org/10.3390/brainsci10110767">DOI</a>）</li>
+<li>SLE 女性運動介入（Lupus 2021, <a href="https://doi.org/10.1177/0961203321998749">DOI</a>）</li>
+<li>檢索中<strong>未發現</strong>此團隊過去有 EIMD、foam rolling 或剪切波彈性成像（SWE）方面的發表。<strong>[推論]</strong> 這是跨領域首次切入，不是該主題的核心研究群。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：[無法取得]，無既往公開立場可比對。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>經費來源為國科會（MOST 109-2410-H-320-003）與佛教慈濟醫療財團法人（TCRD109-75）；作者聲明無相關利益衝突。</li>
+<li>泡棉滾筒品牌（TriggerPoint）寫在文中，但沒有揭露是否由廠商提供。</li>
+<li>評估：直接商業 COI 風險低。真正的偏差來源較可能是強烈的敘事框架（見 E 節），而不是經費。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>投稿／接受</strong>：2026 年 3 月投稿、2026 年 6 月接受，約 3 個月 [文內]；確切日期未提供，無法算出精確天數。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]，MSSE 未公開 editorial statistics。</li>
+<li><strong>時間落差（異常點）</strong>：
+<ul>
+<li>IRB 編號 108-175-A（民國 108 年＝2019）、國科會計畫 109 年度（2020）。</li>
+<li><strong>[推論]</strong> 資料約在 2019–2021 年收集，2026 年才投稿，落差約 5 年。</li>
+<li>文中提到同一計畫的 MVC 表現資料「尚未發表」。</li>
+</ul>
+</li>
+<li><strong>期刊屬性</strong>：ACSM 旗艦期刊；2025 JIF 4.0，在 136 本期刊中排名前 20 [外部: ACSM／Wolters Kluwer]。運動科學領域屬 Q1。</li>
+<li><strong>邀稿／投稿</strong>：一般投稿（原著論文），無邀稿跡象 [文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>離心收縮會造成 Z-disk 破壞，臨床表現為 DOMS、水腫與被動僵硬度上升。</li>
+<li>FR 有短期止痛效果，但機轉不明：可能是中樞調控（DNIC），也可能是局部組織黏彈性改變（thixotropy 假說）。</li>
+<li>Fernandes 等人的統合分析指出，年齡增加並不代表 EIMD 更嚴重。</li>
+</ul>
+</li>
+<li><strong>作者指出的缺口</strong>：
+<ol>
+<li>FR 壓力劑量缺乏客觀標準化（多以主觀疼痛 7/10 調整）。</li>
+<li>多數研究只用主觀結果（VAS），缺乏 SWE 這類組織力學測量。</li>
+<li>FR 效果是否受年齡影響，尚無研究。</li>
+</ol>
+</li>
+<li><strong>研究問題</strong>：比較年輕（20–30 歲）與中年（40–55 歲）男性在最大離心運動後 CK、LDH、SWE 的時間動態。同時評估以測力板監測壓力的 FR 能否減輕僵硬與生化指標上升，並探討 ΔSWE 與 ΔVAS 的耦合。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：32 名規律運動的健康男性。年輕組 n=16（22.0 ± 1.6 歲），中年組 n=16（48.7 ± 4.0 歲）。</li>
+<li><strong>I</strong>：運動後 0、24、48 h 進行 FR。每次涵蓋五個下肢肌群、每肌群 2 組 × 45 s、雙側，約 25 分鐘；目標壓力 33–57% BW。</li>
+<li><strong>C</strong>：時長相同的仰臥被動休息（約 25 分鐘）。</li>
+<li><strong>O</strong>：文內<strong>沒有指定主要終點</strong>。測量項目包括：
+<ul>
+<li>血清 CK、LDH</li>
+<li>動作誘發疼痛 VAS（深蹲至 90°）</li>
+<li>股直肌與股二頭肌的 SWE 剪切模數</li>
+<li>股直肌的 Myoton 張力與僵硬度</li>
+<li>時間點：基線、0、24、48、72 h</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>設計細節</strong>：
+<ul>
+<li>隨機、交叉平衡，兩次試驗間隔 4 週 washout；<strong>兩次都由同一隻非慣用腿</strong>做損傷誘發。</li>
+<li>損傷誘發：Biodex 等速儀 ECC/ECC 模式，20 組、共 236 次最大收縮，30–150°/s 金字塔式速度。</li>
+<li>每個追蹤時間點都另做 MVC 測試；這部分資料未發表。</li>
+</ul>
+</li>
+<li><strong>統計</strong>：
+<ul>
+<li>宣稱使用三因子混合 RM-ANOVA：Time × Condition（受試者內）× Group（受試者間），Greenhouse–Geisser 校正，Bonferroni 事後比較。</li>
+<li>相關分析用 Pearson r。</li>
+<li>樣本數依 G*Power 計算：f=0.25、α=0.05、power 0.95、2 組 × 5 時間點 → N=28。</li>
+</ul>
+</li>
+<li><strong>以下項目文內未描述</strong>：
+<ul>
+<li>隨機序列產生方式、分派隱藏</li>
+<li>致盲（受試者無法致盲；SWE、Myoton 操作者與 VAS 收集者是否致盲未提）</li>
+<li>缺失資料處理、退出人數</li>
+<li>CK 偏態資料是否做對數轉換</li>
+<li>period／sequence effect 分析</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>表 5a：條件比較（FR vs CON，兩年齡組合併）</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">CON</th>
+<th style="text-align:right">FR</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CK</strong>（creatine kinase）：肌細胞膜受損後漏出的酵素，是肌肉損傷的間接指標，不等於損傷程度本身</td>
+<td style="text-align:right">24 h <strong>2309.97 U/L</strong></td>
+<td style="text-align:right">24 h <strong>2483.09 U/L</strong></td>
+<td style="text-align:right">＋173 U/L [自行計算]，CI 未報告</td>
+<td style="text-align:right">未報告</td>
+<td>24 h 兩組相近，FR 沒有擋住早期上升</td>
+</tr>
+<tr>
+<td>CK 48 h</td>
+<td style="text-align:right">約 <strong>3200 U/L</strong> [圖 4 判讀]</td>
+<td style="text-align:right"><strong>2092.22 U/L</strong></td>
+<td style="text-align:right">約 −1100 U/L [圖讀＋自行計算]，CI 未報告</td>
+<td style="text-align:right">&lt;0.05（圖 4 標記）</td>
+<td>文字未給 CON 48 h 數值，只能從圖估計</td>
+</tr>
+<tr>
+<td>CK 72 h</td>
+<td style="text-align:right"><strong>7225.83 U/L</strong></td>
+<td style="text-align:right"><strong>5569.09 U/L</strong></td>
+<td style="text-align:right">−1656.7 U/L [自行計算]，CI 未報告</td>
+<td style="text-align:right">&lt;0.05（圖 4 標記）</td>
+<td>圖上兩組 SE 誤差線大幅重疊；FR 也只是減少，不是「阻止」上升</td>
+</tr>
+<tr>
+<td><strong>RF SWE</strong>（rectus femoris shear modulus）：股直肌局部剪切模數，代表局部被動僵硬度</td>
+<td style="text-align:right">48 h 約 <strong>23.8 kPa</strong> [圖 6A 判讀]</td>
+<td style="text-align:right">48 h 約 <strong>15.3 kPa</strong></td>
+<td style="text-align:right">約 −8.5 kPa [圖讀]，CI 未報告</td>
+<td style="text-align:right">&lt;0.001；Condition×Time F=7.508，ηp² 0.113</td>
+<td>差距大，但 FR 組是「剛滾完就測」，可能只是急性效果（見 B3）</td>
+</tr>
+<tr>
+<td>RF SWE 72 h</td>
+<td style="text-align:right">約 <strong>17.1 kPa</strong> [圖讀]</td>
+<td style="text-align:right">約 <strong>14.8 kPa</strong></td>
+<td style="text-align:right">約 −2.3 kPa，CI 未報告</td>
+<td style="text-align:right">文字寫 &lt;0.001；<strong>圖 6A 72 h 無顯著標記</strong></td>
+<td>文字與圖不一致</td>
+</tr>
+<tr>
+<td><strong>Myoton 僵硬度</strong>：手持探頭測得的淺層動態僵硬度（N/m）</td>
+<td style="text-align:right">48 h 約 <strong>307 N/m</strong> [圖 6B 判讀]</td>
+<td style="text-align:right">48 h 約 <strong>253 N/m</strong></td>
+<td style="text-align:right">約 −54 N/m，CI 未報告</td>
+<td style="text-align:right">&lt;0.01（圖標記）</td>
+<td>依 Methods 只量了股直肌</td>
+</tr>
+<tr>
+<td><strong>BF SWE</strong>（biceps femoris）：股二頭肌剪切模數</td>
+<td style="text-align:right">數值未報告</td>
+<td style="text-align:right">數值未報告</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">Condition×Time F=2.516，P=0.042，ηp² 0.041</td>
+<td><strong>沒有任何圖表呈現 BF SWE 數據</strong></td>
+</tr>
+<tr>
+<td><strong>VAS</strong>（100 mm 視覺類比量表）：深蹲時的動作誘發痠痛</td>
+<td style="text-align:right">數值未報告</td>
+<td style="text-align:right">數值未報告</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">只報告 Time 主效應</td>
+<td>摘要宣稱「FR 普遍減輕痠痛」，<strong>結果段沒有任何支持這句話的 FR vs CON 數據</strong></td>
+</tr>
+<tr>
+<td>ΔSWE vs ΔVAS 相關</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">r 未報告</td>
+<td style="text-align:right">全部 &gt;0.05</td>
+<td>是「沒偵測到相關」，不是「證明無關」</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表 5b：年齡比較（年輕 vs 中年）</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">年輕組</th>
+<th style="text-align:right">中年組</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>伸膝 peak torque</td>
+<td style="text-align:right">CON <strong>100.77</strong>／FR <strong>91.17 N·m</strong></td>
+<td style="text-align:right">CON <strong>98.01</strong>／FR <strong>101.65 N·m</strong></td>
+<td style="text-align:right">約 ＋3.9 N·m（兩試驗平均）[自行計算]</td>
+<td style="text-align:right">Group 0.035</td>
+<td>差距不到一個 SD 的 1/5，p=0.035 與數據不符（見 C4）</td>
+</tr>
+<tr>
+<td>屈膝 peak torque</td>
+<td style="text-align:right">CON <strong>195.29</strong>／FR <strong>166.32 N·m</strong></td>
+<td style="text-align:right">CON <strong>178.81</strong>／FR <strong>203.22 N·m</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">Group 0.057</td>
+<td>屈膝力矩約為伸膝兩倍，生理上不合理（見 C4）</td>
+</tr>
+<tr>
+<td>伸膝 total work</td>
+<td style="text-align:right"><strong>13,497</strong>／<strong>14,000 J</strong></td>
+<td style="text-align:right"><strong>13,953</strong>／<strong>15,432 J</strong></td>
+<td style="text-align:right">約 ＋944 J [自行計算]</td>
+<td style="text-align:right">Group 0.018</td>
+<td>效果量約 d≈0.27 [自行計算]，n=16/組時 p=0.018 不太可能成立</td>
+</tr>
+<tr>
+<td>屈膝 total work</td>
+<td style="text-align:right"><strong>23,561</strong>／<strong>21,864 J</strong></td>
+<td style="text-align:right"><strong>23,163</strong>／<strong>27,461 J</strong></td>
+<td style="text-align:right">約 ＋2600 J</td>
+<td style="text-align:right">Group 0.035</td>
+<td>中年組在 FR 試驗做功明顯較多，兩試驗刺激「完全匹配」的說法存疑</td>
+</tr>
+<tr>
+<td>CK 0 h（中年組宣稱的「膜脆弱」）</td>
+<td style="text-align:right">約 <strong>480 U/L</strong> [圖 5A]</td>
+<td style="text-align:right">約 <strong>170 U/L</strong> [圖 5A]</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">中年組組內 vs 基線 &lt;0.05</td>
+<td>圖上中年組 0 h 幾乎貼著基線；臨床量級極小</td>
+</tr>
+<tr>
+<td>CK 48 h</td>
+<td style="text-align:right"><strong>4347.34 U/L</strong></td>
+<td style="text-align:right"><strong>964.34 U/L</strong></td>
+<td style="text-align:right">＋3383 U/L [自行計算]，CI 未報告</td>
+<td style="text-align:right">&lt;0.05；Group×Time F=3.05，P=0.018，ηp² 0.048</td>
+<td>文字數值與圖 5A（年輕組 CON 48 h 約 5500）不符</td>
+</tr>
+<tr>
+<td>CK 72 h（CON）</td>
+<td style="text-align:right">約 <strong>10,400 U/L</strong> [圖 5A]</td>
+<td style="text-align:right">約 <strong>4,000 U/L</strong> [圖 5A]</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">圖上標記</td>
+<td>年輕組 SE 約 3500 → SD 約 14,000，極度偏態，可能由少數高反應者主導</td>
+</tr>
+<tr>
+<td>LDH（乳酸脫氫酶）：較非特異的細胞損傷酵素</td>
+<td style="text-align:right">24 h <strong>277.13</strong>；48 h <strong>318.19 U/L</strong></td>
+<td style="text-align:right">24 h <strong>163.31</strong>；48 h <strong>171.88 U/L</strong></td>
+<td style="text-align:right">＋113.8；＋146.3 U/L [自行計算]</td>
+<td style="text-align:right">P=0.010（兩時間點共用一個 p）；Condition×Group F=4.408，P=0.040</td>
+<td>只出現在 CON 試驗中</td>
+</tr>
+<tr>
+<td>LDH 48 h（FR 試驗）</td>
+<td style="text-align:right">約 <strong>192 U/L</strong> [圖 5B]</td>
+<td style="text-align:right">約 <strong>320 U/L</strong> [圖 5B]</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td><strong>中年組 FR 的 LDH 反而高於中年組 CON</strong>。所謂「均質化」其實是方向相反的交叉</td>
+</tr>
+<tr>
+<td>BF SWE FR vs CON</td>
+<td style="text-align:right">48、72 h FR &lt; CON</td>
+<td style="text-align:right">任何時間點都無差異</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">年輕 &lt;0.01；Condition×Group F=4.521，P=0.038</td>
+<td>支撐「年齡相關力學頑抗」的唯一證據，卻沒有呈現原始數值</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充重點：</p>
+<ul>
+<li><strong>劑量忠實度</strong> [文內 Table 2]：FR 實際壓力介於 33.7 ± 10.6%（內收肌）到 56.8 ± 12.3% BW（後大腿），三天之間無差異（P&gt;0.05）。SD 約 10–15% BW，即使以測力板監測，個體間差異仍大。測力<strong>未即時回饋給受試者</strong>，所以這是事後驗證，不是即時標準化。</li>
+<li><strong>基線 CK 試驗間不平衡</strong>（圖 4）：FR 試驗基線約 450 U/L，CON 試驗約 200 U/L。可能是 washout 不完全或隨機變異，文內未討論。</li>
+<li><strong>流程人數</strong>（圖 1 CONSORT-like）：評估 40 人 → 排除 8 人 → 納入 32 人 → 兩組各 16 人，數字一致。但流程圖<strong>沒有標出每個 sequence 的人數、各期完成人數與分析人數</strong>。</li>
+<li><strong>未報告安全性</strong>：沒有報告不良事件（例如 CK &gt; 10,000 U/L 的受試者有無橫紋肌溶解風險、有無追蹤腎功能）。依圖 5A，部分年輕受試者 CK 可能遠超 10,000 U/L [推論]。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li>
+<p><strong>作者主要訊息</strong>：</p>
+<ol>
+<li>中年組做功較多但 CK、LDH 較低，作者稱為「mechanical shield」，即老化 ECM 交聯形成保護。</li>
+<li>中年組 0 h 即出現 CK 上升，作者解讀為「膜脆弱」。</li>
+<li>FR 抑制了 48–72 h 的 CK 二次上升，並消除 LDH 的年齡差異（「均質化」）。</li>
+<li>ΔSWE 與 ΔVAS 無相關，作者據此主張 FR 止痛屬「中樞神經調控」。</li>
+<li>中年組股二頭肌對 FR 呈現「力學頑抗」，作者因此建議依年齡提高劑量。</li>
+</ol>
+</li>
+<li>
+<p><strong>與文獻的關係</strong>：作者認為結果與 Fernandes 統合分析一致（年輕者 EIMD 指標較高）。CK 峰值延後到 72 h 不同於典型的 24–48 h，作者歸因於追蹤期間的 MVC 測試造成疊加負荷。</p>
+</li>
+<li>
+<p><strong>作者自承的限制</strong> [文內]：</p>
+<ol>
+<li>MVC 疊加負荷</li>
+<li>SWE 是局部 ROI 測量</li>
+<li>未監測組織溫度</li>
+<li>只納入男性</li>
+<li>終生離心運動史無法標準化</li>
+</ol>
+</li>
+<li>
+<p><strong>[評估]</strong> 限制清單明顯避重就輕。未提及的重大問題包括：</p>
+<ul>
+<li>沒有任何致盲</li>
+<li>同腿重複損傷造成的 repeated bout effect（RBE）只靠 4 週 washout</li>
+<li>FR 組在「剛滾完」時測量的急性效應混淆</li>
+<li>年齡比較是非隨機比較</li>
+<li>沒有預先指定主要終點、未處理多重比較</li>
+<li>CK 偏態資料未轉換</li>
+<li>統計自由度與宣稱設計不符（見 C4）</li>
+</ul>
+<p>另外，作者把 MVC 疊加負荷這個限制反轉成優點，說它是「exceptional stress test model」；「neuromodulatory」「paradigm-shifting」「eradicated」等措辭也遠超數據所能支持的範圍。</p>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>搜尋 PubMed、網路與期刊相關頁面，<strong>未發現同期 editorial、commentary 或讀者來函</strong> [無法取得]。因為沒有可擷取的 DOI，未執行全文擷取。</li>
+<li>背景文獻 [外部]：
+<ul>
+<li>Fernandes 等人的統合分析（36 篇研究）：年齡增加與 EIMD 症狀加重無關，與本文方向一致。但該分析的效果量來自跨研究比較，不能直接拿來支持「ECC 交聯保護」這個機轉。</li>
+<li>2024 年統合分析：運動後 FR 對預防 DOMS 有一定效果（<a href="https://pubmed.ncbi.nlm.nih.gov/39593540/">PubMed 39593540</a>），但異質性大，屬小型試驗證據。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可參考的情境</strong>：健康、規律運動的成年男性，在高強度離心訓練後，把 FR 當作低風險、可接受的恢復手段，主要用於短期主觀舒適感與暫時降低局部僵硬感。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>女性、高齡者（&gt;60 歲）、慢性病患者、術後或骨科病人</li>
+<li>用 FR「預防肌肉損傷」或「降低 CK」作為臨床目標</li>
+<li>依本文建議「中年人提高 FR 劑量」——這項建議<strong>沒有任何劑量反應數據支持</strong></li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>FR 可作為 DOMS 期間的症狀處理選項，但不要承諾它能減少肌肉損傷本身。</li>
+<li>若運動後 CK 極高（例如 &gt;10,000 U/L）或出現深色尿，應依橫紋肌溶解評估處理。FR 不是治療手段，而且受損肌肉上的深壓按摩不宜積極施行 [推論]。</li>
+<li>本文的「年齡專屬劑量」與「中樞神經調控」結論應視為假說，不應寫進衛教或訓練指引。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。理由包括：單中心小樣本；無致盲；無主要終點；統計呈現有多處內部矛盾；年齡比較非隨機；結果多為代理指標。</li>
+</ul>
+<hr />
+<h2>SKILL-A：原始研究批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：
+<ul>
+<li>計算的是「2 組 × 5 時間點」的 within-between interaction（f=0.25）。但本文真正的關鍵假說是 <strong>Condition × Group</strong> 與 <strong>Condition × Group × Time</strong> 交互作用，這兩項沒有被納入檢力計算。</li>
+<li>G*Power 預設 repeated measures 相關 0.5、nonsphericity ε=1。CK 這類極度偏態、組內變異巨大的指標，實際可偵測的效果遠大於 f=0.25 [推論]。</li>
+<li>三因子交互作用本身從未報告。</li>
+</ul>
+</li>
+<li><strong>隨機化</strong>：只寫「randomized, counterbalanced」。序列產生方法、分派隱藏、各 sequence 人數都<strong>無法判定</strong>。年齡組是依年齡分層，不是隨機分派。</li>
+<li><strong>致盲</strong>：受試者無法致盲（FR vs 平躺），可以接受。但 SWE（操作者依賴性高）、Myoton、VAS 的施測與判讀者是否致盲，<strong>文內未提</strong>。VAS 在無 sham 對照下極易受期待效應影響。</li>
+<li><strong>ITT vs per-protocol</strong>：未說明，退出人數也未報告。</li>
+<li><strong>多重比較</strong>：
+<ul>
+<li>結果變項至少 8 個：CK、LDH、VAS（前後兩區）、RF SWE、BF SWE、Myoton 張力與僵硬度。</li>
+<li>每個變項 5 時間點 × 2 條件 × 2 年齡組。</li>
+<li>只有事後比較做 Bonferroni；<strong>跨終點完全沒有校正</strong>，也沒有預先指定主要終點。</li>
+</ul>
+</li>
+<li><strong>Crossover 的 washout 與 carryover</strong>：見 B3。文內沒有任何 period effect 或 treatment × period 交互作用檢驗。</li>
+<li><strong>缺失資料</strong>：未提。</li>
+<li><strong>資料分布</strong>：CK 呈嚴重右偏（年輕組 72 h 的 SD 約為平均值的 1.4 倍 [圖讀推算]）。雖然寫了 Shapiro–Wilk，卻沒有說明 CK 檢定結果、也沒有說明是否做對數轉換，就直接用參數 ANOVA。</li>
+</ul>
+<h4>A1. 特殊設計考量（Crossover＋非隨機分層比較）</h4>
+<ul>
+<li>交叉設計適用的前提是「疾病狀態穩定、介入效應可逆、無殘留效應」。EIMD 每次都是重新誘發，但<strong>第一次損傷會改變第二次損傷的嚴重度（RBE）</strong>，違反了交叉設計的核心假設。</li>
+<li>年齡分層比較應視為觀察性比較，見 Appendix 因果推論框架。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題：假說是否預先指定？</strong>
+<ul>
+<li>證據：Introduction 末段寫出「年輕者生化指標較高、中年者較早出現膜脆弱、FR 普遍有效且 ΔSWE 與 ΔVAS 緊密耦合」(Introduction)。這幾條假說與結果「完美吻合」（唯一例外是耦合，作者再把它反轉成「中樞調控」）。</li>
+<li>研究無註冊、無 protocol，資料收集到投稿相隔約 5 年 [推論]。</li>
+<li>風險方向：**事後假說化（HARKing）**的可能性高，會讓結果看起來比實際更「被預測到」。</li>
+<li>需要什麼才放心：預先註冊的 protocol，或倫理審查時送審的原始研究計畫。</li>
+</ul>
+</li>
+<li><strong>合理機轉（1–3 點）</strong>：
+<ol>
+<li>FR 後立即測量時，組織溫度與流體重新分布造成 SWE、Myoton 短暫下降，屬急性 thixotropic 或溫度效應，文獻上已知效果只維持數十分鐘。</li>
+<li>年輕者 CK 較高可能與肌肉量、第二型纖維比例、較少的終生離心暴露有關，也可能反映 CK 高反應者的個體差異。</li>
+<li>FR 透過觸覺與壓力刺激暫時調降痛覺，屬一般性 counter-irritation。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>從「年輕組 CK 較高」跳到「老化 ECM 交聯形成 mechanical shield」：完全沒有測量 AGEs、膠原交聯、纖維型態或 ECM 指標（Discussion）。</li>
+<li>從「ΔSWE 與 ΔVAS 無相關」跳到「強力支持中樞神經調控」：沒有任何神經生理測量（如 pressure pain threshold、conditioned pain modulation、對側測試），而且 n=32 的不顯著相關不能證明沒有關聯（Correlational Analysis）。</li>
+<li>從「中年組 BF SWE 無 FR 效果」跳到「需要提高劑量」：本研究只有一個劑量，沒有劑量反應數據（Age-Specific Mechano-Biochemical Decoupling 段）。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>受試者是規律運動的台灣男性（每週 ≥5 天、每次 ≥30 分鐘中等強度），中年組最大攝氧量 43.5 mL/kg/min，屬體能良好族群（Table 1）。</li>
+<li><strong>基線不平衡</strong>：
+<ul>
+<li>中年組最大攝氧量較低（P=0.041）。</li>
+<li>Methods 寫實測最大攝氧量，Results 卻寫「estimated」，前後矛盾。</li>
+<li>BMI 的 p 值 0.009 與表內數據不符（見 C4）。</li>
+<li>終生訓練史、離心訓練經驗、肌肉量與纖維型態全部未測量。這些恰好就是年齡比較的關鍵混淆因子。</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：只能有限外推到規律運動的健康男性。不該外推到一般人，因為 236 次最大離心收縮遠超日常與一般訓練負荷。</li>
+<li><strong>特定病患族群</strong>：不可外推（排除了慢性病與近期肌骨傷害者）。</li>
+<li><strong>特殊族群</strong>：「masters athletes」的臨床建議（Clinical Implications）缺乏支持。40–55 歲規律運動者不等於高齡運動員，也沒有納入女性。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ol>
+<li>
+<p><strong>同腿重複損傷，只靠 4 週 washout → RBE 偏差</strong></p>
+<ul>
+<li>證據：兩次試驗都由非慣用腿做相同的離心方案（Methods: Experimental trials）。作者自己承認 RBE 可持續數月（ref 19），卻仍採 4 週間隔。</li>
+<li>風險方向：第二次試驗的 CK、痠痛、僵硬會系統性下降，<strong>而且下降幅度預期很大</strong>。counterbalancing 只能讓偏差在兩條件間「平均分攤」，前提是無 treatment × period 交互作用。這一點從未檢驗，sequence 人數也未報告。若兩年齡組在序列分配上剛好不平衡（每組只有 16 人，例如 9:7），RBE 就可能直接造成條件差異或年齡 × 條件交互作用。另外，FR 試驗的基線 CK（約 450）高於 CON（約 200），也提示兩期之間狀態不等價。</li>
+<li>需要什麼才放心：依 period 分層的結果、treatment × period 交互作用檢定、各年齡組的序列分配表，或只用第一期資料的平行組比較。</li>
+</ul>
+</li>
+<li>
+<p><strong>FR 組的結果是在「剛滾完」時測量 → 急性效應被當成恢復效果</strong></p>
+<ul>
+<li>證據：「Outcome measures were collected immediately following the intervention or resting period at 0, 24, and 48 h」(Methods)。</li>
+<li>風險方向：SWE、Myoton 與 VAS 在 FR 剛結束時本來就可能暫時下降，這會<strong>大幅高估</strong> FR 對「恢復」的效果。真正不受急性效應干擾的時點只有 72 h（當天無介入）。偏偏在 72 h，圖 6A 的 RF SWE 兩條件差異不明顯（圖上無顯著標記），Myoton 差距也縮小。</li>
+<li>需要什麼才放心：在介入前測量（預先測量 24/48 h 的「殘留」僵硬），或報告 72 h 的獨立比較。</li>
+</ul>
+</li>
+<li>
+<p><strong>對照組不適當：被動仰臥休息、無 sham、無注意力對照</strong></p>
+<ul>
+<li>證據：CON 是安靜仰臥約 25 分鐘 (Methods)；FR 組則要用體重撐住滾筒、做雙側全下肢的主動動作，約 25 分鐘。作者在 Introduction 自己引用文獻，指出 FR 的主動動作本身就有暖身與安慰劑效應（ref 7–9）。</li>
+<li>風險方向：FR 的效果會混入<strong>低強度活動、肌溫上升、期待效應</strong>。主觀 VAS 受影響最大。</li>
+<li>需要什麼才放心：sham rolling（例如極低壓力滾動）、相同姿勢與動作量的主動對照，或至少測量肌溫。</li>
+</ul>
+</li>
+<li>
+<p><strong>共同介入：每個時間點都做 MVC，且時序未定義</strong></p>
+<ul>
+<li>證據：MVC 在每個時間點進行（Methods），但文內沒交代 MVC 在 FR 之前還是之後、在抽血之前還是之後。</li>
+<li>風險方向：方向不定。MVC 可能加重損傷（作者自己承認這點），也可能與 FR 的時序交互影響 CK 與 SWE。</li>
+<li>另外，最具臨床意義的功能指標（MVC 力量恢復）被移到「未發表」的姊妹研究，構成<strong>選擇性報告</strong>的疑慮。</li>
+</ul>
+</li>
+<li>
+<p><strong>年齡比較非隨機</strong></p>
+<ul>
+<li>年齡效果與訓練史、肌肉量、體能（最大攝氧量）、CK 清除動力學完全混淆。「mechanical shield」是因果敘事，但支撐它的設計只是兩組橫斷面比較。</li>
+</ul>
+</li>
+</ol>
+<p><strong>Gyawali 對照組框架</strong>：這不是「我日常會給患者的對照」問題，而是<strong>主動介入 vs 什麼都不做</strong>的比較。結果最多能說明「FR 優於躺著不動」，無法說明「FR 優於任何同等時間的低強度活動」。</p>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>SWE</strong>：
+<ul>
+<li>只報告「三張高品質影像取平均」，沒有 test-retest 信度（ICC、SEM）資料。</li>
+<li>受肌肉收縮狀態、膝關節角度、探頭壓力與肌肉長度影響；本文只提到探頭平行肌束，<strong>未說明測量時的膝角度與肌肉放鬆控制</strong>。</li>
+<li>圖 3 只是代表影像，色階上限 150+ kPa，ROI 位置無法驗證。</li>
+</ul>
+</li>
+<li><strong>Myoton</strong>：Methods 寫只量股直肌，Results 卻寫股直肌與股二頭肌都在 24–48 h 達峰，兩處矛盾。</li>
+<li><strong>CK／LDH</strong>：屬代理指標，與肌肉功能恢復的相關性有限，而且個體間變異極大（高反應者、低反應者）。</li>
+<li><strong>VAS</strong>：採 100 mm 深蹲誘發。MCID 約 10–20 mm [推算：常用疼痛 VAS MCID 約 13 mm]。<strong>結果完全沒有報告 VAS 數值或 FR vs CON 的比較。</strong></li>
+<li><strong>實務意義</strong>：
+<ul>
+<li>即使 FR 在 72 h 讓 CK 平均少約 1650 U/L，CK 本身沒有公認的臨床 MCID，也不代表肌力恢復較快。</li>
+<li>若 SWE 差距主要是「剛滾完」的急性效應，真實世界的意義只等同於「滾完當下覺得比較鬆」。</li>
+<li>臨床最想知道的肌力恢復與重返訓練時間，本文沒有呈現。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI ＋ MCID 框架）</h4>
+<ul>
+<li><strong>Step 1 MCID</strong>：
+<ul>
+<li>文內完全沒有預先指定任何 MCID。</li>
+<li>VAS 約 13 mm [推算]。</li>
+<li>CK 無公認 MCID。</li>
+<li>SWE 無公認 MCID；RF 測量誤差約 1–2 kPa [推算，依一般 SWE 信度文獻]。</li>
+</ul>
+</li>
+<li><strong>Step 2 CI 位置</strong>：<strong>全文沒有報告任何 95% CI</strong>，也沒有組間平均差的估計值，只有 p 值與 ηp²。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>分類</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CK 72 h（FR vs CON）</td>
+<td><strong>無法判定</strong>（至多 IMPRECISE (+)）</td>
+<td>點估計 −1657 U/L，無 CI；圖 4 誤差線大幅重疊；CK 無 MCID</td>
+</tr>
+<tr>
+<td>RF SWE 48 h</td>
+<td><strong>無法判定</strong>（若可信，偏向 IMPRECISE (+)）</td>
+<td>點估計約 −8.5 kPa、遠大於測量誤差；但混入「剛滾完」的急性效應，且統計自由度可疑</td>
+</tr>
+<tr>
+<td>BF SWE、年齡 × 條件交互作用</td>
+<td><strong>無法判定</strong></td>
+<td>數值與 CI 完全未呈現</td>
+</tr>
+<tr>
+<td>VAS</td>
+<td><strong>無法判定（資料缺漏）</strong></td>
+<td>摘要宣稱有效，結果段無任何數據</td>
+</tr>
+<tr>
+<td>ΔSWE vs ΔVAS 相關</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>不顯著，r 與 CI 未報告；n=32 下 95% CI 預期約 ±0.35，無法排除中等程度相關</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Step 3 統計謬誤</strong>：
+<ul>
+<li>作者把「ΔSWE 與 ΔVAS 不顯著相關」解讀為「力學與止痛無耦合、支持中樞機轉」。這屬於「<strong>p &gt; 0.05 = 無關聯</strong>」的謬誤。</li>
+<li>作者把 Table 3 試驗間 p&gt;0.05 解讀為「perfectly matched」，屬同一謬誤。中年組 FR 試驗屈膝做功（27,461 J）比 CON（23,163 J）多約 4300 J，非顯著不等於相同。</li>
+</ul>
+</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>年齡 × 條件交互作用的 p 值分別是 0.040（LDH）與 0.038（BF SWE），都剛好落在 0.05 以下，而且檢力計算並未涵蓋這類交互作用。這正是 Winner's Curse 的典型情境：在低檢力下勉強顯著的效應，其大小很可能被高估，甚至方向錯誤。</li>
+<li>年輕組 CK 的極大變異（SD 約 14,000 U/L [圖讀推算]）代表平均值可能由 1–3 位極端高反應者決定。「年輕組 CK 大幅較高」的結論對單一個案非常敏感。文內沒有個體資料圖或中位數，也沒有敏感度分析。</li>
+</ul>
+<h4>C3. Bayesian 補充分析</h4>
+<ul>
+<li>無法執行：沒有效果量估計、變異量或 CI。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計問題（統計紅旗清單）</h4>
+<ol>
+<li>
+<p><strong>報告的 ηp² 與宣稱的設計互相矛盾，提示分析時把條件當成受試者間因子（共 64 筆）</strong></p>
+<ul>
+<li>推算依據 ηp² = F·df₁ ／ (F·df₁ ＋ df₂)。若真是 32 人、條件為受試者內，1 自由度的交互作用 df_error 應約為 30。</li>
+<li>LDH Condition×Group：F=4.408、ηp²=0.068 → df₂ ≈ 60 [自行計算]。</li>
+<li>BF Condition×Group：F=4.521、ηp²=0.071 → df₂ ≈ 59 [自行計算]。</li>
+<li>RF Condition×Time：F=7.508、ηp²=0.113 → df₂ ≈ 236 [自行計算]。</li>
+<li>CK Group×Time：F=3.05、ηp²=0.048 → df₂ ≈ 242 [自行計算]。</li>
+<li>這些數值一致指向 N≈64 筆觀察值、條件被當作受試者間因子處理（64−4=60；60×4=240）。</li>
+<li><strong>[推論]</strong> 實際分析方法與 Methods 描述的三因子混合模型不同。即使這種錯誤未必膨脹 p 值，也代表統計流程無法重現，所有交互作用結論都需要重新驗證。</li>
+</ul>
+</li>
+<li>
+<p><strong>相關分析疑似重複計算受試者（pseudo-replication）</strong></p>
+<ul>
+<li>r = −0.259、P = 0.040 → 反推 n ≈ 63 [自行計算]。</li>
+<li><strong>[推論]</strong> 作者把兩個條件的資料合併當成 64 個獨立觀察，違反獨立性假設，p 值被低估。</li>
+</ul>
+</li>
+<li>
+<p><strong>Table 1 的 BMI p 值與數據不符</strong></p>
+<ul>
+<li>21.7 ± 2.2 vs 23.0 ± 4.7，各組 n=16 → t ≈ 1.0、p ≈ 0.32 [自行計算]。表中報告的是 0.009。</li>
+<li>同表的最大攝氧量（p ≈ 0.04）與身高可以重現，所以這不是系統性換算問題，而是個別錯誤。</li>
+</ul>
+</li>
+<li>
+<p><strong>Table 3 的組間 p 值與效果量不相稱</strong></p>
+<ul>
+<li>伸膝 total work 兩試驗平均：年輕約 13,748 J vs 中年約 14,693 J，SD 約 3,500 J，d ≈ 0.27 [自行計算]。n=16/組時，p ≈ 0.4，不會是 0.018。</li>
+<li>伸膝 peak torque 差距約 4 N·m（SD 約 20），p=0.035 同樣不合理。</li>
+<li><strong>「中年組做功較多」是「mechanical shield」敘事的基石，但這個統計前提本身站不住。</strong></li>
+</ul>
+</li>
+<li>
+<p><strong>屈膝 peak torque（約 166–203 N·m）約為伸膝（約 91–102 N·m）的兩倍，與生理常識相反。</strong></p>
+<ul>
+<li>正常情況下股四頭肌離心力矩明顯大於腿後肌。<strong>[推論]</strong> 欄位標籤可能對調，或資料處理有誤。</li>
+</ul>
+</li>
+<li>
+<p><strong>圖文矛盾</strong>（以下皆 [圖讀]）：</p>
+<ul>
+<li>圖 5A 圖說寫中年組「24 h 達峰後快速清除」，但圖中中年組 CK 從 24 h（約 800）持續上升到 72 h（約 4000）。</li>
+<li>圖 5A 年輕組 CON 48 h 約 5500 U/L，文字卻寫 4347.34 vs 964.34。圖說標示的是 CON 條件，文字數值可能是兩條件平均，資料來源不明。</li>
+<li>文字寫 RF SWE「FR 在 0 h 達峰、CON 在 72 h 達峰」，但圖 6A 顯示 FR 在 24 h 達峰（約 18.1 kPa）、CON 在 48 h 達峰（約 23.8 kPa），72 h 已回到約 17 kPa。</li>
+<li>文字寫 72 h RF SWE 兩條件差異 P&lt;0.001，圖 6A 72 h 無顯著標記。</li>
+<li>文字以「Fig. 6B」支持股二頭肌 SWE，但圖 6B 其實是 Myoton 僵硬度。<strong>股二頭肌 SWE 與年齡交互作用的數據從未以任何圖表呈現。</strong></li>
+<li>圖 6 圖說稱「Condition × Group interaction was observed in the biceps femoris」，但圖中沒有任何分年齡或分肌肉的資料。</li>
+</ul>
+</li>
+<li>
+<p><strong>圖 5B 的 LDH 與「FR 均質化」敘事方向相反</strong></p>
+<ul>
+<li>依圖例，中年組 FR（空心倒三角）48 h 約 320、72 h 約 437 U/L，<strong>高於</strong>中年組 CON（約 172、262）。年輕組 FR（實心三角）則低於年輕組 CON。</li>
+<li>所謂「消除年齡差異」，實際上是 FR 讓年輕組下降、讓中年組上升。這是一個方向相反的交叉型交互作用，不是 FR 普遍抑制損傷。另一種可能是圖例標錯。不論哪一種，都與作者「FR 減緩中年組 LDH／加速代謝清除」的說法不符。</li>
+</ul>
+</li>
+<li>
+<p><strong>座標軸非零起點</strong>：圖 6A 從 12 kPa 起、圖 6B 從約 200 N/m 起，加上很小的 SE 誤差線，視覺上放大了條件差異（圖 6A 基線約 14.8 kPa，峰值差距看起來比實際的相對差距更戲劇化）。</p>
+</li>
+<li>
+<p><strong>用 SE 呈現極度偏態資料</strong>：CK 以 mean ± SE 作圖，掩蓋了分布型態與極端值。</p>
+</li>
+<li>
+<p><strong>沒有效果量的組間平均差與 CI</strong>：Methods 承諾報告 Hedges' g，結果段卻<strong>一個都沒有</strong>。</p>
+</li>
+</ol>
+<p><strong>Kaplan-Meier／forest plot</strong>：本文無此類圖，不適用。</p>
+<h3>D. 次組分析評估（年齡作為效果修飾因子）</h3>
+<p>依 JAMA Users' Guide 次組分析可信度標準 [參考: jug130002.md 第 1 節，判斷流程的第一問為 &quot;Can chance explain the apparent subgroup effect&quot;]：</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組宣稱</th>
+<th>有交互作用檢定？</th>
+<th>跨研究一致？</th>
+<th>預先指定且有方向？</th>
+<th>生物機轉？</th>
+<th>Within-study？</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FR 對 BF 僵硬度的效果在中年組消失</td>
+<td>有（P=0.038），但 df 異常（見 C4-1）</td>
+<td>無外部研究</td>
+<td><strong>否</strong>。原假說是「FR 普遍有效」</td>
+<td>作者提出 AGEs 交聯，但未測量</td>
+<td>是</td>
+<td><strong>低／推測性</strong></td>
+</tr>
+<tr>
+<td>FR「消除」LDH 年齡差異</td>
+<td>有（P=0.040），df 同樣異常</td>
+<td>無</td>
+<td>否</td>
+<td>圖 5B 顯示中年組 FR 反而上升，與機轉敘事衝突</td>
+<td>是</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>CK 時間曲線的年齡差異（CON）</td>
+<td>Group×Time P=0.018</td>
+<td>方向與 Fernandes 統合分析一致</td>
+<td>部分是（年輕者幅度較大是預先寫下的假說）</td>
+<td>有多種可能解釋，作者只採 ECC 交聯一種</td>
+<td>是（但年齡非隨機）</td>
+<td><strong>中</strong>（描述性差異可能為真，機轉解釋為推測）</td>
+</tr>
+<tr>
+<td>中年組 0 h CK「膜脆弱」</td>
+<td>只有組內 vs 基線，沒有 0 h 的年齡交互作用檢定</td>
+<td>無</td>
+<td>是（預先寫下「earlier membrane fragility」）</td>
+<td>圖上量級極小（約 150 → 170 U/L）</td>
+<td>是</td>
+<td><strong>低</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：
+<ul>
+<li>同腿重複損傷、只隔 4 週 washout，RBE 可能主導結果</li>
+<li>沒有 period／sequence 分析</li>
+<li>FR 組在剛滾完時測量</li>
+<li>被動休息對照、無 sham</li>
+<li>無任何評估者致盲</li>
+<li>年齡比較非隨機</li>
+</ul>
+</li>
+<li><strong>統計</strong>：
+<ul>
+<li>ηp² 反推的自由度與宣稱設計不符</li>
+<li>相關分析疑似重複計算受試者</li>
+<li>Table 1、Table 3 的 p 值無法由表內數據重現</li>
+<li>屈伸膝力矩可能標籤對調</li>
+<li>全文無 CI、無 Hedges' g</li>
+<li>CK 偏態未轉換</li>
+</ul>
+</li>
+<li><strong>報告</strong>：
+<ul>
+<li>摘要宣稱「FR 普遍減輕痠痛」，結果段無 VAS 比較數據</li>
+<li>股二頭肌 SWE 從未以圖表呈現</li>
+<li>多處圖文矛盾</li>
+<li>功能指標（MVC）被移到未發表的姊妹研究</li>
+<li>無試驗註冊</li>
+<li>無不良事件報告</li>
+</ul>
+</li>
+<li><strong>敘事</strong>：
+<ul>
+<li>過度修辭（paradigm-shifting、eradicated、perfectly matched、mechanical shield、neuromodulatory）</li>
+<li>標題宣稱「neuromodulatory efficacy」，但沒有任何神經生理測量</li>
+<li>把限制（MVC 疊加負荷）包裝成優點</li>
+</ul>
+</li>
+<li><strong>外推</strong>：
+<ul>
+<li>只有男性、規律運動者、極端離心方案</li>
+<li>「masters athletes 應採用並提高 FR 劑量」的建議沒有數據支持</li>
+</ul>
+</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>RBE ＋ 序列不平衡，而非 FR 本身</strong>
+<ul>
+<li>支持：同腿、4 週間隔；FR 試驗基線 CK 較高，提示兩期狀態不同；序列分配未報告。</li>
+<li>反對：作者宣稱已 counterbalance。若序列確實 8:8 均衡，平均偏差會被分攤，但變異會增加。</li>
+</ul>
+</li>
+<li><strong>FR 對 SWE、Myoton 的「保護」只是剛滾完的急性效應</strong>
+<ul>
+<li>支持：測量時點緊接在 FR 之後；72 h（無介入日）的差異明顯縮小或不顯著（圖 6A）。</li>
+<li>反對：48 h 的差距約 8 kPa，大到不易只用溫度解釋。但沒有溫度數據可以排除。</li>
+</ul>
+</li>
+<li><strong>年輕組 CK 較高源於非老化因素</strong>（肌肉量、纖維型態、離心經驗少、少數 CK 高反應者），而非中年 ECM 的「力學盾牌」
+<ul>
+<li>支持：年輕組 SD 極大；未測量纖維型態、ECM 或訓練史；中年組「做功較多」的 p 值不可信。</li>
+<li>反對：方向與跨研究統合分析一致，年齡相關差異本身可能真實存在。</li>
+</ul>
+</li>
+<li><strong>FR 止痛來自一般性的反刺激、注意力轉移與期待效應</strong>，不需要假設特殊的「中樞神經調控」
+<ul>
+<li>支持：無 sham、VAS 屬主觀指標、受試者未致盲；ΔSWE 與 ΔVAS 無相關也符合這個解釋。</li>
+<li>反對：這本身也是一種中樞機轉。但它不能拿來支持作者暗示的特定機轉（DNIC、gate control）。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>低</strong></li>
+<li><strong>可採用的條件</strong>：只能作為「健康、規律運動男性在極端離心運動後，FR 可能伴隨較低 CK 與短暫較低局部僵硬」的<strong>假說生成</strong>證據。</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>以本文支持「年齡專屬 FR 劑量」</li>
+<li>以本文支持「FR 透過中樞神經調控止痛」</li>
+<li>以本文支持「中年人肌肉具力學保護、可承受更高離心負荷」</li>
+<li>以本文支持「FR 可加速肌肉損傷修復」</li>
+<li>以本文作為女性、高齡或病患族群的建議</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的 3 項改進</strong>：
+<ol>
+<li>公開原始資料與分析碼，依宣稱的混合模型重新分析：對數轉換 CK、報告組間平均差與 95% CI、處理 period／sequence 效應，並更正 Table 1、Table 3、圖 5、圖 6 的矛盾。</li>
+<li>在介入前測量 24／48 h 的結果，加入 sham 對照與致盲評估者，並以肌力恢復作為預先指定的主要終點。</li>
+<li>改用平行組設計，或改用對側肢體並延長 washout 至 ≥6 個月；年齡比較則需控制訓練史，並直接測量 ECM 與纖維型態指標。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：滾筒放鬆或許讓肌肉痠痛後感覺比較鬆，但這篇研究的設計與統計瑕疵太多，無法證明它能減少損傷，也無法證明效果會因年齡而不同。</li>
+</ul>
+<hr />
+<p><strong>外部資料來源</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1249/MSS.0000000000004109">PubMed: 本文書目（PMID 42606150）</a></li>
+<li>PubMed：通訊作者過往發表，<a href="https://doi.org/10.1007/s00198-016-3759-4">Osteoporos Int 2017</a>、<a href="https://doi.org/10.1055/s-0033-1343408">Int J Sports Med 2013</a>、<a href="https://doi.org/10.1016/j.jesf.2022.07.001">J Exerc Sci Fit 2022</a>、<a href="https://doi.org/10.3390/brainsci10110767">Brain Sci 2020</a>、<a href="https://doi.org/10.1177/0961203321998749">Lupus 2021</a>、<a href="https://doi.org/10.3390/ijerph17082726">IJERPH 2020</a></li>
+<li><a href="https://acsm.org/education-resources/journals/medicine-science-in-sports-exercise/">ACSM: MSSE 期刊頁（JIF 4.0）</a></li>
+<li><a href="https://www.wolterskluwer.com/en/solutions/ovid/medicine--science-in-sports--exercise-586">Wolters Kluwer: MSSE 期刊資訊</a></li>
+<li><a href="https://researchportal.northumbria.ac.uk/en/publications/advancing-age-is-not-associated-with-greater-exercise-induced-mus/">Northumbria: Advancing age is not associated with greater EIMD（Fernandes 等）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39593540/">Preventive effect of foam rolling on muscle soreness: SR/MA（PubMed 39593540）</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-06 17:57 CST</footer>
+</main>
+</body>
+</html>
