@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postprandial Glucose Levels Are Elevated by Metformin after High-Intensity Exercise Training in Metabolic Syndrome.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>Postprandial Glucose Levels Are Elevated by Metformin after High-Intensity Exercise Training in Metabolic Syndrome.</h1>
+<h1>文獻評讀報告：Metformin 與高強度運動訓練後的餐後血糖</h1>
+<p><strong>一句話結論</strong>：這篇是同一 NIH 試驗的第 4 篇衍生報告，終點本身不是預先登錄的結果，完成者也僅約 61–75%（依指標而異），因此只能算「產生假說」的證據，不足以支持「metformin 會抵銷高強度運動的血糖效益」這種臨床結論。</p>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Postprandial Glucose Levels Are Elevated by Metformin after High-Intensity Exercise Training in Metabolic Syndrome</li>
+<li><strong>期刊／年份</strong>：<em>Medicine &amp; Science in Sports &amp; Exercise</em>（MSSE），2026；58(12):2772–2782；線上發表 2026-07-21 [外部: PubMed]</li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1249/MSS.0000000000004084">10.1249/MSS.0000000000004084</a>；PMID 42478174</li>
+<li><strong>文章類型</strong>：RCT 的次要分析。設計是 2×2 factorial（運動強度 × metformin／placebo），雙盲，每組 16 週。路由為 SKILL-A RCT 主流程，加 A1 特殊設計。</li>
+<li><strong>定位警示</strong>：OGTT 不在 ClinicalTrials.gov 登錄的主要或次要終點內。登錄的主要終點是 fasting brachial FMD，次要終點是 clamp GIR、AIx75 與 forearm microvascular flow [外部: <a href="https://clinicaltrials.gov/study/NCT03355469">ClinicalTrials.gov NCT03355469</a>]。作者在文內稱 OGTT 為「secondary testing」(Methods)，但登錄紀錄並不支持這個說法。依登錄紀錄來看，本文屬於<strong>未登錄的探索性終點</strong>。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Steven K. Malin, PhD，Rutgers University 運動學系，兼任內分泌科。專長是運動與藥物的交互作用，以及 insulin sensitivity [文內]。</li>
+<li><strong>分工</strong>：Malin 負責構想、假說與撰寫。統計主要由 J. T. Patrie（UVA 生統）負責，E. M. Heiston 次之 [文內]。</li>
+<li><strong>過往研究與立場史（關鍵）</strong>：根據 PubMed，Malin 是「metformin 會削弱運動效益」這個論點的長期主要倡議者：
+<ul>
+<li>2012 年 <em>Diabetes Care</em>，每組 n=8：EP 組 insulin sensitivity 升幅比 EM 組高 25–30%，<strong>但差異不顯著</strong>（<a href="https://doi.org/10.2337/dc11-0925">DOI</a>）</li>
+<li>2013 年 <em>Obesity</em>：metformin 削弱訓練對血壓與 hs-CRP 的改善（<a href="https://doi.org/10.1002/oby.20235">DOI</a>）</li>
+<li>2016 年 <em>Exerc Sport Sci Rev</em> 綜述，提出「抗氧化壓力會削弱運動適應」的假說（<a href="https://doi.org/10.1249/JES.0000000000000070">DOI</a>）</li>
+<li>同一試驗的前三篇衍生報告：<em>JCEM</em> 2026 談血管 insulin sensitivity（<a href="https://doi.org/10.1210/clinem/dgaf551">DOI</a>）；<em>DOM</em> 2026 談 clamp M-value（<a href="https://doi.org/10.1111/dom.70478">DOI</a>）；<em>J Clin Hypertens</em> 2026 談主動脈波形（<a href="https://doi.org/10.1111/jch.70215">DOI</a>）</li>
+<li>2026 年 5 月他本人在 <em>Expert Rev Endocrinol Metab</em> 發表 editorial〈Is metformin therapy limiting the benefits of exercise?〉（<a href="https://doi.org/10.1080/17446651.2026.2672989">DOI</a>）</li>
+<li><strong>評估</strong>：本篇結論與作者十餘年的既定立場完全一致，有確認偏差風險。同一資料庫切成多篇發表，也會累積多重比較風險。</li>
+</ul>
+</li>
+<li><strong>利益揭露</strong>：NIH R01-HL130296 資助。A. M. Shah 持有 Linnaeus Therapeutics 股權，與本題無直接關聯。文內未說明 metformin／placebo 的來源 [文內]。整體看不出產業 COI，但有上述的「學術立場 COI」。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>投稿與接受</strong>：2026 年 2 月投稿、5 月接受，約 3 個月；文內只有月份，沒有確切日期 [文內]。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。</li>
+<li><strong>期刊屬性</strong>：ACSM 官方期刊，Sports Sciences 領域 Q1。IF 來源不一：第三方網站 <a href="https://scijournal.org/med-sci-sport-exer">SciJournal</a> 列 3.74；<a href="https://www.acsm.org/education-resources/journals/medicine-science-in-sports-exercise">ACSM 官網</a> 列 4.0，但未註明年份 [外部]。</li>
+<li><strong>邀稿或投稿</strong>：屬一般投稿原著（Applied Sciences 欄）[文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：metformin 與運動都會活化 AMPK，理論上合用應有加成。但既有研究顯示，metformin 可能削弱運動帶來的 insulin sensitivity、VO2max、粒線體與血管適應。同一試驗先前已報告 metformin 削弱 HiEx 後的 clamp M-value 與血管 insulin sensitivity。</li>
+<li><strong>知識缺口</strong>：上述「機轉層級」的削弱，是否轉化成臨床上看得到的血糖變化？效果是否因運動強度而異？</li>
+<li><strong>研究問題</strong>：metformin 是否以「強度依賴」的方式，削弱運動訓練對 75 g OGTT 餐後血糖的改善。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：40–80 歲、有代謝症候群風險的成人。平均約 55 歲，BMI 約 34，VO2max 約 2.2 L/min，未診斷糖尿病。2017–2023 年社區招募。</li>
+<li><strong>I／C</strong>：2×2 factorial 四組：LoEx+PL、LoEx+Met、HiEx+PL、HiEx+Met。
+<ul>
+<li>LoEx 約 55% VO2max；HiEx 約 85% VO2max。每週 5 天（3 天監督、2 天自行步行），兩種強度以<strong>能量消耗配對</strong>。</li>
+<li>Metformin 從 500 mg/d 每週加量，第 4 週起 1000 mg bid，維持 12 週。</li>
+</ul>
+</li>
+<li><strong>O</strong>：75 g OGTT 的 0／30／60／90／120 分鐘血糖與 insulin、峰值、到達峰值時間，以及 early（0–30）、late（60–120）、total（0–120）tAUC。另外與 clamp M-value、TNFα、ET-1 做相關分析。</li>
+</ul>
+<p><strong>設計細節</strong></p>
+<ul>
+<li><strong>隨機化</strong>：SAS PLAN、依性別分層的 permuted block，由生統師產生，只有藥師知道分配 [文內]。</li>
+<li><strong>盲法</strong>：受試者與研究人員對藥物雙盲。運動強度無法盲。</li>
+<li><strong>後測時間</strong>：最後一次運動與最後一劑 metformin 都在 OGTT 前約 48 小時。</li>
+<li><strong>統計</strong>：
+<ul>
+<li>只分析前後資料完整者，<strong>明言未做 ITT</strong>。</li>
+<li>使用 full-likelihood linear mixed ANCOVA；每個終點的 6 組 pairwise 比較以 Benjamini–Hochberg 校正（FDR 0.05）。</li>
+<li>只有在 drug × exercise 交互作用不顯著時，才報 marginal contrast。</li>
+<li>相關分析用 Pearson，依藥物分層。</li>
+<li>完整統計計畫放在補充資料 [限制：markdown 未保留補充資料]。</li>
+</ul>
+</li>
+<li><strong>未提供的項目</strong>：OGTT 終點的事前 power calculation。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">LoEx+PL</th>
+<th style="text-align:right">HiEx+PL</th>
+<th style="text-align:right">LoEx+Met</th>
+<th style="text-align:right">HiEx+Met</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>隨機分派人數</td>
+<td style="text-align:right">22</td>
+<td style="text-align:right">21</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>與同試驗 JCEM／DOM 報告的 21／24 對調（見紅旗）</td>
+</tr>
+<tr>
+<td>分析人數（Fig 1–4）</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>HiEx+Met 只剩 <strong>50%</strong>；Table 1 各指標 n 又不同（12–19）</td>
+</tr>
+<tr>
+<td>VO2max 變化</td>
+<td style="text-align:right">約 ＋6%</td>
+<td style="text-align:right">約 ＋6%</td>
+<td style="text-align:right">＋2%</td>
+<td style="text-align:right">＋4%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">前篇報告</td>
+<td>Metformin 組體能進步較少（出自 ref 20）</td>
+</tr>
+<tr>
+<td>體脂變化</td>
+<td style="text-align:right">−2.6%</td>
+<td style="text-align:right"><strong>−2.9%</strong></td>
+<td style="text-align:right">−1.4%</td>
+<td style="text-align:right"><strong>−1.6%</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">前篇報告</td>
+<td>只有兩個 HiEx 組顯著下降</td>
+</tr>
+<tr>
+<td>空腹血糖</td>
+<td style="text-align:right">97.5 → <strong>99.6</strong></td>
+<td style="text-align:right">100.7 → <strong>97.9</strong></td>
+<td style="text-align:right">102.4 → <strong>105.9</strong></td>
+<td style="text-align:right">101.2 → <strong>102.5 mg/dL</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">drug marginal 0.089</td>
+<td>各組變化都 &lt;4 mg/dL，臨床意義小</td>
+</tr>
+<tr>
+<td><strong>1-h 血糖</strong>：OGTT 喝糖後 60 分鐘</td>
+<td style="text-align:right">Δ −2.0</td>
+<td style="text-align:right">Δ <strong>−14.5</strong></td>
+<td style="text-align:right">Δ ＋9.6</td>
+<td style="text-align:right">Δ <strong>＋21.3 mg/dL</strong></td>
+<td style="text-align:right">HiEx+Met vs HiEx+PL 差約 <strong>35.8</strong> [自行計算]；CI 未報告</td>
+<td style="text-align:right">0.008（BH）；組內 0.005</td>
+<td>HiEx+Met 上升，HiEx+PL 下降</td>
+</tr>
+<tr>
+<td><strong>2-h 血糖</strong>：診斷 IGT 的標準時間點</td>
+<td style="text-align:right">Δ ＋1.3</td>
+<td style="text-align:right">Δ −9.3</td>
+<td style="text-align:right">Δ −1.9</td>
+<td style="text-align:right">Δ <strong>＋18.2 mg/dL</strong></td>
+<td style="text-align:right">HiEx+Met vs HiEx+PL 差約 <strong>27.5</strong> [自行計算]；CI 未報告</td>
+<td style="text-align:right">0.008；組內 0.040</td>
+<td>點估計超過作者引用的 12 mg/dL 門檻</td>
+</tr>
+<tr>
+<td>2-h 血糖基線值</td>
+<td style="text-align:right">130.1</td>
+<td style="text-align:right">129.7</td>
+<td style="text-align:right">134.2</td>
+<td style="text-align:right"><strong>155.7 mg/dL</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">稱「無差異」</td>
+<td>HiEx+Met 起點已在 IGT 範圍，比其他組高約 25</td>
+</tr>
+<tr>
+<td>峰值血糖</td>
+<td style="text-align:right">Δ −2.8</td>
+<td style="text-align:right">Δ −7.7</td>
+<td style="text-align:right">Δ ＋11.0</td>
+<td style="text-align:right">Δ <strong>＋25.8 mg/dL</strong></td>
+<td style="text-align:right">vs HiEx+PL 差約 33.5 [自行計算]</td>
+<td style="text-align:right">0.008；vs LoEx+PL 0.017</td>
+<td>方向同 1-h</td>
+</tr>
+<tr>
+<td><strong>Late-phase 血糖 tAUC</strong>：60–120 分鐘曲線下面積</td>
+<td style="text-align:right">中位數約 −0.2</td>
+<td style="text-align:right">約 −0.8</td>
+<td style="text-align:right">約 ＋0.3</td>
+<td style="text-align:right">約 <strong>＋1.5</strong>（×1000 mg/dL·min，圖目測）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">HiEx+Met vs 其他三組皆 ≤0.021</td>
+<td><strong>唯一一個</strong> HiEx+Met 也顯著高於 LoEx+Met 的指標</td>
+</tr>
+<tr>
+<td>Total 血糖 tAUC</td>
+<td style="text-align:right">約 −0.3</td>
+<td style="text-align:right">約 −0.8</td>
+<td style="text-align:right">約 ＋0.9</td>
+<td style="text-align:right">約 <strong>＋2.0</strong>（圖目測）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">vs HiEx+PL 0.008；vs LoEx+PL 0.017</td>
+<td>與 LoEx+Met 比較未顯著</td>
+</tr>
+<tr>
+<td>空腹 insulin</td>
+<td style="text-align:right">Δ ＋1.1</td>
+<td style="text-align:right">Δ ＋2.2</td>
+<td style="text-align:right">Δ <strong>−2.8</strong></td>
+<td style="text-align:right">Δ ＋0.7 μU/mL</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">drug marginal 0.041</td>
+<td>Metformin 組術後較低</td>
+</tr>
+<tr>
+<td>1-h insulin 基線</td>
+<td style="text-align:right">131.6</td>
+<td style="text-align:right">113.1</td>
+<td style="text-align:right"><strong>97.4</strong></td>
+<td style="text-align:right"><strong>68.7 μU/mL</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">基線 drug marginal ‡ &lt;0.05</td>
+<td><strong>基線已不平衡</strong>：Met 組 insulin 反應較低</td>
+</tr>
+<tr>
+<td>Total insulin tAUC</td>
+<td style="text-align:right">中位數約 −1</td>
+<td style="text-align:right">約 <strong>＋1.5</strong></td>
+<td style="text-align:right">約 −1</td>
+<td style="text-align:right">約 ＋1（×1000，圖目測）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">HiEx+Met vs HiEx+PL 0.008</td>
+<td>主要反映 HiEx+PL 上升，而非 HiEx+Met 下降</td>
+</tr>
+<tr>
+<td>相關：ΔM-value vs Δlate 血糖 tAUC</td>
+<td style="text-align:right">r=−0.42（Ex+PL 合併）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">r=−0.04（Ex+Met 合併）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.020 vs 0.84</td>
+<td>中等相關，未正式比較兩個相關係數的差異</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充：</p>
+<ul>
+<li><strong>基線不平衡</strong>：Fig 3 與 Table 2 顯示，HiEx+Met 完成者在基線就是「血糖最高、insulin 分泌最低」的一群。early insulin tAUC 基線中位數 790，其他組約 1275–1514 μU/mL·30 min。這讓「metformin 造成上升」與「該組本就 β-cell 功能較差、正在惡化」兩種解釋無法區分。</li>
+<li><strong>安全性</strong>：文內未報告 metformin 的副作用與退出原因。</li>
+<li><strong>圖文不一致</strong>：Fig 1 圖說寫 median／IQR／individual responses，但圖上只看到點與誤差棒，沒有個別資料點。Fig 3 圖說寫的是「(A) Early insulin tAUC…」，實際圖是時間曲線，圖說應是誤植。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：HiEx+Met 讓餐後血糖上升，HiEx+PL 則下降。作者解讀為 metformin 干擾高強度訓練的骨骼肌適應，並指 2-h 血糖約 12 mg/dL 的變化對應約 25% 的糖尿病風險變化，具臨床意義。</li>
+<li><strong>與文獻的異同</strong>：作者承認過去研究<strong>從未</strong>顯示 metformin 加運動會讓血糖「升高」，只顯示無法得到完整效益。也有研究支持兩者合用較好（ref 24, 25, 45, 46）。作者解釋差異在於族群與運動強度，但沒有提出直接證據。</li>
+<li><strong>作者自列限制</strong> [文內]：
+<ul>
+<li>無法推論到不同性別、種族、年輕族群或 T2D 患者</li>
+<li>部分人無法完成後測 OGTT</li>
+<li>未測 C-peptide、incretin、glucagon</li>
+<li>未使用 CGM</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：作者的限制段<strong>避重就輕</strong>，有幾個關鍵問題沒有提：
+<ul>
+<li>完成者約 61–75%（依指標而異），HiEx+Met 只剩 50%，卻只用「時間衝突／IV 問題」帶過，沒有 MCAR 檢驗或敏感度分析</li>
+<li>OGTT 並非登錄的終點</li>
+<li>基線血糖與 insulin 不平衡</li>
+<li>48 小時停藥後的反彈效應</li>
+<li>討論中稱「HiEx+PL raised total-phase insulin tAUC」，但結果段沒有報告這個組內效果顯著，屬過度詮釋</li>
+<li>結論說「after high-, but not low-, intensity」，但大多數指標的 HiEx+Met 與 LoEx+Met 並沒有顯著差異</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>[無法取得]</strong>：未找到針對本文的同期獨立 editorial 或 commentary。</li>
+<li><strong>相關但非獨立的評論</strong>：Malin 本人 2026 年在 <em>Expert Rev Endocrinol Metab</em> 的 editorial（<a href="https://doi.org/10.1080/17446651.2026.2672989">DOI</a>）。這篇是作者自撰的主題 editorial，不是針對本文的評論，因此沒有擷取全文，不作為外部意見。</li>
+<li><strong>可對照的外部研究</strong>：Pilmark 等人 2021 年在 <em>Diabetologia</em> 的研究，探討 glucose-intolerant 族群中 metformin 與訓練對餐後血糖的交互作用（<a href="https://link.springer.com/content/pdf/10.1007/s00125-020-05282-6.pdf">Springer</a>）。可作為讀者自行對照的獨立資料；本次只確認書目，未摘要內容。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可參考的情境</strong>：對已在服用 metformin、又開始高強度有氧訓練的前糖尿病或代謝症候群病人，本文支持「不要假設兩者效果會相加」，可以追蹤 OGTT 或 HbA1c 確認效果。</li>
+<li><strong>不建議直接套用</strong>：
+<ul>
+<li>T2D 患者（未納入）</li>
+<li>正在服用 metformin、血糖控制良好的病人（本研究是同時新起始兩種治療）</li>
+<li>以「停用 metformin」作為運動處方的理由，作者自己也明言不該如此解讀</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>不要因本文就停用或延後 metformin。</li>
+<li>合併處方時以實際血糖數據（HbA1c、OGTT 或 CGM）評估效益，而非預設有加成。</li>
+<li>若病人運動後血糖反而惡化，可把「藥物與運動的交互作用」列入鑑別。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。理由包括：單一團隊、終點未登錄、僅分析完成者且流失不均、樣本極小（每組 12–19 人）、基線不平衡、未報告 CI。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數</strong>：沒有針對 OGTT 的 power calculation。原試驗的 power 是為 FMD 設計的。每組只有 12–19 人，對 2-h 血糖這種個體內變異大的指標而言 power 很低。</li>
+<li><strong>分派隱藏</strong>：由藥師保管，屬適當 [文內]。沒有盲法成功度檢查。Metformin 的腸胃副作用可能讓受試者猜到組別，但由於終點是生化值，這影響有限。</li>
+<li><strong>ITT 與 per-protocol</strong>：只分析完成者，等同 per-protocol 加上 complete-case。作者自承這只有在 MCAR 下才無偏差，卻沒做 MAR 下的多重插補或任何敏感度分析。Mixed model 本來可以容納只有基線資料的受試者，但作者選擇排除。</li>
+<li><strong>多重比較</strong>：BH 只在「單一終點的 6 個 pairwise」內校正。跨越約 16 個葡萄糖與 insulin 指標，以及十餘組相關分析，都沒有整體控制。</li>
+<li><strong>後測時間點</strong>：運動與藥物都在 48 小時前停止。這比前篇的 24 小時更久，作者用這點解釋空腹血糖結果的差異，等於承認時間點會改變結果。</li>
+<li><strong>Compliance</strong>：HiEx+Met 的運動依從性約 78%，是四組最低（其他約 85–87%），組間比較未達統計差異。</li>
+</ul>
+<h4>A1. Factorial 設計的特殊議題</h4>
+<ul>
+<li>2×2 factorial 要回答「強度依賴」的問題，關鍵是 <strong>drug × intensity 交互作用的檢定與其效果量</strong>。文中只用交互作用作為「是否報 marginal contrast」的門檻，<strong>沒有報告任何交互作用的 p 值或估計值</strong>。</li>
+<li>結論中的「高強度才會、低強度不會」，實際上是比較「HiEx+Met vs HiEx+PL 顯著」與「LoEx+Met vs LoEx+PL 不顯著」，屬於 <strong>difference in significance 謬誤</strong>。</li>
+<li>直接比較 HiEx+Met 與 LoEx+Met，只有 late-phase tAUC 達顯著。2-h 血糖的組間差約 20 mg/dL [自行計算]，但未報告顯著。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>假說的預先指定</strong>：ClinicalTrials.gov 登錄的假說是「metformin 透過降低氧化壓力削弱高強度運動適應，<strong>因此低強度運動應帶來較大的 insulin sensitivity 改善</strong>」[外部: ClinicalTrials.gov]。本文的 OGTT 假說沒有登錄。</li>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>Metformin 削弱 HiEx 誘發的骨骼肌 insulin sensitivity，前篇 M-value 結果支持這點。</li>
+<li>Metformin 增加肝臟 insulin clearance，作者自己 2017 年的研究支持（<a href="https://doi.org/10.1152/japplphysiol.00790.2016">DOI</a>）。</li>
+<li>運動強度依賴的 AMPK／ROS 訊號受到干擾。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>從「r=−0.42 的相關只出現在 PL 組」跳到「metformin 削弱骨骼肌適應」。這是組內相關的有無，不是因果中介分析。</li>
+<li>從「TNFα 在 Ex+Met 組與 insulin tAUC 相關，在 Ex+PL 組與血糖相關」推出「不同機轉調控」。TNFα 的變化量只有 −0.3 到 ＋0.1 pg/mL（Fig 5C、5D），很可能落在 assay 變異範圍內。</li>
+<li>從 OGTT 單點變化推論「糖尿病風險」。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>一般健康族群</strong>：不適用，本研究沒有納入。</li>
+<li><strong>代謝症候群或前糖尿病族群</strong>：中度可外推。但僅限低體能、肥胖的中年人，且是兩種治療同時從零開始。實務上多數人是已在服用 metformin 後才開始運動，本研究並未測試這種情境。</li>
+<li><strong>T2D、老年或特殊族群</strong>：不可外推。T2D 被排除，而 T2D 正是 metformin 的主要使用族群。</li>
+<li><strong>完成者偏差</strong>：分析的是完成後測 OGTT 的人，可能不能代表原始隨機族群，尤其是流失一半的 HiEx+Met 組。</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ol>
+<li><strong>不均等的資料流失（最嚴重，方向不明但足以推翻結論）</strong>：91 人隨機，Fig 分析 56 人（62%）。HiEx+Met 從 24 人降到 12 人（50%），其他組約 59–67%。流失理由（排程、IV 問題、COVID）雖看似與結果無關，但沒有比較退出者與完成者的特徵，也沒有敏感度分析。流失後的四組已不再是隨機分派產生的可比族群，這可以從基線不平衡看出來。</li>
+<li><strong>基線不平衡（可能讓效果看起來變大）</strong>：
+<ul>
+<li>HiEx+Met 完成者基線 2-h 血糖 155.7 mg/dL，其他組約 130。</li>
+<li>基線 1-h insulin 與 early insulin tAUC 都明顯較低；1-h insulin 的藥物 marginal 效果在<strong>基線</strong>就已顯著（Table 2 ‡）。</li>
+<li>這代表 HiEx+Met 是 β-cell 代償最差的一群，16 週內自然惡化的機率本來就較高。</li>
+<li>若是回歸平均，這組本應下降，實際卻上升。這點雖然讓「隨機波動」的解釋較不可能，卻讓「疾病自然進展」的混淆更明顯。</li>
+<li>ANCOVA 是否以基線值作為共變量，[限制：補充資料未保留，無法判定]。</li>
+</ul>
+</li>
+<li><strong>48 小時停藥的時間點（方向不明，可能讓效果看起來變大）</strong>：OGTT 是在停藥 48 小時後做的。若 metformin 持續使用會壓低腸道葡萄糖吸收或肝糖輸出，停藥後可能出現短暫反彈 [推論]。這樣一來，本文測到的可能是「停藥效應」而非「訓練適應被削弱」。作者沒有討論這個可能。</li>
+</ol>
+<p><strong>對照組適當性</strong>：placebo 對照在 2×2 設計中是合理的。但缺少「無運動 + metformin」與「無運動 + placebo」兩組，因此無法分離 metformin 單獨的效果與交互作用。</p>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>測量工具</strong>：YSI 葡萄糖分析與 ALPCO insulin ELISA 都屬可靠方法，insulin 為批次重複測量 [文內]。</li>
+<li><strong>OGTT 的再現性</strong>：單次 OGTT 的 2-h 血糖個體內變異大，作者自引的日間變異約 10–15 mg/dL。每人只做前後各一次，雜訊大。</li>
+<li><strong>代理指標</strong>：OGTT 血糖是代理指標，不是糖尿病發生率或心血管事件這類硬終點。</li>
+<li><strong>真實世界效用</strong>：就算結果為真，HiEx+Met 的 2-h 血糖仍在 IGT 範圍內上升約 18 mg/dL，組間差點估計約 27 mg/dL。這可能讓少數人跨入 IGT，但沒有 HbA1c 或 CGM 佐證，日常血糖暴露是否真的變差仍不清楚。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. CI + MCID 結果分類</h4>
+<ul>
+<li><strong>MCID</strong>：作者自引 2-h 血糖約 12 mg/dL（對應 25% 糖尿病風險，ref 40）。1-h 與峰值沒有明確的 MCID，以同一數值暫代 [推算]。</li>
+<li><strong>CI</strong>：文內<strong>完全沒有報告任何組間差的 CI</strong>，這是嚴重缺漏。</li>
+<li><strong>粗略推算</strong> [推算：用 Table 1 的 SD 與 n 做未校正共變量的 Welch 近似，只用來判斷精確度量級]：
+<ul>
+<li>2-h 血糖，HiEx+Met vs HiEx+PL：27.5 mg/dL，95% CI 約 5–50。下界低於 MCID。</li>
+<li>1-h 血糖：35.8 mg/dL，CI 約 16–55。</li>
+</ul>
+</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>比較</th>
+<th>指標</th>
+<th style="text-align:right">點估計</th>
+<th>95% CI</th>
+<th style="text-align:right">MCID</th>
+<th>分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HiEx+Met vs HiEx+PL</td>
+<td>2-h 血糖 Δ</td>
+<td style="text-align:right">＋27.5 mg/dL [自行計算]</td>
+<td>未報告（推算約 5–50）</td>
+<td style="text-align:right">12</td>
+<td><strong>IMPRECISE (+)</strong></td>
+</tr>
+<tr>
+<td>HiEx+Met vs HiEx+PL</td>
+<td>1-h 血糖 Δ</td>
+<td style="text-align:right">＋35.8 mg/dL</td>
+<td>未報告（推算約 16–55）</td>
+<td style="text-align:right">約 12 [推算]</td>
+<td>IMPRECISE (+)，偏向 POSITIVE</td>
+</tr>
+<tr>
+<td>HiEx+Met vs LoEx+Met（強度依賴主張）</td>
+<td>2-h 血糖 Δ</td>
+<td style="text-align:right">＋20.1 mg/dL</td>
+<td>未報告</td>
+<td style="text-align:right">12</td>
+<td><strong>INCONCLUSIVE</strong>：未報告顯著，CI 必然同時涵蓋 0 與 MCID</td>
+</tr>
+<tr>
+<td>Drug marginal</td>
+<td>空腹血糖</td>
+<td style="text-align:right">各組變化約 3–6 mg/dL</td>
+<td>未報告</td>
+<td style="text-align:right">—</td>
+<td>INCONCLUSIVE（p=0.089）</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>作者用語檢查</strong>：作者用「tended to」描述 p=0.053 到 0.089 的結果，並在討論中把這些結果當成支持證據，屬選擇性解讀。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>每組 12–17 人，估計約 16 個指標 × 6 組比較，加上十餘組相關分析。這是典型低 power、多比較的情境。</li>
+<li>在這種情境下，達到顯著的效果量傾向被系統性高估（Type M error）。</li>
+<li>HiEx+Met 的 2-h 血糖上升 18 mg/dL，與 HiEx+PL 下降 9 mg/dL 同時發生。兩個極端湊在一起，正是 Winner's Curse 的典型樣貌。</li>
+<li>若用這個效果量規劃確認試驗，所需樣本會被嚴重低估。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>本文沒有可用的 posterior 資料，也沒有報告 CI，無法做正式的 Bayesian 重新分析。若取懷疑性 prior（過去試驗從未顯示 metformin 加運動會「升高」血糖），單一小型完成者分析不太可能讓 Pr(超過 MCID 的傷害) 達到很高的程度 [推論]。</p>
+<h4>C4. 其他統計與報告問題（統計紅旗）</h4>
+<ol>
+<li><strong>分組人數矛盾</strong>：本文摘要的隨機分派為 LoEx+Met 24、HiEx+PL 21；同一試驗的 <em>JCEM</em> 與 <em>DOM</em> 為 LoEx+Met 21、HiEx+PL 24 [外部: PubMed]。</li>
+<li><strong>分析人數不一致</strong>：Table 1 的 n（12–19）與 Fig 1–4 的 n（13／15／16／12）不一致，無法得知哪個 n 進入哪個模型。</li>
+<li><strong>Fig 5 圖例顛倒</strong>：圖例寫「open = Ex+PL、closed = Ex+Met」，但標示 Ex+PL 的面板使用實心點。</li>
+<li><strong>個別相關數值可疑</strong>：Ex+Met 組 TNFα r=−0.04，在 n 約 22 時，p 應約 0.86，文中報告 0.96，數值不一致。</li>
+<li><strong>相關被少數點左右</strong>：Fig 5A 的相關明顯受少數極端點影響，例如 ΔM 約 ＋5、Δ tAUC 約 −4.6 的點。沒有 robust 或 Spearman 敏感度分析。</li>
+<li><strong>未正式比較相關係數</strong>：「PL 組有相關、Met 組沒有」沒有用 Fisher z 檢定兩相關係數的差異。</li>
+<li><strong>小錯誤</strong>：「2000 mg/dL」劑量誤植；Fig 3 圖說誤植。這些顯示審稿與編修不夠仔細。</li>
+<li><strong>完全未報告效果量的 CI</strong>。</li>
+</ol>
+<p><strong>圖表判讀</strong>（依讀取的 4 張頁面）：</p>
+<ul>
+<li>Fig 1、Fig 3 的 y 軸都從 0 開始，沒有誇大視覺效果。</li>
+<li>Fig 1D 顯示 HiEx+Met 後測曲線從 60 分鐘起高於前測，0 與 30 分鐘兩條線重疊。這符合 late-phase 差異。</li>
+<li>Fig 2B、2C 的箱型圖顯示 HiEx+Met 組大多數人 late-phase 與 total tAUC 上升，但仍有個別下降者。HiEx+PL 的變化範圍很廣，從約 −4.5 到 ＋3。</li>
+<li>本研究沒有 Kaplan-Meier 曲線、forest plot 或 CONSORT 流程圖（CONSORT 圖在前篇 ref 20），無法核對流程圖人數。</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<p><strong>「Metformin 效果因運動強度而異」</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>標準</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interaction p</td>
+<td><strong>未報告</strong></td>
+</tr>
+<tr>
+<td>與其他研究一致</td>
+<td>否。過去研究未見升高；同試驗 DOM 報告顯示 LoEx 對 M-value 本來就沒有效果</td>
+</tr>
+<tr>
+<td>預先指定且方向正確</td>
+<td>部分。登錄假說預期 metformin 削弱高強度適應，但 OGTT 終點未登錄</td>
+</tr>
+<tr>
+<td>生物機轉</td>
+<td>有理論（AMPK／ROS），但未直接測量</td>
+</tr>
+<tr>
+<td>Within-study 比較</td>
+<td>是</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>可信度：低。</strong></p>
+<p><strong>「M-value 或 TNFα 與血糖的相關只存在於 PL 組」</strong></p>
+<p>沒有正式的差異檢定，屬事後、多重的相關分析。<strong>可信度：推測性。</strong></p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：OGTT 不是登錄的終點；同一資料集產出第 4 篇論文；缺少無運動對照組。</li>
+<li><strong>流失</strong>：完成者約 61–75%，HiEx+Met 只剩 50%；沒做 ITT 或敏感度分析。</li>
+<li><strong>基線</strong>：完成者的 2-h 血糖與 insulin 分泌在基線即不平衡。</li>
+<li><strong>統計</strong>：沒有任何 CI；沒有交互作用檢定；跨終點未校正；difference in significance 謬誤。</li>
+<li><strong>報告錯誤</strong>：分組人數與前篇矛盾；表與圖的 n 不一致；Fig 5 圖例顛倒；圖說誤植。</li>
+<li><strong>時間點</strong>：停藥 48 小時後檢測，可能測到的是停藥效應。</li>
+<li><strong>敘事</strong>：結論中的「not low intensity」超出數據支持；討論中引用未達顯著的結果作為佐證。</li>
+<li><strong>立場</strong>：作者長期倡議同一假說。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>疾病自然進展或基線不平衡</strong>：HiEx+Met 完成者基線 β-cell 代償最差，16 週內血糖惡化可能與藥物無關。
+<ul>
+<li>支持：基線 2-h 血糖 155.7 mg/dL，insulin 較低。</li>
+<li>反對：若是回歸平均，該組本應下降。</li>
+</ul>
+</li>
+<li><strong>選擇性流失</strong>：HiEx+Met 一半的人流失。若流失者多為反應較好或排程彈性較高的人，剩下的就是反應較差的子群。
+<ul>
+<li>支持：流失率是四組中最高。</li>
+<li>反對：沒有流失者資料可以判定。</li>
+</ul>
+</li>
+<li><strong>Metformin 停藥反彈</strong>：48 小時停藥後，腸道與肝臟的作用撤除，造成短暫高血糖 [推論]。
+<ul>
+<li>支持：作者自承 24 小時與 48 小時測得的空腹血糖結果不同。</li>
+<li>反對：LoEx+Met 組沒有類似幅度的上升。</li>
+</ul>
+</li>
+<li><strong>多重比較下的偽陽性</strong>：在約 100 個比較中，出現一組一致方向的顯著結果，並非不可能。
+<ul>
+<li>反對：1-h、2-h、峰值與 tAUC 方向一致。但這些指標彼此高度相關，不算獨立的佐證。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度：低。</strong></li>
+<li><strong>可採用的條件</strong>：作為「metformin 與高強度運動可能存在負向交互作用」的假說訊號，用來支持設計 ITT、預先登錄 OGTT／HbA1c／CGM 終點的確認試驗。</li>
+<li><strong>不建議採用的情境</strong>：據此調整 metformin 處方或運動強度建議；外推到 T2D 或長期服藥者。</li>
+<li><strong>最需要的 3 項改進</strong>：
+<ol>
+<li>用全部 91 人做 ITT 或多重插補的敏感度分析，並以基線值作為共變量。</li>
+<li>報告 drug × intensity 交互作用的效果量與 95% CI。</li>
+<li>在獨立族群中，以預先登錄的血糖終點重複驗證，並比較服藥中與停藥後的檢測時間點。</li>
+</ol>
+</li>
+<li><strong>給一般讀者的一句話</strong>：小型試驗暗示「服 metformin 又做高強度運動，餐後血糖可能沒有改善甚至變差」，但資料流失與設計問題太多，目前不該因此改變用藥。</li>
+</ul>
+<hr />
+<h3>主要效果量彙整（臨床研究條件輸出）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">HiEx+Met（Δ）</th>
+<th style="text-align:right">HiEx+PL（Δ）</th>
+<th style="text-align:right">效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th style="text-align:right">MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2-h 血糖</td>
+<td style="text-align:right">＋18.2 ± 34.8（n=15）</td>
+<td style="text-align:right">−9.3 ± 29.7（n=17）</td>
+<td style="text-align:right">差 ＋27.5 mg/dL</td>
+<td>未報告</td>
+<td>不適用（連續變項）</td>
+<td style="text-align:right">12 mg/dL</td>
+<td>IMPRECISE (+)</td>
+<td>點估計有臨床意義，但精確度低、可能被高估</td>
+</tr>
+<tr>
+<td>1-h 血糖</td>
+<td style="text-align:right">＋21.3 ± 20.5（n=17）</td>
+<td style="text-align:right">−14.5 ± 36.9（n=18）</td>
+<td style="text-align:right">差 ＋35.8 mg/dL</td>
+<td>未報告</td>
+<td>不適用</td>
+<td style="text-align:right">約 12 [推算]</td>
+<td>IMPRECISE (+)</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>2-h 血糖（vs LoEx+Met −1.9）</td>
+<td style="text-align:right">＋18.2</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">差 ＋20.1 mg/dL</td>
+<td>未報告</td>
+<td>不適用</td>
+<td style="text-align:right">12</td>
+<td>INCONCLUSIVE</td>
+<td>強度依賴的主張未獲證實</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>Sources</strong></p>
+<ul>
+<li>PubMed 檢索（依 skill 規範標註）：本文 <a href="https://doi.org/10.1249/MSS.0000000000004084">10.1249/MSS.0000000000004084</a>；同試驗前篇 <a href="https://doi.org/10.1210/clinem/dgaf551">JCEM</a>、<a href="https://doi.org/10.1111/dom.70478">DOM</a>、<a href="https://doi.org/10.1111/jch.70215">J Clin Hypertens</a>；作者 editorial <a href="https://doi.org/10.1080/17446651.2026.2672989">Expert Rev Endocrinol Metab</a>；作者過往研究 <a href="https://doi.org/10.2337/dc11-0925">Diabetes Care 2012</a>、<a href="https://doi.org/10.1002/oby.20235">Obesity 2013</a>、<a href="https://doi.org/10.1152/japplphysiol.00790.2016">J Appl Physiol 2017</a>、<a href="https://doi.org/10.1249/JES.0000000000000070">Exerc Sport Sci Rev 2016</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT03355469">ClinicalTrials.gov NCT03355469</a>；<a href="https://cdn.clinicaltrials.gov/large-docs/69/NCT03355469/Prot_SAP_001.pdf">試驗 Protocol／SAP</a></li>
+<li><a href="https://www.rutgers.edu/news/why-your-daily-walk-might-not-work-well-if-youre-metformin">Rutgers 新聞稿</a></li>
+<li><a href="https://scijournal.org/med-sci-sport-exer">SciJournal – MSSE</a>；<a href="https://www.acsm.org/education-resources/journals/medicine-science-in-sports-exercise">ACSM – MSSE</a></li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s00125-020-05282-6.pdf">Pilmark et al. Diabetologia 2021</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-06 18:28 CST</footer>
+</main>
+</body>
+</html>
