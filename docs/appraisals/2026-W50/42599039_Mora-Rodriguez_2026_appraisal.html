@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Interval Pattern, rather than High Intensity, Accounts for the Superior Effects of High-Intensity Interval Exercise on Glucose Tolerance.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W50.html">← 回到 2026-W50 週報</a></nav>
+<main>
+<h1>The Interval Pattern, rather than High Intensity, Accounts for the Superior Effects of High-Intensity Interval Exercise on Glucose Tolerance.</h1>
+<h1>文獻批判性評讀報告</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：The Interval Pattern, rather than High Intensity, Accounts for the Superior Effects of High-Intensity Interval Exercise on Glucose Tolerance</li>
+<li><strong>期刊 / 年份</strong>：<em>Medicine &amp; Science in Sports &amp; Exercise</em>（MSSE），2026；58(12):2664–2679</li>
+<li><strong>DOI</strong>：10.1249/MSS.0000000000004104；PMID 42599039</li>
+<li><strong>文章類型（路由判斷）</strong>：SKILL-A 原始研究。本文是<strong>單次運動（acute bout）的隨機交叉人體生理機轉試驗</strong>，共 4 個條件（CONT / MICE / HIIE / HICE），加上穩定同位素示蹤。設計上屬 randomized crossover，但目的是機轉推論，不是臨床療效試驗。因此 CI + MCID 框架只能部分套用，臨床外推另見 B2 節。</li>
+<li><strong>刊登欄位</strong>：Basic Sciences（期刊版頭可見）[文內]</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Ricardo Mora-Rodriguez, PhD，西班牙 University of Castilla-La Mancha（Toledo）Exercise Physiology Lab。專長是運動生理、體溫調節與運動後的醣脂代謝 [文內]。</li>
+<li><strong>團隊構成</strong>：6 位作者都來自同一實驗室或其合作網絡（UCLM、IDISCAM、UCSD 麻醉科、托雷多運動醫學中心）。markdown 未保留 Author Contributions [文內]。</li>
+<li><strong>團隊過往研究</strong>（[外部: PubMed]）：
+<ul>
+<li>Mora-Rodriguez R, et al. HIIE 比等熱量 MICE 更能降低餐後高血糖。<em>Med Sci Sports Exerc</em> 2025;57:1019–1031（n=19；HIIE vs CONT 的 Matsuda 指數 12.4 vs 10.8）<a href="https://doi.org/10.1249/MSS.0000000000003625">DOI</a></li>
+<li>Mora-Rodriguez R, et al. 熱環境運動增加醣類使用，但沒有改善口服葡萄糖處置。<em>Am J Physiol Endocrinol Metab</em> 2024;326:E648（n=9）<a href="https://doi.org/10.1152/ajpendo.00312.2023">DOI</a></li>
+<li>Moreno-Cabañas A, et al. 代謝症候群病人接受 HIIT 的個體反應差異。<em>J Appl Physiol</em> 2025;138:144（n=264）<a href="https://doi.org/10.1152/japplphysiol.00501.2024">DOI</a></li>
+<li>Mora-Gonzalez D, et al. 葡萄糖分布容積影響 IVGTT 的胰島素敏感度估計。<em>Scand J Med Sci Sports</em> 2024 <a href="https://doi.org/10.1111/sms.14574">DOI</a></li>
+<li>Alvarez-Jimenez L, et al. 急性停用 statin 不影響運動對餐後代謝的改善。<em>J Clin Endocrinol Metab</em> 2024 <a href="https://doi.org/10.1210/clinem/dgad477">DOI</a></li>
+<li>結論：這個團隊是「單次運動 + 同位素示蹤 + OGTT」領域的核心研究者，方法學經驗豐富。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：本團隊 2025 年已在同一期刊主張「HIIE 優於 MICE」，本文延續並強化同一立場，有<strong>先前承諾偏差（prior commitment bias）<strong>的風險 [推論]。更關鍵的是，本文是「探討最有效降低餐後高血糖運動方式的大型計畫」的一部分（NCT04846751）[文內]。2024 年熱環境研究與 2025 年 HIIE vs MICE 研究很可能出自同一計畫。本文 CONT / MICE / HIIE 三個條件的受試者或數據，是否與 2025 年那篇（n=19）重疊，文內</strong>沒有揭露</strong> [推論；詳見 E 紅旗]。</li>
+<li><strong>利益揭露</strong>：經費來自西班牙科學與創新部公共計畫（PID2020-116159RB-I00），作者聲明無利益衝突 [文內]。公共經費對結論方向的直接影響小，但仍有上述學術立場偏差的可能。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>投稿 / 接受</strong>：2025 年 12 月投稿，2026 年 6 月接受 [文內]，約 6 個月。只有月份，無法算出確切天數。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]（MSSE 沒有公開 submission-to-acceptance 統計）。因此本篇審查速度是否異常也無法比較。</li>
+<li><strong>期刊屬性</strong>：2025 JCR Impact Factor 4.0，運動科學類前 20 名（136 本中）[外部: ACSM、Wolters Kluwer]。Q1。屬混合型期刊，本文 OA 狀態 [無法取得]。</li>
+<li><strong>邀稿 vs 投稿</strong>：一般原著投稿 [文內未揭露邀稿]。</li>
+</ul>
+<h3>3. 研究背景（僅根據文內）</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>HIIE 比等功 MICE 更能改善粒線體功能與心臟每搏量。</li>
+<li>在第 2 型糖尿病病人中，HIIE 訓練降低 HbA1c 與胰島素阻抗的幅度大於 MICE（ref 5–6）。</li>
+<li>單次 HIIE 後的 OGTT 血糖反應也優於 MICE（ref 7–8）。</li>
+<li>高強度運動消耗較多肌肉肝醣；Richter 的單腿模型顯示，運動後葡萄糖攝取與先前肝醣消耗量相關（ref 16）。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：等功 HIIE vs MICE 的比較中，有兩個因素沒有對齊：(1) 高強度片段本身；(2) 強度反覆切換的週期模式。過去無法區分是哪一個造成 HIIE 的優勢。</li>
+<li><strong>研究問題</strong>：HIIE 改善運動後 OGTT 胰島素敏感度，是因為「高強度」，還是因為「工作量反覆切換」？</li>
+<li><strong>作者假說</strong>：週期性工作量切換是主因 [文內]。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：10 位健康、規律運動的成人（7 男 3 女）。年齡 28±11 歲（範圍 20–57），BMI 22±3，HOMA-IR 0.80±0.33，VO₂max 49±7 mL·kg⁻¹·min⁻¹。</li>
+<li><strong>I</strong>：HIIE。80% 與 40% WMAX 交替，5 回合 4 分鐘高強度（圖 1 顯示高強度約 192 W），含暖身與緩和共 50 分鐘。</li>
+<li><strong>C</strong>：(1) MICE：60% WMAX 連續；(2) HICE：先連續 20 分鐘 80% WMAX，再 20 分鐘 40% WMAX；(3) CONT：不運動。</li>
+<li><strong>O</strong>：作者稱 Matsuda 指數（IS_MATSUDA）為「criterion variable」。另有 OGTT 血糖與胰島素 AUC、同位素葡萄糖動力學（Ra / Rd / Rox）、間接熱量測定的醣類氧化、推算的肝醣氧化、乳酸。</li>
+</ul>
+</li>
+<li><strong>設計細節</strong>：
+<ul>
+<li>隨機交叉，4 次試驗。男性間隔 2–3 週，女性在濾泡期施測。</li>
+<li>試驗前 48 小時避免劇烈運動，前一晚吃標準化晚餐。</li>
+<li>流程：運動 50 分鐘 → 平躺恢復 50 分鐘 → 75 g OGTT（120 分鐘）。</li>
+<li>全程靜脈輸注 primed-continuous [U-¹³C] glucose，運動時輸注速率加倍。</li>
+</ul>
+</li>
+<li><strong>統計方法</strong>：
+<ul>
+<li>樣本數：以先前研究 HIIE vs CONT 的 Matsuda 差異估算，需要 9 人，實際收 10 人。</li>
+<li>時間序列用二因子重複量數 ANOVA + Bonferroni。</li>
+<li>AUC 與斜率用單因子重複量數 ANOVA + Tukey。</li>
+<li>無缺失資料，無多重終點校正，未報告順序（period）效應。</li>
+</ul>
+</li>
+<li><strong>主要變項定義</strong>：Matsuda 指數以 0 與 30/60/90/120 分鐘的血糖、胰島素計算。肝醣氧化 = 間接熱量測定的總醣類氧化 − 血漿葡萄糖氧化（Rox）。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">CONT</th>
+<th style="text-align:right">MICE</th>
+<th style="text-align:right">HIIE</th>
+<th style="text-align:right">HICE</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>加權平均功率</strong>：50 分鐘平均瓦數</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>120±25 W</strong></td>
+<td style="text-align:right"><strong>131±29 W</strong></td>
+<td style="text-align:right"><strong>130±28 W</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.343（整體）</td>
+<td>宣稱等功，但高強度組平均多約 9% [自行計算]</td>
+</tr>
+<tr>
+<td>運動能量消耗</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>524±113 kcal</strong></td>
+<td style="text-align:right"><strong>519±111 kcal</strong></td>
+<td style="text-align:right"><strong>521±126 kcal</strong></td>
+<td style="text-align:right">HIIE vs MICE 4.7 kcal（90% CI −40.3 to 30.9）</td>
+<td style="text-align:right">0.941</td>
+<td>三組熱量消耗相近；CI 正負號與點估計不符</td>
+</tr>
+<tr>
+<td><strong>總醣類氧化</strong>（運動期間，間接熱量測定）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>67±16 g</strong></td>
+<td style="text-align:right"><strong>84±18 g</strong></td>
+<td style="text-align:right"><strong>81±27 g</strong></td>
+<td style="text-align:right">HIIE−MICE 17.4 g（3.5–31.3）；HICE−MICE 14.4 g（0.5–28.3）</td>
+<td style="text-align:right">0.013；0.042</td>
+<td>兩個高強度組醣類燃燒相近，都高於 MICE</td>
+</tr>
+<tr>
+<td><strong>推算肝醣氧化</strong>：總醣氧化減血漿葡萄糖氧化</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>51±14 g</strong></td>
+<td style="text-align:right"><strong>72±19 g</strong></td>
+<td style="text-align:right"><strong>66±24 g</strong></td>
+<td style="text-align:right">HIIE−MICE 20.6 g（6.2–35.1）；HICE−MICE 14.7 g（−0.2 to 29.2）</td>
+<td style="text-align:right">0.005；0.045</td>
+<td>HICE 的 CI 跨 0 卻標 p&lt;0.05，內部矛盾</td>
+</tr>
+<tr>
+<td>運動期間血漿乳酸峰值</td>
+<td style="text-align:right">0.8</td>
+<td style="text-align:right"><strong>1.9 mmol/L</strong></td>
+<td style="text-align:right"><strong>3.6 mmol/L</strong></td>
+<td style="text-align:right"><strong>4.1 mmol/L</strong></td>
+<td style="text-align:right">AUC：HIIE−MICE 72（39–104）；HICE−MICE 42（10–75）</td>
+<td style="text-align:right">0.001；0.010</td>
+<td>HIIE 乳酸 AUC 反而高於 HICE（圖 6D 約 160 vs 131）</td>
+</tr>
+<tr>
+<td>運動期間血糖 AUC</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">圖 2B 約 240</td>
+<td style="text-align:right">約 262</td>
+<td style="text-align:right">約 285</td>
+<td style="text-align:right">HICE−MICE 43.9（11.3–76.4）</td>
+<td style="text-align:right">0.0078</td>
+<td>連續高強度讓血糖升最多（峰值 6.2 mmol/L）</td>
+</tr>
+<tr>
+<td><strong>OGTT 血糖 AUC</strong>（總面積，非 incremental）</td>
+<td style="text-align:right">約 563</td>
+<td style="text-align:right">約 568</td>
+<td style="text-align:right"><strong>約 538</strong></td>
+<td style="text-align:right"><strong>約 584</strong></td>
+<td style="text-align:right">HIIE vs HICE 50（16–116）；vs CONT、MICE 未達顯著</td>
+<td style="text-align:right">0.041</td>
+<td>只對 HICE 顯著；CI 不對稱，數值可疑 [數值為圖 2C 讀估]</td>
+</tr>
+<tr>
+<td><strong>OGTT 胰島素 AUC</strong></td>
+<td style="text-align:right">約 21,500</td>
+<td style="text-align:right">約 20,500</td>
+<td style="text-align:right"><strong>約 16,500</strong></td>
+<td style="text-align:right">約 20,300</td>
+<td style="text-align:right">HIIE vs CONT 4,923（355–9,491）pmol·L⁻¹·120 min</td>
+<td style="text-align:right">0.039</td>
+<td>只對 CONT 顯著；圖軸單位標 μIU/mL，與文字不一致</td>
+</tr>
+<tr>
+<td><strong>IS_MATSUDA</strong>：OGTT 推算的全身胰島素敏感度，數字越高越敏感</td>
+<td style="text-align:right"><strong>12.7±4.4</strong></td>
+<td style="text-align:right"><strong>12.5±6.1</strong></td>
+<td style="text-align:right"><strong>15.5±4.3</strong></td>
+<td style="text-align:right"><strong>11.8±6.0</strong></td>
+<td style="text-align:right">HIIE−CONT 2.84（0.13–5.55）；−MICE 3.03（0.32–5.74）；−HICE 3.74（1.03–6.45）</td>
+<td style="text-align:right">0.038 / 0.024 / 0.042（摘要寫 0.048 / 0.030 / 0.005）</td>
+<td>HIIE 較高；但 p 值前後不一，CI 下限貼近 0</td>
+</tr>
+<tr>
+<td>胰島素對血糖斜率</td>
+<td style="text-align:right">較陡</td>
+<td style="text-align:right">較陡</td>
+<td style="text-align:right">較平</td>
+<td style="text-align:right">較平</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.041</td>
+<td>HIIE 與 HICE 一樣平，這個指標無法區分兩者</td>
+</tr>
+<tr>
+<td><strong>Rd</strong>（OGTT 期間葡萄糖從血漿消失的總量）</td>
+<td style="text-align:right"><strong>50±11 g</strong></td>
+<td style="text-align:right"><strong>49±9 g</strong></td>
+<td style="text-align:right"><strong>49±13 g</strong></td>
+<td style="text-align:right"><strong>51±15 g</strong></td>
+<td style="text-align:right">HIIE vs MICE 0.0；vs HICE 2.0</td>
+<td style="text-align:right">0.999；0.834</td>
+<td>葡萄糖處置量沒有組間差異</td>
+</tr>
+<tr>
+<td>OGTT 血漿葡萄糖氧化（Rox）</td>
+<td style="text-align:right">16±4 g</td>
+<td style="text-align:right">16±5 g</td>
+<td style="text-align:right">15±6 g</td>
+<td style="text-align:right">18±6 g</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>約 65–69% 走非氧化路徑，各組相近</td>
+</tr>
+<tr>
+<td>OGTT Ra AUC</td>
+<td style="text-align:right">約 49 g</td>
+<td style="text-align:right">約 49 g</td>
+<td style="text-align:right">約 48 g</td>
+<td style="text-align:right">約 50 g</td>
+<td style="text-align:right">無差異</td>
+<td style="text-align:right">NS</td>
+<td>葡萄糖進入血漿的總量各組相同</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>研究重點</strong>：HIIE 的「優勢」主要出現在 Matsuda 這個複合指數。單看血糖 AUC，HIIE 只比 HICE 低；單看胰島素 AUC，HIIE 只比 CONT 低。同位素動力學（Ra、Rd、清除率）完全沒有組間差異，無法提供生理機轉支持。</li>
+<li><strong>MICE 與 CONT 沒有差異</strong>，這和既有文獻、也和本團隊 2024 年熱環境研究的 NEUTRAL 組結果（Matsuda 高於 NO EXER）不一致。作者以受試者「背景訓練狀態」解釋，但這個解釋屬於事後推論。</li>
+<li><strong>女性施測時間前後矛盾</strong>：方法寫月經週期第 6–10 天，結果寫第 10–12 天 [文內]。</li>
+<li><strong>圖表呈現</strong>：圖 2C、2F、3A 的 y 軸都有截斷（分別從 440、5000、9 起跳），且誤差棒用 SEM，視覺上放大了組間差異。圖 2、4、6 的圖說寫有「individual data (lines)」，但實際圖檔只看得到長條圖與 SEM，<strong>沒有個別受試者連線</strong> [圖檔判讀]。讀者因此無法判斷 HIIE 效應是一致的，還是由少數人帶動。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>作者主要訊息</strong>：HIIE 與 HICE 的醣類氧化、肝醣氧化、乳酸都相近，但只有 HIIE 降低 OGTT 胰島素、提高 Matsuda。作者據此認為「週期切換」而非「高強度或肝醣消耗」是關鍵，並建議降糖運動處方應「先強調工作量切換，再追求高強度」。</li>
+<li><strong>與文獻的異同</strong>：與 ref 7–8 一致（HIIE 優於 MICE）。MICE 與 CONT 無差異則與既有文獻不符，作者以訓練背景解釋。</li>
+<li><strong>作者自承限制</strong> [文內]：
+<ul>
+<li>單一同位素無法釐清 OGTT 期間的機轉；</li>
+<li>只有單次運動；</li>
+<li>只看第一餐；</li>
+<li>沒有在前期糖尿病或第 2 型糖尿病族群驗證；</li>
+<li>沒有比較不同 HIIT 模式；</li>
+<li>討論中另外承認：沒有 moderate-intensity interval（MIIT）組、HIIE 與 HICE 最後一次高強度到 OGTT 的間隔不同、OGTT 前荷爾蒙狀態是否不同並不清楚。</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：作者其實已在討論中承認兩個足以推翻主結論的混淆（缺 MIIT、最後高強度的時間點不同）。結論段與標題卻仍寫成 &quot;accounts for&quot;、&quot;identifies the factor(s)&quot;，<strong>結論強度明顯超出數據</strong>。「運動處方應先強調工作量切換」這條建議，是從 10 位健康受試者的單次 Matsuda 差異直接推到臨床處方，外推跨度過大。</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>[無法取得]：PubMed 與網頁搜尋都沒有找到針對本文的同期 editorial 或 commentary。沒有可下載全文的 DOI，因此沒有執行 editorial 全文擷取。</li>
+<li>只找到一篇大眾健康網站的報導（mindbodygreen，2026 年 8 月），屬一般媒體轉述，不列為專業意見。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可參考的情境</strong>：健康、已有運動習慣、想在餐前安排一次運動的人。可以把 HIIE 視為「至少不比 MICE 差」的選項。</li>
+<li><strong>不建議直接套用</strong>：
+<ul>
+<li>前期糖尿病、第 2 型糖尿病、肥胖或胰島素阻抗族群（本研究明確排除 HOMA-IR &gt; 1.85 與空腹血糖 &gt; 5.6 mmol/L）；</li>
+<li>長期訓練處方；</li>
+<li>心血管高風險病人（高強度安全性另需評估）。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>本研究<strong>不足以</strong>支持「間歇模式本身比高強度更重要」並據此改寫運動處方。</li>
+<li>對糖尿病病人仍以總運動量、規律性與安全性為主，HIIT 是可選項之一，不是必須。</li>
+<li>若病人偏好連續中強度運動，沒有理由依本文要求改成間歇。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。理由：n=10 健康受試者、單次運動、替代指標（Matsuda）、關鍵比較（HIIE vs HICE）沒有獨立的檢定力估算、多處統計數值內部矛盾、試驗註冊內容與發表內容不符。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：以 HIIE vs CONT 的 Matsuda 差異估算 n=9（power 80%，α 0.05）[文內]。但本文核心假說是 <strong>HIIE vs HICE</strong>，這個對比沒有事前檢定力估算。此外 4 組比較加上 Tukey 校正，會讓有效檢定力低於單一配對比較。</li>
+<li><strong>隨機化</strong>：只寫「randomized crossover」。沒有說明亂數產生方法、分派隱藏、實際順序分布，也沒有檢驗順序或期間效應 [文內未提供]。</li>
+<li><strong>致盲</strong>：運動介入不可能讓受試者致盲。實驗室檢驗（glucose oxidase、Abbott 化學發光法）相對客觀；但檢驗者與數據分析者是否致盲 [文內未提供]。</li>
+<li><strong>ITT vs per-protocol</strong>：全員完成、無缺失，兩者相同。</li>
+<li><strong>多重比較</strong>：主要終點層級沒有預先宣告（只稱 Matsuda 為 criterion variable）。次要指標超過 15 項，各自做 ANOVA + 事後比較，<strong>沒有族系錯誤率控制</strong>。</li>
+<li><strong>Washout</strong>：男性 2–3 週、女性 23–32 天，就單次運動效應而言足夠。但「試驗前 48 小時避免劇烈運動」不足以排除受試者習慣性訓練帶來的胰島素敏感化效應，這也正是作者用來解釋 MICE = CONT 的理由。</li>
+<li><strong>試驗註冊比對</strong>（[外部: ClinicalTrials.gov NCT04846751]）：
+<ul>
+<li>註冊的 4 個條件是 <strong>MICE、熱環境 MICE、HIIE、CONT</strong>，<strong>沒有 HICE</strong>。</li>
+<li>註冊主要終點是 <strong>OGTT 血糖與胰島素的 incremental AUC</strong>，不是 Matsuda。</li>
+<li>註冊收案 11 人，完成日期 2024-09。</li>
+<li>本文核心的 HICE 組不在原註冊範圍；主要終點也從 iAUC 換成總 AUC + Matsuda。這是<strong>未註冊的組別加上終點更換</strong>。</li>
+</ul>
+</li>
+</ul>
+<h4>A1. 特殊設計子模組（Crossover / 生理機轉試驗）</h4>
+<ul>
+<li><strong>HICE 作為「高強度但無週期」的對照組，設計並不乾淨</strong>。HICE 與 HIIE 的差異不只「週期次數 1 vs 5」，還包括：
+<ol>
+<li><strong>最後一次高強度到 OGTT 的間隔</strong>：依圖 1，HIIE 最後高強度約在第 37–41 分鐘結束，HICE 高強度區塊約在第 25 分鐘結束，差約 15–20 分鐘。</li>
+<li><strong>連續高強度的持續時間</strong>：HICE 連續 20 分鐘，HIIE 每段只有 4 分鐘。連續高強度會帶來不同的反調節荷爾蒙（兒茶酚胺、升糖素、皮質醇）與體溫負荷，但本研究<strong>完全沒有測量荷爾蒙</strong>。</li>
+<li><strong>高低強度的先後順序</strong>：HICE 先高後低，低強度期間可能已開始肝醣再合成。</li>
+</ol>
+</li>
+<li><strong>缺 MIIT 組</strong>（中強度間歇）：沒有這一組，就無法把「週期」與「週期 × 高強度」分開。作者在討論中承認這一點，並說「預期結果與 MICE 差不多」，但這等於承認高強度可能仍是必要條件，與標題結論互相牴觸。</li>
+<li><strong>間接熱量測定在高強度下的效度</strong>：HIIE / HICE 高強度段 RER 0.96–0.99、乳酸約 4 mmol/L，碳酸氫鹽緩衝會產生非代謝性 CO₂。這會高估醣類氧化，連帶高估「肝醣氧化」（作者自己在圖 6A 標為 &quot;Minimal Glycogen Oxidation&quot;）。各組高估的程度不同，HIIE 與 HICE 之間的「相等」可能受影響。</li>
+<li><strong>同位素方法</strong>：
+<ul>
+<li>單一靜脈 [U-¹³C] 示蹤搭配 Steele 單室非穩態方程式（Vd 145 mL/kg）。在 OGTT 等快速變化期間，這種方法會低估 Ra / Rd，而且無法分辨外源（口服）與內源葡萄糖。作者把 Ra 稱為「主要代表肝臟葡萄糖生成」，但 OGTT 期間的 Ra 包含攝入的葡萄糖，這個說法並不精確。</li>
+<li>沒有交代 ¹³CO₂ 在碳酸氫鹽池中的回收校正（acetate recovery factor）。雖然有 NaH¹³CO₃ priming，靜息與 OGTT 期間的 Rox 仍可能被低估。</li>
+</ul>
+</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題</strong>：假說確實預先陳述（Introduction 末段），但支持假說的關鍵數據（HIIE vs HICE 的 Matsuda 差異）伴隨<strong>排除法式推論</strong>：「兩組肝醣消耗相等 → 差異只剩週期 → 週期是原因」[Discussion 第 3 段]。
+<ul>
+<li><strong>文內證據</strong>：A1 節列出的至少 3 個 HIIE / HICE 差異都沒有被排除；荷爾蒙沒有測量。</li>
+<li><strong>風險方向</strong>：可能把時間點效應或連續高強度的「傷害效應」誤認為週期的「好處」。</li>
+<li><strong>需要什麼才放心</strong>：加入 MIIT 組；把 HICE 高強度區塊移到後段（時間點對齊）；測量兒茶酚胺、升糖素、皮質醇。</li>
+</ul>
+</li>
+<li><strong>最可能合理的機轉</strong>：
+<ol>
+<li>HICE 連續高強度造成較強的反調節荷爾蒙反應並延續到 OGTT，使 HICE 表現「變差」（圖 2C 中 HICE 的 OGTT 血糖 AUC 是四組中最高），而不是 HIIE「變好」。本團隊 2024 年熱環境研究也觀察到「醣類使用增加、但 Matsuda 沒有改善」，並歸因於反調節荷爾蒙。</li>
+<li>HIIE 降低胰島素主要來自胰島素分泌受抑制或清除增加。圖 3B 顯示 HIIE 與 HICE 的胰島素/血糖斜率同樣變平，因此 Matsuda 上升可能主要反映胰島素分泌較低，而非周邊敏感度改善。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>從「Matsuda 差異」跳到「胰島素敏感度改善」：OGTT Rd 與清除率完全沒有差異 [Results: Glucose Kinetics]，示蹤數據並不支持「周邊攝取增加」。</li>
+<li>從「單次運動、健康受試者」跳到「運動處方應先強調工作量切換」[Abstract Conclusions]。</li>
+<li>討論寫「HIIE 期間 &gt;90% 輸注示蹤劑被氧化」，但結果段寫 HIIE 的 Rox/Rd 是 79% [Discussion vs Results]。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>受試者為健康、精瘦、高體能（VO₂max 49）、胰島素敏感（HOMA-IR 0.8）的大學師生，男性為主。年齡 20–57 歲，變異大。</li>
+<li><strong>轉譯距離分級</strong>：<strong>遠</strong>。
+<ol>
+<li><strong>一般健康族群</strong>：可外推的條件是有運動習慣、能耐受 80% WMAX。不宜外推的原因是單次效應不等於長期效應，而且胰島素已很敏感，存在天花板效應。</li>
+<li><strong>前期糖尿病 / 第 2 型糖尿病</strong>：不可外推。研究明確排除這些族群；病理生理不同（β 細胞功能、肝臟胰島素阻抗）；作者也自承需要驗證。</li>
+<li><strong>老年、心血管疾病病人</strong>：不可外推。高強度可行性與安全性未評估。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ol>
+<li><strong>未註冊組別與終點更換</strong>（風險：讓結果「看起來變好」）。
+<ul>
+<li><strong>文內證據</strong>：文內稱已註冊 NCT04846751。</li>
+<li><strong>外部證據</strong>：註冊沒有 HICE，主要終點是 iAUC。</li>
+<li><strong>需要什麼才放心</strong>：作者說明 HICE 何時加入、受試者是否與 2025 年研究重疊，並報告預先註冊的 iAUC 結果。</li>
+</ul>
+</li>
+<li><strong>可能的數據重複使用</strong>（風險：讓結果「看起來變好」，或造成不透明的選擇性報告）。
+<ul>
+<li>2025 年 MSSE 論文的設計幾乎相同（HIIE 5×4 分鐘、MICE、CONT、OGTT、同位素，n=19）。本文 10 人中的 CONT / MICE / HIIE 條件是否來自同一批試驗，文內沒有說明 [推論]。</li>
+<li>若是從較大樣本中挑出也做了 HICE 的子集，存在選擇偏差。</li>
+</ul>
+</li>
+<li><strong>HICE 與 HIIE 時間結構不對等</strong>（方向：有利於 HIIE）。見 A1 節。</li>
+<li><strong>工作量並非完全對等</strong>（方向不確定）。加權功率 MICE 120 W、HIIE 131 W、HICE 130 W（表 2），HIIE 與 HICE 平均多約 9%。作者稱 &quot;matched for total work&quot;，但數據上只是能量消耗相近。</li>
+<li><strong>對照組適當性（Gyawali 框架）</strong>：MICE 是合理的「常規運動」比較；CONT 是必要的參照。但 CONT 與 MICE 沒有差異，表示這批受試者對運動的敏感化反應已被背景訓練掩蓋，整個實驗的<strong>分析敏感度（assay sensitivity）存疑</strong>。</li>
+</ol>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>Matsuda 指數</strong>是 OGTT 推算的替代指標，不是 clamp 的直接測量。在胰島素高度敏感的族群中，這個指標主要受胰島素濃度驅動，個體內日間變異不小 [推論]。本文沒有提供本實驗室的 test-retest 數據。</li>
+<li><strong>終點臨床意義</strong>：
+<ul>
+<li>健康人一次 OGTT 的血糖 AUC 差 50 mmol·L⁻¹·120 min，換算平均血糖差約 0.42 mmol/L（約 7.5 mg/dL）[自行計算]，而且只出現在 HIIE vs HICE。</li>
+<li>HIIE vs CONT、HIIE vs MICE 的血糖 AUC 沒有顯著差異。</li>
+</ul>
+</li>
+<li><strong>就算結果是真的，臨床用處多大</strong>：HIIE 讓一次餐後胰島素 AUC 比不運動低約 23%（4,923 / 約 21,500）[自行計算]，但血糖本身沒有明確下降。對健康人的長期心血管風險影響未知。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>MCID</strong>：文內沒有預先指定。急性運動研究中 Matsuda 指數也<strong>沒有公認的 MCID</strong> [推算：無可靠依據，無法設定]。以下以「方向與 CI 精確度」分類，並把 MCID 判斷標為無法判定。</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>對比</th>
+<th>主要指標</th>
+<th style="text-align:right">點估計</th>
+<th style="text-align:right">95% CI</th>
+<th>結果分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HIIE vs CONT</td>
+<td>Matsuda</td>
+<td style="text-align:right">+2.84（約 +22%）</td>
+<td style="text-align:right">0.13–5.55</td>
+<td><strong>IMPRECISE (+)</strong>：CI 下限幾乎貼 0，相對幅度約 +1% 到 +44%</td>
+</tr>
+<tr>
+<td>HIIE vs MICE</td>
+<td>Matsuda</td>
+<td style="text-align:right">+3.03</td>
+<td style="text-align:right">0.32–5.74</td>
+<td><strong>IMPRECISE (+)</strong></td>
+</tr>
+<tr>
+<td>HIIE vs HICE（核心假說）</td>
+<td>Matsuda</td>
+<td style="text-align:right">+3.74</td>
+<td style="text-align:right">1.03–6.45</td>
+<td><strong>IMPRECISE (+)</strong>；p 值本身不可信（見 C4）</td>
+</tr>
+<tr>
+<td>HIIE vs CONT</td>
+<td>OGTT 血糖 AUC</td>
+<td style="text-align:right">約 −25 [圖讀估]</td>
+<td style="text-align:right">未報告</td>
+<td><strong>INCONCLUSIVE</strong>：未達顯著，也無法排除有意義的差異</td>
+</tr>
+<tr>
+<td>HIIE vs HICE</td>
+<td>OGTT 血糖 AUC</td>
+<td style="text-align:right">−50</td>
+<td style="text-align:right">16–116（不對稱，可疑）</td>
+<td><strong>IMPRECISE (+)</strong>，數值可靠性低</td>
+</tr>
+<tr>
+<td>HIIE vs CONT</td>
+<td>OGTT 胰島素 AUC</td>
+<td style="text-align:right">−4,923</td>
+<td style="text-align:right">355–9,491</td>
+<td><strong>IMPRECISE (+)</strong>：CI 寬達 27 倍</td>
+</tr>
+<tr>
+<td>各組間</td>
+<td>OGTT Rd</td>
+<td style="text-align:right">約 0</td>
+<td style="text-align:right">HIIE vs MICE ±8</td>
+<td>接近 <strong>NEUTRAL</strong>，但樣本小，無法正式宣稱等效</td>
+</tr>
+<tr>
+<td>MICE vs CONT</td>
+<td>Matsuda</td>
+<td style="text-align:right">−0.2</td>
+<td style="text-align:right">未報告</td>
+<td><strong>INCONCLUSIVE</strong>（作者解讀為「無效應」並據以推論，屬 p &gt; 0.05 = 無差異的謬誤）</td>
+</tr>
+</tbody>
+</table></div>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>n=10、4 組、Tukey 校正，主要 p 值落在 0.024–0.048 之間，是典型的「勉強跨過門檻」。</li>
+<li><strong>Winner's Curse 訊號</strong>：本團隊 2025 年研究（n=19）的 HIIE vs CONT Matsuda 差異是 1.6（12.4 vs 10.8）。本文 n=10 的同一對比是 2.84，<strong>約為前者的 1.8 倍</strong> [自行計算]。這符合小樣本陽性結果效果量被高估的典型型態（Type M error）。</li>
+<li>若後續研究用 2.84 作為檢定力計算依據，所需樣本數會被嚴重低估。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<ul>
+<li>文內沒有提供 Bayesian 分析，也沒有個別數據可供重算，這裡不做數值推估。</li>
+<li>定性判斷：在懷疑型先驗下（例如以本團隊 2025 年的效果 1.6 或文獻中較小的效果為中心），HIIE vs HICE 的後驗機率很可能明顯收縮 [推論]。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計問題（統計紅旗）</h4>
+<ol>
+<li><strong>p 值前後矛盾</strong>：Matsuda 的三個比較，摘要寫 P=0.048 / 0.030 / 0.005，結果段寫 0.038 / 0.024 / 0.042。</li>
+<li><strong>p 值與 CI 不相容</strong>：三個 Matsuda 比較的 95% CI 寬度完全相同（±2.71），但效果最大的 HIIE vs HICE（3.74）p 值卻是 0.042，比效果較小的 HIIE vs CONT（2.84，p=0.038）還大，數學上不可能。</li>
+<li><strong>CI 跨 0 卻宣稱顯著</strong>：肝醣氧化 HICE vs MICE 14.7 g（95% CI −0.2 to 29.2），P=0.045。</li>
+<li><strong>CI 不對稱 / 正負號錯誤</strong>：
+<ul>
+<li>血糖 AUC HIIE vs HICE：點估計 50，CI 16–116（中點 66）；</li>
+<li>Ra AUC HIIE vs MICE：3.1，CI 0.5–7；</li>
+<li>能量消耗 HIIE vs MICE：+4.7，90% CI −40.3 to 30.9（中點 −4.7）；</li>
+<li>Rox/Rd HIIE vs MICE：8.5，CI −28% to 11%。</li>
+</ul>
+</li>
+<li><strong>單位錯誤</strong>：
+<ul>
+<li>圖 2E / 2F 胰島素 AUC 軸標 μIU·mL⁻¹，文字為 pmol·L⁻¹；</li>
+<li>圖 6D 乳酸 AUC 軸標 &quot;g·50 min&quot;；</li>
+<li>文中 pmol 寫成 &quot;ρmol&quot;。</li>
+</ul>
+</li>
+<li><strong>終點更換</strong>：註冊主要終點是 iAUC，發表改用總 AUC + Matsuda，沒有交代 iAUC 結果。</li>
+<li><strong>多重比較未控制</strong>：超過 15 個指標 × 多組事後比較，沒有族系錯誤率控制，也沒有主要終點層級。</li>
+<li><strong>事後檢定選擇</strong>：單因子重複量數 ANOVA 搭配 Tukey（Tukey 原本為獨立樣本設計），重複量數的球形假設處理只寫「不需要 Greenhouse–Geisser」。</li>
+<li><strong>圖表視覺誇大</strong>：截斷 y 軸 + SEM 誤差棒；圖說聲稱的個別受試者連線在圖中不存在。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<p>本文沒有次組分析。只有 3 位女性，無法評估性別差異。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li>🚩 <strong>設計</strong>：核心比較組 HICE 不在試驗註冊內；HIIE 與 HICE 最後高強度到 OGTT 的間隔不同；缺 MIIT 組；荷爾蒙未測。</li>
+<li>🚩 <strong>統計</strong>：p 值摘要與正文不一致；p 值與 CI 數學上不相容；CI 跨 0 卻宣稱顯著；多組 CI 不對稱；單位錯誤。</li>
+<li>🚩 <strong>註冊與透明度</strong>：主要終點從 iAUC 換成 Matsuda；可能重複使用 2025 年研究的受試者或數據，沒有揭露。</li>
+<li>🚩 <strong>敘事</strong>：Discussion 寫「HIIE 乳酸累積較 HICE 少」，但圖 6D 顯示 HIIE 乳酸 AUC 較高；寫「HIIE &gt;90% 示蹤劑被氧化」，但結果是 79%。</li>
+<li>🚩 <strong>分析敏感度</strong>：MICE = CONT，代表受試者對運動的敏感化反應已被背景訓練掩蓋，整個實驗區分條件的能力存疑。</li>
+<li>🚩 <strong>外推</strong>：從 10 位健康受試者的單次 Matsuda 差異推論「運動處方應先強調工作量切換」。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>HICE 的「傷害效應」而非 HIIE 的「好處」</strong>：連續 20 分鐘高強度引發較強的反調節荷爾蒙反應並延續到 OGTT。
+<ul>
+<li>支持：HICE 運動期間血糖最高（峰值 6.2 mmol/L）、OGTT 血糖 AUC 是四組最高；本團隊 2024 年熱環境研究有同樣型態。</li>
+<li>反對：HIIE vs CONT 的 Matsuda 也顯著（但 CI 下限接近 0）。</li>
+</ul>
+</li>
+<li><strong>時間點效應</strong>：HIIE 最後高強度離 OGTT 較近，運動後早期的 GLUT4 轉位或 AMPK 訊號可能仍在高峰。
+<ul>
+<li>支持：圖 1 的時間結構；作者自己承認這一點。</li>
+<li>反對：50 分鐘恢復後血糖、胰島素都回到基線。</li>
+</ul>
+</li>
+<li><strong>胰島素分泌受抑制，而非周邊敏感度改善</strong>：Matsuda 上升主要來自胰島素較低。
+<ul>
+<li>支持：OGTT Rd 與葡萄糖清除率沒有組間差異；圖 3B 的斜率 HIIE ≈ HICE。</li>
+<li>反對：HIIE 血糖也較低（只相對 HICE）。</li>
+</ul>
+</li>
+<li><strong>隨機誤差 + Winner's Curse</strong>：n=10 下的邊緣顯著結果。
+<ul>
+<li>支持：p 值集中在 0.02–0.05；效果量約為同團隊較大樣本研究的 1.8 倍；MICE = CONT 本身就違反既有知識。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>低</strong></li>
+<li><strong>可採用的條件</strong>：作為「HIIE 與 HICE 的血糖反應可能不同」的假說產生型（hypothesis-generating）數據。可用於健康、有運動習慣者的一般運動選擇參考。</li>
+<li><strong>不建議採用的情境</strong>：據此主張「間歇模式本身是關鍵」；據此改寫糖尿病或前期糖尿病的運動處方；將 Matsuda 差異視為臨床有意義的血糖改善。</li>
+<li><strong>最需要的 3 個關鍵改進</strong>：
+<ol>
+<li>加入 MIIT 組，並讓 HICE 的高強度區塊與 HIIE 最後高強度的時間點對齊；同時測量兒茶酚胺、升糖素、皮質醇。</li>
+<li>在預先註冊的設計中，以足夠檢定力（針對 HIIE vs HICE）和預先指定的主要終點（iAUC 或 clamp）重做，並公開個別受試者數據。</li>
+<li>修正所有統計數值錯誤，並說明 HICE 組與 2025 年研究受試者及數據的關係。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：10 位健康人的單次實驗，在設計混淆與多處統計錯誤下，不足以證明「間歇模式」才是 HIIE 改善血糖的原因。</li>
+</ul>
+<hr />
+<h3>CONDITIONAL OUTPUT：效果量總表</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">介入組（HIIE）</th>
+<th style="text-align:right">對照組</th>
+<th style="text-align:right">效果量</th>
+<th style="text-align:right">95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Matsuda</td>
+<td style="text-align:right">15.5±4.3</td>
+<td style="text-align:right">CONT 12.7±4.4</td>
+<td style="text-align:right">+2.84</td>
+<td style="text-align:right">0.13–5.55</td>
+<td>不適用（連續變項）</td>
+<td>未建立</td>
+<td>IMPRECISE (+)</td>
+<td>健康人單次胰島素指數上升，臨床意義未知</td>
+</tr>
+<tr>
+<td>Matsuda</td>
+<td style="text-align:right">15.5±4.3</td>
+<td style="text-align:right">MICE 12.5±6.1</td>
+<td style="text-align:right">+3.03</td>
+<td style="text-align:right">0.32–5.74</td>
+<td>不適用</td>
+<td>未建立</td>
+<td>IMPRECISE (+)</td>
+<td>單次比較，不足以改變處方</td>
+</tr>
+<tr>
+<td>Matsuda</td>
+<td style="text-align:right">15.5±4.3</td>
+<td style="text-align:right">HICE 11.8±6.0</td>
+<td style="text-align:right">+3.74</td>
+<td style="text-align:right">1.03–6.45</td>
+<td>不適用</td>
+<td>未建立</td>
+<td>IMPRECISE (+)（p 值不可信）</td>
+<td>可能反映 HICE 變差，而非 HIIE 變好</td>
+</tr>
+<tr>
+<td>OGTT 血糖 AUC</td>
+<td style="text-align:right">約 538</td>
+<td style="text-align:right">HICE 約 584</td>
+<td style="text-align:right">−50</td>
+<td style="text-align:right">16–116（可疑）</td>
+<td>平均血糖約 −0.42 mmol/L</td>
+<td>未建立</td>
+<td>IMPRECISE (+)</td>
+<td>約 7.5 mg/dL，健康人臨床意義小</td>
+</tr>
+<tr>
+<td>OGTT 胰島素 AUC</td>
+<td style="text-align:right">約 16,500</td>
+<td style="text-align:right">CONT 約 21,500</td>
+<td style="text-align:right">−4,923</td>
+<td style="text-align:right">355–9,491</td>
+<td>約 −23%</td>
+<td>未建立</td>
+<td>IMPRECISE (+)</td>
+<td>胰島素需求較低，但血糖未明確下降</td>
+</tr>
+<tr>
+<td>OGTT Rd</td>
+<td style="text-align:right">49±13 g</td>
+<td style="text-align:right">MICE 49±9 g</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">±8</td>
+<td>—</td>
+<td>—</td>
+<td>接近 NEUTRAL（樣本小）</td>
+<td>葡萄糖處置量沒有差異，不支持周邊攝取增加</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://clinicaltrials.gov/study/NCT04846751">ClinicalTrials.gov NCT04846751（GLYEXER）</a></li>
+<li>PubMed：Mora-Rodriguez R, et al. <em>Med Sci Sports Exerc</em> 2025 <a href="https://doi.org/10.1249/MSS.0000000000003625">DOI</a>；<em>Am J Physiol Endocrinol Metab</em> 2024 <a href="https://doi.org/10.1152/ajpendo.00312.2023">DOI</a>；Moreno-Cabañas A, et al. <em>J Appl Physiol</em> 2025 <a href="https://doi.org/10.1152/japplphysiol.00501.2024">DOI</a>；Mora-Gonzalez D, et al. <em>Scand J Med Sci Sports</em> 2024 <a href="https://doi.org/10.1111/sms.14574">DOI</a>；Alvarez-Jimenez L, et al. <em>J Clin Endocrinol Metab</em> 2024 <a href="https://doi.org/10.1210/clinem/dgad477">DOI</a></li>
+<li><a href="https://acsm.org/education-resources/journals/medicine-science-in-sports-exercise/">ACSM – Medicine &amp; Science in Sports &amp; Exercise</a></li>
+<li><a href="https://www.wolterskluwer.com/en/solutions/ovid/medicine--science-in-sports--exercise-586">Wolters Kluwer – MSSE journal information</a></li>
+<li><a href="https://www.mindbodygreen.com/articles/why-harder-workouts-may-not-be-best-for-blood-sugar">mindbodygreen 大眾報導（非專業意見）</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-06 18:03 CST</footer>
+</main>
+</body>
+</html>
