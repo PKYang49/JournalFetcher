@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modeling Marathon Performance on the Basis of Course and Weather: Evidence from the World Marathon Majors.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W51.html">← 回到 2026-W51 週報</a></nav>
+<main>
+<h1>Modeling Marathon Performance on the Basis of Course and Weather: Evidence from the World Marathon Majors.</h1>
+<h1>批判性評讀：Modeling Marathon Performance on the Basis of Course and Weather: Evidence from the World Marathon Majors</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Modeling Marathon Performance on the Basis of Course and Weather: Evidence from the World Marathon Majors</li>
+<li><strong>期刊 / 年份</strong>：<em>Journal of Applied Physiology</em>，2026（Articles in Press，APS ReView 審稿版 PDF）</li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1152/japplphysiol.90261.2026">10.1152/japplphysiol.90261.2026</a>；PMID 43142750</li>
+<li><strong>文章類型（路由判斷）</strong>：觀察性研究，屬於<strong>生態型的總體資料分析</strong>。分析單位是「賽事年度 × 性別」，資料是公開成績，作者自稱為 natural experiment。這不是 RCT，也不是個人層級的世代研究。以 SKILL-A 主流程、觀察性子模組與因果推論附錄評讀。</li>
+<li><strong>適用性說明</strong>：本文研究的是菁英運動表現，不是病人的臨床結果，因此沒有既定的 MCID。下文 C1 改用「實務上有意義的時間差」δ 作為門檻，並標示為 [推算]。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Benedikt Meixner，任職 University of the Bundeswehr Munich 運動科學研究所，同時隸屬 Würzburg 大學 [文內]。</li>
+<li><strong>共同作者</strong>：Billy Sperlich，Würzburg 大學 Integrative and Experimental Training Science（INTEX）的正教授，也是專書《Marathon Running: Physiology, Psychology, Nutrition and Training Aspects》的共同主編 [外部: Springer / web search]。</li>
+<li><strong>團隊過往研究</strong> [外部: web search / PubMed]：
+<ul>
+<li>Meixner、Joyner、Sperlich 於 2025 年在 <em>J Appl Physiol</em> 發表 durability、fatigability、repeatability、resilience 定義的 viewpoint（139:1703–1709），以及後續的 Last Word。</li>
+<li>Meixner 有 Zone 2 強度邊界個體差異研究（2025），以及多篇衝刺與乳酸研究。</li>
+<li>在 PubMed 以 <code>Meixner B[Author] marathon</code> 檢索，只找到本文。可見此團隊是首次以大型賽事資料做天氣與路線建模，屬於<strong>從運動生理與訓練學跨足比賽環境流行病學</strong>，並非這個子領域的核心研究者。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：作者先前的 durability viewpoint 強調「表現是多因素系統」，與本文「course–weather–era system」的敘事框架高度一致 [推論]。這不構成利益衝突，但結論措辭偏向系統觀，可能高估模型對「系統」的解釋力（見 B1）。</li>
+<li><strong>利益揭露 / 經費</strong>：markdown 未保留 funding 與 COI 段落 [限制：markdown 未保留]。文內揭露曾使用 OpenAI GPT-5.4 mini 與 Anthropic Claude Opus 5 協助資料擷取、處理、統計分析程式碼與語言潤飾 [文內 Acknowledgements]。AI 參與統計程式撰寫，但未見程式碼公開聲明，可重現性因此更依賴補充資料與程式碼釋出。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>投稿日期</strong>：ReView 封面標示「Submitted on 09-16-2026」[文內封面]；可能是最終修訂版的提交日，無法確認是否為初次投稿日。</li>
+<li><strong>線上發表</strong>：2026-12-05 [外部: PubMed]。投稿到線上發表約 <strong>80 天</strong> [自行計算]。Accepted date 未保留 [markdown 未保留]。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。投稿日定義不明，無法判斷審查速度屬於快或慢。</li>
+<li><strong>期刊屬性</strong>：IF 約 2.8（2025，第三方彙整，非 Clarivate 原始數據）[外部: SciJournal]；Web of Science Physiology 類別 Q1（21/89，年份未標）[外部: LetPub]；APS 旗下期刊，採 hybrid OA。</li>
+<li><strong>邀稿或投稿</strong>：標示為 Research Article，無邀稿跡象 [文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：Joyner（1991）的生理模型（VO₂max、分率利用率、running economy）推估 1:58 理論可行；大型馬拉松資料顯示熱負荷升高時成績呈非線性變差（El Helou 2012、Ely 2007/2008、Mantzios 2022）；Breaking2 與 INEOS 1:59 的場地選擇顯示彎道與起伏會影響能量成本；2017 年後 advanced footwear technology（AFT）等改變使菁英成績整體進步。</li>
+<li><strong>知識缺口</strong>：缺少同時納入路線幾何、比賽日天氣與「2017 年後時期」的整合模型，也缺少跨性別、跨結果深度（冠軍到前十）的穩健度檢驗。</li>
+<li><strong>研究問題</strong>：在六大滿貫賽中，天氣、路線特徵與 2017 年後時期是否各自獨立地與前段菁英成績相關？熱負荷是否存在內部最佳點（interior optimum）？這些關聯在不同結果定義與不同性別之間是否一致？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO（觀察性對應）</strong></p>
+<ul>
+<li><strong>P</strong>：六大滿貫賽（Berlin、Boston、Chicago、London、New York、Tokyo）標準路線年度的男女前十名。排除 London 2020 與 Tokyo 2007/2008 女子組（無菁英陣容）。最終 244 筆觀察、123 個年度；其中 228 筆、115 個年度有完整資料進入模型。</li>
+<li><strong>E（暴露）</strong>：
+<ul>
+<li>WBGT proxy，由 Kakamu 公式以氣溫與相對濕度估算，不含黑球溫度與風速。</li>
+<li>沿路線投影的順逆風分量。</li>
+<li>累積降雨量（mm）。</li>
+<li>短波輻射。</li>
+<li>路線特徵：總爬升、路線複雜度指數、是否為點對點路線。</li>
+<li>2017 年後時期指標（0/1）與日曆時間平滑項。</li>
+</ul>
+</li>
+<li><strong>C</strong>：同一模型內不同暴露值之間的比較；作圖時以參考條件為零點。</li>
+<li><strong>O</strong>：冠軍時間、前三平均、前五平均、前十平均（秒）。主要結果為前三平均，冠軍時間為關鍵次要結果。</li>
+</ul>
+<p><strong>設計細節</strong></p>
+<ul>
+<li><strong>模型</strong>：GAM，平滑項為 cubic B-spline（4 df），懲罰參數只從 {0.01, 0.1, 1, 10} 四個值中選擇；熱負荷與日曆時間用平滑項，其他變項為線性項。</li>
+<li><strong>推論</strong>：以賽事年度為 cluster 的 cluster-robust SE。</li>
+<li><strong>驗證</strong>：以賽事年度分組的 5-fold grouped CV；holdout 取每個賽事的第一、中間、最後一屆（18 屆、35 筆觀察）。</li>
+<li><strong>敏感度分析</strong>：分性別模型；sex × WBGT 與 sex × precipitation 交互作用；以個人前十名成績加上 athlete fixed effects 的 within-athlete 模型（1,659 筆觀察、453 名選手）；leave-one-race-out。</li>
+<li><strong>天氣取樣</strong>：在路線上取 5 點，時間區間從當地起跑時間積分到冠軍完賽時間，男女分開計算。</li>
+<li><strong>研究期間</strong>：正文沒有寫明。Figure 1 的 x 軸約為 2006–2026 [圖判讀]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p>本文是單一迴歸框架，沒有「組別」。下表的兩欄改為兩種結果定義：冠軍時間與前十平均。最右兩欄填效果量（95% CI）與 p 值。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">冠軍時間</th>
+<th style="text-align:right">前十平均</th>
+<th style="text-align:right">效果量（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>WBGT 最佳點</strong>：模型預測成績最快的熱負荷</td>
+<td style="text-align:right"><strong>13.6 °C</strong>（graphical abstract）</td>
+<td style="text-align:right"><strong>12.8 °C</strong></td>
+<td style="text-align:right">四種結果介於 12.8–13.6 °C；最佳點本身的 CI 未報告</td>
+<td style="text-align:right">未報告</td>
+<td>對應氣溫約 11 °C、RH 60% [自行計算]，不是真實黑球 WBGT</td>
+</tr>
+<tr>
+<td><strong>炎熱懲罰</strong>（Berlin 2025 男子組，WBGT 24.2 °C）相對最佳點</td>
+<td style="text-align:right">325–338 s（四種結果）</td>
+<td style="text-align:right">同左</td>
+<td style="text-align:right">圖 2A 帶寬約 250–430 s [圖判讀]</td>
+<td style="text-align:right">未報告</td>
+<td>炎熱可讓成績慢 5 分鐘以上，是效果最大的單一因子</td>
+</tr>
+<tr>
+<td><strong>寒冷懲罰</strong>（Tokyo 2014，WBGT 7.8 °C）</td>
+<td style="text-align:right">87–126 s（四種結果）</td>
+<td style="text-align:right">同左</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>冷側懲罰約為熱側的三分之一；within-athlete 模型的冷側更平</td>
+</tr>
+<tr>
+<td><strong>順逆風</strong>：路線方向分量</td>
+<td style="text-align:right">每 1 m/s 約 <strong>32–36 s</strong></td>
+<td style="text-align:right">同左</td>
+<td style="text-align:right">圖 2B 冠軍斜率約 16–48 s/(m/s) [圖判讀]</td>
+<td style="text-align:right">未報告</td>
+<td>只有點對點路線（Boston）的實際暴露量大</td>
+</tr>
+<tr>
+<td><strong>Boston 2018 逆風 6.4 m/s</strong></td>
+<td style="text-align:right">懲罰 204–232 s</td>
+<td style="text-align:right">同左</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>超出圖 2B 的 1–99 百分位範圍，屬外插</td>
+</tr>
+<tr>
+<td><strong>降雨</strong>：起跑到冠軍完賽的累積雨量</td>
+<td style="text-align:right"><strong>79 s/mm</strong></td>
+<td style="text-align:right"><strong>105 s/mm</strong></td>
+<td style="text-align:right">圖 2C 約冠軍 45–112、前十 70–137 s/mm [圖判讀]</td>
+<td style="text-align:right">未報告</td>
+<td>78% 賽事無雨；95 百分位僅 1.02 mm，線性斜率靠少數濕賽事支撐</td>
+</tr>
+<tr>
+<td><strong>短波輻射</strong></td>
+<td style="text-align:right">斜率略負</td>
+<td style="text-align:right">斜率略正</td>
+<td style="text-align:right">圖 2D 兩端 CI 跨越 0 [圖判讀]</td>
+<td style="text-align:right">未報告</td>
+<td>方向不一致，無法判讀</td>
+</tr>
+<tr>
+<td><strong>2017 年後時期</strong></td>
+<td style="text-align:right">33–79 s（四種結果）</td>
+<td style="text-align:right">前十 −33 s；within-athlete −49 s</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>低於文獻中 AFT 約 1–2% 的估計，可能被日曆時間平滑項吸收</td>
+</tr>
+<tr>
+<td><strong>Boston 路線效果</strong>（僅路線，相對最快路線）</td>
+<td style="text-align:right"><strong>＋279 s</strong>（4:39）</td>
+<td style="text-align:right"><strong>＋146 s</strong>（2:26）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>加深結果定義後縮小約一半</td>
+</tr>
+<tr>
+<td><strong>New York 路線效果</strong></td>
+<td style="text-align:right"><strong>＋280 s</strong>（4:40）</td>
+<td style="text-align:right"><strong>＋191 s</strong>（3:11）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>與 Boston 同為最慢兩站</td>
+</tr>
+<tr>
+<td><strong>Berlin vs London</strong>（冠軍、路線估計）</td>
+<td style="text-align:right">London 慢 67 s</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right"><strong>67 s（21–113）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>唯一報告 CI 的路線對比</td>
+</tr>
+<tr>
+<td><strong>sex × precipitation 交互作用</strong></td>
+<td style="text-align:right">RMSE 改善 4.3–5.4 s</td>
+<td style="text-align:right">同左</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>相對 RMSE 約 130–140 s，改善 &lt;4%</td>
+</tr>
+<tr>
+<td><strong>模型表現</strong>（grouped CV）</td>
+<td style="text-align:right">R² 0.929、RMSE 141.3 s</td>
+<td style="text-align:right">R² 0.939、RMSE 141.1 s</td>
+<td style="text-align:right">holdout R² 0.919–0.933</td>
+<td style="text-align:right">—</td>
+<td>高 R² 大部分來自性別差異（見 C4）</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充說明：</p>
+<ul>
+<li><strong>Figure 1</strong> [圖判讀]：Boston 2018 男女都是極端離群值（男子約 2:16、女子約 2:40）。這一屆同時具備寒冷、逆風與降雨三項極端條件，對三個係數都具有高影響力（leverage）。</li>
+<li><strong>Figure 1 圖例</strong>多了一類灰色的「Olympic」點（約 2008、2012、2016、2021、2024），但 Methods 與 Results 完全沒有提到奧運馬拉松是否進入模型，這是明顯的資料範圍不一致。</li>
+<li><strong>Figure 3 within-athlete 欄</strong>：Chicago 比 Berlin 慢 1:57；但在路線特徵模型中兩站只差 0:05。兩種估計量對同一對場地的差距相差將近 2 分鐘，代表路線特徵變項無法捕捉場地的真實差異。</li>
+<li><strong>熱懲罰與時期效果的比較</strong>：「熱懲罰是 2017 年後效果的 4–10 倍」的計算正確（325/79 ≈ 4.1；338/33 ≈ 10.2）[自行計算]。但兩者的比較基準不同：前者是極端單一賽事相對最佳點，後者是平均步階效果，見 B4。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：比賽日天氣（尤其 WBGT）是最一致的訊號；Boston 與 New York 明顯較慢；其餘四站的排序無法分辨；女性的降雨懲罰較大；官方成績應放在路線、天氣與時代的脈絡下解讀。</li>
+<li><strong>與文獻比較</strong>：熱懲罰方向與 Ely、El Helou、Mantzios 一致；與 Berlin 最佳氣候分析（Scheer 2021）一致；Maffetone 2017 也發現天氣影響大於路線，但作者未直接比較本文與該研究的差異。</li>
+<li><strong>作者自述限制</strong> [文內]：
+<ol>
+<li>觀察性設計，無法得出因果。</li>
+<li>預測變項彼此共線，或與賽事聲望、陣容強度共同變化。</li>
+<li>樣本有限，交互作用與輻射效果需謹慎解讀。</li>
+<li>再分析資料無法反映微氣候；WBGT proxy 不含黑球溫度與風。</li>
+<li>陣容強度、鞋款、營養、配速與破風品質都未測量。</li>
+<li>2017 年後指標是複合時期效果。</li>
+<li>只能外推到六大滿貫賽。</li>
+<li>within-athlete 樣本只包含反覆參賽者，有選擇偏差。</li>
+</ol>
+</li>
+<li><strong>評估</strong>：限制列得相當完整，但避重就輕之處有三：
+<ul>
+<li>沒有指出 Boston 與 NYC 是<strong>傳統上不設配速員的冠軍戰型賽事</strong>。「路線較慢」可能主要反映比賽戰術，而不是爬升。</li>
+<li>沒有討論極端天氣下菁英大量棄賽，造成「前十名組成改變」的選擇效應。</li>
+<li>沒有討論 R² 被性別灌高。</li>
+<li>另外，摘要以「the two higher-ascent courses」描述 Boston 與 NYC，把場地差異歸因到爬升，超出資料可辨識的範圍。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p>[無法取得]：以 PubMed（作者與主題檢索）及網路搜尋，均未發現針對本文的同期 editorial 或 commentary。本文線上發表約一週，可能尚無評論。沒有 DOI 可下載全文。</p>
+<h3>8. 實務建議（運動醫學與賽事醫療情境）</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>解讀菁英馬拉松成績與紀錄時，把比賽日 WBGT（proxy 約 &gt;18 °C）視為可能造成「分鐘級」落差的脈絡因子。</li>
+<li>賽事醫療團隊可把「WBGT proxy 偏離約 13 °C 越多，菁英表現越差」當作背景知識，但<strong>不能</strong>當作安全閾值。本文的結果是成績，不是熱傷害。</li>
+</ul>
+</li>
+<li><strong>不建議套用的情境</strong>：
+<ul>
+<li>以本文的「秒數懲罰」校正個別選手或業餘跑者的成績。</li>
+<li>以路線係數宣稱某一站「因爬升」較慢。</li>
+<li>用女性降雨懲罰做性別化的訓練或醫療建議。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>比較不同屆的紀錄時，至少同時報告 WBGT proxy、累積雨量與點對點路線的順逆風。</li>
+<li>對 Boston 與 NYC 的成績，應把無配速員、戰術化的比賽形態一併納入解讀，不要只看路線。</li>
+<li>熱負荷與成績的關係不等於熱疾病風險，醫療決策仍應依實測 WBGT 與既有熱疾病指引。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>WBGT 熱懲罰：<strong>中</strong>。方向與多項獨立資料一致、效果量大，但用的是 proxy 且仍有混淆。</li>
+<li>順逆風與降雨：<strong>弱到中</strong>。物理上合理，但依賴少數極端賽事。</li>
+<li>路線效果與性別降雨交互作用：<strong>弱</strong>。只有 6 個場地，無法分辨路線與賽事形態；交互作用也沒有報告 CI。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數與 power</strong>：沒有事前樣本數估算；以現有可得資料為準。228 筆觀察對應 115 個 cluster，對主效果尚可。但濕賽事只有 51 筆，且大多 &lt;1 mm，對降雨斜率與 sex × precipitation 的資訊量很低。</li>
+<li><strong>觀察數不一致</strong>：正文說 244 筆、123 屆中「其餘對應未舉行的屆次」，所以剩 228 筆、115 屆。既然未舉行，就不應計入 123 屆，計數邏輯不清；而且 New &amp; Noteworthy 寫的是 115 屆 [文內]。</li>
+<li><strong>平滑設定</strong>：4 df cubic B-spline 在約 8–24 °C 的範圍內幾乎只能擬合出接近拋物線的形狀。圖 2A 的五條曲線確實都近似二次曲線 [圖判讀]。所謂「內部最佳點」有一部分是函數形式本身的產物。驗證最佳點需要更有彈性的基底，或分段線性的敏感度分析。</li>
+<li><strong>時期效果的可辨識性</strong>：模型同時放入日曆時間平滑項與 2017 年步階變項。兩者高度共線，步階係數的大小取決於平滑項吸收了多少長期趨勢；33–79 s 的範圍很寬，也印證了這種不穩定。</li>
+<li><strong>不確定性的呈現</strong>：正文只有 Berlin vs London 一個對比報告了 95% CI，各預測變項的係數、CI、p 值都放在補充表 S1–S9，markdown 無法取得 [限制]。</li>
+<li><strong>缺失資料</strong>：主要模型只剩完整資料，被排除的部分沒有說明是否與天氣有關。極端天氣下棄賽造成的前十名缺額如何處理，也未說明。</li>
+<li><strong>天氣時間窗</strong>：所有結果都積分到「冠軍完賽時間」為止。前十名的後段選手所經歷的天氣時間較長；在天氣急遽變化的賽事中會造成暴露誤分類，影響輕微。</li>
+<li><strong>研究期間未寫明</strong>；Figure 1 出現未說明的 Olympic 資料點。</li>
+</ul>
+<h4>觀察性研究的混淆控制</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>本文使用</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多變量迴歸（GAM）</td>
+<td>是</td>
+<td>主要的混淆因子（陣容強度、配速員、獎金、紀錄獎金、選手生涯階段）都<strong>沒有測量</strong></td>
+</tr>
+<tr>
+<td>Propensity score / IV</td>
+<td>否</td>
+<td>天氣接近「準隨機」暴露（選手報名時無法預知天氣），本身就近似一種工具變數情境，是本文最大的設計優勢</td>
+</tr>
+<tr>
+<td>Fixed effects（within-athlete）</td>
+<td>是（敏感度分析）</td>
+<td>可消除選手之間的能力差異，但無法消除「選手挑選哪一場、何時狀態最好」的選擇</td>
+</tr>
+</tbody>
+</table></div>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>假說是否預先設定</strong>：三個假說寫在 Introduction 末段，預測變項「a priori 指定」，也沒有使用 stepwise 選模 [文內 Methods]。但沒有註冊或事先公開的分析計畫；交互作用的選擇（性別 × WBGT、性別 × 降雨）屬於事後挑選的可能性無法排除。</li>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>熱負荷增加會讓乾熱散失減少、蒸發需求上升，心血管漂移，可持續的配速下降。這與 Periard 2021、Nybo 2014 的生理機轉一致 [文內 Discussion]。</li>
+<li>逆風增加空氣阻力，Pugh 1971 與 Davies 1980 有量化數據。</li>
+<li>降雨在寒冷時增加濕冷熱損失，也可能透過抓地力與戰術影響成績。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>從「Boston 與 NYC 較慢」跳到「higher-ascent courses」（摘要）。只有 6 個場地，路線特徵與場地身份幾乎完全共線，任何場地層級的差異都可能被歸因到爬升（見 B3）。</li>
+<li>從「sex × precipitation 讓 RMSE 改善 4–5 s」跳到「precipitation was associated with larger performance losses in women」並寫進摘要。沒有交互作用的 CI，改善量不到 RMSE 的 4%。</li>
+<li>結論說 2017 年後的「innovation」context 與表現相關，把複合時期變項重新賦予「創新」意涵；Methods 原本只定義為「period」。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性（轉譯距離）</h4>
+<ol>
+<li><strong>一般業餘跑者</strong>：外推距離<strong>遠</strong>。業餘跑者的配速較慢、暴露時間較長、熱累積不同，熱懲罰形狀已知會隨能力改變（Ely 2008）。</li>
+<li><strong>菁英女性</strong>：外推距離<strong>中</strong>。前十名的深度在不同場地與年代差異大（Figure 1 女子成績離散度較大）。</li>
+<li><strong>非六大滿貫的菁英賽或錦標賽</strong>：外推距離<strong>中到遠</strong>。錦標賽沒有配速員、戰術化，正是本文最無法分辨的那一類情境。</li>
+<li><strong>醫學用途（熱傷害風險）</strong>：外推距離<strong>遠</strong>。本文的結果是完賽時間，與熱疾病無關。</li>
+</ol>
+<h4>B3. 研究設計與偏差</h4>
+<p><strong>1. 路線效果與賽事形態完全混淆，偏差方向是誇大「爬升」效果</strong></p>
+<p>六個場地放進三個路線變項，再加上 course-version，幾乎等於場地的固定效果。Boston 與 NYC 同時具備以下特徵：</p>
+<ul>
+<li>傳統上不設配速員、比賽偏戰術化。</li>
+<li>點對點或跨區路線，Boston 不符合世界紀錄認證條件。</li>
+<li>獎金結構與陣容不同，NYC 的賽季時間點也不同。</li>
+</ul>
+<p>文內只泛稱「field-selection effects」，從未提到配速員。Figure 3 的 within-athlete 欄（場地 indicator）與路線特徵模型的排序明顯不同（Chicago：1:57 vs 0:05），說明路線特徵無法唯一對應場地效果。</p>
+<p><strong>2. 極端天氣下前十名組成改變，偏差方向是誇大天氣懲罰，尤其是降雨與女性</strong></p>
+<p>這是一種選擇性樣本。Boston 2018 女子菁英約 56%（9/16）未完賽，第二名是當時尋求奧運選拔標準 2:38 的業餘出身選手 [外部: LetsRun]。前十平均在這種賽事中量到的是「陣容組成崩解」，而不是同一群選手的能力被降多少。</p>
+<p>這一屆同時是：</p>
+<ul>
+<li>雨量最高的賽事之一；</li>
+<li>逆風最強的賽事（6.4 m/s）；</li>
+<li>最冷的賽事之一。</li>
+</ul>
+<p>它對降雨斜率、逆風斜率、冷側曲線與 sex × precipitation 交互作用都具有高槓桿。作者只做了 leave-one-<em>venue</em>-out，沒有做 leave-one-<em>edition</em>-out 或影響點診斷。</p>
+<p><strong>3. 時期效果與長期趨勢共線，偏差方向是時期效果被低估或不穩定</strong></p>
+<p>日曆時間平滑項同時擬合長期趨勢，2017 步階只能捕捉殘餘的斷點。33–79 s 小於多數 AFT 文獻的估計，不能解讀為「鞋款只值 30–80 秒」。</p>
+<p><strong>4. 暴露測量誤差，偏差方向是係數衰減，但最佳點位置也可能偏移</strong></p>
+<ul>
+<li>WBGT proxy 依 Kakamu／澳洲氣象局公式，假設中等日照、不含風。</li>
+<li>再分析資料的網格解析度約 0.25°，無法反映都市峽谷與遮蔭。</li>
+<li>冷而晴朗與溫暖多雲時的 proxy 誤差方向不同，可能讓「13 °C 最佳點」與其他文獻中實測 WBGT 的最佳範圍（約 5–10 °C 或 7.5–15 °C）無法直接對照。</li>
+</ul>
+<p><strong>對照組適當性與 crossover</strong>：不適用（非介入研究）。</p>
+<p><strong>Target trial 思維</strong>（[參考：觀察性研究因果推論框架]，未讀取外部檔案，依一般方法學原則）：</p>
+<ul>
+<li>理想試驗是把同一組菁英陣容隨機分派到不同天氣下比賽，天氣暴露接近這個情境（可交換性較好）。</li>
+<li>「路線」與「時期」則無法對應任何可模擬的試驗：場地不是隨機分派，選手挑選場地，場地也挑選選手。</li>
+<li><strong>Positivity</strong>：低溫區（WBGT &lt;10 °C）與大雨區的資料很稀少，大雨區幾乎只有個位數賽事；曲線兩端主要靠函數形式外插。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>結果變項是官方完賽時間</strong>，測量信度高，這是優點。但冠軍時間包含戰術性慢配速：無配速員的賽事前段常故意放慢，等最後 10 km 才決勝。因此時間不等於能力。</li>
+<li><strong>四種結果定義是巢狀累積平均</strong>（冠軍包含在前三、前五、前十之中），作者也承認 [文內]。「四種定義結果一致」有一部分是重疊造成的必然，不能當作獨立的穩健證據。</li>
+<li><strong>「熱懲罰是時期效果的 4–10 倍」的比較不對等</strong>：前者是最極端一屆相對最佳點的差距，後者是平均步階效果；改用「典型的 IQR 天氣變化」比較才公平。</li>
+<li><strong>就算關聯是真的，實務用處</strong>：熱懲罰的量級（5 分鐘以上）足以影響紀錄解讀與賽事時程規劃（例如提早起跑）。逆風與降雨在環狀路線上的平均暴露很小（Berlin 中位數 0.03 m/s），對多數賽事的實務影響有限。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（改編的 CI + 實務門檻框架）</h4>
+<p><strong>門檻設定</strong>：δ = 60 s [推算]。依據：約為 2:05 的 0.8%，接近 AFT 時期效果與菁英頒獎台名次間距的量級。本文不是臨床試驗；以下 CI 多半是從圖 2 目測，屬近似值。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>相對 δ = 60 s 的位置</th>
+<th>分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WBGT 24 °C 相對最佳點（冠軍）</td>
+<td>約 +330 s</td>
+<td>約 250–430 s [圖判讀]</td>
+<td>CI 完全超過 δ</td>
+<td><strong>POSITIVE</strong>（關聯層級）</td>
+<td>炎熱造成分鐘級落差，可信度最高</td>
+</tr>
+<tr>
+<td>WBGT 8 °C 相對最佳點（冠軍）</td>
+<td>約 +125 s</td>
+<td>約 60–180 s [圖判讀]</td>
+<td>下界接近 δ；within-athlete 只有約 30 s</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>冷側懲罰的存在與大小都不確定</td>
+</tr>
+<tr>
+<td>降雨每 1 mm（冠軍）</td>
+<td>79 s</td>
+<td>約 45–112 s [圖判讀]</td>
+<td>跨越 δ</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>依賴少數濕賽事</td>
+</tr>
+<tr>
+<td>逆風每 1 m/s</td>
+<td>32–36 s</td>
+<td>約 16–48 s [圖判讀]</td>
+<td>每 1 m/s 低於 δ；≥2–3 m/s 才超過</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>只有點對點路線才有實質暴露</td>
+</tr>
+<tr>
+<td>短波輻射（最大範圍）</td>
+<td>−20 到 +42 s</td>
+<td>兩端都跨越 0 與 ±δ [圖判讀]</td>
+<td>跨越 null 與 δ</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>無法判讀</td>
+</tr>
+<tr>
+<td>2017 年後時期</td>
+<td>−33 到 −79 s</td>
+<td>未報告</td>
+<td>無法定位</td>
+<td>無法分類</td>
+<td>與日曆時間平滑項共線</td>
+</tr>
+<tr>
+<td>Berlin vs London（冠軍、路線）</td>
+<td>67 s</td>
+<td>21–113 s</td>
+<td>跨越 δ</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>排序不穩定，不宜宣稱</td>
+</tr>
+<tr>
+<td>sex × precipitation</td>
+<td>RMSE −4.3 到 −5.4 s</td>
+<td>未報告</td>
+<td>無法定位</td>
+<td>無法分類</td>
+<td>是摘要層級的主張，但缺少推論依據</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>統計謬誤檢查</strong>：本文沒有使用 p 值，也沒有用 post-hoc power。但有另一個問題：以「RMSE 改善幾秒」作為交互作用存在的證據，只是預測量的改善，不是效果量估計。作者在 Discussion 也承認「improved prediction supports heterogeneity, not mechanism」[文內]。</p>
+<h4>C2. 低檢定力與 Winner's Curse</h4>
+<ul>
+<li><strong>sex × precipitation</strong> 的資訊實際來自約 51 筆濕觀察，而且集中在少數極端賽事，符合「低資訊量情境下挑出的顯著訊號」，效果量很可能被高估（Type M error）。</li>
+<li>另外，「sex × WBGT 無改善、sex × precipitation 有改善」兩者擇一報告，也構成隱性的多重比較。</li>
+</ul>
+<h4>C3. Bayesian 補充分析</h4>
+<p>本文沒有接近 0.05 的 p 值可以爭議，資料也不是試驗格式，因此不執行。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<p><strong>1. R² 0.93 是誇大的表現指標</strong></p>
+<p>混合性別模型的結果變項包含男女約 13–15 分鐘的差距（Figure 1：男約 2:03–2:12、女約 2:15–2:30）[圖判讀]，光是性別就能解釋大部分變異。RMSE 約 130–140 s，與天氣效果量同一量級。應報告：</p>
+<ul>
+<li>分性別的 R²；</li>
+<li>相對「性別 + 場地 + 時間」基準模型的增量 R² 或 RMSE。</li>
+</ul>
+<p>另外，作者用「discrimination」描述連續結果的模型表現，用詞不當。</p>
+<p><strong>2. 外插</strong></p>
+<ul>
+<li>降雨曲線畫到 5.4 mm，但 95 百分位只有 1.02 mm。</li>
+<li>Boston 2018 逆風（6.4 m/s）與 Boston 2011 順風（4.9 m/s）都超出圖 2B 繪製範圍，作者卻直接以線性係數換算懲罰秒數。</li>
+</ul>
+<p><strong>3. 缺少的檢查</strong></p>
+<ul>
+<li>影響點診斷（Cook's distance 或 leave-one-edition-out）。</li>
+<li>WBGT 曲線改用分段線性或更高 df 的敏感度分析。</li>
+<li>剔除 Boston 與 NYC 後的天氣係數。</li>
+<li>以賽事年度為單位的 bootstrap，用來呈現最佳點的 CI。</li>
+</ul>
+<p><strong>4. 懲罰參數只有 4 個格點，且以 CV 選擇</strong>；再搭配 cluster-robust SE，懲罰後估計式的 CI 覆蓋率不保證正確。</p>
+<p><strong>5. 資料與報告一致性</strong></p>
+<ul>
+<li>研究期間未寫明。</li>
+<li>Olympic 資料點來源不明。</li>
+<li>123/115 屆的計數不清。</li>
+<li>大部分係數只在補充表。</li>
+</ul>
+<p><strong>6. 多重檢定</strong>：4 種結果 × 約 8 個預測變項 × 3 種模型版本（混合、分性別、within-athlete），只有部分結果有 CI，敘述時存在選擇性強調的風險。</p>
+<h3>D. 次組分析評估（性別交互作用）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>標準</th>
+<th>sex × precipitation</th>
+<th>sex × WBGT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 有交互作用的檢定或 CI？</td>
+<td>只有 RMSE 改善，<strong>沒有交互作用係數的 CI</strong></td>
+<td>同左，結果為「無改善」</td>
+</tr>
+<tr>
+<td>2. 方向與其他研究一致？</td>
+<td>文獻很少；Boston 2018 敘事反而是「女性棄賽率較低」[外部: Irish Times]</td>
+<td>文獻顯示熱懲罰的性別差異不一致</td>
+</tr>
+<tr>
+<td>3. 預先設定且有預期方向？</td>
+<td>有預先挑選，但<strong>沒有指定方向</strong></td>
+<td>同左</td>
+</tr>
+<tr>
+<td>4. 生物機轉合理？</td>
+<td>作者自承機轉未明，列出多項假說 [文內]</td>
+<td>體型與表面積比等機轉可討論，但作者也承認會互相干擾</td>
+</tr>
+<tr>
+<td>5. 來自 within-study 比較？</td>
+<td>是（同場男女）</td>
+<td>是</td>
+</tr>
+<tr>
+<td><strong>可信度</strong></td>
+<td><strong>低到推測性</strong>：可能是陣容深度效應（女子前十較淺，極端天氣下組成崩解），而非生理差異</td>
+<td><strong>推測性</strong>，作者的處理已相當謹慎</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ol>
+<li><strong>設計</strong>：路線效果與「無配速員、點對點、獎金」等賽事形態完全混淆，摘要卻歸因於爬升。</li>
+<li><strong>設計</strong>：極端天氣下菁英棄賽，前十名組成改變，結果量到的是陣容崩解，不全是能力衰退（Boston 2018）。</li>
+<li><strong>統計</strong>：R² 0.93 被性別差異灌高，沒有基準模型比較。</li>
+<li><strong>統計</strong>：正文幾乎沒有係數的 CI；摘要層級的性別交互作用只以 RMSE 改善 4–5 s 支撐。</li>
+<li><strong>統計</strong>：日曆時間平滑項與 2017 步階共線，時期效果不可辨識。</li>
+<li><strong>統計</strong>：降雨與逆風的換算秒數外插到資料稀少或超出繪圖範圍的區域。</li>
+<li><strong>統計</strong>：4 df 樣條加上 4 點懲罰格，「內部最佳點」有一部分是函數形式的產物；最佳點本身沒有 CI。</li>
+<li><strong>資料</strong>：Figure 1 出現 Methods 未提的 Olympic 點；研究期間未寫明；123/115 屆的計數邏輯不清。</li>
+<li><strong>測量</strong>：WBGT 是不含輻射與風的 proxy，13 °C 不能直接對照其他研究中實測的 WBGT 閾值。</li>
+<li><strong>敘事</strong>：「4–10 倍」比較的是極端值與平均步階，比較不對等。</li>
+<li><strong>透明度</strong>：AI 協助撰寫統計程式碼，但未見程式碼公開聲明。</li>
+</ol>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>「慢的路線」其實是「慢的比賽形態」</strong>
+<ul>
+<li>支持：Boston 與 NYC 正是兩個傳統不設配速員的賽事；within-athlete 的場地排序與路線模型不一致；路線效果在前十平均縮小（戰術慢跑主要壓低冠軍時間）。</li>
+<li>反對：Boston 的實際起伏確實很大，Breaking2 / INEOS 的建模也支持起伏有成本。</li>
+</ul>
+</li>
+<li><strong>降雨懲罰與女性交互作用主要由 Boston 2018 單一屆驅動</strong>
+<ul>
+<li>支持：該屆同時具備極冷、強逆風與大雨，菁英大量棄賽，女子組成崩解；濕賽事中位雨量只有 0.41 mm。</li>
+<li>反對：作者聲稱各結果定義的方向一致，within-athlete 模型也保留了降雨關聯。</li>
+</ul>
+</li>
+<li><strong>熱懲罰部分來自菁英在熱天主動保守配速，或熱天陣容較弱</strong>
+<ul>
+<li>支持：熱天戰術慢跑在冠軍時間最明顯；選手也可能避開以熱聞名的場次。</li>
+<li>反對：天氣無法在報名時預知，within-athlete 模型保留了熱懲罰。</li>
+</ul>
+</li>
+<li><strong>2017 年後效果的大小由模型設定決定，不反映真實進步</strong>
+<ul>
+<li>支持：四種結果之間差到兩倍以上；within-athlete 估計（−49 s）與 aggregate 估計（−33 s）也不同。</li>
+<li>反對：作者已明言它只是複合時期項。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>中</strong>（WBGT 熱懲罰）；<strong>低</strong>（路線歸因、性別 × 降雨、時期效果大小）。</li>
+<li><strong>可採用的條件</strong>：
+<ul>
+<li>作為「炎熱比賽日讓菁英成績慢數分鐘」的描述性與預測性證據。</li>
+<li>作為解讀紀錄時的脈絡框架。</li>
+</ul>
+</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>把路線係數解讀為「爬升造成的秒數」。</li>
+<li>以女性降雨懲罰做性別化建議。</li>
+<li>用模型係數逐屆「校正」成績。</li>
+<li>外推到業餘跑者或熱傷害風險判斷。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的 3 項改進</strong>：
+<ol>
+<li>加入配速員有無、陣容強度（例如賽前個人最佳成績的平均）與棄賽數，或以場地固定效果模型取代路線特徵，分離天氣的 within-venue 效果。</li>
+<li>做 leave-one-edition-out 與影響點分析（尤其 Boston 2018），並對 WBGT 最佳點、降雨斜率與交互作用報告 bootstrap CI。</li>
+<li>報告分性別與增量 R²，並在正文提供所有主要係數的 CI，釐清 Olympic 資料與研究期間。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：炎熱天氣確實會讓菁英馬拉松慢上數分鐘，但「哪條路線比較慢、女性是否更怕雨」這些結論還無法成立。</li>
+</ul>
+<hr />
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5581174/">Maffetone et al. The Boston Marathon versus the World Marathon Majors (PMC5581174)</a></li>
+<li><a href="https://mayoclinic.elsevierpure.com/en/publications/durability-fatigability-repeatability-and-resilience-in-endurance/">Durability, fatigability, repeatability and resilience in endurance sports (Mayo Clinic Pure)</a></li>
+<li><a href="https://www.sport.fau.de/das-institut/forschung/geschaeftsbereich-lehre/publikationen">FAU Sport publications list</a></li>
+<li><a href="https://www.springer.com/978-3-319-29728-6">Springer – Marathon Running (Sperlich, co-editor)</a></li>
+<li><a href="https://scijournal.org/j-appl-physiol">SciJournal – Journal of Applied Physiology metrics</a></li>
+<li><a href="https://www.letpub.com/journal-selector/journal/4154">LetPub – Journal of Applied Physiology</a></li>
+<li><a href="https://letsrun.com/news/2018/04/trying-make-sense-crazy-2018-boston-marathon">LetsRun – Trying to Make Sense of the Crazy 2018 Boston Marathon</a></li>
+<li><a href="https://runningmagazine.ca/?p=50649">Running Magazine – 23 elites dropped out of Boston Marathon</a></li>
+<li><a href="https://www.irishtimes.com/life-and-style/health-family/fitness/when-the-going-gets-tough-the-men-quit-and-the-women-kick-on-1.3471807">Irish Times – When the going gets tough, the men quit and the women kick-on</a></li>
+<li>文章書目、線上發表日期與作者資訊取自 PubMed：<a href="https://doi.org/10.1152/japplphysiol.90261.2026">DOI 10.1152/japplphysiol.90261.2026</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：observational  ·  產出時間：2026-12-13 20:39 CST</footer>
+</main>
+</body>
+</html>
