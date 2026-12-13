@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W51.html">← 回到 2026-W51 週報</a></nav>
+<main>
+<h1>Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.</h1>
+<h1>TAVI PCI 試驗批判性評讀：嚴重主動脈瓣狹窄合併冠心病，先 TAVI 還是先 PCI</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章基本資料</h3>
+<ul>
+<li><strong>標題</strong>：Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation</li>
+<li><strong>期刊</strong>：N Engl J Med 2026;395:2319-31（2026/12/10 刊於紙本；2026/8/30 線上發表，與 ESC Congress 2026 同步）[文內]</li>
+<li><strong>DOI</strong>：10.1056/NEJMoa2606924；PMID 42670987；ClinicalTrials.gov NCT04310046</li>
+<li><strong>文章類型</strong>：研究者發起、國際多中心、開放標示、隨機分派的<strong>非劣性 RCT</strong>，比較兩種「策略」→ 依 SKILL-A 主流程評讀，並加上 A1 非劣性子模組</li>
+<li><strong>補充資料</strong>：Protocol（v1.1 2020/7/16、v5.0 2023/8/3）、SAP（v5，2026/5/7）與 Supplementary Appendix 均已實際查閱</li>
+<li><strong>圖表判讀</strong>：PDF 頁面圖檔（Table 1–3、Figure 1–2）及 Supplement 的 Figure S1–S3 都已逐張判讀</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Barbara E. Stähli（M.D., M.P.H.），任職於 University Heart Center, University Hospital Zurich，專長是結構性心臟病與介入研究 [文內]。</li>
+<li><strong>核心團隊</strong>：Stähli、Ruschitzka（心衰竭／心臟內科主任級）、Kasel（Zurich TAVI 介入主導者）共同設計試驗 [Supplement: Trial oversight]。
+<ul>
+<li>統計由 Stiftung Institut für Herzinfarktforschung 執行，senior statistician 是 Ian Ford（Glasgow）。</li>
+<li>DSMB 成員包括 Pocock、Swedberg、Maggioni，陣容具公信力。</li>
+</ul>
+</li>
+<li><strong>團隊相關研究</strong>（經 PubMed 檢索）[外部: PubMed]：
+<ul>
+<li>Jakob P, …, Stähli BE, Nietlispach F. TAVI-LAAO 隨機前導研究. <em>Struct Heart</em> 2025. <a href="https://doi.org/10.1016/j.shj.2025.100735">DOI</a></li>
+<li>Michel JM, …, Stähli BE, Kasel AM. Partner valves（ACURATE／SAPIEN 3 互補選瓣策略）. <em>Front Cardiovasc Med</em> 2026. <a href="https://doi.org/10.3389/fcvm.2026.1710186">DOI</a></li>
+<li>Chen M, …, Stähli BE, Kasel AM. 以 balloon-expandable valve 治療單純主動脈瓣逆流的技術研究. <em>Struct Heart</em> 2025. <a href="https://doi.org/10.1016/j.shj.2025.100443">DOI</a></li>
+<li>Stähli BE. Coronary revascularisation in patients undergoing TAVI: from anatomy to physiology guidance? <em>EuroIntervention</em> 2026. <a href="https://doi.org/10.4244/EIJ-D-26-01199">DOI</a></li>
+</ul>
+</li>
+<li><strong>團隊屬性</strong>：Zurich 團隊是歐洲 TAVI 臨床研究的活躍中心，屬於此領域的核心研究者，不是跨領域首次切入。</li>
+<li><strong>作者立場</strong>：團隊長期使用 Edwards SAPIEN 系列 balloon-expandable valve。這種瓣膜植入後仍容易進入冠狀動脈，正是 TAVI-first 策略可行的前提。團隊立場與本篇結論方向一致 [推論]。</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>[文內] 主要經費來自 Zurich 大學醫院／心臟內科的機構經費，另有 Edwards Lifesciences 的研究者發起試驗經費（THV-I20-061）。文中聲明 Edwards 不參與設計、執行、分析與撰稿。</li>
+<li>[評估] 試驗只允許 Edwards SAPIEN 3 系列瓣膜，結論又有利於「先放 Edwards 瓣膜、再做 PCI」，商業敘事與結論方向一致。數據由獨立統計機構分析，事件經盲性 CEC 判定，可部分緩和這項疑慮。個別作者的揭露表未收錄於 markdown [無法取得]。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻後設資料</h3>
+<ul>
+<li><strong>Received／Accepted date</strong>：[無法取得——markdown 未保留投稿與接受日期]，因此無法計算審查天數。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。</li>
+<li><strong>審查速度判讀</strong>：大會同步發表型 NEJM 論文通常走 fast-track，完整追蹤完成日（2026/7）到線上發表（2026/8/30）約 1–2 個月 [Supplement: Trial registration；推論]。</li>
+<li><strong>期刊屬性</strong>：NEJM，綜合醫學頂級期刊；本次未實際查得最新 Impact Factor [無法取得]。</li>
+<li><strong>邀稿或投稿</strong>：屬原始研究投稿，非邀稿。</li>
+</ul>
+<h3>3. 研究背景（僅依文內資料）</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>約一半接受 TAVI 的病人合併阻塞性冠心病，其中 10–20% 會接受 PCI。</li>
+<li>指引建議主血管近端病灶以血管攝影引導 PCI。</li>
+<li>臨床上一般先做 PCI，理由是確保 TAVI 前冠狀動脈仍可進入。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：
+<ul>
+<li>NOTION-3、PRO-TAVI、ACTIVATION 比較的是「做不做／延不延後 PCI」，都沒有直接比較「兩項都要做時，先後順序」。</li>
+<li>TAVI-first 的理論優點有二：PCI 時血行動力學較穩定、TAVI 時不必處於 DAPT 下。缺點是植瓣後冠狀動脈較難進入。</li>
+</ul>
+</li>
+<li><strong>研究問題</strong>：在 heart team 已決定同時要做 TAVI 與 PCI 的病人中，TAVI-first 策略在 1 年主要不良事件上是否不劣於 PCI-first 策略。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>要素</th>
+<th>內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P</strong>（族群）</td>
+<td>≥18 歲、嚴重有症狀主動脈瓣狹窄、經 heart team 接受經股動脈 TAVI（限 Edwards SAPIEN 3 系列）並同時有 PCI 適應症。&lt;br&gt;冠心病定義：修訂前為狹窄 40–90% 且 iFR ≤0.89，或狹窄 &gt;90%；2023/10 收案 511 人後改為血管攝影狹窄 ≥70%。&lt;br&gt;排除：SYNTAX ≥33、先前 CABG、30 天內急性 MI、非股動脈途徑。</td>
+</tr>
+<tr>
+<td><strong>I</strong>（介入）</td>
+<td>TAVI-first：先 TAVI，1–45 天內做血管攝影引導 PCI</td>
+</tr>
+<tr>
+<td><strong>C</strong>（對照）</td>
+<td>PCI-first：先 PCI，1–45 天內做 TAVI（現行標準）</td>
+</tr>
+<tr>
+<td><strong>O</strong>（結果）</td>
+<td><strong>主要終點</strong>：1 年複合事件，包括全死因死亡、非致死性 MI、缺血驅動再血管化、瓣膜／手術／心衰竭相關再住院、VARC-2 致命／失能／主要出血。&lt;br&gt;<strong>次要終點</strong>：各組成、11 項個別終點、4 項複合終點、手術終點與生活品質（KCCQ／TASQ）。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li><strong>規模與期間</strong>：48 中心、6 國；2020/9–2025/8 收案；中央網路系統 1:1 隨機分派，依中心與 STS-PROM 分層。</li>
+<li><strong>盲法</strong>：開放標示；獨立 CEC 在不知分組的情況下判定關鍵終點。</li>
+<li><strong>統計</strong>：
+<ul>
+<li>非劣性界限為絕對差 6.6 個百分點，單側 α=0.025，以 Farrington–Manning 檢定。</li>
+<li>假設兩組事件率都是 15%，每組 467 人可達 80% 檢定力；加計 5% 流失，總收 986 人。</li>
+<li>主要分析為 modified ITT（排除 1 年內失聯或撤回同意且未發生事件者）。</li>
+<li>次要終點未做多重比較校正，也未對缺失資料做 imputation。</li>
+<li>沒有期中分析。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">TAVI-first（N=498）</th>
+<th style="text-align:right">PCI-first（N=488）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>未接受任何 PCI</strong>（vessels treated = 0）</td>
+<td style="text-align:right"><strong>63（12.7%）</strong></td>
+<td style="text-align:right"><strong>17（3.5%）</strong></td>
+<td style="text-align:right">＋9.2 pp [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>TAVI-first 實際上等於「TAVI＋選擇性 PCI」</td>
+</tr>
+<tr>
+<td><strong>首次出院帶 clopidogrel</strong>：反映 TAVI 前後的 DAPT 暴露</td>
+<td style="text-align:right"><strong>30.4%</strong></td>
+<td style="text-align:right"><strong>92.3%</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td>PCI-first 組幾乎都是在 DAPT 下接受 TAVI</td>
+</tr>
+<tr>
+<td><strong>主要複合終點</strong>（1 年，mITT）</td>
+<td style="text-align:right">105/473（<strong>22.2%</strong>）</td>
+<td style="text-align:right">112/463（<strong>24.2%</strong>）</td>
+<td style="text-align:right"><strong>−2.0（−7.4 to 3.4）</strong></td>
+<td style="text-align:right">非劣性 &lt;0.001；優越性 0.47</td>
+<td>上限 3.4 小於界限 6.6，達非劣性</td>
+</tr>
+<tr>
+<td>主要終點（Cox）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">HR <strong>0.90（0.69–1.18）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>跨越 1，沒有優越性證據</td>
+</tr>
+<tr>
+<td>主要終點（ITT，product-limit 估計）</td>
+<td style="text-align:right">21.9%</td>
+<td style="text-align:right">23.6%</td>
+<td style="text-align:right">−1.7（−7.0 to 3.6）</td>
+<td style="text-align:right">—</td>
+<td>與主分析一致 [Supplement Table S10]</td>
+</tr>
+<tr>
+<td><strong>全死因死亡</strong></td>
+<td style="text-align:right">45/472（9.5%）</td>
+<td style="text-align:right">44/462（9.5%）</td>
+<td style="text-align:right">0.0（−3.8 to 3.8）</td>
+<td style="text-align:right">未報告</td>
+<td>兩組死亡率相同</td>
+</tr>
+<tr>
+<td>非致死性 MI</td>
+<td style="text-align:right">14/431（3.2%）</td>
+<td style="text-align:right">16/423（3.8%）</td>
+<td style="text-align:right">−0.5（−3.0 to 1.9）</td>
+<td style="text-align:right">未報告</td>
+<td>事件少，沒有明確差異</td>
+</tr>
+<tr>
+<td>缺血驅動再血管化</td>
+<td style="text-align:right">6/428（1.4%）</td>
+<td style="text-align:right">9/419（2.1%）</td>
+<td style="text-align:right">−0.7（−2.5 to 1.0）</td>
+<td style="text-align:right">未報告</td>
+<td>少做 PCI 並未換來更多再介入</td>
+</tr>
+<tr>
+<td><strong>再住院</strong>（瓣膜／手術／心衰竭相關）</td>
+<td style="text-align:right">39/440（<strong>8.9%</strong>）</td>
+<td style="text-align:right">30/425（<strong>7.1%</strong>）</td>
+<td style="text-align:right">＋1.8（−1.8 to 5.4）</td>
+<td style="text-align:right">未報告</td>
+<td>唯一傾向不利 TAVI-first 的組成</td>
+</tr>
+<tr>
+<td><strong>VARC-2 致命／失能／主要出血</strong></td>
+<td style="text-align:right">29/438（<strong>6.6%</strong>）</td>
+<td style="text-align:right">42/431（<strong>9.7%</strong>）</td>
+<td style="text-align:right">−3.1（−6.8 to 0.5）</td>
+<td style="text-align:right">未報告</td>
+<td>傾向有利 TAVI-first，但 CI 跨 0</td>
+</tr>
+<tr>
+<td><strong>BARC 3a</strong>：需輸血或 Hb 下降 ≥3 g/dL 的出血</td>
+<td style="text-align:right">15/432（3.5%）</td>
+<td style="text-align:right">29/426（6.8%）</td>
+<td style="text-align:right">−3.3（−6.3 to −0.4）</td>
+<td style="text-align:right">未報告</td>
+<td>未校正多重比較，屬探索性</td>
+</tr>
+<tr>
+<td>中風</td>
+<td style="text-align:right">22/435（5.1%）</td>
+<td style="text-align:right">24/424（5.7%）</td>
+<td style="text-align:right">−0.6（−3.6 to 2.4）</td>
+<td style="text-align:right">未報告</td>
+<td>沒有明確差異</td>
+</tr>
+<tr>
+<td>新發心房顫動</td>
+<td style="text-align:right">38/433（8.8%）</td>
+<td style="text-align:right">25/422（5.9%）</td>
+<td style="text-align:right">＋2.9（−0.6 to 6.3）</td>
+<td style="text-align:right">未報告</td>
+<td>傾向不利 TAVI-first，屬探索性</td>
+</tr>
+<tr>
+<td>新永久節律器</td>
+<td style="text-align:right">69/439（15.7%）</td>
+<td style="text-align:right">59/428（13.8%）</td>
+<td style="text-align:right">＋1.9（−2.8 to 6.7）</td>
+<td style="text-align:right">未報告</td>
+<td>沒有明確差異</td>
+</tr>
+<tr>
+<td>嚴重不良事件（SAE）</td>
+<td style="text-align:right">264/498（53.0%）</td>
+<td style="text-align:right">273/488（55.9%）</td>
+<td style="text-align:right">−2.9（−9.1 to 3.3）</td>
+<td style="text-align:right">未報告</td>
+<td>整體安全性相近</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表格以外的重點</strong></p>
+<ul>
+<li><strong>1 年追蹤完成率</strong>：TAVI-first 95.0%、PCI-first 94.9%。兩組各缺 25 人（撤回同意 18 vs 13；失聯 7 vs 12）[Figure S1]。</li>
+<li><strong>保守敏感度分析</strong>：50 名缺資料者中，TAVI-first 補 20 件事件、PCI-first 補 5 件，非劣性仍成立。</li>
+<li><strong>組成終點的分母不一致</strong>：主要終點分母為 473／463，非致死組成終點卻是 431／423。差距約等於死亡人數，顯示非致死終點等於把死亡者排除在外（以存活為條件）。<strong>Table S10 用競爭風險法估計，結果方向一致</strong>，較可信。</li>
+<li><strong>MI 亞型</strong>（Table S13）：
+<ul>
+<li>Type 2 MI：TAVI-first 6 例，PCI-first 1 例。</li>
+<li>Type 1 MI：3 例 vs 7 例。</li>
+<li>TAVI 相關 MI：0 例 vs 3 例。</li>
+</ul>
+</li>
+<li><strong>死因</strong>（Table S12）：敗血症死亡 9 vs 3 例；外傷 0 vs 4 例；心因性 22 vs 26 例。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：在已決定兩項都做的病人中，先 TAVI 不劣於先 PCI，且主要出血（尤其 BARC 3a）可能較少，原因可能是 TAVI 時不在 DAPT 下。</li>
+<li><strong>TAVI-first 組 PCI 較少</strong>：作者解讀為「先 TAVI 改變後續臨床決策」，而且 balloon-expandable valve 植入後 PCI 失敗少見。</li>
+<li><strong>作者自陳的限制</strong> [文內]：
+<ul>
+<li>女性比例偏低。</li>
+<li>排除急性 MI、CABG 後、SYNTAX ≥33 的病人；整體冠脈解剖單純（SYNTAX 中位數 10）。</li>
+<li>以血管攝影引導為主。</li>
+<li>事件率高於預期，使檢定力下降；CI 上限 3.4 pp 仍容許 TAVI-first 有相對事件增加。</li>
+<li>結果不適用於非股動脈途徑或 supra-annular 瓣膜。</li>
+</ul>
+</li>
+<li><strong>作者沒提或輕描淡寫的部分</strong> [評估]：
+<ol>
+<li><strong>非劣性界限的定義在試驗中途改變</strong>：v1.1 是相對比值 1.48，單側 5%；v5.0 改為絕對 6.6 pp，單側 2.5%。</li>
+<li><strong>介入定義也改了</strong>：從生理學引導「完全再血管化」、1–40 天，改為血管攝影引導、1–45 天。</li>
+<li><strong>主要分析族群由 full analysis set 改為 complete-case mITT</strong>：SAP v5 定稿於 2026/5/7，接近追蹤結束。</li>
+<li><strong>兩組 PCI 實施率差 9 個百分點</strong>，使比較無法分離「順序」與「是否做 PCI」的效果。</li>
+<li><strong>Subgroup 圖未呈現 interaction p 值</strong>，且包含隨機分派後才產生的變項。</li>
+</ol>
+</li>
+<li><strong>臨床建議是否超出數據</strong>：結論措辭（noninferior with respect to the primary end point）本身謹慎。但新聞稿與大會報導把出血差異描述為優點，這屬於未校正的次要終點，不應過度推論。</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>NEJM 同期 editorial</strong>：[無法取得]——經 PubMed 與網路搜尋，未發現 NEJM 刊出針對本文的同期 editorial。</li>
+<li><strong>Int J Cardiol editorial</strong>：de la Torre Hernández JM. &quot;Complex PCI and TAVI: does timing matter, or does selection?&quot; <em>Int J Cardiol</em> 2026（線上 2026/11/19）<a href="https://doi.org/10.1016/j.ijcard.2026.135079">DOI</a>。
+<ul>
+<li>經本機全文擷取工具嘗試下載失敗（Cloudflare 驗證阻擋，各下載途徑皆失敗）→ <strong>[無法取得全文]</strong>。</li>
+<li>僅能確認書目資訊；無法確認它是否專門針對本試驗，也不臆測其立場。</li>
+</ul>
+</li>
+<li><strong>ESC 2026 大會指定討論人 Julinda Mehilli</strong>（經 TCTMD 新聞轉述，非原文；[外部: TCTMD 新聞報導]）：
+<ul>
+<li>肯定：試驗執行良好；在高齡慢性冠症候群病人中，TAVI 後再做 PCI 看來安全，甚至可能更安全。</li>
+<li>質疑：在 PRO-TAVI 已顯示 PCI 可延後的情況下，本試驗是否必要。</li>
+<li>指出：約三分之一病人做了功能評估，代表不是每個人都需要 PCI（呼應 FAITAVI）。</li>
+<li>外推性有限：中位年齡 82 歲。</li>
+<li>認為 COMPLETE TAVR 才能回答「常規 PCI 是否優於藥物治療」。</li>
+<li>Mehilli 本人揭露領有 Edwards 演講費。</li>
+</ul>
+</li>
+<li><strong>Ajay Kirtane 的評論</strong>（同上報導）：
+<ul>
+<li>本試驗族群高齡、冠脈病灶不複雜，瓣膜修好後只用藥物治療可能也合理。</li>
+<li>真正待解的問題是年輕、複雜冠心病病人的最佳策略。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<p><strong>可採用的情境</strong>：82 歲左右、經股動脈 TAVI、使用 balloon-expandable intra-annular 瓣膜（SAPIEN 3 系列）、冠脈解剖單純（SYNTAX &lt;22–33）、慢性冠症候群、無左主幹複雜病灶。此時「先 TAVI、再視情況做 PCI」是可接受的策略。</p>
+<p><strong>不建議直接套用的情境</strong>：</p>
+<ul>
+<li>急性冠症候群</li>
+<li>左主幹或近端 LAD 大範圍缺血</li>
+<li>SYNTAX ≥33</li>
+<li>LVEF ≤40%（subgroup 點估計不利 TAVI-first，雖不確定）</li>
+<li>eGFR &lt;30</li>
+<li>使用 supra-annular 自膨式瓣膜</li>
+<li>非股動脈途徑</li>
+<li>年輕、低手術風險族群</li>
+</ul>
+<p><strong>給臨床醫師的實務建議</strong>：</p>
+<ol>
+<li>單純冠脈病灶、預計使用 SAPIEN 系列瓣膜的高齡 AS 病人，可考慮先 TAVI，避免在 DAPT 下做大口徑股動脈穿刺。</li>
+<li>TAVI 後重新評估是否仍需 PCI。本試驗 TAVI-first 組有約 9 個百分點的病人最後沒做 PCI，1 年缺血事件沒有增加。但這只是「策略」層面的觀察，不能當作「不做 PCI 也安全」的證據。</li>
+<li>若選擇先 PCI，應縮短 DAPT 與 TAVI 之間的重疊期，或考慮單一抗血小板加抗凝的方案，以降低出血。</li>
+</ol>
+<p><strong>證據強度：中。</strong></p>
+<ul>
+<li>加分：隨機分派、樣本中等、盲性 CEC、追蹤完整、主要結果穩健。</li>
+<li>扣分：開放標示、界限寬、事件率遠高於預期、族群高度篩選、PCI 實施率不對等、中途修改界限與介入定義、單一廠牌瓣膜，且為單一試驗。</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li>
+<p><strong>樣本數估算</strong>：</p>
+<ul>
+<li>假設兩組事件率 15%；實際約 22–24%，高出約 1.5 倍。</li>
+<li>以實際事件率回推，在真實差異為 0 時，達成 6.6 pp 非劣性的檢定力約 <strong>65–70%</strong> [自行計算：SE ≈ 2.76 pp，z = 6.6/2.76 ≈ 2.39]。結果仍達標，但設計假設明顯失準。</li>
+</ul>
+</li>
+<li>
+<p><strong>非劣性界限的演變（Protocol 查核）</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Protocol 版本</th>
+<th>非劣性界限</th>
+<th>顯著水準</th>
+<th>每組人數</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v1.1（2020）</td>
+<td>相對比值 R0 = 1.48</td>
+<td>5%</td>
+<td>463</td>
+</tr>
+<tr>
+<td>v5.0（2023/8）</td>
+<td>絕對差 Δ = 6.6 pp</td>
+<td>單側 2.5%</td>
+<td>467</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>以 15% 基準，1.48 倍約等於 7.2 pp。改為 6.6 pp 實際上略為嚴格，而且在高於預期的事件率下，絕對界限比相對界限保守。</li>
+<li>若沿用 1.48 倍，以觀察到的 24.2% 計算，界限會放寬到約 11.6 pp。<strong>這次修改並未讓結果更容易過關</strong>。但修改發生在收案中期，主文未交代，屬透明度問題 [Protocol p.40–41（v1.1）；p.65（v5.0）]。</li>
+</ul>
+</li>
+<li>
+<p><strong>隨機化</strong>：中央網路系統、電腦產生序列、依中心與 STS 風險分層，分派隱藏充分。</p>
+</li>
+<li>
+<p><strong>盲法</strong>：開放標示，但事件由盲性 CEC 判定；沒有盲法成功度檢查。</p>
+</li>
+<li>
+<p><strong>ITT 與 per-protocol</strong>：</p>
+<ul>
+<li>Protocol v5.0 原定 full analysis set 為「所有隨機分派者」。</li>
+<li>**SAP v5（2026/5/7 定稿）**改為排除 1 年內失聯或撤回同意且無事件者 [SAP p.10]。</li>
+<li>SAP 明言「非劣性試驗通常用 PP，本試驗選 ITT 為主」，並稱 PP 結果「特別重要」[SAP p.11]。但主文只寫 PP「consistent」，<strong>沒有列出第一個 modified PP 的數值</strong>。Table S11 只給 as-treated 調整後 HR 0.90（0.68–1.18）。</li>
+</ul>
+</li>
+<li>
+<p><strong>多重比較</strong>：主要終點預先指定、階層式先檢非劣性再檢優越性，處理合理；次要終點未校正（文中自承）。</p>
+</li>
+<li>
+<p><strong>比例風險假設</strong>：Protocol 原寫要以 Schoenfeld residuals 檢驗，正文未報告結果。從 Figure S3 看，早期有分離、晚期略有反轉，比例風險假設可能不成立，HR 只能當輔助參考。</p>
+</li>
+<li>
+<p><strong>缺失資料</strong>：兩組各約 5%，比例平衡；以 complete case 為主，另做極端補事件敏感度分析，處理大致充分。</p>
+</li>
+</ul>
+<h4>A1. 非劣性試驗子模組</h4>
+<ul>
+<li><strong>界限 Δ = 6.6 pp 的合理性</strong>：
+<ul>
+<li>以預設 15% 為基準，等於容許相對增加 44%；複合終點又包含死亡，<strong>臨床上偏寬</strong>。</li>
+<li>引用依據為 PRO-TAVI 等前例（ref 25, 26），並非由「先 PCI 相對於不 PCI 的歷史效益」推導（即 M1／M2 框架）。</li>
+<li>不過實際觀察到的上限只有 3.4 pp，<strong>比界限保守得多</strong>，使界限偏寬的疑慮在實質上大幅降低。</li>
+</ul>
+</li>
+<li><strong>對照組是否為最佳標準</strong>：PCI-first 是現行主流做法，對照恰當。但 PCI-first 組 TAVI 中位延遲 25 天（IQR 5–42），等於嚴重 AS 未處理、又在 DAPT 下等待 3 週以上，可能讓對照組在「等待期」吃虧。</li>
+<li><strong>ITT 與 PP</strong>：在非劣性設計中，ITT 偏向保守的前提是不遵從會稀釋差異。本試驗交叉僅 8 人（5 vs 3），稀釋有限，ITT 與 PP 的差距應不大，但 PP 數值未在主文呈現。</li>
+<li><strong>觀察差異的臨床意義</strong>：點估計 −2.0 pp 偏向 TAVI-first，非劣性結論穩固；優越性 p=0.47，不應宣稱較好。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>假說</strong>：預先指定且有登錄（2020/2 登錄，2020/9 收案）；主要終點與 v1.1 一致，沒有 outcome switching [Protocol p.23；Supplement: Trial registration]。</li>
+<li><strong>最合理的機轉</strong>：
+<ol>
+<li><strong>DAPT 與 TAVI 不重疊</strong> → 減少大口徑血管穿刺的出血。依據：首次出院 clopidogrel 30.4% vs 92.3% [Table S8]；BARC 3a 3.5% vs 6.8%；SAE 中血管疾患 31 vs 53、腎臟 25 vs 42 [Table S15]。</li>
+<li><strong>先解除後負荷</strong>，PCI 時血行動力學較穩定。依據：PCI 時用升壓劑 6.9% vs 7.8% [Table S9]，差異小，支持力弱。</li>
+<li><strong>TAVI 後冠脈生理指標改變</strong>，部分病灶被重新判為不顯著 → 少做不必要的 PCI。依據：TAVI-first 組因功能評估陰性而不做 PCI 有 15 例，PCI-first 組只有 3 例 [Table S6]。</li>
+</ol>
+</li>
+<li><strong>可疑的敘事跳躍</strong>：
+<ol>
+<li>作者把 PCI 較少歸因於「臨床決策改變」，但<strong>無法排除部分是 TAVI 後選擇性重評造成的「未治療」</strong>。這屬於策略差異，不是順序的生物學效應。</li>
+<li>Discussion 討論出血差異時，用了「may reflect higher DAPT exposure」這類因果語氣，但出血是未校正的次要終點，主要出血（VARC-2）的 CI 仍跨 0。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>
+<p><strong>納入族群</strong>：中位年齡 82 歲、STS-PROM 約 3.1–3.3%、SYNTAX 中位數 10、女性 34%。</p>
+<ul>
+<li>74% 病人來自德國（732/986）[Table S2]。</li>
+<li>收案集中於少數大型中心：Freiburg 99、Dresden 98、Rotterdam 80、Düsseldorf 78、Zurich 66 [Supplement 研究者名單]。</li>
+<li>篩選 2705 人，僅 1224 人符合資格（45%），最後隨機分派 986 人 [Figure S1]。</li>
+</ul>
+</li>
+<li>
+<p><strong>基線差異</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>變項</th>
+<th style="text-align:right">TAVI-first</th>
+<th style="text-align:right">PCI-first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>男性</td>
+<td style="text-align:right">62.9%</td>
+<td style="text-align:right">68.9%</td>
+</tr>
+<tr>
+<td>NYHA IV</td>
+<td style="text-align:right">3.0%</td>
+<td style="text-align:right">6.4%</td>
+</tr>
+<tr>
+<td>先前 PCI</td>
+<td style="text-align:right">19.7%</td>
+<td style="text-align:right">24.2%</td>
+</tr>
+<tr>
+<td>心房顫動</td>
+<td style="text-align:right">15.9%</td>
+<td style="text-align:right">19.5%</td>
+</tr>
+<tr>
+<td>瓣膜 Agatston 中位數</td>
+<td style="text-align:right">3000</td>
+<td style="text-align:right">2597</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>NYHA IV 與 AF 偏多都讓 PCI-first 組略「病重」，可能讓結果偏向有利 TAVI-first。但 Table S11 調整後 HR 仍為 0.90，影響有限。</li>
+</ul>
+</li>
+<li>
+<p><strong>外推性分級</strong>：</p>
+<ol>
+<li><strong>一般健康族群</strong>：不適用，本研究只納入嚴重 AS 合併冠心病病人。</li>
+<li><strong>特定病患族群</strong>（高齡、經股動脈、SAPIEN 瓣膜、單純冠心病、慢性冠症候群）：<strong>可外推</strong>。</li>
+<li><strong>特殊族群</strong>：
+<ul>
+<li>年輕低風險病人：不該外推；終身冠脈再介入需求高，且 STS 低風險者事件少。</li>
+<li>複雜冠心病或左主幹（治療左主幹者僅 4–6.6%）：不該外推。</li>
+<li>自膨式 supra-annular 瓣膜：不該外推；本試驗僅約 4–5% 使用 [Table S7]。</li>
+<li>亞洲族群：不該外推；未收集種族資料，亦無非歐洲中心。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li><strong>隨機化與分派隱藏</strong>：充分。</li>
+<li><strong>致盲</strong>：病人與手術者無法致盲。屬於軟性、受行為影響的組成（再住院、缺血驅動再血管化）可能受開放標示影響。CEC 盲性判定只能降低判定偏差，不能消除「是否住院、是否再介入」這類決策偏差。</li>
+<li><strong>對照組適當性（Gyawali 框架）</strong>：PCI-first 是日常會採用的做法，對照組恰當。</li>
+<li><strong>策略不對等（最關鍵的設計問題）</strong>：
+<ul>
+<li>TAVI-first 組 12.7% 沒做任何 PCI，PCI-first 組只有 3.5%；做第二次 PCI 的比例為 6.1% vs 3.6% [Table 2]。</li>
+<li>本試驗比較的實際上是「TAVI 後選擇性 PCI」與「PCI 後 TAVI」兩種策略，而不是單純的順序。1 年追蹤無法反映少做 PCI 的長期缺血代價。</li>
+</ul>
+</li>
+<li><strong>中途修改 Protocol</strong>：
+<ul>
+<li>收案 511 人（約 52%）後，由生理學引導改為血管攝影引導。</li>
+<li>修改前後兩組 PCI 差異可能不同，因為生理學評估在 TAVI 後較容易轉為陰性。主文<strong>沒有提供修改前後分層的結果</strong>。</li>
+</ul>
+</li>
+<li><strong>時間窗</strong>：TAVI-first 組從隨機分派到 PCI 中位 39 天，IQR 上限 58 天，部分病人超出 1–45 天的時間窗；Figure S2 有 10 人因超時被排除於 PP 之外。</li>
+<li><strong>晚期病程與比例風險</strong>：Figure S3 顯示事件差異集中在前 45 天，6 個月後 TAVI-first 組晚期事件反而略多（目測約 6.8% vs 5.6%，事後分析）。與 BARC 3a、新發 AF、再住院的方向合起來看，有「早期程序面獲益、晚期略為抵銷」的可能。</li>
+<li><strong>最可能造成偏差的設計點</strong>：
+<ol>
+<li><strong>PCI 實施率不對等</strong>：讓 1 年事件偏低（少做 PCI 就少一次程序風險），長期缺血風險則延後到 1 年之後才浮現 → 短期效果看起來較好。</li>
+<li><strong>PCI-first 組 TAVI 延遲 25 天，且處於 DAPT 下</strong>：對照組在等待期承受 AS 與出血雙重風險 → TAVI-first 看起來較好。</li>
+<li><strong>開放標示對軟性組成的影響</strong>：方向不確定。再住院在 TAVI-first 組較多，顯示偏差未必一律有利 TAVI-first。</li>
+</ol>
+</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>複合終點組成權重不等</strong>：死亡、MI 與出血、再住院放在一起。主要差異來自出血（−3.1 pp）；死亡完全相同（9.5% vs 9.5%）。</li>
+<li><strong>出血定義</strong>：使用 VARC-2 與 BARC 3a，屬於硬終點。</li>
+<li><strong>MI 定義</strong>：Type 2 MI 6 vs 1 例，可能反映 TAVI-first 組在未完成再血管化期間有供需失衡，值得注意（事件少）。</li>
+<li><strong>生活品質</strong>：1 年 KCCQ 中位數 81 vs 84、TASQ 92 vs 93，相近 [Table S14]。</li>
+<li><strong>真實世界的實際效益</strong>：最多是每約 30 人少 1 次主要出血（−3.1 pp，CI 跨 0），以及部分病人可少做一次 PCI。對死亡與 MI 沒有影響。價值主要在<strong>流程彈性</strong>（可先處理瓣膜，再依情況決定冠脈）。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI 與 MCID 框架）</h4>
+<ul>
+<li><strong>Step 1：MCID</strong>：文內沒有指定臨床 MCID。非劣性界限 6.6 pp 只是統計界限。[推算] 對包含死亡的 1 年複合終點，多數臨床醫師可接受的絕對增幅約 3–4 pp（相對約 15%）。</li>
+<li><strong>Step 2：CI 位置</strong>：
+<ul>
+<li>主要終點 RD −2.0（−7.4 to 3.4）。</li>
+<li>非劣性面：上限 3.4 小於 6.6 → <strong>非劣性成立</strong>。</li>
+<li>若以推算的 3–4 pp 臨床 MCID 衡量，上限剛好落在邊界。</li>
+<li>優越性面：CI 同時涵蓋 0 與 −MCID → <strong>優越性：INCONCLUSIVE</strong>。</li>
+</ul>
+</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要複合終點</td>
+<td>非劣性成立；優越性 INCONCLUSIVE</td>
+</tr>
+<tr>
+<td>全死因死亡（0.0, −3.8 to 3.8）</td>
+<td>傾向 NEUTRAL，但 CI 寬度 ±3.8 仍未完全排除臨床有意義的差異 → 嚴格來說為 INCONCLUSIVE</td>
+</tr>
+<tr>
+<td>VARC-2 主要出血（−3.1, −6.8 to 0.5）</td>
+<td>IMPRECISE／INCONCLUSIVE，傾向有利 TAVI-first</td>
+</tr>
+<tr>
+<td>再住院（＋1.8, −1.8 to 5.4）</td>
+<td>INCONCLUSIVE，傾向不利 TAVI-first</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Step 3：禁止的謬誤</strong>：作者沒有用「no difference」描述次要終點，並在表註註明 CI 不可用來推論療效，處理正確。</li>
+</ul>
+<h4>C2. 檢定力不足與 Winner's Curse</h4>
+<ul>
+<li>主要假設是非劣性，不是「underpowered positive」的優越性結論，不適用典型的 Winner's Curse。</li>
+<li>BARC 3a 的差異（CI 上限 −0.4）屬於多重次要終點中的單一顯著結果，有 Type M 誇大的風險。後續若用 −3.3 pp 規劃出血試驗，樣本數會被低估。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>非劣性結論的 CI 上限離界限很遠，頻率學派結論明確，不必另做 Bayesian 重分析。若要量化「TAVI-first 增加 &gt;3 pp 的機率」，可用 non-informative prior 粗估：Pr(RD &gt; 3 pp) ≈ Pr(z &gt; (3+2)/2.76 ≈ 1.81) ≈ <strong>3.5%</strong> [自行計算，常態近似]。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>Overpowered 檢查</strong>：不適用。</li>
+<li><strong>Kaplan-Meier 判讀</strong>（Figure 1、S3）：
+<ul>
+<li>主圖 y 軸 0–100%；右上 inset 放大到 0–25%，文中已明確標示。視覺上的分離被放大，主圖本身並未誇大。</li>
+<li>曲線在前 50 天分離（約差 1.5–2 pp），之後大致平行，接近 1 年時略為收斂。</li>
+<li>Number at risk 由 488／498 降到 343／355（約 −30%），主要是複合終點的非致死事件把病人移出 risk set，末段仍有 &gt;340 人，尾端可信。</li>
+<li>Figure S3 的 landmark 圖在 45 天與 6 個月後<strong>沒有重設 at-risk 數字</strong>，直接沿用 Figure 1 的數列，屬於報告瑕疵。</li>
+<li>作者明言 landmark 分析是 post hoc。</li>
+</ul>
+</li>
+<li><strong>Informative censoring</strong>：撤回同意者 TAVI-first 多 5 人（18 vs 13），原因不明；敏感度分析已涵蓋極端情境。</li>
+<li><strong>統計紅旗</strong>：
+<ol>
+<li><strong>Subgroup 圖沒有 interaction p 值</strong>，與 Protocol 原定「以 interaction term 分析」不符 [Protocol p.41]。</li>
+<li><strong>非致死組成以完成追蹤且存活者為分母</strong>，等於以存活為條件；Table S10 的競爭風險估計較適當。</li>
+<li><strong>非劣性界限與介入定義中途修改</strong>，主文未交代。</li>
+<li><strong>主要分析族群改為 complete-case mITT</strong>，且 SAP v5 定稿於 2026/5，接近追蹤結束；文中未說明 SAP 定稿時團隊是否已看到合併的事件資料。</li>
+<li><strong>第一個 modified PP 分析只寫「consistent」，沒有數值</strong>。</li>
+<li><strong>比例風險假設未報告檢驗結果</strong>，Figure S3 暗示可能不成立。</li>
+<li><strong>數字不一致</strong>：Table 2 列「0 vessels treated」共 80 人（63+17），正文與 Table S6 卻說 71 人沒做 PCI。可能是「做了 PCI 但沒放支架」或計算口徑不同，文中未解釋。</li>
+</ol>
+</li>
+</ul>
+<h3>D. Subgroup 分析評估（Figure 2）</h3>
+<p>整體觀察：所有 subgroup 的 CI 都跨越 0，圖中沒有 interaction p 值，也未做多重比較校正。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>Subgroup</th>
+<th>結果</th>
+<th>interaction p</th>
+<th>預先指定</th>
+<th>機轉合理性</th>
+<th>外部一致性</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LVEF ≤40%</strong>（n=115）</td>
+<td>36% vs 26%，＋9.89（−6.95 to 26.73）</td>
+<td>未報告</td>
+<td>是（Protocol 列有 LVEF）</td>
+<td>中：低 EF 病人在未完成再血管化時植瓣，可能有缺血或血行動力學風險</td>
+<td>無對照試驗</td>
+<td><strong>低</strong>（但值得警惕）</td>
+</tr>
+<tr>
+<td><strong>PCI 治療血管數 1 vs 2–3</strong></td>
+<td>−5.66 vs ＋3.92</td>
+<td>未報告</td>
+<td>預定的是「狹窄血管數」，圖中卻是「實際治療血管數」（隨機分派後變項）</td>
+<td>中</td>
+<td>無</td>
+<td><strong>推測性</strong>：這是隨機分派後變項，TAVI-first 組沒做 PCI 的病人不在其中，選擇偏差嚴重</td>
+</tr>
+<tr>
+<td><strong>PCI 途徑、第二次手術時機</strong></td>
+<td>—</td>
+<td>未報告</td>
+<td>是</td>
+<td>低</td>
+<td>—</td>
+<td><strong>推測性</strong>：同屬隨機分派後變項，不應解讀</td>
+</tr>
+<tr>
+<td><strong>eGFR &lt;30</strong>（n=62）</td>
+<td>56% vs 51%</td>
+<td>未報告</td>
+<td>是</td>
+<td>低</td>
+<td>—</td>
+<td><strong>推測性</strong>：樣本極小</td>
+</tr>
+<tr>
+<td>年齡 &lt;80 vs ≥80</td>
+<td>−5.77 vs −0.33</td>
+<td>未報告</td>
+<td>是</td>
+<td>低</td>
+<td>—</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>性別、糖尿病、SYNTAX</td>
+<td>方向一致</td>
+<td>未報告</td>
+<td>是</td>
+<td>—</td>
+<td>—</td>
+<td>支持「沒有明顯異質性」，但檢定力不足</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：TAVI-first 組少做約 9 pp 的 PCI，比較的是策略而不是單純順序；1 年追蹤看不到少做 PCI 的長期代價。</li>
+<li><strong>設計</strong>：收案過半後由生理學引導改為血管攝影引導，主文沒有修改前後的分層結果。</li>
+<li><strong>設計</strong>：PCI-first 組在 DAPT 下等待 TAVI 中位 25 天，對照組的實際執行可能吃虧。</li>
+<li><strong>統計</strong>：非劣性界限由相對 1.48 倍改為絕對 6.6 pp，主文未交代。這次修改並未讓結果更容易過關，屬透明度問題。</li>
+<li><strong>統計</strong>：主要分析改為 complete-case mITT；SAP 定稿日期接近追蹤結束；第一個 PP 分析沒有數值。</li>
+<li><strong>統計</strong>：Subgroup 圖缺少 interaction p 值，且納入隨機分派後變項。</li>
+<li><strong>統計</strong>：事件率 22–24%，遠高於假設的 15%。</li>
+<li><strong>敘事</strong>：出血優勢來自未校正的次要終點；VARC-2 主要出血的 CI 仍跨 0。</li>
+<li><strong>COI</strong>：Edwards 出資，且只允許 SAPIEN 3 瓣膜，結論與產品特性高度一致。</li>
+<li><strong>外推</strong>：中位年齡 82、SYNTAX 中位數 10、74% 為德國病人、balloon-expandable 瓣膜 &gt;95%。</li>
+<li><strong>報告</strong>：Landmark 圖的 at-risk 數字沒有重設；「沒做 PCI」的人數，Table 2（80）與正文（71）不一致。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>「少做 PCI」才是表面獲益的來源，而不是順序本身</strong>
+<ul>
+<li>支持：TAVI-first 組沒做 PCI 12.7% vs 3.5%；早期事件差異集中在前 45 天（Figure S3A）。</li>
+<li>反對：缺血驅動再血管化與 MI 沒有增加（1.4% vs 2.1%）；as-treated 調整模型把「TAVI 後未做 PCI」納入共變量後，HR 仍為 0.90（Table S11）。</li>
+</ul>
+</li>
+<li><strong>DAPT 與 TAVI 重疊造成 PCI-first 組出血較多，而不是 TAVI-first 本身有益</strong>
+<ul>
+<li>支持：首次出院 clopidogrel 30% vs 92%；差異集中在 BARC 3a 與血管併發症（SAE 中血管疾患 31 vs 53）。</li>
+<li>臨床意涵：若 PCI-first 改用較短的 DAPT 或縮短 PCI 到 TAVI 的間隔，差異可能消失。作者也承認這點。</li>
+</ul>
+</li>
+<li><strong>對照組延遲 TAVI，嚴重 AS 等待期的風險被歸到「PCI-first」</strong>
+<ul>
+<li>支持：TAVI 中位時間 8 vs 25 天；13 人在 TAVI 前死亡（Table S5 註，未分組）；早期曲線分離。</li>
+<li>反對：死亡率完全相同。</li>
+</ul>
+</li>
+<li><strong>晚期反轉的訊號</strong>：6 個月後 TAVI-first 組事件略多（post hoc 目測），加上 Type 2 MI、新發 AF、再住院偏多。這可能是「早期程序獲益、晚期未完成再血管化的代價」，需要 2 年與 5 年追蹤確認。</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度：中</strong>
+<ul>
+<li>內部效度（隨機化、CEC、追蹤完整度）良好，主要結論在非劣性的統計意義上穩固。</li>
+<li>「策略不對等」、介入與界限中途修改、族群高度篩選，限制了因果詮釋與外推。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：高齡（約 80 歲以上）、經股動脈、SAPIEN 系列 balloon-expandable 瓣膜、單純冠心病（SYNTAX &lt;22）、慢性冠症候群、LVEF 正常；並且有能力在 TAVI 後 45 天內重新評估並完成 PCI。</li>
+<li><strong>不建議採用的情境</strong>：急性冠症候群、左主幹或複雜病灶、LVEF ≤40%、eGFR &lt;30、自膨式 supra-annular 瓣膜、年輕低風險病人，以及非股動脈途徑。</li>
+<li><strong>若要改變評價，最需要的三項補強</strong>：
+<ol>
+<li>2 年與 5 年追蹤，確認晚期缺血與再介入沒有反轉。</li>
+<li>依 Protocol 修改前後（生理學引導 vs 血管攝影引導）分層的主要結果，並附 interaction p 值；同時公開第一個 modified PP 的數值。</li>
+<li>使用自膨式瓣膜、複雜冠心病及非歐洲族群的獨立複製試驗，或與 COMPLETE TAVR 整合分析。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：高齡且冠心病單純的 AS 病人，先放 SAPIEN 瓣膜、再視需要做 PCI，1 年結果不比先 PCI 差，但目前沒有證據顯示比較好。</li>
+</ul>
+<hr />
+<h2>效果量總表（臨床研究必須輸出）</h2>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">TAVI-first</th>
+<th style="text-align:right">PCI-first</th>
+<th style="text-align:right">效果量</th>
+<th style="text-align:right">95% CI</th>
+<th style="text-align:right">ARD</th>
+<th style="text-align:right">MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 年主要複合終點</td>
+<td style="text-align:right">22.2%</td>
+<td style="text-align:right">24.2%</td>
+<td style="text-align:right">RD −2.0 pp；HR 0.90</td>
+<td style="text-align:right">−7.4 to 3.4；HR 0.69–1.18</td>
+<td style="text-align:right">−2.0 pp</td>
+<td style="text-align:right">非劣性界限 6.6 pp；臨床 [推算] 約 3–4 pp</td>
+<td>非劣性成立；優越性 INCONCLUSIVE</td>
+<td>可作為選項，不應宣稱較好</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td style="text-align:right">9.5%</td>
+<td style="text-align:right">9.5%</td>
+<td style="text-align:right">RD 0.0</td>
+<td style="text-align:right">−3.8 to 3.8</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">[推算] 約 2 pp</td>
+<td>INCONCLUSIVE（點估計中性）</td>
+<td>順序不影響 1 年存活</td>
+</tr>
+<tr>
+<td>VARC-2 主要出血</td>
+<td style="text-align:right">6.6%</td>
+<td style="text-align:right">9.7%</td>
+<td style="text-align:right">RD −3.1</td>
+<td style="text-align:right">−6.8 to 0.5</td>
+<td style="text-align:right">−3.1 pp</td>
+<td style="text-align:right">[推算] 約 2 pp</td>
+<td>IMPRECISE／INCONCLUSIVE，傾向有利 TAVI-first</td>
+<td>可能來自 DAPT 時機，屬探索性</td>
+</tr>
+<tr>
+<td>再住院（瓣膜／手術／心衰竭）</td>
+<td style="text-align:right">8.9%</td>
+<td style="text-align:right">7.1%</td>
+<td style="text-align:right">RD ＋1.8</td>
+<td style="text-align:right">−1.8 to 5.4</td>
+<td style="text-align:right">＋1.8 pp</td>
+<td style="text-align:right">[推算] 約 2 pp</td>
+<td>INCONCLUSIVE，傾向不利 TAVI-first</td>
+<td>需長期追蹤</td>
+</tr>
+<tr>
+<td>BARC 3a 出血</td>
+<td style="text-align:right">3.5%</td>
+<td style="text-align:right">6.8%</td>
+<td style="text-align:right">RD −3.3</td>
+<td style="text-align:right">−6.3 to −0.4</td>
+<td style="text-align:right">−3.3 pp</td>
+<td style="text-align:right">—</td>
+<td>未校正多重比較，屬探索性</td>
+<td>不可單獨作為優越性依據</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.tctmd.com/news/tavi-pci-fixing-aortic-valve-coronaries-can-be-valid-option">TCTMD: TAVI PCI: Fixing the Aortic Valve Before the Coronaries Can Be a Valid Option</a></li>
+<li><a href="https://citoday.com/news/tavi-first-versus-pci-first-strategies-studied-in-patients-with-severe-as-and-concomitant-cad">CI Today: TAVI-first versus PCI-first strategies</a></li>
+<li><a href="https://www.news-medical.net/news/20260830/TAVI-first-strategy-proves-noninferior-to-PCI-first-approach-in-new-trial.aspx">News-Medical: TAVI-first strategy proves noninferior</a></li>
+<li>以 PubMed 檢索書目資料：<a href="https://doi.org/10.1016/j.ijcard.2026.135079">10.1016/j.ijcard.2026.135079</a>、<a href="https://doi.org/10.4244/EIJ-D-26-01199">10.4244/EIJ-D-26-01199</a>、<a href="https://doi.org/10.1016/j.shj.2025.100735">10.1016/j.shj.2025.100735</a>、<a href="https://doi.org/10.3389/fcvm.2026.1710186">10.3389/fcvm.2026.1710186</a>、<a href="https://doi.org/10.1016/j.shj.2025.100443">10.1016/j.shj.2025.100443</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-13 03:59 CST</footer>
+</main>
+</body>
+</html>

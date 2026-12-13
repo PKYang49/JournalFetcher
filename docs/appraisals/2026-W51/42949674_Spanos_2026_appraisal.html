@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interpreting High-Sensitivity Cardiac Troponin in Clinical Practice and Emerging Directions: Detection Is No Longer Diagnosis.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W51.html">← 回到 2026-W51 週報</a></nav>
+<main>
+<h1>Interpreting High-Sensitivity Cardiac Troponin in Clinical Practice and Emerging Directions: Detection Is No Longer Diagnosis.</h1>
+<h1>批判性評讀：Interpreting High-Sensitivity Cardiac Troponin in Clinical Practice and Emerging Directions: Detection Is No Longer Diagnosis</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Interpreting High-Sensitivity Cardiac Troponin in Clinical Practice and Emerging Directions: Detection Is No Longer Diagnosis</li>
+<li><strong>期刊</strong>：<em>Journal of the American College of Cardiology</em>（JACC），2026;88(23):2537–2560</li>
+<li><strong>DOI</strong>：10.1016/j.jacc.2026.09.019；PMID 42949674</li>
+<li><strong>文章類型</strong>：JACC State-of-the-Art Review，屬 <strong>narrative review</strong>。依路由規則套用 SKILL-B 的 A3 敘事型模組。</li>
+<li><strong>自我宣稱與實際方法學是否一致</strong>：作者在 Methods 明確寫「This is a narrative review; no formal systematic search protocol or quality assessment was performed」[文內]。自我宣稱誠實，<strong>不屬於混血文章</strong>。不過文中有大量「bedside guidance」，並附一張決策流程圖（Figure 2），實際功能接近<strong>非正式臨床建議</strong>。這一點在 A3 / F 段另外處理。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：James L. Januzzi Jr, MD。任職於 Massachusetts General Hospital（MGH）Cardiology Division 與 Baim Institute for Clinical Research [文內]。MGH 心臟科成員自 2000 年起，Harvard Medical School Hutter Family Professor of Medicine，研究重心是心臟生物標記（natriuretic peptide、troponin），發表超過 400 篇 [外部: MGH researcher profile；ACC Clinical Innovators interview 2014]。</li>
+<li><strong>第一作者</strong>：Michail Spanos, MD。任職於 MGH Cardiovascular Research Center，以及 Albert Einstein College of Medicine/Jacobi Medical Center [文內]。研究方向是心肌細胞來源的 extracellular vesicle（EV），曾以第一作者發表 medRxiv 預印本 [外部: 網頁搜尋結果]；本文 ref 51（ASPECT study，<em>Biomark Res</em> 2026）也是本人研究 [文內]。</li>
+<li><strong>團隊構成</strong>：資深生物標記專家 + 年輕 EV 研究者。文內沒有 Author Contributions。</li>
+<li><strong>團隊在本主題的代表作</strong> [文內參考文獻可見]：
+<ul>
+<li>Raber, McCarthy, Januzzi. <em>JACC</em> 2021（ref 1，hs-cTn 在不同情境的判讀）</li>
+<li>McCarthy, Wasfy, Januzzi. &quot;Is myocardial infarction overdiagnosed?&quot; <em>JAMA</em> 2024（ref 9）</li>
+<li>Januzzi et al. Troponin elevation in heart failure. <em>Eur Heart J</em> 2012（ref 77）</li>
+<li>Lala, …, Januzzi. COVID-19 心肌損傷. <em>JACC</em> 2020（ref 91）</li>
+<li>Spanos et al. ASPECT EV-troponin study. <em>Biomark Res</em> 2026（ref 51）</li>
+</ul>
+</li>
+<li><strong>領域地位</strong>：Januzzi 是 hs-cTn 與 natriuretic peptide 領域的核心研究者，並非跨領域新進者。</li>
+<li><strong>作者立場史（關鍵）</strong>：本文核心論點是「MI 被過度診斷」以及「secondary MI 標籤被濫用」，這和 Januzzi 2024 年 <em>JAMA</em> Viewpoint（ref 9）的立場<strong>高度一致</strong>。本文 EV-troponin 的段落則直接延伸第一作者自己的研究（ref 51）。兩者都要提防確認偏差：支撐「過度診斷」敘事的引用，不少是作者自己的意見文章。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>Januzzi 的研究經費來源包括 Abbott Diagnostics 等公司。</li>
+<li>他擔任 <strong>Abbott Diagnostics、Beckman-Coulter、Quidel、Roche Diagnostics</strong> 的顧問、advisor 或講者。這四家廠商的 assay 正是 Table 1、Table 2 與 POC 段落討論的平台（Abbott Architect/Alinity/i-STAT、Beckman Access、QuidelOrtho TriageTrue、Roche Elecsys）。</li>
+<li>他另擔任 Abbott、Roche Diagnostics 等公司的 endpoint committee / DSMB 委員。</li>
+<li>他持有 <strong>Prevencio</strong>（AI 生物標記診斷公司）與 Jana Care 的股權，與本文 AI decision support 段落相關。</li>
+<li>Spanos 無利益揭露。</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：COI 與內容高度重疊，但本文對各廠 assay 的描述大致平衡，並未明顯偏袒特定平台。Gen 6 hs-cTnT（Roche）有獨立的段落與註腳，但措辭屬描述性質。比較值得留意的是 AI 段落：作者主張「這類演算法很快可整合進臨床」，同時也承認目前缺乏前瞻性證據。這兩者之間的落差，在 Prevencio 股權背景下應更謹慎解讀。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received / Accepted</strong>：2026-04-20 / 2026-09-04（修訂稿 2026-09-02）[文內]。從投稿到接受共 <strong>137 天</strong>（自行計算）。</li>
+<li><strong>JACC 審查時間</strong>：第三方統計（Journal Metrics，依 PubMed 日期推算，涵蓋所有文章類型）為投稿到接受中位數 45 天（IQR 21–78 天）[外部: journalmetrics.org]。JACC 官方未公布數據 [無法取得]。</li>
+<li><strong>比較</strong>：本篇明顯慢於第三方中位數。可能的解讀是審稿意見要求大幅修訂；文中多處引用 2026 年 7 月才發表的 Fifth UDMI，也可能是一個原因，這點屬 [推論]。審查期長不代表審查嚴謹，下文 C 段仍發現多處引用錯置。</li>
+<li><strong>期刊屬性</strong>：Clarivate 2024 JIF 約 22.3 [外部: Wikipedia，引用 2025 JCR]；2025 JIF 官方數字未能從一手來源確認 [無法取得]。Cardiac &amp; Cardiovascular Systems 類別 Q1。本文以 CC BY-NC-ND 開放取用 [文內]。</li>
+<li><strong>邀稿或投稿</strong>：文內未揭露 [文內無資料]。JACC State-of-the-Art Review 常為邀稿，但本篇無法確認 [推論]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>hs-cTn 能在 ng/L 等級精確定量，使 0/1h、0/2h 快速演算法成為 ESC 與 AHA/ACC 指引核心。</li>
+<li>另一方面，非 ACS 疾病（HF、CKD、sepsis、PE、心律不整等）也常出現 troponin 異常，導致 hs-cTn 對 ACS 的特異度偏低。</li>
+<li>Fifth UDMI（2026）重新定義了 MI 分類。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：作者認為既有 review 多聚焦在演算法的 rule-out 表現，較少討論「為何 hs-cTn 特異度在常見臨床情境失效」；troponin 的「診斷」與「預後」兩種角色也常被混淆。</li>
+<li><strong>Research question [推論]</strong>：臨床醫師該如何整合 assay 特性、演算法、UDMI 定義與臨床情境，把 troponin 升高正確分類為 primary MI / secondary MI / 急性非缺血性損傷 / 慢性損傷，避免過度診斷，也避免治療惰性？</li>
+</ul>
+<h3>4. 文章範疇與架構</h3>
+<ul>
+<li><strong>涵蓋範疇</strong>：hs-cTn assay 分析特性、ESC/ACC 序列檢測演算法、POC 與 AI、Fifth UDMI 分類、非 ACS 的 troponin 升高、troponin 生物學新進展（清除、蛋白分解、macrotroponin、自體抗體、EV-troponin）。</li>
+<li><strong>章節架構與篇幅（依 markdown 估算）</strong>：
+<ul>
+<li>Assay 特性：約 2.5 頁</li>
+<li>指引演算法、injury vs infarction、AI、POC：約 5 頁</li>
+<li>非 ACS 情境與 bedside 路徑：約 6 頁（全文最長）</li>
+<li>新興生物學：約 3.5 頁</li>
+<li>結論：約 0.5 頁</li>
+</ul>
+</li>
+<li><strong>文獻來源</strong> [文內]：
+<ul>
+<li>搜尋 PubMed 與 Cochrane Library，期間 2000 年 1 月至 2026 年 4 月。</li>
+<li>只描述關鍵字「範圍」（hs-cTn、serial testing、myocardial injury、troponin biology、POC testing），沒有實際搜尋字串。</li>
+<li>沒有納排標準、沒有篩選流程、沒有品質評估。</li>
+<li>以 Fifth UDMI、2023 ESC、2021 AHA/ACC、2025 ACC/AHA ACS 指引與 2022 ACC ECDP 為錨點。</li>
+</ul>
+</li>
+<li><strong>引用文獻</strong>：共 130 篇。年份從 1995（ref 18）到 2026；2024–2026 年約 30 篇，近期文獻涵蓋良好。</li>
+</ul>
+<h3>5. 核心論點與證據呈現</h3>
+<p><strong>作者核心論點</strong>：</p>
+<ol>
+<li>高敏 troponin 時代，「偵測」不等於「診斷」。真正困難在分類，而分類不能交給演算法。</li>
+<li>錯誤分類有兩個方向：
+<ul>
+<li>非缺血性損傷被誤標為 secondary MI，造成過度診斷；</li>
+<li>慢性心肌損傷在排除 MI 後被忽略，造成治療惰性。</li>
+</ul>
+</li>
+<li>正確分類需要整合四個面向：assay、演算法、Fifth UDMI、臨床情境。</li>
+<li>Fifth UDMI 收緊了 secondary MI：必須有客觀缺血證據（阻塞性 CAD 或新的 RWMA），只有 stressor 不足以診斷。</li>
+<li>片段分析、macrotroponin、自體抗體與 EV-troponin 未來可能讓 assay 本身分擔判讀工作，但目前尚未成熟。</li>
+</ol>
+<p><strong>支撐各論點的關鍵量化證據</strong>（作者引用的數據，並標示證據類型）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">作者引用數值</th>
+<th>證據類型</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>慢性心肌損傷</strong>：穩定、無動態變化的 troponin 升高</td>
+<td style="text-align:right">MACE <strong>44.9 /1000 人年</strong>；sHR <strong>3.03（2.53–3.62）</strong> vs 無損傷</td>
+<td>IPD meta-analysis（ref 10）</td>
+<td>風險確實升高，但 primary MI 的 sHR 為 4.82，「接近 primary MI」的說法偏強</td>
+</tr>
+<tr>
+<td><strong>Primary MI</strong>（原 type 1 MI）</td>
+<td style="text-align:right">MACE <strong>55.2 /1000 人年</strong></td>
+<td>同上</td>
+<td>作者拿來比較的是未校正事件率，不是校正後風險</td>
+</tr>
+<tr>
+<td><strong>0/1h 演算法 NPV</strong>：被 rule-out 者真的沒有 MI 的比例</td>
+<td style="text-align:right"><strong>&gt;99%</strong>；30 天死亡 <strong>&lt;0.2%</strong></td>
+<td>世代驗證研究（ref 38、39）</td>
+<td>依賴驗證族群的 MI 盛行率，作者本身也提到</td>
+</tr>
+<tr>
+<td><strong>已知 CAD 族群的 0/1h NPV</strong></td>
+<td style="text-align:right">未達 99% 基準（數字未列）</td>
+<td>美國多中心世代（文內誤引為 ref 25，應為 ref 40）</td>
+<td>高風險族群 rule-out 要更謹慎</td>
+</tr>
+<tr>
+<td><strong>CoDE-ACS</strong>：整合 troponin 與臨床變項的機器學習模型</td>
+<td style="text-align:right">AUC <strong>~0.95</strong>；低機率比例 <strong>61% vs 27%</strong>；NPV <strong>&gt;99%</strong></td>
+<td>回溯性驗證（ref 57、58）</td>
+<td>只針對 primary MI；沒有前瞻性結果試驗</td>
+</tr>
+<tr>
+<td><strong>CKD 的 2h delta PPV</strong>：delta 判為陽性者真的是 MI 的比例</td>
+<td style="text-align:right">Δ≥10 ng/L：<strong>66%</strong>；Δ&gt;20：<strong>86%</strong>；Δ&gt;30：<strong>88%</strong></td>
+<td>單一美國世代，n=1,992（ref 76）</td>
+<td>CKD 族群用較高的 delta 門檻可提升特異度</td>
+</tr>
+<tr>
+<td><strong>腎功能分層的 hs-cTnT cutoff</strong></td>
+<td style="text-align:right">18 ng/L（eGFR 30–59）、48 ng/L（eGFR &lt;30）；特異度 <strong>~9% → 53–63%</strong></td>
+<td>單一研究（ref 75）</td>
+<td>尚未外部驗證</td>
+</tr>
+<tr>
+<td><strong>心搏過速合併 troponin 升高</strong></td>
+<td style="text-align:right">約 1 年死亡率 <strong>26.2% vs NSTEMI 20.8%</strong></td>
+<td>觀察性世代（ref 99）</td>
+<td>屬預後關聯，不是因果關係</td>
+</tr>
+<tr>
+<td><strong>Macrotroponin 盛行率</strong></td>
+<td style="text-align:right">兩種 cTnI assay 不一致率 <strong>~1.5%</strong></td>
+<td>單中心實驗室研究（ref 125）</td>
+<td>是不一致率，不是真正的盛行率</td>
+</tr>
+<tr>
+<td><strong>抗 troponin 自體抗體</strong></td>
+<td style="text-align:right">健康者最多 10%；MI 後 ~10%；DCM ~20%</td>
+<td>小型研究與 review（ref 32、127、128）</td>
+<td>證據零散</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>證據類型分布</strong>：指引與共識文件約 10 篇；RCT 或 cluster RCT 約 5 篇（High-STEACS、HISTORIC、RAPID-TnT 等）；大量觀察性與驗證世代；動物研究（ref 53、113）；機轉 review；作者自己的 Viewpoint（ref 9）。</li>
+<li><strong>圖表形式</strong>：3 張表格（assay 特性、ESC cutoff、非 ACS 病因）、2 張示意圖（Figure 1 動力學、Figure 3 生物學）、1 張決策流程圖（Figure 2）、1 張 Central Illustration。<strong>沒有 forest-plot-like 的準量化圖</strong>。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：detection is easy, classification is not。臨床醫師是目前唯一的「分類工具」。</li>
+<li><strong>與現有文獻的關係</strong>：
+<ul>
+<li>一致：與 Fifth UDMI、Chapman 2025（ref 68）、DeFilippis 2019（ref 66）的 secondary MI 批判一致。</li>
+<li>作者承認不一致或證據不足的地方：
+<ul>
+<li>性別特異 cutoff 未一致改善診斷表現（ref 17），作者以「缺乏不依賴 troponin 的金標準、存在循環論證」解釋；</li>
+<li>慢性損傷的 troponin-guided 介入缺乏試驗；</li>
+<li>AI 缺乏前瞻性證據；</li>
+<li>EV 與片段 assay 尚未標準化。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>作者自述的限制</strong> [文內]：
+<ul>
+<li>屬 narrative review，沒有系統性搜尋或品質評估；</li>
+<li>新興 assay 尚未可臨床使用；</li>
+<li>CoDE-ACS 只針對 primary MI、只有回溯性驗證；</li>
+<li>Delphi 研究顯示專家對 secondary MI 診斷標準的共識有限。</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>自述限制算誠實，但<strong>有選擇性</strong>。作者沒有提到 High-STEACS 的主要結果其實是中性的：導入 hs-cTnI 合併性別特異 99th 百分位，<strong>沒有</strong>降低一年內的 MI 或心血管死亡（aOR 1.10，95% CI 0.75–1.61）[外部: PubMed, Shah ASV et al. <em>Lancet</em> 2018, <a href="https://doi.org/10.1016/S0140-6736(18)31923-8">DOI</a>]。文內反而寫成「improved MI detection」與營運效益。這項結果其實最能支持作者的「偵測 ≠ 診斷 ≠ 獲益」主張，卻被省略。</li>
+<li>作者對慢性損傷的 workup 建議（所有人都做 echo、優化 CKM 風險、長期追蹤）已超出證據。作者也承認介入是否改善預後仍未知，但仍以「at minimum… should prompt」的指令式語氣寫出。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>搜尋 JACC 官網、PubMed 與一般網路，<strong>未發現針對本文的同期 editorial comment</strong> [無法取得——未發現同期 editorial 或公開評論]。</li>
+<li>ACC.org 有一篇未署名的 Journal Scan 摘要（2026-10-27），內容只是重述本文論點，沒有獨立批判；頁面也沒有列出 accompanying editorial [外部: ACC.org Journal Scan]。</li>
+<li><strong>相關背景（非針對本文）</strong>：同年 JACC 有兩篇 editorial 評論 Gen 6 hs-cTnT 驗證研究（本文 ref 14）：
+<ul>
+<li>McCarthy &amp; Januzzi &quot;Passing the Torch?&quot;（通訊作者本人參與）；</li>
+<li>Kavsak &quot;Analytical Imprecision Still a Concern for the Derived Deltas&quot;。</li>
+<li>後者標題顯示，外界對 Gen 6 delta 的分析不精確度仍有疑慮，而本文 Table 1 對 Gen 6 的描述偏正面 [外部: 搜尋結果書目資訊，未取得全文，不推論其內容]。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<p><strong>可採用本文的情境</strong>：</p>
+<ul>
+<li>作為住院醫師與主治醫師釐清以下概念的教學框架：injury vs infarction、diagnosis vs prognosis、Fifth UDMI 下 secondary MI 的收緊標準。</li>
+<li>用 Table 1、Table 2 查 assay-specific cutoff（<strong>務必回頭對照 ESC 2023 原始表與院內 assay 仿單</strong>）。</li>
+<li>懷疑 macrotroponin、異嗜性抗體或骨骼肌干擾時，參考作者的逐步排查流程：排除前分析因素 → 重測 → 換平台（cTnI ↔ cTnT） → PEG 沉澱。</li>
+</ul>
+<p><strong>不建議直接套用的情境</strong>：</p>
+<ul>
+<li>Figure 2 的流程圖不可當成已驗證的臨床決策工具。它是專家意見，而且內部邏輯有缺口，詳見下方 D/E 段。</li>
+<li>不可依本文建議對所有慢性 troponin 升高者做系統性 echo 與強化治療，這部分沒有結果證據。</li>
+<li>CKD 腎功能分層 cutoff（18/48 ng/L）與 Δ&gt;20–30 ng/L 門檻都只有單一研究支持，不宜直接寫進院內 protocol。</li>
+</ul>
+<p><strong>給臨床醫師的實務建議</strong>：</p>
+<ol>
+<li>演算法給出 rule-in 時，先問「有沒有<strong>客觀</strong>缺血證據」：阻塞性 CAD（≥70%，或 ≥50% 且具血流限制）或新的 RWMA。沒有的話，寫「acute nonischemic myocardial injury」，不要寫「type 2 / secondary MI」。</li>
+<li>Troponin 穩定升高且 delta 不顯著時，先對照過去數值、症狀時間（是否剛好落在 peak 平台期？）、是否為晚到病人，再判定為慢性損傷。若 troponin 持續升高但沒有臨床對應，記得考慮 macrotroponin。</li>
+<li>慢性心肌損傷要寫進出院病摘與追蹤計畫，但目前證據只支持「風險註記 + 一般 CKM 風險因子優化」，不支持積極的心臟侵入性評估。</li>
+</ol>
+<p><strong>證據強度分級：中</strong>。指引錨定與核心概念（Fifth UDMI、ESC 演算法、Boeddinghaus IPD-MA）屬高品質證據，但 bedside 路徑、CKD cutoff、新興 assay 與 Table 3 屬專家意見或單一研究，且文內有多處引用錯置。</p>
+<hr />
+<h2>SKILL-B：Review Article 批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>結論適用族群</strong>：Figure 2 圖說限定為「hemodynamically stable patients with suspected ACS」，但流程本身涵蓋 sepsis、心臟外傷、術後 procedure-related MI。<strong>宣稱範疇與適用族群不一致</strong>。</li>
+<li><strong>引用時間範圍</strong>：涵蓋 2026 年最新研究（Fifth UDMI、Gen 6、SuperTROPO、Boeddinghaus），近期性良好。但有一個明顯的「方向性遺漏」：High-STEACS 的中性主要結果沒有被引用為反證，見下方。</li>
+</ul>
+<h4>A3. Narrative Review 子模組</h4>
+<p><strong>A3.1 SANRA 評分</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th style="text-align:center">分數</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1) Importance</td>
+<td style="text-align:center"><strong>2</strong></td>
+<td>Introduction 清楚論證兩個方向錯誤分類的臨床後果</td>
+</tr>
+<tr>
+<td>(2) Aims</td>
+<td style="text-align:center"><strong>2</strong></td>
+<td>明確提出四大面向框架與「detection ≠ diagnosis」的主張</td>
+</tr>
+<tr>
+<td>(3) Literature search</td>
+<td style="text-align:center"><strong>1</strong></td>
+<td>列出資料庫與時間範圍，但沒有搜尋字串與納排標準</td>
+</tr>
+<tr>
+<td>(4) Referencing</td>
+<td style="text-align:center"><strong>1</strong></td>
+<td>關鍵陳述多有引用，但至少 6 處引用與內容不符，數處數據沒有引用（詳見 C 段）</td>
+</tr>
+<tr>
+<td>(5) Scientific reasoning</td>
+<td style="text-align:center"><strong>1</strong></td>
+<td>多數推理嚴謹，也主動討論 NPV 對盛行率的依賴與 spectrum bias；但動物、單一研究與 IPD-MA 混用時常未標示證據強度，慢性損傷的建議超出數據</td>
+</tr>
+<tr>
+<td>(6) Data presentation</td>
+<td style="text-align:center"><strong>1</strong></td>
+<td>關鍵數據多有 CI 或事件率，但 Table 3 沒有任何引用，Table 1 與 Table 2 數值互相矛盾，Figure 1 曲線與自身標註不符</td>
+</tr>
+<tr>
+<td><strong>總分</strong></td>
+<td style="text-align:center"><strong>8 / 12</strong></td>
+<td><strong>中等品質</strong>（略高於醫學期刊 narrative review 平均 6.0）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A3.2 Narrative Review 特有紅旗</strong></p>
+<p><strong>I. 結構性偏差訊號</strong></p>
+<ul>
+<li>本主題已有 IPD meta-analysis（ref 10）與多篇 0/1h 演算法 SR（ref 47）。作者有引用並正確使用，<strong>沒有規避 SR 的問題</strong>。</li>
+<li><strong>自引比例</strong>：文內可見 Januzzi 或 Spanos 參與的文獻約 6–7 篇（ref 1、9、51、62、77、91 等），約 5%，不算高。但「過度診斷」這個核心敘事的主要外部依據是作者自己的 Viewpoint（ref 9），屬專家意見層級。</li>
+<li><strong>反向證據處理</strong>：High-STEACS 被引用為「改善 MI 偵測與營運」，其中性的主要結果卻被省略（見 C、D 段）。</li>
+<li><strong>證據層級混用</strong>：Troponin 清除段落以大鼠模型（ref 113）推論人體半衰期約 2 小時，沒有標示是跨物種推論。</li>
+</ul>
+<p><strong>II. 敘事框架偏差</strong></p>
+<ul>
+<li><strong>「治療惰性」框架的隱含假設</strong>：用 inertia 這個詞，暗示「有作為就會改善結果」。但作者也承認，troponin-guided 介入在慢性損傷族群是否有效「largely unanswered」。這是 prognosis 到 actionability 的跳躍。</li>
+<li><strong>框架的內在張力</strong>：作者一方面警告過度診斷，另一方面建議所有新發現的慢性 troponin 升高都要做 echo、優化 CKM 風險、長期追蹤。這本身就可能引發「cascade 式過度檢查」。作者沒有處理這個張力。</li>
+<li><strong>機轉 vs 臨床</strong>：EV-troponin 段落篇幅不小，但支撐證據主要是作者自己的單一研究（ref 51）與 Lennon 2022（ref 130）。好的是作者在結論明說「None of them… are ready」，敘事有自我節制。</li>
+</ul>
+<p><strong>III. 作者立場與利益訊號</strong></p>
+<ul>
+<li>Januzzi 的診斷公司 COI 覆蓋文中討論的多數 assay 平台，另持有 AI 診斷公司（Prevencio）股權。</li>
+<li>文章結論與他 2024 年 <em>JAMA</em> Viewpoint 立場一致，存在確認偏差的可能。</li>
+</ul>
+<p><strong>IV. 圖表的「準量化」偽裝</strong></p>
+<ul>
+<li><strong>Figure 1（我讀了 page_006 原圖）</strong>：
+<ul>
+<li>圖說自承「schematic… not derived from a single study population」，這點值得肯定。</li>
+<li>但實際曲線與自身標註<strong>互相矛盾</strong>。我用 x 軸刻度回推（依圖說的平方根轉換，刻度間距一致）：
+<ul>
+<li>hs-cTnI 曲線約在 <strong>~40 小時（約 2 天）就降到 1× URL 以下</strong>，而圖上文字標註為「cTnI → normal (5–7 days)」；</li>
+<li>hs-cTnT 曲線約在 <strong>~5–6 天回到基線</strong>，標註卻是「10–14 days」。</li>
+</ul>
+</li>
+<li>綠色「reinfarction detection window」箭頭畫在約第 6–12 天。依曲線本身，兩個標記在這段期間都已正常，這個「cTnI 優勢窗口」在圖上其實不存在。</li>
+<li>兩條曲線在 t=0 就已經是 <strong>~18×（cTnI）與 ~9×（cTnT）URL</strong>，與正文「rise within minutes」的起點不符。</li>
+<li>「同樣梗塞大小下 cTnI 倍數較高（峰值約 52× vs 28×）」是示意，不是數據。</li>
+<li>讀者容易把這張圖當成定量依據。</li>
+</ul>
+</li>
+<li><strong>Table 3</strong>：19 種情境、6 欄內容，<strong>沒有任何一格附引用</strong>，卻呈現具體數字（例如「26% vs 21% at 1 y」、「97%–99% in HD exceed 14 ng/L」），容易給人系統整合的錯覺。</li>
+<li><strong>Central Illustration（page_003）</strong>：以「Female 18 ng/L / Male 32 ng/L」代表 sex-specific URL，這是 Gen 6 hs-cTnT 的數值（Table 1），卻放在總覽圖中當作通用範例，可能讓讀者誤以為這是跨 assay 的通用 cutoff。</li>
+</ul>
+<p><strong>V. 自我宣稱的誠實度</strong></p>
+<ul>
+<li>作者在 Methods 明確標示 narrative review，也承認沒有系統搜尋與品質評估，屬<strong>誠實揭露</strong>。</li>
+<li>但正文大量使用指令式語氣（「should prompt」、「at minimum」、「the diagnosis is…」），並提供流程圖。讀者可能把專家意見當作指引等級的建議。文章沒有聲明「不應作為臨床決策的單一依據」。</li>
+</ul>
+<p><strong>A3.3 合理應用範疇判定</strong>：本文主要在做「<strong>概念整合</strong>（injury / infarction / prognosis 三層框架）」與「<strong>教育性綜述</strong>」，屬合理範疇。不過 bedside pathway 與 Figure 2 已經跨進「未經系統合成的臨床建議」。</p>
+<hr />
+<h3>B. 論證架構重建（第一階段：純描述，不評判）</h3>
+<p><strong>主論點</strong>：hs-cTn 時代的核心挑戰從「偵測」轉為「分類」，而分類必須靠臨床醫師整合四個面向，不能交給閾值或演算法。</p>
+<pre><code>1. 前提 A：hs-cTn 偵測能力極高，異常值在各種心臟及全身疾病都很常見
+   └─ 支撐：ref 1、7；Table 3 列舉 19 種非 ACS 情境
+   └─ 推論：A → 對 ACS 的特異度低
+
+2. 前提 B：troponin 同時有「診斷」（二元）與「預後」（連續）兩種角色，混淆會造成雙向錯誤
+   └─ 支撐：ref 9（過度診斷）、ref 10（慢性損傷 sHR 3.03）
+   └─ 推論：B → 過度診斷 secondary MI ＋ 忽略慢性損傷
+
+3. 前提 C：assay 數值無法跨平台比較，且有性別差異、清除動力學差異與干擾
+   └─ 支撐：Table 1、ref 12–36
+   └─ 推論：C → 數字本身不帶分類資訊
+
+4. 前提 D：ESC 0/1h、0/2h 是分流工具，rule-in 只代表急性損傷；NPV 依賴盛行率；
+   peak 期取樣可能沒有 delta
+   └─ 支撐：Table 2、ref 38–48、56、41
+   └─ 推論：D → 演算法無法完成分類
+
+5. 前提 E：Fifth UDMI 要求動態變化 + 獨立缺血證據；secondary MI 需要客觀確認
+   （阻塞性 CAD 或新 RWMA）
+   └─ 支撐：ref 8、49、66、67
+   └─ 推論：E → 嚴格套用定義可防止過度診斷
+
+6. 中間結論：A＋B＋C＋D＋E → 需要以三步驟 bedside 路徑分類
+   （是否急性 → 是否有客觀缺血 → 是否可能是 primary MI）
+
+7. 前提 F：片段分析、macrotroponin、自體抗體、EV-troponin 揭示 troponin 的
+   分子異質性
+   └─ 支撐：ref 113–130（含動物與小型研究）
+   └─ 推論：F → 未來 assay 可分擔判讀，但目前尚未成熟
+
+8. 最終結論：在新 assay 成熟之前，臨床醫師是唯一的分類工具
+</code></pre>
+<ul>
+<li><strong>敘事策略</strong>：從問題到解方（偵測成功 → 分類困境 → 四面向框架 → 未來展望），以四柱模型組織。</li>
+<li><strong>作者承認的限制</strong>：Methods 末句（narrative、無系統搜尋）；sex-specific cutoff 的循環論證（Sex-specific thresholds 段）；AI 兩項 caveat；慢性損傷介入缺乏試驗；EV 與片段 assay 的技術限制；secondary MI 專家共識有限（ref 67）。</li>
+</ul>
+<hr />
+<h3>C. 引用品質評估（第二階段：開始批判）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>論點</th>
+<th>引用文獻類型</th>
+<th style="text-align:center">證據層級</th>
+<th style="text-align:center">關聯性</th>
+<th>問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1（常見升高）</td>
+<td>review、指引</td>
+<td style="text-align:center">中</td>
+<td style="text-align:center">直接</td>
+<td>Table 3 完全沒有引用</td>
+</tr>
+<tr>
+<td>2（過度診斷）</td>
+<td><strong>作者自己的 Viewpoint</strong>（ref 9）</td>
+<td style="text-align:center">低</td>
+<td style="text-align:center">直接</td>
+<td>「inflated to the point of distorting epidemiology」只有意見文章支撐，沒有引用量化資料</td>
+</tr>
+<tr>
+<td>2（慢性損傷預後）</td>
+<td>IPD meta-analysis（ref 10）</td>
+<td style="text-align:center">高</td>
+<td style="text-align:center">直接</td>
+<td>數字正確 [外部: PubMed, Boeddinghaus 2026, <a href="https://doi.org/10.1016/j.jacc.2025.11.043">DOI</a>]，但詮釋偏強（見 D-1）</td>
+</tr>
+<tr>
+<td>3（assay 特性）</td>
+<td>實驗室研究、仿單</td>
+<td style="text-align:center">中</td>
+<td style="text-align:center">直接</td>
+<td>有引用錯置與內部數值矛盾（見下）</td>
+</tr>
+<tr>
+<td>4（演算法）</td>
+<td>驗證世代、RCT、SR</td>
+<td style="text-align:center">中–高</td>
+<td style="text-align:center">直接</td>
+<td>High-STEACS 的中性主要結果被省略；已知 CAD 族群 NPV 一句引用錯置</td>
+</tr>
+<tr>
+<td>5（UDMI）</td>
+<td>指引</td>
+<td style="text-align:center">高</td>
+<td style="text-align:center">直接</td>
+<td>Fifth UDMI 的新標準多處引用 Fourth UDMI（ref 49）</td>
+</tr>
+<tr>
+<td>6（bedside 路徑）</td>
+<td>專家意見、Delphi</td>
+<td style="text-align:center">低</td>
+<td style="text-align:center">間接</td>
+<td>沒有驗證</td>
+</tr>
+<tr>
+<td>7（新興生物學）</td>
+<td>動物、小型人體、作者自己的研究</td>
+<td style="text-align:center">低</td>
+<td style="text-align:center">類推</td>
+<td>大鼠清除率直接推論人體</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>具體引用錯置（依 markdown 全文比對參考文獻表）</strong>：</p>
+<ol>
+<li>「In a U.S. multicenter cohort, the ESC 0/1-hour hs-cTnT algorithm did not consistently reach the 99% NPV benchmark among patients with known CAD」標注 <strong>ref 25</strong>。Ref 25 是 Snaedal 的<strong>透析病人</strong> troponin 變異研究，正確文獻應為 <strong>ref 40</strong>（Ashburn, <em>JAMA Cardiol</em> 2023）。</li>
+<li>「meta-analyses of 0/1h algorithms reporting sensitivities near 98% and NPVs &gt;99%」，以及「99th percentile ~13 ng/L in women and ~17–19 ng/L in men」，都標注 <strong>ref 16</strong>。Ref 16 是 Giannitsis 的性別特異參考值研究（<em>Clin Biochem</em> 2020），<strong>不是 meta-analysis</strong>。</li>
+<li>「in patients with stable CAD, detectable hs-cTnI… independently predicted stroke, CV death」標注 <strong>ref 43</strong>。Ref 43 是 <strong>HISTORIC</strong>（急診 rule-out 試驗），與穩定 CAD 無關。</li>
+<li>Takotsubo 段落引用 <strong>ref 88、89</strong>，分別是 sepsis 研究（Landesberg）與 COVID-19 研究（Shi），與 takotsubo 無關。</li>
+<li>心臟手術後 troponin 段落引用 <strong>ref 108</strong>。Ref 108 是 Kontos &amp; Tatum 的「Imaging in suspected ACS」（<em>Semin Nucl Med</em> 2003），與術後 troponin 無關。</li>
+<li>Fifth UDMI 的 secondary MI 客觀標準（≥70% 狹窄、≥50% 且 flow-limiting、新 RWMA）標注 <strong>ref 49（Fourth UDMI 2018）</strong>。這些是 2026 年新標準，應引用 ref 8。</li>
+<li>「stage 4–5 CKD hs-cTnT 每年上升 ~16%」與「2024 年 &gt;15,000 次 AKI 急診就診研究」<strong>沒有任何引用</strong>。</li>
+</ol>
+<p><strong>內部數值矛盾</strong>：</p>
+<ul>
+<li>正文寫 hs-cTnT 99th 百分位約 14 ng/L；Table 1 Gen 5 uniform URL 卻寫 <strong>19</strong>（EU 仿單 14）；Table 2 寫 14。</li>
+<li>正文性別特異值「~13 / ~17–19」，與 Table 1 的「14/22」不一致。</li>
+<li>Table 1 列 Abbott hs-cTnI rule-out 為「&lt;2–4 ng/L（0/1h）」，Table 2 則為 direct rule-out &lt;4、0/1h rule-out「&lt;6 且 Δ&lt;3」。兩表對同一 assay 的 rule-out 定義不同。</li>
+<li>CKD 段落寫「0/1h or 0/23h」，應為筆誤。</li>
+<li>Table 3 HF 的「1–5× URL」無法對應表格註腳自訂的 low（1–3×）/ moderate（3–10×）分級；CKD 的「magnitude」欄填的是盛行率（97–99%），不是倍數。</li>
+</ul>
+<hr />
+<h3>D. 過度推論分析</h3>
+<p><strong>推論 1：慢性損傷「approaching that of primary MI」</strong></p>
+<ul>
+<li><strong>原始引用</strong>（ref 10）：慢性損傷 MACE 44.9 vs type 1 MI 55.2 /1000 人年（未校正事件率）。相對無損傷者的 sHR：慢性損傷 <strong>3.03</strong>，type 1 MI <strong>4.82</strong>。同一研究的急性非缺血損傷（47.1、sHR 3.24）與 type 2 MI（51.7）也在相近範圍。慢性損傷的非心血管死亡率 46.9，高於心血管事件率 [外部: PubMed]。</li>
+<li><strong>作者結論</strong>：慢性損傷風險「approaches」primary MI，被「routinely dismissed」，屬治療惰性。</li>
+<li><strong>跳躍</strong>：
+<ul>
+<li>用未校正事件率比較，忽略校正後 sHR 的差距（3.03 vs 4.82）；</li>
+<li>把「預後高風險」直接轉成「應採取行動」，但高的非心血管死亡率顯示風險主要反映共病負擔；</li>
+<li>「routinely dismissed」沒有引用任何實際照護資料。</li>
+</ul>
+</li>
+<li><strong>嚴重度：中度</strong>。</li>
+</ul>
+<p><strong>推論 2：High-STEACS 與 HISTORIC「improved MI detection」及營運效益</strong></p>
+<ul>
+<li><strong>原始引用</strong>：High-STEACS 主要終點（一年 MI 或心血管死亡）為中性，aOR 1.10（0.75–1.61），原作者據此質疑以 99th 百分位作診斷閾值 [外部: PubMed, <a href="https://doi.org/10.1016/S0140-6736(18)31923-8">DOI</a>]。</li>
+<li><strong>作者結論</strong>：導入 hs-cTn 改善 MI 偵測，並帶來縮短急診停留與減少住院等營運改善。</li>
+<li><strong>跳躍</strong>：把「偵測更多」寫成正面成果，省略「偵測更多沒有改善預後」。諷刺的是，被省略的這項結果正是對本文主張最有力的 RCT 證據。</li>
+<li><strong>嚴重度：中度</strong>（選擇性呈現，非捏造）。</li>
+</ul>
+<p><strong>推論 3：三步驟 bedside 路徑與 Figure 2</strong></p>
+<ul>
+<li><strong>原始引用</strong>：Fifth UDMI 定義、DeFilippis 2019、Chapman 2025、Delphi 研究（ref 67；專家共識有限）。</li>
+<li><strong>作者結論</strong>：提供「explicit bedside guidance」與流程圖。</li>
+<li><strong>跳躍</strong>：沒有任何驗證研究。Figure 2 內部有邏輯缺口：
+<ul>
+<li>「Evidence of ischemia」框列入「Ischemic symptoms」與「New ischemic ECG changes」，滿足任一項即進入「ACUTE MYOCARDIAL INFARCTION」。</li>
+<li>但到下一步分類時，secondary MI 又要求阻塞性 CAD 或新 RWMA，而正文明說「Symptoms or ECG changes alone no longer suffice」。</li>
+<li>結果是：只有 stressor + 症狀或 ECG 的病人，被圖判為 MI，卻既不符合 primary 也不符合 secondary，<strong>在流程中沒有出口</strong>。</li>
+</ul>
+</li>
+<li><strong>嚴重度：中度</strong>。</li>
+</ul>
+<p><strong>推論 4：大鼠清除資料推論人體半衰期約 2 小時，進而解釋 CKD 機轉</strong></p>
+<ul>
+<li><strong>原始引用</strong>（ref 113）：大鼠約 99% troponin 在 2 小時內清除。</li>
+<li><strong>作者結論</strong>：「circulating half-life of approximately 2 hours」，並用以解釋人體慢性升高。</li>
+<li><strong>跳躍</strong>：跨物種推論，沒有標示；且「2 小時內清除 99%」與「半衰期約 2 小時」在數學上並不一致（前者對應的半衰期遠短於 2 小時）[推論]。</li>
+<li><strong>嚴重度：輕微到中度</strong>。</li>
+</ul>
+<p><strong>推論 5：耐力運動 troponin 升高「Not pathologic; no adverse outcomes」</strong>（Table 3）</p>
+<ul>
+<li><strong>原始引用</strong>：Table 3 無引用；正文引用 ref 105、106 只描述盛行率與可逆性。</li>
+<li><strong>跳躍</strong>：從「可逆」推到「無不良結果」，屬絕對化陳述，沒有長期結果資料支撐。</li>
+<li><strong>嚴重度：輕微</strong>。</li>
+</ul>
+<hr />
+<h3>E. 論證結構完整性評估</h3>
+<ul>
+<li><strong>未被支撐的隱含前提</strong>：
+<ol>
+<li>「臨床醫師整合判斷」優於演算法。作者沒有引用任何比較「醫師判斷 vs 演算法」分類正確率的資料；CoDE-ACS 的資料反而顯示演算法在 primary MI 上表現優於固定 cutoff。</li>
+<li>正確的分類標籤會改善病人結果。High-STEACS 的中性結果是最直接的反證，但沒有被討論。</li>
+</ol>
+</li>
+<li><strong>邏輯斷層</strong>：
+<ul>
+<li>Figure 2 的「缺血證據」定義與 secondary MI 分類標準不一致（見 D-3）。</li>
+<li>Figure 2 從「單次 troponin &gt; URL 且無顯著 delta」直接走到慢性損傷，但 Fifth UDMI 的慢性損傷定義要求 <strong>≥2 次</strong>數值，且在穩定情境下測得；正文也承認 peak 平台期取樣會沒有 delta。流程圖沒有放進「症狀時間 / 晚到」的分支，容易把 peak 期的急性 MI 誤歸為慢性損傷。</li>
+</ul>
+</li>
+<li><strong>被忽略的替代解釋</strong>：
+<ol>
+<li><strong>過度診斷 secondary MI 可能是編碼與給付誘因造成的行政現象</strong>，而不是臨床醫師判讀能力不足。若是這樣，解方應該在病歷編碼與給付制度，而非加強醫師判讀訓練。文內只把過度診斷歸因於「threshold 取代 judgment」。</li>
+<li><strong>慢性損傷的高風險可能主要反映共病</strong>（同研究非心血管死亡率 46.9 /1000 人年）。若是如此，troponin 只是「病得重」的標記，針對心臟的介入未必有效。作者雖提及非心血管死亡負擔，但沒有用來修正「inertia」框架。</li>
+<li><strong>性別特異 URL 的推廣本身會增加女性的 injury 標籤</strong>。這與「過度診斷」主張存在張力，作者沒有處理。</li>
+</ol>
+</li>
+</ul>
+<hr />
+<h3>F. 最終裁決</h3>
+<ul>
+<li><strong>論證結構完整性</strong>：<strong>中</strong>。四柱概念框架清晰，對 NPV 盛行率依賴、spectrum bias、peak 期取樣、sex-specific cutoff 循環論證的討論有方法學深度。但 bedside 路徑與 Figure 2 有內部邏輯缺口。</li>
+<li><strong>引用品質</strong>：<strong>部分適當</strong>。核心指引與 IPD-MA 引用正確，但至少 6 處引用錯置，數處數據沒有引用，Table 3 完全沒有引用。</li>
+<li><strong>過度推論嚴重程度</strong>：<strong>中度</strong>。慢性損傷風險的比較方式、High-STEACS 的選擇性呈現、未驗證的 bedside 流程。</li>
+<li><strong>可採用本文的情境</strong>：
+<ul>
+<li>教學與觀念澄清：injury / infarction / prognosis 三層區分；Fifth UDMI 下 secondary MI 的收緊；演算法 rule-in ≠ MI 診斷。</li>
+<li>疑似 assay 干擾的排查流程。</li>
+</ul>
+</li>
+<li><strong>不建議直接引用的情境</strong>：
+<ul>
+<li>以 Table 1、2 的數值直接設定院內 cutoff（應回到 ESC 2023 原表與 assay 仿單）。</li>
+<li>以 Figure 2 作為已驗證的臨床決策流程。</li>
+<li>以本文作為「慢性心肌損傷應積極介入」的依據。</li>
+<li>引用 Table 3 中無出處的數字。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要</strong>：
+<ol>
+<li>前瞻性研究：Figure 2 / 三步驟路徑 vs 常規判讀的分類正確率，以及下游處置（抗栓、侵入性檢查）的差異。</li>
+<li>RCT：慢性心肌損傷族群接受 troponin-guided 預防強化 vs 常規照護的硬終點比較。</li>
+<li>修正引用錯置，並以 Fifth UDMI 原文更新 secondary MI 標準的出處；Table 3 補上逐格引用。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：本文清楚說明「高敏肌鈣蛋白驗得到不等於就是心肌梗塞」，概念教學價值高，但附帶的臨床流程與慢性損傷處置建議屬專家意見，引用也有多處錯誤，不宜直接當作臨床規範。</li>
+</ul>
+<p><strong>Narrative Review 專屬欄位</strong></p>
+<ul>
+<li><strong>SANRA 總分</strong>：<strong>8 / 12</strong>（中等品質）</li>
+<li><strong>自我宣稱的誠實度</strong>：<strong>高</strong>。Methods 明確寫出「narrative review; no formal systematic search protocol or quality assessment」。但大量指令式語氣與流程圖，讓讀者容易把專家意見讀成指引等級的建議，而且文中沒有提醒「不可作為單一決策依據」。</li>
+<li><strong>在證據生態系中的定位</strong>：在 Fifth UDMI（2026-07）發表後，把新定義轉譯為臨床語言的<strong>詮釋性綜述</strong>，兼具作者團隊立場宣示（延續 2024 年 <em>JAMA</em>「MI overdiagnosed?」）與自家 EV 研究的領域導讀。</li>
+<li><strong>適合的引用方式</strong>：
+<ul>
+<li>[x] 領域導讀（reference for orientation only）</li>
+<li>[x] 概念整合（conceptual framework：injury / infarction / prognosis 三層框架）</li>
+<li>[x] 立場文件（position paper，反對 secondary MI 標籤濫用）</li>
+<li>[ ] 機轉論述的整合：EV 與片段部分可參考，但證據薄弱</li>
+<li>[x] <strong>不建議</strong>作為臨床決策的證據基礎；具體 cutoff 與流程請回溯原始指引與驗證研究</li>
+</ul>
+</li>
+</ul>
+<hr />
+<p><strong>Sources</strong>:</p>
+<ul>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/10/27/15/01/JACC-State-of-the-Art-Review-Supports-hs-cTn-Classification">ACC Journal Scan — JACC State-of-the-Art Review Supports hs-cTn Classification</a></li>
+<li><a href="https://www.jacc.org/doi/10.1016/j.jacc.2026.09.019">JACC 文章頁 10.1016/j.jacc.2026.09.019</a></li>
+<li><a href="https://www.jacc.org/doi/10.1016/j.jacc.2026.01.012">Passing the Torch? (McCarthy &amp; Januzzi, JACC 2026)</a></li>
+<li><a href="https://www.jacc.org/doi/10.1016/j.jacc.2026.04.053">Kavsak — Gen 6 analytical imprecision editorial (JACC 2026)</a></li>
+<li><a href="https://researchers.mgh.harvard.edu/profile/1083247/James-Januzzi">MGH researcher profile — James Januzzi</a></li>
+<li><a href="https://acc.org/Latest-in-Cardiology/Articles/2014/09/24/16/34/Clinical-Innovators-Pioneering-Novel-Cardiac-Biomarkers">ACC Clinical Innovators interview with Januzzi</a></li>
+<li><a href="https://www.journalmetrics.org/journal/journal-of-the-american-college-of-cardiology">Journal Metrics — JACC decision profile</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Journal_of_the_American_College_of_Cardiology">Wikipedia — Journal of the American College of Cardiology</a></li>
+<li><a href="https://doaj.org/article/72f9fe0b4bd54581bee01df02c086c6e">Lennon et al., Clin Transl Med 2022 (DOAJ)</a></li>
+<li>PubMed：Shah ASV et al. <em>Lancet</em> 2018 <a href="https://doi.org/10.1016/S0140-6736(18)31923-8">DOI</a>；Boeddinghaus J et al. <em>JACC</em> 2026 <a href="https://doi.org/10.1016/j.jacc.2025.11.043">DOI</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：narrative  ·  產出時間：2026-12-13 08:06 CST</footer>
+</main>
+</body>
+</html>

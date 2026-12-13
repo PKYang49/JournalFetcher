@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mineralocorticoid receptor overactivation in heart failure with preserved ejection fraction.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W51.html">← 回到 2026-W51 週報</a></nav>
+<main>
+<h1>Mineralocorticoid receptor overactivation in heart failure with preserved ejection fraction.</h1>
+<h1>Mineralocorticoid receptor overactivation in HFpEF（Kobayashi, Pitt, Zannad. <em>Eur Heart J</em> 2026）— 批判性評讀</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Mineralocorticoid receptor overactivation in heart failure with preserved ejection fraction</li>
+<li><strong>期刊／年份／卷期</strong>：<em>European Heart Journal</em> 2026;47(46):6858–6881 [文內]</li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1093/eurheartj/ehag578">10.1093/eurheartj/ehag578</a>；PMID 42543746</li>
+<li><strong>文章類型（路由判斷）</strong>：SKILL-B → <strong>A3 敘事型（Narrative Review）</strong>
+<ul>
+<li>期刊標示為 &quot;State of the Art Review&quot;。</li>
+<li>沒有搜尋策略、PRISMA、預設納排標準、雙人篩選或品質評估，也沒有量化合成。</li>
+<li>所以它屬於 narrative review，不是 systematic review。</li>
+</ul>
+</li>
+<li><strong>混血文章警示（適用，程度中等）</strong>：
+<ul>
+<li>Table 3 把 FIDELITY、TOPCAT Americas、FINEARTS-HF 的 52 個交互作用檢定並排成「跨試驗亞組比較表」，Table 1 也列出 10 篇觀察性研究，外觀接近 evidence synthesis table。</li>
+<li>但這些研究沒有系統性選取，也沒有標準化或合成，屬於「準量化」呈現。</li>
+<li>閱讀時應依 A3 標準評估，並用 A3.2-IV 檢查這兩張表。</li>
+</ul>
+</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Faiez Zannad（CHRU de Nancy、CIC-P 1433、INSERM U1116、F-CRIN INI-CRCT）[文內]。長期主導 MRA 與心腎領域大型試驗及其次分析。</li>
+<li><strong>團隊構成</strong>：
+<ul>
+<li>Masatake Kobayashi（東京醫科大學）：近年在 Nancy 團隊做 MRA 試驗次分析。</li>
+<li>Bertram Pitt（University of Michigan）：MRA 臨床試驗領域的資深研究者。</li>
+<li>本文未提供 Author Contributions。[文內：未揭露]</li>
+</ul>
+</li>
+<li><strong>團隊過往研究</strong>（同主題代表作，[外部: PubMed]）：
+<ul>
+<li>Kobayashi, Pitt, …, Zannad. <em>Aldosterone-targeted therapies: early implementation in resistant hypertension and CKD</em>. Eur Heart J 2025;46:2618–42。<a href="https://doi.org/10.1093/eurheartj/ehaf225">DOI</a></li>
+<li>Kobayashi, Pitt, …, Girerd. <em>Interaction between aldosterone and MRA: EPHESUS</em>. JACC HF 2025。<a href="https://doi.org/10.1016/j.jchf.2025.02.025">DOI</a></li>
+<li>Kobayashi, …, Pitt, Zannad, Girerd. <em>ITE approach to predict response to MRA in HFrEF</em>. Eur J Heart Fail 2025。<a href="https://doi.org/10.1002/ejhf.70047">DOI</a></li>
+<li>Monzo, Kobayashi, …, Zannad, Girerd. <em>HOMAGE DM/CAD analysis</em>. Cardiovasc Diabetol 2025。<a href="https://doi.org/10.1186/s12933-025-02609-8">DOI</a></li>
+<li>Jhund, …, Pitt, …, Zannad, …, McMurray. <em>MRA in HF: individual patient-level meta-analysis</em>. Lancet 2024;404:1119–31。<a href="https://doi.org/10.1016/S0140-6736(24)01733-1">DOI</a></li>
+<li>團隊是該領域的核心研究者，不是跨領域新進者。</li>
+</ul>
+</li>
+<li><strong>作者立場史（關鍵）</strong>：
+<ul>
+<li>2025 年 EHJ 那篇 review 與本篇是同一第一作者與通訊作者，結論句幾乎相同：「re-consider the treatment strategies in clinical practice and trial design」。</li>
+<li>本篇等於把同一套「aldosterone/MR 應更早、更廣地阻斷」的論述，從 TRH/CKD 延伸到 HFpEF。</li>
+<li>作者一貫立場是支持擴大 MR 阻斷；本篇結論與過去立場高度一致，<strong>確認偏差風險高</strong>。[推論，依據上列發表]</li>
+</ul>
+</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li><strong>三位作者都與 Bayer（finerenone）有財務關係</strong>，多數也與 AstraZeneca（baxdrostat、balcinrenone）、Boehringer Ingelheim（vicadrostat）有關係。</li>
+<li>Pitt 持有「心肌部位專一投遞 eplerenone」的美國專利，並持有多家公司股票選擇權。</li>
+<li>Zannad 持有 Cardior、G3 Pharmaceutical、Cereno、CVCT 股權。</li>
+<li>Graphical abstract 由 MediCog LLC 協助製作，但同時聲明「No funding」；這項製作的經費來源未交代。</li>
+<li><strong>評估</strong>：文中點名支持的每一類藥物（finerenone、baxdrostat、vicadrostat、balcinrenone），其上市或開發廠商都與作者有財務關係。結論方向（「更早、更廣使用 MR 阻斷」）與這些商業利益同向，屬於結構性利益衝突。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>日期</strong>：Received 2026-02-27；revised 2026-05-01；accepted 2026-07-09；online 2026-08-03 [文內]</li>
+<li><strong>審查天數</strong>：投稿到接受約 <strong>132 天</strong>（自行計算）。</li>
+<li><strong>該期刊平均審查天數</strong>：[無法取得]。搜尋未找到 EHJ 官方公布的平均值。</li>
+<li><strong>速度比較</strong>：[無法判定]。</li>
+<li><strong>期刊屬性</strong> [外部: ESC / OUP 期刊頁]：
+<ul>
+<li>2025 Impact Factor 有兩個來源值：43.5（ESC、Wolters Kluwer 引 JCR）與 45.3（OUP 頁面），差異需以 Clarivate JCR 確認。</li>
+<li>屬心血管 Q1；本文非 Open Access（&quot;All rights reserved&quot;）。</li>
+</ul>
+</li>
+<li><strong>邀稿 vs 投稿</strong>：文內未揭露。EHJ State of the Art Review 常為邀稿或預先洽談，但本篇無法確認。[無法判定]</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>HFpEF 終生風險約 1/10。</li>
+<li>主流病生理框架是「高血壓性 LV 重塑＋全身發炎／內皮功能異常」，以及「內臟脂肪驅動」假說。</li>
+<li>spironolactone（TOPCAT）提示有益，finerenone（FINEARTS-HF）達到主要終點。</li>
+</ul>
+</li>
+<li><strong>知識缺口（作者觀點）</strong>：
+<ul>
+<li>脂肪假說無法解釋亞洲常見的 lean HFpEF。</li>
+<li>HFpEF 傳統風險因子與「MR 過度活化」的連結被低估。</li>
+</ul>
+</li>
+<li><strong>研究問題</strong> [推論，依 Introduction 末段]：
+<ul>
+<li>年齡、女性、肥胖、糖尿病、CKD 等 HFpEF 風險因子，是否共同經由 MR 過度活化導致 HFpEF？</li>
+<li>是否應更早（Stage A/B）以 MRA/ASI 介入預防？</li>
+</ul>
+</li>
+</ul>
+<h3>4. 文章範疇與架構</h3>
+<ul>
+<li><strong>範疇</strong>：MR 過度活化的三條機轉（renin-independent aldosterone、cortisol dysregulation、Rac1 ligand-independent）→ 10 項風險因子 → 心血管後果 → MRA/ASI 的藥理、預防與治療證據 → 亞組療效與安全性 → 與 SGLT2i、ARNI 的關係 → 未來試驗設計。</li>
+<li><strong>篇幅分配</strong>：
+<ul>
+<li>風險因子機轉約佔 1/3。</li>
+<li>臨床試驗證據約佔 1/3。</li>
+<li>Table 2–3 是主要量化內容。</li>
+</ul>
+</li>
+<li><strong>文獻來源描述</strong>：[無搜尋策略描述]。沒有資料庫、時間範圍或語言限制。</li>
+<li><strong>引用文獻</strong>：至少編號到 281 篇 [文內]。[限制：markdown 未保留參考文獻清單，無法計算年份分布與自引比例]</li>
+</ul>
+<h3>5. 核心論點與證據呈現</h3>
+<p><strong>作者核心論點</strong></p>
+<ol>
+<li>HFpEF 各風險因子都伴隨 MR 過度活化（Figure 1）。</li>
+<li>MR 過度活化造成肥厚、纖維化、血管硬化與發炎，這些正是 HFpEF 的核心特徵（Figure 2）。</li>
+<li>醛固酮升高與 HF 發生及預後相關（Table 1）。</li>
+<li>MRA 可逆轉重塑、減少 HF 事件，且在「MR 過度活化亞組」療效一致（Table 2–3）。</li>
+<li>肥胖／脂肪越多，MRA 獲益可能越大。</li>
+<li>應及早（Stage A/B）介入，並重新設計試驗。</li>
+</ol>
+<p><strong>證據類型分布</strong> [推論，依正文引用脈絡]：</p>
+<ul>
+<li>機轉段落（Figure 1–2、各風險因子第二段）以動物、細胞與生理研究為主。</li>
+<li>第 3 點全部是觀察性研究。</li>
+<li>第 4–5 點來自 RCT，但主要是<strong>亞組或事後分析</strong>。</li>
+<li>第 6 點是外推加專家意見。</li>
+</ul>
+<p><strong>文內引用的關鍵量化數據</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>證據（代表什麼）</th>
+<th>族群</th>
+<th>效果量（95% CI）</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TOPCAT</strong>：主要終點未達顯著，HF 住院為次要終點</td>
+<td>HFpEF（LVEF ≥45%），n=3445</td>
+<td>HFH HR <strong>0.83（0.69–0.99）</strong>，P=.04</td>
+<td>主要終點陰性；HFH 是次要終點，屬於假說產生</td>
+</tr>
+<tr>
+<td><strong>TOPCAT Americas</strong>：事後區域子集</td>
+<td>n=1767</td>
+<td>主要終點 HR <strong>0.82（0.69–0.98）</strong>（Table 2）</td>
+<td>事後子集，不能當作確證</td>
+</tr>
+<tr>
+<td><strong>FINEARTS-HF 主要終點</strong>：總 worsening HF 事件＋CV 死亡</td>
+<td>HFmrEF/HFpEF（LVEF ≥40%），n=6001</td>
+<td>正文寫 RR <strong>0.82（0.71–0.95）</strong>；Table 2 寫 <strong>0.84（0.74–0.95）</strong></td>
+<td><strong>文內兩處數字不一致</strong>；兩個數字都指向約 16–18% 相對降低</td>
+</tr>
+<tr>
+<td><strong>FINEARTS-HF CV 死亡</strong></td>
+<td>同上</td>
+<td>文內未給數值，僅寫「未顯著」</td>
+<td>死亡率獲益未建立</td>
+</tr>
+<tr>
+<td><strong>FIDELIO-DKD / FIGARO-DKD</strong>：CV 複合終點</td>
+<td>糖尿病腎病，n=13,026（FIDELITY 合併）</td>
+<td>HR <strong>0.86（0.75–0.99）</strong> / <strong>0.87（0.76–0.98）</strong></td>
+<td>引用的是 CV 複合終點，<strong>不是 HF 發生率</strong>，卻被用來支持「預防 HF」</td>
+</tr>
+<tr>
+<td><strong>Post-MI 非 HF 族群 meta-analysis</strong></td>
+<td>n=10,492</td>
+<td>新發或惡化 HF 風險差 <strong>−0.8%（−1.3% to −0.2%）</strong></td>
+<td>絕對效果很小，NNT 約 125 [自行計算]</td>
+</tr>
+<tr>
+<td><strong>高鉀（K &gt;5.5 mmol/L）</strong></td>
+<td>TOPCAT Americas vs FINEARTS-HF</td>
+<td>OR <strong>3.46（2.62–4.56）</strong> vs <strong>2.23（1.88–2.66）</strong></td>
+<td>MRA 使高鉀風險加倍到三倍以上，且是跨試驗間接比較</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>三份 PDF 圖頁上的 Table 2 數值與 markdown 一致。Table 2 中 FINEARTS-HF 列確實是 .84（.74–.95），與正文 RR .82（.71–.95）互相矛盾。</li>
+<li>外部對照 [外部: PubMed, Jhund et al. Lancet 2024]：TOPCAT＋FINEARTS-HF 的個別病人資料統合分析顯示：
+<ul>
+<li>CV 死亡或 HFH：HR <strong>0.87（0.79–0.95）</strong>。</li>
+<li>CV 死亡：HR <strong>0.92（0.80–1.05）</strong>。</li>
+<li>全死因死亡：HR <strong>0.94（0.85–1.03）</strong>。</li>
+<li>嚴重高鉀（&gt;6.0 mmol/L）：2.9% vs 1.4%。</li>
+<li>這是目前 HFpEF 中 MRA 效果最精確的估計，但本文正文未見引用。[限制：參考文獻清單未保留，無法確認是否有引用]</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：MR 過度活化是串連 HFpEF 各種風險因子的共同路徑，所以 MR 阻斷應前移到 Stage A/B。</li>
+<li><strong>作者承認的限制</strong> [文內]：
+<ul>
+<li>脂肪與 HFpEF 的因果不普遍。</li>
+<li>T2D 與 MR 的因果不明。</li>
+<li>AF 與 MR 的方向性不明。</li>
+<li>HFpEF 病人醛固酮的預後價值較不確定。</li>
+<li>finerenone 死亡率效果不確定。</li>
+<li>高鉀比較只是間接比較。</li>
+<li>CLEAR、BARACK-D、ALCHEMIST、ACHIEVE、SPIRIT-HF 為中性結果。</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>限制有逐段承認，但<strong>結論與 graphical abstract 沒有把這些限制帶進去</strong>。</li>
+<li>Graphical abstract 寫「Demonstrates <strong>proven</strong> efficacy across patient subgroups」，Figure 3 把中性的 post-MI 試驗標成「May reduce HF events」。</li>
+<li>臨床建議超出數據支持範圍，見 D 節。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>[無法取得]：以 PubMed 與網頁搜尋，未發現針對本文的同期 editorial、comment 或 letter，所以沒有 DOI 可供全文擷取。</li>
+<li>搜尋到的 ACC &quot;Focus on Heart Failure: Beyond Steroidal MRAs&quot;（2026-06）並非針對本文，不作為本文的外部評論。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>症狀性 HFmrEF/HFpEF、有 NP 升高或使用利尿劑、eGFR ≥25、K ≤5.0 的病人，可依 FINEARTS-HF 使用 finerenone，以降低 HF 事件。</li>
+<li>糖尿病腎病合併白蛋白尿者，可依 FIDELIO/FIGARO 使用 finerenone。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>以「年齡、女性、肥胖、AF、COPD」等所謂 MR 過度活化表型，對<strong>無 HF 的 Stage A/B 族群</strong>啟動 MRA 來預防 HFpEF：目前沒有任何以 HFpEF 發生為主要終點的陽性 RCT。</li>
+<li>以 BMI 或腰圍挑選「更適合」MRA 的 HFpEF 病人。</li>
+<li>eGFR &lt;45 的 HFpEF 病人：FINEARTS-HF 在此亞組 HR <strong>1.02（0.83–1.26）</strong>，交互作用 P=0.07。</li>
+<li>透析病人。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>HFpEF 處方 finerenone 時，預期效果是 HF 事件減少，不是死亡率下降。</li>
+<li>依基線 eGFR 與 K⁺ 分層監測：eGFR &lt;60 且 K⁺ &gt;4.5 的病人停藥率與不良事件較高。</li>
+<li>「low renin」或「肥胖」目前只是假說性的療效預測因子，不應作為處方或拒絕處方的依據。</li>
+</ol>
+</li>
+<li><strong>證據強度分級</strong>：
+<ul>
+<li>治療性主張（FINEARTS-HF 主試驗）：<strong>中–強</strong>。</li>
+<li>「MR 過度活化表型」選病與 Stage A/B 預防主張：<strong>弱</strong>。理由是只有機轉、觀察性與事後亞組證據。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-B：Review Article 批判性評讀（A3 子模組）</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>宣稱範疇</strong>：
+<ul>
+<li>「patients at risk for or with HFpEF」包山包海，從 Stage A 到 C 都涵蓋。</li>
+<li>但被引用的主要療效試驗都把 HFmrEF 也納入（TOPCAT LVEF ≥45%、FINEARTS-HF LVEF ≥40%）。</li>
+<li>本文通篇稱為「HFpEF」，族群定義被悄悄擴張。</li>
+</ul>
+</li>
+<li><strong>引用時間範圍</strong>：涵蓋到 2026 年進行中試驗（EASi-HF、Prevent-HF、BalanceD-HF、REDEFINE-HF），時效性佳。[限制：無參考文獻清單，無法檢查較早反向證據是否被系統性遺漏]</li>
+</ul>
+<h4>A3.1 SANRA 評分</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th style="text-align:right">分數</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1) Importance</td>
+<td style="text-align:right">2</td>
+<td>HFpEF 負擔與治療缺口論證明確</td>
+</tr>
+<tr>
+<td>(2) Aims</td>
+<td style="text-align:right">2</td>
+<td>Introduction 末段明確陳述目的</td>
+</tr>
+<tr>
+<td>(3) Literature search</td>
+<td style="text-align:right">0</td>
+<td>完全未描述搜尋方式</td>
+</tr>
+<tr>
+<td>(4) Referencing</td>
+<td style="text-align:right">1</td>
+<td>多數陳述有引用，但部分關鍵句無引用（見下），且有數據錯誤</td>
+</tr>
+<tr>
+<td>(5) Scientific reasoning</td>
+<td style="text-align:right">1</td>
+<td>動物機轉、觀察性關聯與 RCT 亞組混用，未區分證據強度；把「無交互作用」解讀為支持假說（見 D）</td>
+</tr>
+<tr>
+<td>(6) Data presentation</td>
+<td style="text-align:right">1</td>
+<td>Table 2–3 有 HR/CI，但無絕對風險；存在數值與單位錯誤</td>
+</tr>
+<tr>
+<td><strong>總分</strong></td>
+<td style="text-align:right"><strong>7/12</strong></td>
+<td><strong>中等品質</strong>（Baethge 2019 期刊投稿平均 6.0 ± 2.6）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>(4) 項扣分依據</strong>：</p>
+<ul>
+<li>「Accumulated clinical data show that elevated aldosterone levels in patients with CAD and/or MI are associated with increased risk…」沒有引用。</li>
+<li>Figure 1 的整張箭頭矩陣沒有任何引用。</li>
+</ul>
+<h4>A3.2 Narrative review 紅旗清單</h4>
+<p><strong>I. 結構性偏差</strong></p>
+<ul>
+<li><strong>已有 SR/IPD 統合分析卻未作為核心</strong>：Jhund 2024 IPD meta-analysis（本文作者 Pitt、Zannad 為共同作者）已給出 HFmrEF/HFpEF 的精確效果，也顯示 CV 死亡與全死因死亡沒有減少。本文正文改用逐一敘述個別試驗的方式。[限制：無法確認參考文獻是否收錄]</li>
+<li><strong>自引比例</strong>：[無法判定，markdown 未保留參考文獻]。但核心支撐的 HOMAGE、EPHESUS、Aldo-DHF meta-analysis 與 ITE 分析，多出自 Nancy 團隊。[推論]</li>
+<li><strong>證據層級混用</strong>：每個風險因子段落都採同一模板（流行病學 → 機轉，多為動物或細胞 → 偶爾一個臨床次分析），沒有標示證據層級。</li>
+<li><strong>邀稿</strong>：[無法判定]</li>
+</ul>
+<p><strong>II. 敘事框架偏差</strong></p>
+<ul>
+<li><strong>機轉敘事份量 &gt;&gt; 臨床 hard outcome</strong>：10 個風險因子各一段機轉；HFpEF hard-outcome RCT 只有 TOPCAT 與 FINEARTS-HF 兩個。</li>
+<li><strong>Surrogate → hard outcome 跳躍</strong>：
+<ul>
+<li>HOMAGE、Aldo-DHF 的 LA 容積、E/e′、PICP 改善，被寫成「reverse remodelling」，並在 Figure 3 標為綠色（正向證據）。</li>
+<li>但正文沒有交代這些替代指標與 HF 事件之間的連結強度。</li>
+</ul>
+</li>
+<li><strong>反向證據的處理</strong>：
+<ul>
+<li>CLEAR、REMINDER、ALBATROSS、BARACK-D、ALCHEMIST、ACHIEVE、SPIRIT-HF 七個中性試驗，在正文都被歸因為「樣本不足、事件率低、競爭風險、停藥率高」。</li>
+<li>正向的 TOPCAT Americas 事後子集與 BMI 亞組，卻沒有受到同等的方法學質疑。</li>
+<li>這是典型的不對稱懷疑。</li>
+</ul>
+</li>
+</ul>
+<p><strong>III. 作者立場與利益</strong>：見 SECTION-0 第 1 節，結構性 COI 明確。</p>
+<p><strong>IV. 準量化偽裝（本文最主要的問題）</strong></p>
+<ul>
+<li><strong>Table 3</strong>：
+<ul>
+<li>三組試驗、四欄、15 類亞組，共 <strong>52 個交互作用 P 值</strong>（自行計數），而且註腳把顯著門檻放寬到 <strong>P ≤0.10</strong>。</li>
+<li>在這樣的門檻下，純機率就預期約 5 個「顯著」；實際只觀察到 3 個（0.056、0.0054、0.07）。</li>
+</ul>
+</li>
+<li><strong>Table 1</strong>：
+<ul>
+<li>同一欄混用「HF 發生」「全死因死亡」「AF」等不同終點，以及「per 1 pg/mL」「quartile」「above median」等不同暴露尺度。</li>
+<li>但用統一外觀呈現，造成「一致關聯」的錯覺。</li>
+</ul>
+</li>
+<li><strong>Figure 1</strong>（圖頁 p.6861 可見）：
+<ul>
+<li>10×3 的箭頭矩陣全部只有「↑」，沒有強度、證據來源或物種標示。</li>
+<li>例如 COPD 只標「renin-independent aldosterone ↑」，但文中支持依據是缺氧刺激醛固酮合成與 lung MR 的動物資料。</li>
+<li>圖面把假說性連結畫成已確立的事實。</li>
+</ul>
+</li>
+<li><strong>Figure 3</strong>（圖頁 p.6872 可見）：
+<ul>
+<li>Post-MI 格以淡黃色寫「May reduce HF events after MI (spironolactone) ALBATROSS, REMINDER, CLEAR」。</li>
+<li>但正文自己描述這三個試驗都沒有顯示確定獲益；正文另指 REMINDER 與 ALBATROSS 是 MRA 試驗，未說明是 spironolactone。</li>
+<li>圖面把中性試驗轉寫成「可能有效」。</li>
+<li>同圖 finerenone 格寫「Reduces HF events in HFpEF with eGFR ≥25」，與 Table 3 中 eGFR &lt;45 亞組 HR 1.02（0.83–1.26）、P int 0.07 衝突。</li>
+</ul>
+</li>
+<li><strong>Graphical Abstract</strong>（圖頁 p.6859 可見）：MRA therapy 方框使用打勾符號，並寫「Demonstrates <strong>proven</strong> efficacy across patient subgroups」，用語強度明顯高於正文與摘要。</li>
+</ul>
+<p><strong>V. 自我宣稱的誠實度</strong></p>
+<ul>
+<li>文章標示為 State of the Art Review，但沒有聲明「非系統性、可能有選擇偏差」。</li>
+<li>也沒有提醒讀者本文不應作為單一決策依據。</li>
+<li>結尾以「Early implementation … may mitigate」的權威語氣收尾。</li>
+</ul>
+<h4>A3.3 合理應用範疇判斷</h4>
+<ul>
+<li>本文在「<strong>機轉導向的領域整合</strong>」與「<strong>概念整合</strong>」（提出 MR overactivation 作為 HFpEF 共通路徑）上有合理價值。</li>
+<li>但它同時試圖以 narrative 形式推動「Stage A/B 族群更早用 MRA/ASI」與「依脂肪表型選病」這兩項<strong>未經系統合成的臨床主張</strong>，越過了 narrative review 的合理範疇。</li>
+</ul>
+<hr />
+<h3>B. 論證架構重建（純描述）</h3>
+<p><strong>主論點</strong>：HFpEF 風險因子透過 MR 過度活化驅動疾病；MR 阻斷在整個連續譜都有效，應及早介入。</p>
+<pre><code>1. 前提 A：HFpEF 風險因子 → MR 過度活化（三條路徑）
+   └─ 支撐：動物/細胞機轉、生理研究（Figure 1；各風險因子第二段）
+2. 前提 B：MR 過度活化 → 肥厚/纖維化/血管硬化/發炎（HFpEF 特徵）
+   └─ 支撐：cardiotrophin-1、galectin-3、CTGF 等機轉（Figure 2）
+3. 前提 C：醛固酮升高與 HF 發生、預後相關
+   └─ 支撐：10 篇觀察性研究（Table 1）
+4. 中間結論 1：MR 過度活化是 HFpEF 的共同因果路徑（A+B+C）
+5. 前提 D：MRA 逆轉重塑（HOMAGE、Aldo-DHF）並減少 HF 事件（TOPCAT、FINEARTS-HF）
+6. 前提 E：MR 過度活化表型亞組中療效一致，脂肪越多獲益越大（Table 3）
+7. 前提 F：low renin 預測 MRA 降壓與降充填壓反應較大
+8. 最終結論：MR 過度活化存在於 Stage A→C 連續譜；應早期以 MRA/ASI 介入，
+   並重新設計臨床試驗
+</code></pre>
+<ul>
+<li><strong>敘事策略</strong>：機轉 → 風險因子 → 臨床試驗 → 未來試驗，屬於「問題到解方」。</li>
+<li><strong>作者承認的限制位置</strong>：
+<ul>
+<li>Introduction（脂肪因果）、Diabetes（因果不明）、AF（方向性不明）、Table 1 討論（HFpEF 預後價值不確定）。</li>
+<li>TOPCAT 區域偏差、FINEARTS 死亡率、高鉀間接比較、各中性試驗。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 引用品質評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>論點</th>
+<th>引用類型</th>
+<th>證據層級</th>
+<th>與論點關聯</th>
+<th>問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 風險因子 → MR</td>
+<td>動物/細胞為主，少量人體生理</td>
+<td>低</td>
+<td>類推</td>
+<td>「醛固酮升高」被直接等同於「MR 過度活化」；MR 活性本身在人體無法量測</td>
+</tr>
+<tr>
+<td>B MR → HFpEF 特徵</td>
+<td>動物、細胞</td>
+<td>低</td>
+<td>類推</td>
+<td>多數模型為 HFrEF 或高血壓模型，非 HFpEF</td>
+</tr>
+<tr>
+<td>C 醛固酮與 HF</td>
+<td>觀察性</td>
+<td>低–中</td>
+<td>間接</td>
+<td>Table 1 的 Stage B 研究多為急性 MI（HF 多為 HFrEF），終點未區分 EF；<strong>沒有一篇以「incident HFpEF」為終點</strong></td>
+</tr>
+<tr>
+<td>D 重塑逆轉</td>
+<td>小型 RCT，替代終點</td>
+<td>中（替代指標）</td>
+<td>間接</td>
+<td>9–12 個月替代指標，未連結硬終點</td>
+</tr>
+<tr>
+<td>D HF 事件減少</td>
+<td>大型 RCT</td>
+<td>高</td>
+<td>直接</td>
+<td>TOPCAT 主要終點陰性；FINEARTS 包含 HFmrEF，且死亡率中性</td>
+</tr>
+<tr>
+<td>E 亞組一致／脂肪</td>
+<td>RCT 事後亞組</td>
+<td>低</td>
+<td>間接</td>
+<td>多重比較；類別估計方向與文字敘述相反（見 D2）</td>
+</tr>
+<tr>
+<td>F low renin</td>
+<td>小型或次分析</td>
+<td>低</td>
+<td>間接</td>
+<td>結果是血壓與 E/e′，不是臨床事件</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>數據品質紅旗（文內可驗證）</strong>：</p>
+<ol>
+<li><strong>FINEARTS-HF 主要終點</strong>：正文寫 RR .82（.71–.95），Table 2 寫 .84（.74–.95），兩者不一致。</li>
+<li><strong>Table 2 與 Table 3 註腳的全名錯誤</strong>：把 FINEARTS-HF 展開為「Finerenone in Reducing Cardiovascular Mortality and Morbidity in Diabetic Kidney Disease」，這是 FIGARO-DKD 的全名。</li>
+<li><strong>Table 1 Ivanes 2012</strong>：寫「HR per 1 pg/mL 3.11」。每 1 pg/mL 風險變為 3 倍在生理上不合理，單位或尺度應有誤，疑為 per log unit。[推論]</li>
+<li><strong>Table 1 OPERA</strong>：四分位界值寫「&gt;104 ng/dL」對「≤2.2 ng/dL」，數量級不合理，疑為 pg/mL。[推論]</li>
+<li><strong>FIDELIO/FIGARO 引用不精確</strong>：引用 CV 複合終點的 HR（0.86、0.87），卻寫成「reduced the risk of HF development」；引用的效果量與宣稱的終點不對應。</li>
+</ol>
+<h3>D. 過度推論分析</h3>
+<p><strong>推論 1（Table 1 → incident HFpEF）</strong></p>
+<ul>
+<li><strong>原始引用</strong>：醛固酮與 post-MI 的新發或惡化 HF、CKD 族群 HF、全死因死亡相關；Brown 2022 是 renin 抑制與 HF 相關（HR 1.34）。這些研究都未限定 HFpEF。</li>
+<li><strong>作者結論</strong>：「Observational studies consistently show that higher circulating aldosterone levels are associated with an increased risk of developing <strong>HFpEF</strong>」。</li>
+<li><strong>跳躍</strong>：從「HF（未分 EF，多為 post-MI）」跳到「HFpEF」；從「關聯」跳到病因。</li>
+<li><strong>嚴重度</strong>：<strong>中度</strong></li>
+</ul>
+<p><strong>推論 2（Table 3 → 「脂肪越多獲益越大」）</strong></p>
+<ul>
+<li><strong>原始數據</strong>（圖頁 p.6870 清楚可見）：
+<ul>
+<li>FINEARTS-HF 的 BMI 類別：非肥胖 HR <strong>0.80（0.62–1.04）</strong>，肥胖 <strong>0.91（0.72–1.15）</strong>。</li>
+<li>FINEARTS-HF 的腰身比：&lt;0.50 <strong>0.68</strong>、0.50–0.59 <strong>0.83</strong>、&gt;0.60 <strong>0.84</strong>。點估計反而是最瘦組最好。</li>
+<li>FIDELITY 腎臟終點：非肥胖 <strong>0.67</strong> vs 肥胖 <strong>0.84</strong>。</li>
+<li>支持方向的只有 TOPCAT Americas（P int 0.056），以及 FINEARTS 的 BMI 連續變項（P int 0.0054）。</li>
+</ul>
+</li>
+<li><strong>作者結論</strong>：「increased adiposity may identify a subgroup with enhanced therapeutic benefit」，graphical abstract 也列為 MRA 的特性。</li>
+<li><strong>跳躍</strong>：
+<ul>
+<li>只挑選支持方向的 2 個交互作用檢定，忽略同一張表中方向相反的類別點估計。</li>
+<li>52 個檢定、α=0.10 的條件下，這是多重比較偏差的典型情境。</li>
+</ul>
+</li>
+<li><strong>嚴重度</strong>：<strong>中度–嚴重</strong></li>
+</ul>
+<p><strong>推論 3（亞組「一致」= 支持 MR 過度活化假說）</strong></p>
+<ul>
+<li><strong>原始數據</strong>：
+<ul>
+<li>年齡、性別、糖尿病、AF、UACR 等「MR 過度活化表型」的交互作用幾乎都不顯著。</li>
+<li>CKD 這個作者認定 MR 過度活化最明顯的狀態，在 FINEARTS-HF 反而是 eGFR &lt;45 時 HR 1.02，P int 0.07。</li>
+</ul>
+</li>
+<li><strong>作者結論</strong>：「Across subgroups suggestive of MR overactivation, MRA therapy has consistently improved clinical outcomes」，並以此支持「針對 MR 過度活化」的治療概念。</li>
+<li><strong>跳躍</strong>：
+<ul>
+<li>如果 MR 過度活化真是療效機轉，應預期高活化表型的獲益<strong>更大</strong>，也就是出現效果修飾。</li>
+<li>「無論有無該表型都一樣有效」反而表示這些表型<strong>不能</strong>用來選病，與「targeting MR overactivation」的精準治療敘事矛盾。</li>
+<li>CKD 亞組的方向更是與假說相反。</li>
+</ul>
+</li>
+<li><strong>嚴重度</strong>：<strong>嚴重</strong>（邏輯倒置）</li>
+</ul>
+<p><strong>推論 4（重塑替代指標 → 預防 HFpEF）</strong></p>
+<ul>
+<li><strong>原始引用</strong>：HOMAGE（n=527，9 個月）、Aldo-DHF（n=422，12 個月）改善 LA 容積、E/e′、PICP、LV mass。</li>
+<li><strong>作者結論</strong>：MRA 在「pre-HFpEF」可預防 HFpEF 發生（Figure 3 標為綠色）。</li>
+<li><strong>跳躍</strong>：從替代指標跳到臨床預防，中間沒有任何以 HF 發生為終點的 RCT。正文也未交代 Aldo-DHF 另一個 co-primary 終點（運動能力）的結果。[推論：markdown 正文僅描述 E/e′、LV mass、NP 改善]</li>
+<li><strong>嚴重度</strong>：<strong>中度</strong></li>
+</ul>
+<p><strong>推論 5（post-MI 中性試驗 → 「May reduce HF events」）</strong></p>
+<ul>
+<li><strong>原始引用</strong>：REMINDER、ALBATROSS「未顯示確定獲益」；CLEAR（n=7062）中性。只有 meta-analysis 顯示絕對風險差 −0.8%。</li>
+<li><strong>作者結論</strong>（Figure 3）：「May reduce HF events after MI」。</li>
+<li><strong>跳躍</strong>：正文已承認結果互相衝突，圖面卻以正向語氣呈現。</li>
+<li><strong>嚴重度</strong>：<strong>中度</strong></li>
+</ul>
+<p><strong>推論 6（「高鉀疑慮被高估」）</strong></p>
+<ul>
+<li><strong>原始數據</strong>：MRA 使 K &gt;5.5 的風險變為 OR 2.23–3.46 倍；TOPCAT Americas 中老年與糖尿病病人停藥與高鉀較多。</li>
+<li><strong>作者結論</strong>：「concerns about hyperkalaemia are often overstated and MRA may be underutilized」。</li>
+<li><strong>跳躍</strong>：
+<ul>
+<li>支撐依據是美國高鉀住院率未上升的觀察性生態資料。</li>
+<li>這無法排除臨床上因監測與劑量調整所吸收掉的風險。</li>
+<li>正好相反地，作者所說的「MR 過度活化表型」（高醛固酮、老年、糖尿病、CKD）同時就是高鉀風險族群。</li>
+</ul>
+</li>
+<li><strong>嚴重度</strong>：<strong>輕微–中度</strong></li>
+</ul>
+<h3>E. 論證結構完整性</h3>
+<ul>
+<li><strong>隱含假設</strong>：
+<ol>
+<li>循環醛固酮或 renin 可作為組織 MR 活性的代理指標。目前沒有可量測的 MR 活性生物標記，整個「MR overactivation」概念在人體不可直接驗證。</li>
+<li>HFmrEF 與 HFpEF 對 MRA 反應相同。</li>
+<li>動物或 HFrEF 模型的機轉可外推到 HFpEF。</li>
+</ol>
+</li>
+<li><strong>邏輯斷層</strong>：
+<ul>
+<li>前提 A＋B（機轉）與前提 D（RCT 療效）之間，缺少「MRA 療效經由逆轉 MR 過度活化而產生」的中介證據。</li>
+<li>推論 3 甚至提供了反向證據。</li>
+</ul>
+</li>
+<li><strong>被忽略的替代解釋</strong>：
+<ol>
+<li><strong>利尿與血流動力學效應</strong>：MRA 在 HFpEF 的獲益可能主要來自排鈉、降壓、減輕充血，而不是抗纖維化。這能解釋為何獲益集中在 HF 事件、死亡率中性，也能解釋為何 BMI 連續變項或 TOPCAT 肥胖組（容量負荷型表型）的訊號較強。</li>
+<li><strong>反向因果與混淆</strong>：HF 與利尿劑本身會刺激 RAAS，使醛固酮升高。Table 1 的關聯可能反映疾病嚴重度與用藥，而不是 MR 致病。</li>
+<li><strong>機率與多重比較</strong>：脂肪交互作用與 eGFR 交互作用都可能是機率產物；作者只採信符合假說方向的那些。</li>
+</ol>
+</li>
+</ul>
+<h3>F. 最終裁決</h3>
+<ul>
+<li><strong>論證結構完整性</strong>：<strong>中</strong>（機轉鏈條完整，但機轉到療效之間的中介證據缺失，且有一處邏輯倒置）</li>
+<li><strong>引用品質</strong>：<strong>部分適當</strong>（RCT 引用正確，但有多處數值、單位、全名錯誤；觀察性證據被過度一般化）</li>
+<li><strong>過度推論嚴重程度</strong>：<strong>中度</strong>（核心治療事實正確；預防與選病主張明顯超出證據）</li>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>了解 MR/醛固酮生物學與 HFpEF 共病之間的機轉連結。</li>
+<li>快速掌握 MRA/ASI 在心腎領域的進行中試驗版圖。</li>
+</ul>
+</li>
+<li><strong>不建議直接引用的情境</strong>：
+<ul>
+<li>作為「Stage A/B 預防性使用 MRA」的依據。</li>
+<li>作為「以肥胖或 low renin 挑選 MRA 病人」的依據。</li>
+<li>直接引用 Table 1、Table 2、Table 3 的數值；應回到原始試驗核對。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要</strong>：
+<ol>
+<li>以 incident HFpEF 或 HF 事件為主要終點、在 Stage A/B 族群進行的 MRA/ASI RCT（例如 Prevent-HF、EASi 系列的結果）。</li>
+<li>以 renin/醛固酮等生物標記預先分層、且預先指定交互作用檢定的試驗，用來驗證「MR 過度活化表型」是否真的能修飾療效。</li>
+<li>獨立於產業與原試驗團隊的 IPD 層級亞組分析，並校正多重比較。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：finerenone 減少 HFpEF 病人 HF 事件是可信的；「MR 過度活化表型」選病與早期預防仍只是假說。</li>
+</ul>
+<p><strong>Narrative Review 專屬欄位</strong></p>
+<ul>
+<li><strong>SANRA 總分</strong>：<strong>7/12</strong>（中等品質）</li>
+<li><strong>自我宣稱的誠實度</strong>：
+<ul>
+<li>標為 State of the Art Review，名義上不屬於系統性回顧。</li>
+<li>但 Table 3 的跨試驗並排、graphical abstract 的「proven efficacy」用語，容易讓讀者誤以為這是系統合成的結論。</li>
+<li>文中也未聲明方法學限制。</li>
+</ul>
+</li>
+<li><strong>證據生態系定位</strong>：
+<ul>
+<li>主要是<strong>立場宣示＋機轉整合</strong>。</li>
+<li>它填補的是「HFpEF 共病 → MR」的概念整合缺口，不是療效證據缺口；療效證據應以 FINEARTS-HF 主試驗與 Jhund 2024 IPD meta-analysis 為準。</li>
+</ul>
+</li>
+<li><strong>適合的引用方式</strong>：
+<ul>
+<li>[x] 機轉論述的整合（mechanistic synthesis, not clinical recommendation）</li>
+<li>[x] 立場文件（position paper，作者與 MR 阻斷藥物廠商有密切財務關係）</li>
+<li>[x] 概念整合（「MR overactivation continuum」框架提案）</li>
+<li>[ ] 領域導讀</li>
+<li>[x] 不建議作為臨床決策的證據基礎</li>
+</ul>
+</li>
+</ul>
+<hr />
+<p><strong>外部來源</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1093/eurheartj/ehag578">PubMed: Kobayashi M, et al. Eur Heart J 2026（本文）</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(24)01733-1">Jhund PS, et al. Lancet 2024 — MRA IPD meta-analysis</a></li>
+<li><a href="https://doi.org/10.1093/eurheartj/ehaf225">Kobayashi M, et al. Eur Heart J 2025 — Aldosterone-targeted therapies</a></li>
+<li><a href="https://doi.org/10.1016/j.jchf.2025.02.025">Kobayashi M, et al. JACC HF 2025 — EPHESUS aldosterone</a></li>
+<li><a href="https://doi.org/10.1002/ejhf.70047">Kobayashi M, et al. Eur J Heart Fail 2025 — ITE</a></li>
+<li><a href="https://doi.org/10.1186/s12933-025-02609-8">Monzo L, et al. Cardiovasc Diabetol 2025 — HOMAGE</a></li>
+<li><a href="https://www.escardio.org/publications/journals/european-heart-journal/">ESC — European Heart Journal（IF 資訊）</a></li>
+<li><a href="https://academic.oup.com/EURHEARTJ/pages/About">OUP — EHJ About</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2026/06/01/01/Focus-on-Heart-Failure">ACC Focus on Heart Failure 2026（非針對本文，僅搜尋結果參照）</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：narrative  ·  產出時間：2026-12-13 08:15 CST</footer>
+</main>
+</body>
+</html>
