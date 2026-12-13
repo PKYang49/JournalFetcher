@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bleeding With Asundexian Versus Placebo in Patients With Noncardioembolic Ischemic Stroke or High-Risk TIA: OCEANIC-STROKE Randomized Trial.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W51.html">← 回到 2026-W51 週報</a></nav>
+<main>
+<h1>Bleeding With Asundexian Versus Placebo in Patients With Noncardioembolic Ischemic Stroke or High-Risk TIA: OCEANIC-STROKE Randomized Trial.</h1>
+<h1>OCEANIC-STROKE 出血分析（Circulation 2026）批判性評讀</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Bleeding With Asundexian Versus Placebo in Patients With Noncardioembolic Ischemic Stroke or High-Risk TIA: OCEANIC-STROKE Randomized Trial</li>
+<li><strong>期刊</strong>：<em>Circulation</em> 2026;154:2316–2326（2026 年 12 月 8 日）；DOI 10.1161/CIRCULATIONAHA.126.081836；PMID 42866879 [文內]</li>
+<li><strong>文章類型</strong>：大型第三期 RCT 的<strong>次要安全性分析（secondary safety analysis）</strong>，屬 SKILL-A 的 RCT 路徑。主試驗的療效與主要安全終點已刊登於 NEJM 2026（DOI 10.1056/NEJMoa2513880）[外部: PubMed]。</li>
+<li><strong>定位提醒</strong>：本文<strong>沒有新的隨機化問題</strong>，而是把主試驗的出血資料依嚴重度、部位與亞組重新拆解。主要出血的結果與主試驗完全相同（csHR 1.10 [0.85–1.44]），真正新增的資訊是「部位別」與「亞組別」的探索性分析。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：John W. Eikelboom，任職於 Population Health Research Institute（PHRI）、Hamilton Health Sciences 與 McMaster University，專長為抗栓治療與大型抗凝試驗 [文內]。</li>
+<li><strong>團隊構成</strong>：共 55 位作者。核心為 PHRI 團隊（Eikelboom、Shoamanesh、Sharma、Joundi，以及統計 Xu、Schulze），其餘是各國 steering committee 成員或 national coordinator，另有 5 位 Bayer AG 員工（Colorado、Kasner、Keller、Neumann、Muehlhofer）[文內]。</li>
+<li><strong>團隊過往研究</strong> [外部: PubMed]：
+<ul>
+<li>COMPASS（rivaroxaban ± aspirin，NEJM 2017；DOI 10.1056/NEJMoa1709118）</li>
+<li>PACIFIC-Stroke（asundexian 第二期 b 試驗，Lancet 2022；DOI 10.1016/S0140-6736(22)01588-4）</li>
+<li>AXIOMATIC-SSP（milvexian，Lancet Neurol 2024）</li>
+<li>Factor XI 抑制劑綜論（Nat Rev Cardiol 2025）</li>
+<li>OCEANIC-STROKE 主試驗（NEJM 2026）</li>
+<li>團隊為 factor XI 抑制劑領域的核心研究群。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：同一團隊長期主張「factor XI 抑制劑可在止血代價很小的前提下抗栓」，第一段引言即延續此框架。本文由同一團隊從同一資料庫連續發表（主試驗、MRI 子研究、本篇出血分析），存在**先前承諾偏差（prior commitment bias）**的結構性風險。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>試驗由 Bayer AG 贊助。原文寫明「sponsor was involved in the design, conduct, and reporting of the results and verified the analyses」。</li>
+<li>幾乎所有學術作者都申報 Bayer 顧問費、講者費或試驗費用。</li>
+<li><strong>評估</strong>：分析由 PHRI 執行屬優點，但贊助者參與「reporting」，且摘要與 Clinical Perspective 的措辭明顯偏向「reassurance」（例如「These findings support early initiation…」），敘事框架與商業利益方向一致。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>審查時間</strong>：Received 2026-06-18，Accepted 2026-08-12，審查約 <strong>55 天</strong> [文內]。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。在高影響力期刊中，55 天不算特別快，但本文屬已發表試驗的延伸分析，審查負擔較低，速度合理。</li>
+<li><strong>期刊屬性</strong>：<em>Circulation</em> 2025 JIF 約 41.3 [外部: ACC / BioxBio]，Q1，屬 AHA 期刊。</li>
+<li><strong>邀稿或投稿</strong>：文內未揭露，[無法取得]。</li>
+<li><strong>時間脈絡</strong>：FDA 已於 2026-11-09 核准 asundexian（商品名 Sunharbo），本文於核准後一個月刊出 [外部: HCPLive / NeurologyLive / AJMC]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：
+<ul>
+<li>非心因性缺血性中風或 TIA 在現行抗血小板治療下仍有高復發率。</li>
+<li>加強抗栓雖能降低缺血事件，但會增加出血。</li>
+<li>遺傳、流行病學與第二期試驗資料支持「factor XI 對血栓形成比對止血更重要」。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：主試驗只報告整體出血，缺乏嚴重度、部位與亞組的細部描述。</li>
+<li><strong>研究問題</strong> [推論]：asundexian 加上抗血小板治療後，出血的頻率、嚴重度與解剖部位分布如何？在預設亞組（特別是 DAPT）中是否一致？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：發作 72 小時內隨機分派的非心因性缺血性中風（NIHSS ≤15）或高風險 TIA（ABCD2 6–7）病人；安全族群 12,254 人。</li>
+<li><strong>I</strong>：asundexian 50 mg 每日一次，加上試驗者自選的單一或雙重抗血小板治療。</li>
+<li><strong>C</strong>：相同外觀的安慰劑加上抗血小板治療。</li>
+<li><strong>O</strong>：ISTH major、CRNM、minor 出血及其組合；部位別出血；site-reported 嚴重度。</li>
+</ul>
+</li>
+<li><strong>關鍵設計細節</strong>：
+<ul>
+<li>702 中心、37 國；1:1 隨機，依計畫的 SAPT 或 DAPT 分層；雙盲。</li>
+<li>出血事件由盲性獨立 CEC 判定。</li>
+<li>分析採 <strong>while-on-treatment</strong>：從首劑追蹤到最後一劑後 2 天，死亡與永久停藥視為 competing event。</li>
+<li>統計方法：分層 cause-specific Cox、Aalen–Johansen 累積發生率、分層 log-rank；不做缺失值插補。</li>
+</ul>
+</li>
+<li><strong>部位分類</strong>：依試驗者 CRF 與原始文件判定。作者承認部分出血部位是「clinically inferred rather than directly visualized」[文內]。</li>
+<li><strong>多重比較</strong>：部位別分析明言為探索性，未做校正 [文內]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p>主要結果表（Asundexian n=6124；Placebo n=6130；% 為粗累積比例）：</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">Asundexian</th>
+<th style="text-align:right">Placebo</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>缺血性中風</strong>（主試驗療效終點，ITT 族群）</td>
+<td style="text-align:right"><strong>6.2%</strong></td>
+<td style="text-align:right"><strong>8.4%</strong></td>
+<td style="text-align:right">csHR 0.74（0.65–0.84）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>絕對減少約 <strong>2.2%</strong> [外部: NEJM 摘要；本文 Figure 亦列出]</td>
+</tr>
+<tr>
+<td><strong>ISTH major</strong>（ISTH 定義的嚴重出血）</td>
+<td style="text-align:right">117（<strong>1.9%</strong>）</td>
+<td style="text-align:right">107（<strong>1.7%</strong>）</td>
+<td style="text-align:right">csHR 1.10（0.85–1.44）</td>
+<td style="text-align:right">0.46</td>
+<td>絕對差約 <strong>＋0.16%</strong> [自行計算]；CI 不排除 44% 相對增加</td>
+</tr>
+<tr>
+<td><strong>Major or CRNM</strong>（嚴重或臨床相關非嚴重出血）</td>
+<td style="text-align:right">339（<strong>5.5%</strong>）</td>
+<td style="text-align:right">307（<strong>5.0%</strong>）</td>
+<td style="text-align:right">csHR 1.12（0.96–1.30）</td>
+<td style="text-align:right">0.16</td>
+<td>約 ＋0.5% [自行計算]；上限 30%</td>
+</tr>
+<tr>
+<td>任何出血</td>
+<td style="text-align:right">763（<strong>12.5%</strong>）</td>
+<td style="text-align:right">752（<strong>12.3%</strong>）</td>
+<td style="text-align:right">csHR 1.02（0.93–1.13）</td>
+<td style="text-align:right">0.65</td>
+<td>估計最精確，接近等效</td>
+</tr>
+<tr>
+<td><strong>CRNM</strong>（clinically relevant nonmajor）：需就醫或處置但未達 major</td>
+<td style="text-align:right">231（3.8%）</td>
+<td style="text-align:right">210（3.4%）</td>
+<td style="text-align:right">csHR 1.11（0.92–1.34）</td>
+<td style="text-align:right">0.26</td>
+<td>方向與 major 一致，未顯著</td>
+</tr>
+<tr>
+<td>Minor 出血</td>
+<td style="text-align:right">479（7.8%）</td>
+<td style="text-align:right">512（8.4%）</td>
+<td style="text-align:right">csHR 0.94（0.83–1.07）</td>
+<td style="text-align:right">0.33</td>
+<td>數值上略少</td>
+</tr>
+<tr>
+<td><strong>Symptomatic ICrH</strong>（有症狀顱內出血）</td>
+<td style="text-align:right">41（0.7%）</td>
+<td style="text-align:right">36（0.6%）</td>
+<td style="text-align:right">csHR 1.15（0.74–1.80）</td>
+<td style="text-align:right">0.54</td>
+<td>事件少，CI 寬，<strong>不能據此排除增加</strong></td>
+</tr>
+<tr>
+<td>腦實質出血（ICH）</td>
+<td style="text-align:right">16（0.3%）</td>
+<td style="text-align:right">19（0.3%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>數值無差</td>
+</tr>
+<tr>
+<td>硬腦膜下出血</td>
+<td style="text-align:right">14（0.2%）</td>
+<td style="text-align:right">9（0.1%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>數值偏高，事件太少</td>
+</tr>
+<tr>
+<td>任何 GI 出血</td>
+<td style="text-align:right">186（<strong>3.0%</strong>）</td>
+<td style="text-align:right">147（<strong>2.4%</strong>）</td>
+<td style="text-align:right">csHR 1.28（1.03–1.59）</td>
+<td style="text-align:right">0.02</td>
+<td>約 ＋0.64%，NNH ≈ 157 [自行計算]</td>
+</tr>
+<tr>
+<td>上消化道出血（any）</td>
+<td style="text-align:right">30（0.5%）</td>
+<td style="text-align:right">33（0.5%）</td>
+<td style="text-align:right">csHR 0.92（0.56–1.51）</td>
+<td style="text-align:right">0.74</td>
+<td>沒有明確組間差異</td>
+</tr>
+<tr>
+<td><strong>下消化道出血</strong>（any）</td>
+<td style="text-align:right">102（<strong>1.7%</strong>）</td>
+<td style="text-align:right">59（<strong>1.0%</strong>）</td>
+<td style="text-align:right">csHR <strong>1.75</strong>（1.27–2.41）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>約 ＋0.7%，NNH ≈ 142 [自行計算]</td>
+</tr>
+<tr>
+<td>下消化道出血（major）</td>
+<td style="text-align:right">19（0.3%）</td>
+<td style="text-align:right">7（0.1%）</td>
+<td style="text-align:right">csHR <strong>2.74</strong>（1.15–6.52）</td>
+<td style="text-align:right">0.02</td>
+<td>嚴重等級也有訊號，<strong>不只是輕微出血</strong></td>
+</tr>
+<tr>
+<td>非痔瘡直腸出血（any）</td>
+<td style="text-align:right">44（0.7%）</td>
+<td style="text-align:right">23（0.4%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>major 層級 12 vs 3，是主要驅動來源</td>
+</tr>
+<tr>
+<td>黏膜出血（major/CRNM）：鼻、齒齦、口咽</td>
+<td style="text-align:right">8（0.1%）</td>
+<td style="text-align:right">20（0.3%）</td>
+<td style="text-align:right">csHR 0.40（0.18–0.91）</td>
+<td style="text-align:right">0.02</td>
+<td><strong>反向顯著</strong>，本文正文未提及，可能為偶然</td>
+</tr>
+<tr>
+<td>處置相關出血（any）</td>
+<td style="text-align:right">19（0.3%）</td>
+<td style="text-align:right">27（0.4%）</td>
+<td style="text-align:right">csHR 0.71（0.39–1.28）</td>
+<td style="text-align:right">0.25</td>
+<td>沒有明確組間差異</td>
+</tr>
+<tr>
+<td>Major 出血：年齡 &gt;75 歲</td>
+<td style="text-align:right">41/1525（2.7%）</td>
+<td style="text-align:right">28/1530（1.8%）</td>
+<td style="text-align:right">csHR 1.52（0.94–2.46）</td>
+<td style="text-align:right">P_int 0.24</td>
+<td>相對趨勢較高；FDA 標示亦列為風險族群</td>
+</tr>
+<tr>
+<td>Major 出血：TIA 為 index event</td>
+<td style="text-align:right">11/322（3.4%）</td>
+<td style="text-align:right">4/325（1.2%）</td>
+<td style="text-align:right">csHR 3.07（0.98–9.65）</td>
+<td style="text-align:right">P_int 0.07</td>
+<td>事件極少，交互作用接近邊緣</td>
+</tr>
+<tr>
+<td>Major 出血：計畫 DAPT</td>
+<td style="text-align:right">82/3834（2.1%）</td>
+<td style="text-align:right">67/3830（1.7%）</td>
+<td style="text-align:right">csHR 1.23（0.89–1.70）</td>
+<td style="text-align:right">P_int 0.26</td>
+<td>非 DAPT 組為 0.89；方向不同但未達顯著</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表外補充</strong>：</p>
+<ul>
+<li><strong>追蹤與停藥</strong>：永久提前停藥為 asundexian 1624 人、placebo 1598 人（約 26%）；因不良事件停藥 605 vs 587，兩組相當 [Supplement Figure S1]。</li>
+<li><strong>人數核對</strong>：CONSORT 人數加總一致（12,578 評估 → 12,327 隨機 → 6162／6165 分派 → 安全族群 6124／6130）。撤回同意 30 vs 15，略不平衡。</li>
+<li><strong>下消化道嚴重度梯度</strong>：mild csHR 1.56（1.08–2.26）、moderate 2.72（1.32–5.62）、severe 1.77（0.52–6.03），各嚴重度方向一致 [Table 3]。</li>
+<li><strong>缺少時間軸資料</strong>：本文<strong>未提供任何出血累積發生率曲線</strong>。雖然方法寫用 Aalen–Johansen 估計，但正文與 supplement 都沒有圖，無法判斷出血風險是否集中在前 90 天。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>作者主要訊息</strong>：major、major/CRNM 與 any bleeding 都沒有顯著增加，亞組結果一致；唯一訊號是下消化道（主要是直腸）出血；黏膜與處置相關出血未增加，令人放心。</li>
+<li><strong>與現有文獻的比較</strong>：
+<ul>
+<li>作者以遺傳性 FXI 缺乏症的出血型態（黏膜、高纖溶組織、手術後）作對照，認為本試驗沒有這類出血過量。</li>
+<li>作者以 asundexian 約 28% 原形經糞便排出、腸道 P-gp 表現，以及 DOAC 的類似下消化道出血型態，作為機轉假說。</li>
+</ul>
+</li>
+<li><strong>作者列出的限制</strong>：少見部位與小亞組的檢定力不足、部位分析未校正多重比較、出血部位可能是臨床推斷、種族分析檢定力不足。</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>討論段承認 CI 不排除中度相對增加，這點值得肯定。</li>
+<li>但摘要與 Clinical Perspective 寫「consistent across prespecified subgroups」與「support early initiation」，<strong>語氣比數據強</strong>。</li>
+<li>未討論的關鍵問題包括：(1) 本文沒有提供 ITT 出血敏感度分析；(2) 年齡 &gt;75 歲與前 90 天的出血訊號，FDA 標示已列出，本文卻未呈現；(3) 腹瀉作為下消化道或痔瘡出血的另一條路徑，完全沒有提及。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>針對本篇 Circulation 出血分析的同期 editorial 或 commentary</strong>：[無法取得]——搜尋未發現。</li>
+<li><strong>主試驗的 NEJM editorial</strong>（Boulanger）：只取得二手轉述，例如 ACC Journal Scan 引述其「very promising option」、Epocrates 轉述其「需要更長追蹤」[外部: ACC Journal Scan；Epocrates]。這篇 editorial 是針對主試驗而非本文，且 [無法取得全文]，不轉述其細部論點。</li>
+<li><strong>FDA 核准資訊</strong> [外部: HCPLive / NeurologyLive / AJMC 新聞轉述 FDA 公告]：
+<ul>
+<li>FDA 指出 &gt;75 歲與治療前 90 天的 major bleeding 增加。</li>
+<li>最常見的不良反應為<strong>腹瀉</strong>。</li>
+<li>前 90 天的缺血性中風減少未達顯著。</li>
+</ul>
+</li>
+<li><strong>FDA integrated review</strong>：PDF 已定位（NDA 221291），但本次環境無法解析內文，標為 [無法取得全文]。</li>
+<li><strong>研究者訪談</strong> [外部: NeurologyLive]：Shoamanesh 將下消化道訊號定位為探索性；Sharma 則把它當成需注意的真實不平衡。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：發作 72 小時內、NIHSS 輕至中度的非心因性缺血性中風或高風險 TIA，無已知下消化道病灶，年齡 ≤75 歲，計畫 SAPT 或 DAPT 的病人。在這類病人，「每避免約 45 次缺血性中風，約多 1 次 major 出血以下的代價」這個取捨相當有利 [自行計算：ARR 2.2% vs major ARD 約 0.2%，major/CRNM 約 0.5%]。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>已知痔瘡出血、憩室、血管發育不良或發炎性腸病。</li>
+<li>年齡 &gt;75 歲且合併 DAPT。</li>
+<li>以 TIA 為 index event 者（major 出血 HR 3.07，事件極少）。</li>
+<li>接受過 IVT 加 EVT 者（major/CRNM HR 2.29 [1.00–5.24]）。</li>
+<li>心因性中風（不在適應症內）。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>開立前詢問有無便血、痔瘡或腸道病灶病史，並衛教直腸出血與腹瀉要回診。</li>
+<li>若合併 DAPT，盡量縮短 DAPT 期程。本文未提供 DAPT 持續時間資料，前 90 天要提高警覺。</li>
+<li>病人出現便血時，不要直接當成「良性痔瘡」處理，下消化道 major 出血也有訊號。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>整體 major 出血：<strong>中</strong>（隨機雙盲、盲性判定，但 CI 寬，且只有 on-treatment 分析）。</li>
+<li>部位與亞組結論：<strong>弱</strong>（探索性、多重比較）。</li>
+<li>下消化道訊號：<strong>中</strong>（跨嚴重度一致，且與 FDA 資訊吻合）。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：本文為事件驅動試驗的次要分析，沒有針對出血終點的 power 計算。部位分析本質上檢定力不足，作者也承認。</li>
+<li><strong>隨機化與分派隱藏</strong>：本文只寫 1:1 並依 SAPT/DAPT 分層，分派隱藏細節需參照主試驗，本文 [文內未提供]。</li>
+<li><strong>致盲</strong>：雙盲安慰劑對照，盲性 CEC 判定；沒有致盲成功度評估 [文內未提供]。site-reported 嚴重度（mild/moderate/severe）是試驗者主觀評估，<strong>未經判定</strong>。</li>
+<li><strong>分析族群</strong>：只有 while-on-treatment（安全族群），<strong>沒有 ITT 或 on-study 敏感度分析</strong>。</li>
+<li><strong>多重比較</strong>：Table 2 與 Table 3 加上亞組，合計約 60–70 個檢定，部位分析未校正。</li>
+<li><strong>比例風險假設</strong>：未報告是否檢驗 [文內未提供]。若出血集中在前 90 天，PH 假設可能不成立。</li>
+<li><strong>缺失資料</strong>：不插補；失訪 23 vs 16，撤回同意 30 vs 15 [Supplement Figure S1]，影響應很小。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>研究問題本身是描述性的</strong>，假說沒有預先指定方向。部位分析屬於典型的「先全面拆解、再挑出顯著」型態。
+<ul>
+<li><strong>文內證據</strong>：方法段寫明「exploratory and were not adjusted for multiplicity」[Methods]。</li>
+<li><strong>風險方向</strong>：可能產生假陽性，例如下消化道、黏膜、結膜等部位。</li>
+<li><strong>需要什麼才放心</strong>：預先登錄的部位假說，或在獨立試驗（例如其他 FXIa 抑制劑試驗）中重現。</li>
+</ul>
+</li>
+<li><strong>較可能成立的機轉</strong>：
+<ol>
+<li>局部腸道暴露（糞便排出約 28%，加上 P-gp）[Discussion]。</li>
+<li>已有病灶（痔瘡、憩室）在抗栓強化下出血，與 DOAC 經驗一致。</li>
+<li><strong>腹瀉造成肛門直腸黏膜創傷</strong>。FDA 標示列腹瀉為最常見不良反應 [外部]，但作者完全未提。痔瘡性直腸出血 47 vs 29 與這條路徑吻合。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>黏膜與處置相關出血「沒有數值上增加」（procedure HR 0.71；mucosal major/CRNM HR 0.40），被當成「反向證明 FXI 抑制不像 FXI 缺乏症」的佐證 [Discussion]。但這兩項事件數少（19 vs 27），而且每次手術前都依計畫停藥至少 24 小時 [Methods]，<strong>設計上本來就壓低了處置出血</strong>，不能用來外推到真實世界的急診手術。</li>
+<li>「consistent across prespecified subgroups」：TIA 的 P_int 0.07、高血壓的 P_int 0.08、&gt;75 歲 HR 1.52，這些都不是「一致」的有力證據，只是「未能證明不一致」。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>基線特徵</strong>：
+<ul>
+<li><strong>文內證據</strong>：平均年齡約 67–70 歲、亞洲人約 28%、NIHSS 中位數 2、約 62% 計畫 DAPT [Table 1]。</li>
+<li><strong>注意</strong>：Table 1 是「有出血 vs 無出血」比較，<strong>不是依治療組分的基線表</strong>，無法用來判斷兩組基線是否平衡，必須回頭查主試驗。</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般中風或 TIA 族群</strong>（輕度中風、72 小時內）：中度可外推。但試驗排除了大範圍梗塞（NIHSS &gt;15），且試驗中的停藥與手術流程比臨床端嚴謹。</li>
+<li><strong>高出血風險族群</strong>（&gt;75 歲、CKD、肝病、已知 GI 病灶、長期 DAPT）：<strong>不該直接外推</strong>。Table 1 顯示 major 出血者 CKD 8.9%、肝病 8.9%，比無出血者（5.8%、5.4%）高，但本文沒有提供這些族群依治療組分的分析。</li>
+<li><strong>亞洲與台灣病人</strong>：亞洲人 major 出血基線率較高（2.3–2.4%），相對效果一致（HR 0.98）。絕對風險高時，相同 HR 代表較多絕對事件，但此處點估計接近 1，影響有限。</li>
+</ol>
+</li>
+<li><strong>研究環境</strong>：手術前預先停藥至少 24 小時，且必要時可解盲 [Methods]。真實世界的急診手術與內視鏡處置未必能照做。</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ol>
+<li><strong>只用 while-on-treatment 分析</strong>
+<ul>
+<li><strong>文內證據</strong>：方法段寫明分析「consistent with the primary trial safety analyses」，永久停藥（約 26%）視為 competing event [Methods；Supplement Figure S1]。</li>
+<li><strong>風險方向</strong>：安全分析採 on-treatment 是慣例，但若停藥與早期輕微出血有關（停藥後的出血不再計入），可能<strong>低估</strong>真實出血。兩組因不良事件停藥人數相近（605 vs 587），偏差方向應不大。</li>
+<li><strong>需要什麼才放心</strong>：ITT 或 on-study 敏感度分析，以及因出血而停藥的人數。</li>
+</ul>
+</li>
+<li><strong>出血部位的錯誤分類</strong>
+<ul>
+<li><strong>文內證據</strong>：原文寫「precise anatomic source… clinically inferred」[Methods；Discussion]。「直腸出血」很可能只是 hematochezia 的臨床標籤，沒有內視鏡確認。</li>
+<li><strong>風險方向</strong>：無差別錯誤分類會讓部位別效果<strong>變小</strong>；但若出血後做內視鏡的機率在兩組不同，方向就不確定。</li>
+</ul>
+</li>
+<li><strong>處置前的流程性停藥</strong>
+<ul>
+<li><strong>文內證據</strong>：依計畫在手術前停藥至少 24 小時 [Methods]。</li>
+<li><strong>風險方向</strong>：讓處置相關出血的估計<strong>偏低</strong>，外推到臨床時會過度樂觀。</li>
+</ul>
+</li>
+</ol>
+<ul>
+<li><strong>對照組適當性</strong>：placebo 加上抗血小板治療就是現行標準治療，對照組恰當。</li>
+<li><strong>後續治療與 crossover</strong>：作為安全分析不適用。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>判定與嚴重度</strong>：ISTH 定義加上盲性 CEC 判定屬標準做法，可信度高；site-reported 嚴重度未經判定，可信度較低。</li>
+<li><strong>終點的臨床意義</strong>：major 出血、症狀性 ICrH 屬硬終點；下消化道 any 出血多為 minor 或 CRNM，但 major 層級也有 19 vs 7。</li>
+<li><strong>真實世界的影響</strong>：
+<ul>
+<li>每治療約 1000 人一年左右（中位治療約 14 個月 [外部]），約多 2 次 major 出血、多 7 次下消化道出血、少 22 次缺血性中風 [自行計算]。</li>
+<li>淨效益明顯為正，但<strong>下消化道出血會造成停藥、重複內視鏡、病人焦慮</strong>，進而影響長期遵從性。這個成本本文沒有量化。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI 加 MCID 框架）</h4>
+<ul>
+<li><strong>Step 1：MCID</strong>。文內沒有預先指定安全性門檻 [文內未提供]。
+<ul>
+<li>[推算] 取 <strong>HR 1.5</strong>，或絕對增加 <strong>1%</strong>（約等於療效 ARR 2.2% 的一半），作為「臨床重要傷害」門檻。</li>
+<li>若改用較嚴格的 HR 1.25（常見非劣性 margin），分類會不同，下表一併說明。</li>
+</ul>
+</li>
+<li><strong>Step 2：CI 位置判讀</strong></li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>Asundexian</th>
+<th>Placebo</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD [自行計算]</th>
+<th>MCID-harm [推算]</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ISTH major</td>
+<td>1.9%</td>
+<td>1.7%</td>
+<td>csHR 1.10</td>
+<td>0.85–1.44</td>
+<td>＋0.16%（上限約 ＋0.77%）</td>
+<td>HR 1.5 / ＋1%</td>
+<td><strong>未達臨床重要傷害、非等效</strong>（以 HR 1.25 為門檻則為 INCONCLUSIVE）</td>
+<td>排除大幅傷害，但不排除中度相對增加</td>
+</tr>
+<tr>
+<td>Major/CRNM</td>
+<td>5.5%</td>
+<td>5.0%</td>
+<td>csHR 1.12</td>
+<td>0.96–1.30</td>
+<td>＋0.53%（上限約 ＋1.5%）</td>
+<td>HR 1.5</td>
+<td>未達臨床重要傷害（若以 HR 1.25 為門檻則為 INCONCLUSIVE）</td>
+<td>可能有小幅增加</td>
+</tr>
+<tr>
+<td>任何出血</td>
+<td>12.5%</td>
+<td>12.3%</td>
+<td>csHR 1.02</td>
+<td>0.93–1.13</td>
+<td>＋0.19%</td>
+<td>HR 1.25</td>
+<td><strong>接近 NEUTRAL</strong></td>
+<td>整體出血負擔實質相近</td>
+</tr>
+<tr>
+<td>Symptomatic ICrH</td>
+<td>0.7%</td>
+<td>0.6%</td>
+<td>csHR 1.15</td>
+<td>0.74–1.80</td>
+<td>＋0.08%</td>
+<td>HR 1.5</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>事件太少，無法排除臨床重要增加</td>
+</tr>
+<tr>
+<td>任何 GI 出血</td>
+<td>3.0%</td>
+<td>2.4%</td>
+<td>csHR 1.28</td>
+<td>1.03–1.59</td>
+<td>＋0.64%</td>
+<td>—</td>
+<td>IMPRECISE（傷害方向）</td>
+<td>有增加，幅度不確定</td>
+</tr>
+<tr>
+<td>下消化道出血</td>
+<td>1.7%</td>
+<td>1.0%</td>
+<td>csHR 1.75</td>
+<td>1.27–2.41</td>
+<td>＋0.70%</td>
+<td>HR 1.5</td>
+<td><strong>傷害方向，CI 跨越門檻</strong></td>
+<td>真實訊號可能性高，絕對量小</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Step 3：統計謬誤檢查</strong>
+<ul>
+<li>作者在討論段<strong>正確避免</strong>了「p&gt;0.05 = no difference」，明說「should not be interpreted as proving the absence of any bleeding effect」，值得肯定。</li>
+<li>但摘要的「without significantly increasing bleeding」，加上 Clinical Perspective 的「provide reassurance」，在讀者端實際上會被解讀為「沒有增加」。</li>
+<li><strong>ICrH 的 CI 上限是 1.80</strong>，「not significantly increased」不等於安全。</li>
+</ul>
+</li>
+</ul>
+<h4>C2. 檢定力不足與 Winner's Curse</h4>
+<ul>
+<li>ICrH、部位別與 TIA 亞組都屬 CI 同時涵蓋 null 與臨床門檻的「檢定力不足」情況。</li>
+<li><strong>下消化道 major 的 HR 2.74（1.15–6.52）<strong>只有 26 個事件，屬低檢定力下的「陽性」結果。依 Gelman &amp; Carlin 的觀點，點估計很可能被</strong>高估</strong>；any 層級的 1.75 較可信。</li>
+<li>後續研究若要用 2.74 規劃樣本數，會嚴重低估所需人數。</li>
+</ul>
+<h4>C3. Bayesian 補充分析</h4>
+<p>文內未提供，無法執行。對 major 出血而言，HR 1.10（0.85–1.44）在非資訊性 prior 下，Pr(HR&gt;1) 約 0.77、Pr(HR&gt;1.5) 約 0.01 [推算，依常態近似]。這支持「大幅傷害的可能性極低，但小幅增加的可能性偏高」的讀法。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>Overpowered 檢查</strong>：不適用（安全為次要分析）。</li>
+<li><strong>累積發生率圖</strong>：方法段寫了 Aalen–Johansen 估計，但正文與 supplement <strong>都沒有出血累積發生率曲線</strong>，也沒有 number at risk，無法判斷早期集中或晚期分離。這是重大缺漏，尤其 FDA 已指出前 90 天的出血訊號。</li>
+<li><strong>csHR 加 competing risk 的解讀</strong>：cause-specific HR 回答的是「在仍服藥且存活者中的出血速率」，不能直接轉換成病人的絕對風險。正文的 n(%) 是粗比例，與 Aalen–Johansen 累積發生率不同，但本文沒有報告後者的數值。</li>
+</ul>
+<p><strong>統計面紅旗</strong>：</p>
+<ol>
+<li>部位與嚴重度約 60 個以上的檢定未校正。下消化道 p&lt;0.001 勉強通過 Bonferroni（0.05/50 = 0.001），但黏膜 HR 0.40（p=0.02）與 lower-GI mild 等多項只有名目上的顯著。</li>
+<li>沒有 ITT 敏感度分析。</li>
+<li>沒有比例風險檢驗。</li>
+<li>沒有出血時間分布或曲線（前 90 天）。</li>
+<li>非痔瘡直腸出血等 Table 5 的部位只給 n(%)，沒有 HR 或 CI，無法評估精確度。</li>
+<li>依年齡分層的 major 出血 HR（&gt;75 歲 1.52）在摘要被概括為「consistent」。</li>
+<li>Table 1 以出血狀態分組而非治療組分組，<strong>對判斷兩組可比性沒有幫助</strong>，卻占了最大的篇幅。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>interaction p</th>
+<th>方向是否與其他證據一致</th>
+<th>是否預先指定</th>
+<th>生物合理性</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>計畫 DAPT（major 1.23 vs 0.89）</td>
+<td>0.26</td>
+<td>合理：DAPT 本身增加出血</td>
+<td>是</td>
+<td>高</td>
+<td><strong>中</strong>：不能排除 DAPT 期間 major 出血增加，「consistent」說法過強</td>
+</tr>
+<tr>
+<td>年齡 &gt;75（major 1.52）</td>
+<td>0.24</td>
+<td>與 FDA 標示一致 [外部]</td>
+<td>是</td>
+<td>高（腸道病灶與腎功能）</td>
+<td><strong>中</strong></td>
+</tr>
+<tr>
+<td>TIA（major 3.07，11 vs 4）</td>
+<td>0.07</td>
+<td>無外部佐證</td>
+<td>是</td>
+<td>低：TIA 病人出血風險不應較高</td>
+<td><strong>推測性</strong>，可能為偶然</td>
+</tr>
+<tr>
+<td>高血壓（major 1.23 vs 0.67）</td>
+<td>0.08</td>
+<td>部分合理</td>
+<td>是</td>
+<td>中</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>IVT 加 EVT（major/CRNM 2.29，19 vs 8）</td>
+<td>0.24</td>
+<td>合理：血管穿刺與再灌注</td>
+<td>是</td>
+<td>中</td>
+<td><strong>低</strong>，事件少</td>
+</tr>
+<tr>
+<td>種族（亞洲 HR 0.98–1.13）</td>
+<td>0.73 / 0.96</td>
+<td>—</td>
+<td>是</td>
+<td>—</td>
+<td><strong>中</strong>：相對效果一致；黑人僅 280 人，無法判讀</td>
+</tr>
+<tr>
+<td>心因性中風（TOAST cardioembolism：0/87 vs 3/103）</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>本為排除族群卻有 190 人入組，屬計畫偏差，HR 無法估計</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>[圖判讀：Supplement Figure S2A/S2B 第 1 頁]</strong>：</p>
+<ul>
+<li>X 軸採對數尺度 0.2–4，以 1 為中線，沒有誇大效果。</li>
+<li>所有亞組 CI 都跨越 1；&gt;75 歲（major）與 IVT 加 EVT（major/CRNM，第 2 頁只有文字表）的 CI 下限緊貼 1。</li>
+<li>黑人亞組的 CI 兩端以箭頭截斷（0.04–4.96），代表完全沒有資訊量。</li>
+<li>S2A/S2B 第 2 頁（index event、TOAST、DAPT 等）沒有提供 PNG，只能依 Table S1/S2 的文字判讀。</li>
+</ul>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>敘事</strong>：摘要與 Clinical Perspective 用「support early initiation」「reassurance」，語氣超出一篇探索性安全分析的證據強度。</li>
+<li><strong>敘事</strong>：ICrH 的 CI 上限 1.80，卻被列為「providing reassurance」的部位之一。</li>
+<li><strong>選擇性報告</strong>：黏膜出血 major/CRNM 顯著<strong>減少</strong>（HR 0.40），正文未提及，只描述為「not significantly increased」。</li>
+<li><strong>缺漏</strong>：沒有出血累積發生率曲線與時間分布；沒有 ITT 敏感度分析；沒有依治療組分的高風險族群（CKD、肝病、&gt;75 歲加 DAPT）分析。</li>
+<li><strong>缺漏</strong>：完全沒有提到腹瀉，而 FDA 列腹瀉為最常見不良反應 [外部]，它是直腸或痔瘡出血的合理替代路徑。</li>
+<li><strong>設計</strong>：處置前的計畫性停藥讓「處置出血未增加」無法外推。</li>
+<li><strong>COI</strong>：贊助者參與 reporting 並驗證分析；5 位 Bayer 員工為共同作者；同一團隊連續由同一資料庫發表。</li>
+<li><strong>透明度</strong>：Central Figure 註明「created in ChatGPT」，並混入療效數字（ischemic stroke 6.2% vs 8.4%，來自 ITT 族群），與安全族群的出血數據並列，容易讓讀者混淆分析族群。[圖判讀] 我逐一核對圖中的出血數字（117/107、339/307、763/752、41/36、102/59、skin 327/353、GI 186/147、urogenital 91/93），均與 Table 2/3 一致。</li>
+<li><strong>外推</strong>：TOAST cardioembolism 190 人入組，屬納入條件偏差；黑人 280 人，資訊不足。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>下消化道訊號是多重比較下的偶然結果</strong>
+<ul>
+<li>支持：約 60 個以上檢定未校正；黏膜出血反向顯著（HR 0.40），顯示「顯著」可能來自隨機。</li>
+<li>反對：訊號在 major、CRNM、mild、moderate 各嚴重度方向一致；p&lt;0.001；FDA 標示與研究者訪談也認可這個訊號 [外部]。<strong>判斷：真實訊號的可能性較高。</strong></li>
+</ul>
+</li>
+<li><strong>下消化道出血來自腹瀉或腸胃道不耐受，而非純抗凝作用</strong>
+<ul>
+<li>支持：痔瘡性直腸出血 47 vs 29；FDA 列腹瀉為最常見不良反應 [外部]。</li>
+<li>反對：非痔瘡直腸 major 出血 12 vs 3，不太能用腹瀉解釋。<strong>兩條機轉可能並存。</strong></li>
+</ul>
+</li>
+<li><strong>「整體出血未增加」反映的是 on-treatment 分析加停藥稀釋，而非真實的中性效果</strong>
+<ul>
+<li>支持：約 26% 永久停藥，停藥後的事件不計入。</li>
+<li>反對：兩組停藥率與因不良事件停藥人數相近；any bleeding 的 CI 很窄（0.93–1.13）。<strong>影響應有限，但需 ITT 數據確認。</strong></li>
+</ul>
+</li>
+<li><strong>處置與黏膜出血沒有增加，是試驗流程（計畫性停藥）的產物</strong>
+<ul>
+<li>支持：Methods 規定手術前停藥至少 24 小時。</li>
+<li>反對：黏膜出血大多與手術無關，且 any 層級 HR 0.94。<strong>處置出血的部分可能被流程低估。</strong></li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>中</strong>。整體 major 與 any 出血的估計來自盲性判定的大型 RCT，可信；部位與亞組的結論屬探索性。</li>
+<li><strong>可採用的條件</strong>：作為「asundexian 在 SAPT/DAPT 基礎上的整體出血代價很小，但下消化道出血增加」的依據。適用於 ≤75 歲、無已知下消化道病灶、輕至中度非心因性中風的病人。</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>用「ICrH 未增加」作為對大範圍梗塞或微出血負荷高的病人放心的依據。</li>
+<li>用「處置出血未增加」作為急診手術不需調整的依據。</li>
+<li>用「亞組一致」忽略 &gt;75 歲加 DAPT 的累加風險。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的三項改進</strong>：
+<ol>
+<li>出血累積發生率曲線，並依前 90 天或之後分段報告（含 DAPT 期間）。</li>
+<li>ITT 或 on-study 敏感度分析，加上因出血而停藥的人數。</li>
+<li>下消化道出血者的內視鏡確認比例與病灶分布，並報告腹瀉與便血的關聯。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：Asundexian 幾乎不增加整體出血，但直腸或下消化道出血明確較多；高齡與使用 DAPT 者仍需小心。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.acc.org/latest-in-cardiology/journal-scans/2026/04/22/11/23/oceanic-stroke">ACC Journal Scan: OCEANIC-STROKE</a></li>
+<li><a href="https://www.tctmd.com/news/now-published-oceanic-stroke-asundexian-prevents-recurrent-strokes-no-added-bleeding">TCTMD: Now Published – OCEANIC-STROKE</a></li>
+<li><a href="https://www.epocrates.com/online/article/factor-xia-inhibitor-cuts-recurrent-stroke-risk-without-the-bleeding-tradeoff">Epocrates: Factor XIa inhibitor cuts recurrent stroke risk</a></li>
+<li><a href="https://evtoday.com/news/bayers-asundexian-fxia-inhibitor-demonstrates-reduction-in-ischemic-stroke-in-oceanic-stroke-study-1">EV Today: Bayer's asundexian OCEANIC-STROKE</a></li>
+<li><a href="https://www.neurologylive.com/view/newly-published-phase-3-oceanic-stroke-trial-data-show-asundexian-reduces-recurrent-ischemic-stroke-risk">NeurologyLive: Newly published OCEANIC-STROKE data</a></li>
+<li><a href="https://www.hcplive.com/view/asundexian-receives-fda-approval-for-secondary-stroke-prevention">HCPLive: Asundexian receives FDA approval</a></li>
+<li><a href="https://www.neurologylive.com/view/fda-approves-asundexian-treatment-secondary-stroke-prevention">NeurologyLive: FDA approves asundexian</a></li>
+<li><a href="https://www.ajmc.com/view/fda-approves-asundexian-first-fxia-inhibitor-to-prevent-repeat-stroke">AJMC: FDA approves asundexian</a></li>
+<li><a href="https://www.neurologylive.com/view/what-asundexian-approval-means-secondary-stroke-prevention-bedside-ashkan-shoamanesh">NeurologyLive commentary: Shoamanesh</a></li>
+<li><a href="https://www.neurologylive.com/view/how-asundexian-approval-could-reshape-antithrombotic-therapy-noncardioembolic-stroke-mike-sharma">NeurologyLive commentary: Sharma</a></li>
+<li><a href="https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/221291Orig1s000IntegratedR.pdf">FDA Integrated Review NDA 221291（內文無法解析）</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2026/06/17/17/26/just-announced">ACC: 2025 Journal Impact Factor Scores</a></li>
+<li><a href="https://www.bioxbio.com/journal/CIRCULATION">BioxBio: Circulation</a></li>
+<li>PubMed：NEJM 2026 DOI 10.1056/NEJMoa2513880；Lancet 2022 DOI 10.1016/S0140-6736(22)01588-4；NEJM 2017 DOI 10.1056/NEJMoa1709118；Lancet Neurol 2024 DOI 10.1016/S1474-4422(23)00403-9；Nat Rev Cardiol 2025 DOI 10.1038/s41569-025-01144-z</li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-13 20:18 CST</footer>
+</main>
+</body>
+</html>
