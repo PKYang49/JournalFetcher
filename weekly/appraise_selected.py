@@ -1,7 +1,7 @@
 """Generate weekly appraisals for selected downloaded PDFs.
 
 Primary backend: `claude -p` with Opus 5.5 (latest Opus; Agent SDK credit).
-Fallback: `codex exec` with GPT 5.6, used automatically when claude reports
+Fallback: `codex exec` with GPT 6.3 astra, used automatically when claude reports
 a rate-limit / credit-exhausted error.
 
 PDF→markdown: pymupdf4llm (preserves heading levels, multi-column flow, and
@@ -535,7 +535,7 @@ def _run_appraisal_prompt(
     read_log: Path | None = None,
 ) -> tuple[str | None, str, str]:
     """Try claude -p Opus 5.5 first (with cached system prompt + WebSearch +
-    optional reference Read access); fall back to codex GPT 5.6 on rate /
+    optional reference Read access); fall back to codex GPT 6.3 astra on rate /
     credit error.
 
     `claude_extra` is appended only to the claude prompt; `codex_extra` is

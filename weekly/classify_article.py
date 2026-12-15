@@ -7,7 +7,7 @@ Resolution chain:
      directly because PubMed already tags Meta-Analysis / Systematic Review /
      Practice Guideline / RCT / Editorial etc. authoritatively.
   2. claude -p Opus (summary model) — only on heuristic miss.
-  3. codex exec GPT 5.4 — when claude is unavailable (claude exhausted / rate
+  3. codex exec GPT 5.6 sol — when claude is unavailable (claude exhausted / rate
      limit / transient error). Mirrors the summary backend's claude→codex
      fallback so an ambiguous article still gets a real route instead of
      loading the full SKILL.
@@ -82,7 +82,7 @@ Journal: {journal}
 
 
 def _classify_with_codex(prompt: str, timeout: int = 120) -> str | None:
-    """Classify via `codex exec` GPT 5.4 when Haiku is unavailable.
+    """Classify via `codex exec` GPT 5.6 sol when Haiku is unavailable.
 
     Returns a valid route, or None on codex failure / unparseable output.
     Confidence is ignored here: codex is already the degraded path, so a
@@ -353,7 +353,7 @@ def _haiku_handler(ctx: "_ClassifyContext") -> tuple[str, str] | None:
 
 
 def _codex_handler(ctx: "_ClassifyContext") -> tuple[str, str] | None:
-    """codex GPT 5.4 fallback when Haiku was unavailable."""
+    """codex GPT 5.6 sol fallback when Haiku was unavailable."""
     route = _classify_with_codex(ctx.prompt)
     return (route, "codex") if route else None
 

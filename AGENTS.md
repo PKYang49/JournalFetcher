@@ -35,8 +35,8 @@ modules/claude_exec.py :: try_claude_or_fallback
    ┌────┴────┐
    ▼         ▼
  claude -p   codex exec   ← Codex 是這條路徑
- (Opus 5.5   (GPT 5.4 摘要
-  全角色)     GPT 5.6 評讀)
+ (Opus 5.5   (GPT 5.6 sol 摘要
+  全角色)     GPT 6.3 astra 評讀)
 ```
 
 **切換規則**：
@@ -52,11 +52,13 @@ modules/claude_exec.py :: try_claude_or_fallback
 
 | 角色 | Claude（主） | Codex（fallback） | 覆寫 env |
 |---|---|---|---|
-| 摘要 / 短評 / classify | `claude-opus-5-5` | `gpt-5.4` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
-| 完整評讀 | `claude-opus-5-5` | `gpt-5.6` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
-| 週報選文（curation） | `claude-opus-5-5` | `gpt-5.4` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 摘要 / 短評 / classify | `claude-opus-5-5` | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 完整評讀 | `claude-opus-5-5` | `gpt-6.3-astra` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
+| 週報選文（curation） | `claude-opus-5-5` | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
 
 **評讀用最新 Opus 5.5**（2026-10-20 從 Opus 5 升上來；Opus 5 則是 2026-07-25 從 4.8 升）：`claude-opus-5-5` 已實測（2026-10-20，`modelUsage` 回報 `claude-opus-5-5`）。先前 Opus 5 的紀錄：可透過 `claude -p --model` 訂閱 CLI 服務（`modelUsage` 回報 `claude-opus-5`、非 alias；亂填 `claude-opus-99` 會 `is_error:true`）。評讀走 CLI 訂閱額度、非 raw API，故只需改 model 字串、無 API 參數變更（`modules/claude_exec.py::FALLBACK_CLAUDE_APPRAISAL_MODEL`）。⚠️ Opus 5 / 5.5 的正式定價與 tokenizer 尚未查證（單次小 prompt 實測成本與 4.8 同量級，但不足以當定價依據）；先前 4.8 那段「$5/$25、新 tokenizer +35% tokens」的成本估算未在 Opus 5 上重新驗證，月成本與撞限頻率需觀察首週實跑再校正。
+
+**Codex 備援模型怎麼決定**（`modules/codex_model.py`）：評讀用 `~/.codex/config.toml` 的預設 `model`（目前 `gpt-6.3-astra`），沒有 config 才用 `FALLBACK_APPRAISAL_MODEL`；摘要 / 選文用「預設模型往前一個 minor 版」，但只認 `gpt-X.Y` 格式，帶後綴（如 `-astra`）時落到 `FALLBACK_SUMMARY_MODEL`（`gpt-5.6-sol`）。兩者都可用 env 覆寫。2026-12-15 實測 `gpt-5.6-sol` / `gpt-6.3-astra` 都可由 `codex exec -m` 呼叫。
 
 **全角色改用 Opus 5.5（2026-12-15 起）**：摘要 / 短評 / classify 與選文的預設從 Haiku 4.5 / Sonnet 5 改成 `claude-opus-5-5`（`FALLBACK_CLAUDE_SUMMARY_MODEL` / `FALLBACK_CLAUDE_SELECTION_MODEL`），理由是品質優先。同日加上 `--strict-mcp-config` + `--disable-slash-commands` 後每次呼叫的 overhead 大減，實測 Opus 摘要每篇 ~$0.05–0.06 API 等價（≈ 原本 Haiku 帶 overhead 的量級），143 篇約佔一個 5h 窗口 25–30%；Opus 選文單次 ~30 秒。登入探測 `verify_claude_auth` 固定用 Haiku（`CLAUDE_AUTH_PROBE_MODEL`）。classify 的 `source` 值仍叫 `"haiku"`（歷史名稱，代表 claude 那層）。想退回：`.env` 設 `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL=claude-haiku-4-5`、`JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL=claude-sonnet-5`。
 
@@ -91,7 +93,7 @@ launchd 啟動的 process env 幾乎是空的（只有 plist 裡寫的 PATH/HOME
 
 ### Phase 2a — 中文摘要（`modules/summarize.py`）
 - 主要：`claude -p --model claude-opus-5-5 --output-format json`，prompt 透過 stdin，`cwd=tmpdir`。
-- Fallback：`codex exec` GPT 5.4（整個 process 永久切換）。
+- Fallback：`codex exec` GPT 5.6 sol（整個 process 永久切換）。
 - System prompt：三句話（研究設計/族群、主要發現、臨床意義），≤ 120 字。循序執行（避免 session 互搶）。
 
 ### Phase 2b — 勾選介面（`modules/selector.py`）
@@ -138,7 +140,7 @@ launchd 啟動的 process env 幾乎是空的（只有 plist 裡寫的 PATH/HOME
 ### 流程（`weekly/run_weekly.py`）
 
 1. 每本期刊抓日期窗內所有符合條件的文章，不設內容篇數上限；單刊超過 `JOURNAL_FETCHER_WEEKLY_JOURNAL_SAFETY_LIMIT`（預設 100）時視為查詢異常並明確失敗，不靜默截斷。`--count N` 僅供 debug／手動限量。
-2. 對每篇 abstract 用 claude Opus（fallback codex GPT 5.4）產生**四句**中文摘要：背景、方法、結果、結論。
+2. 對每篇 abstract 用 claude Opus（fallback codex GPT 5.6 sol）產生**四句**中文摘要：背景、方法、結果、結論。
 3. （可選）`select_articles.select_top_articles` 自選 N 篇，下載 PDF，跑完整評讀。
 4. 渲染 `docs/<YYYY>-W<week>.html`，三區由上而下：
    - **本週精選評讀**：系統自選並完成評讀
@@ -165,13 +167,13 @@ route ∈ {rct, observational, preclinical, sr, nma, cpg, consensus, narrative, 
   ↓ _build_references_section(route)：列出該 route 對應的 JAMA Users' Guides 絕對路徑（cached）
   ↓ APPRAISAL_SYSTEM_PROMPT + APPRAISAL_USER_PROMPT
   ↓ claude -p Opus 5.5（--append-system-prompt-file + WebSearch + Read on references）
-  ↓   fallback：codex GPT 5.6（CODEX_REFERENCE_INSTRUCTIONS 前置）
+  ↓   fallback：codex GPT 6.3 astra（CODEX_REFERENCE_INSTRUCTIONS 前置）
 appraisal.md → render.publish_appraisals → docs/<pmid>.html → git push → Discord
 ```
 
 關鍵機制：
 
-- **Heuristic-first classify**：`classify_article._classify_by_heuristic` 看 title + journal + `pub_type`，命中（W22 實測 ~53%）就直接回，省掉 LLM 呼叫。命中失敗才打 Haiku；Haiku 不可用（claude exhausted / limit / 暫時錯誤）時 fallback 到 **codex GPT 5.4**（`_classify_with_codex`，與摘要同 backend 邏輯）；codex 也失敗才退 `default` 路由（載完整 SKILL）。`source ∈ {heuristic, haiku, codex, fallback}`。
+- **Heuristic-first classify**：`classify_article._classify_by_heuristic` 看 title + journal + `pub_type`，命中（W22 實測 ~53%）就直接回，省掉 LLM 呼叫。命中失敗才打 Haiku；Haiku 不可用（claude exhausted / limit / 暫時錯誤）時 fallback 到 **codex GPT 5.6 sol**（`_classify_with_codex`，與摘要同 backend 邏輯）；codex 也失敗才退 `default` 路由（載完整 SKILL）。`source ∈ {heuristic, haiku, codex, fallback}`。
 - **Prompt cache**：SKILL + fragment + style guide + references catalog 全進 `--append-system-prompt-file`，claude 自動 1h ephemeral cache。同 route 第二篇以後 ~10% 價（cache_read）。
 - **WebSearch**：appraisal 路徑預設開（`--tools "WebSearch,WebFetch" --allowedTools "..."`），讓模型實際執行 SECTION-0 的「外部搜尋」需求（作者、期刊 IF、editorial）。`JOURNAL_FETCHER_APPRAISAL_WEB_SEARCH=0` 可關。
 - **外部專業意見全文擷取**：進模型前先跑 deterministic preflight（`weekly/editorial_lookup.py`）：PubMed linked comment / title query，加上 NEJM article page 的 `dc.Relation` metadata（PubMed 不一定掛 linked comment）。找到同期 editorial / comment DOI 後，程式先呼叫 `weekly/fetch_editorial.py <DOI>`（`dlbydoi.download_one` 機構內網下載 → 轉 markdown），再把 DOI、書目資料、全文 markdown 注入同一份 user prompt。Claude / Codex 都吃同一份 preflight 結果；模型不應再自行宣稱「未找到 editorial」。
@@ -315,7 +317,7 @@ osascript -e 'display notification "完成：[任務名稱]" with title "Journal
 3. **Prompt caching（v3.6 新接）**：用 `--append-system-prompt-file`，1h ephemeral cache。同 route 第二篇以後 cache_read（~10% 價）。`--exclude-dynamic-system-prompt-sections` 用來把 per-machine 段（cwd / git status）移到 user message，讓 cache key 跨次穩定。
 4. **`process_appraisal_requests` 與 `run_weekly` 共用 `appraise_selected`**：兩條路徑共用 PDF markdown backstop 與 references 機制。Claude / Codex 額度由 dispatcher 自動分配，不再手動分流。
 5. **訂閱優先於 batch**：使用者有現存 Claude / ChatGPT 訂閱，Batch API 是獨立 raw-API 計費，不採用。
-6. **Heuristic-first classify**：用 PubMed 的 `pub_type`（Meta-Analysis、Practice Guideline、RCT、Editorial、Observational ...）+ title 規則，命中就跳過 LLM 呼叫。命中失敗 → Haiku；Haiku 不可用 → **codex GPT 5.4 fallback**（`_classify_with_codex`）；codex 也失敗才走 `default`。（先前曾移除 codex 這層、直接 default，後因無類型標籤的觀察性研究被誤判 default 而重新加回。）
+6. **Heuristic-first classify**：用 PubMed 的 `pub_type`（Meta-Analysis、Practice Guideline、RCT、Editorial、Observational ...）+ title 規則，命中就跳過 LLM 呼叫。命中失敗 → Haiku；Haiku 不可用 → **codex GPT 5.6 sol fallback**（`_classify_with_codex`）；codex 也失敗才走 `default`。（先前曾移除 codex 這層、直接 default，後因無類型標籤的觀察性研究被誤判 default 而重新加回。）
 7. **JAMA references 為 local-only**：`.gitignore` 排除 `references/*`（只破例追蹤 `output_quality_style_guide.md`）。Helper 自動偵測目錄是否存在；不存在就降級。原因：避免把 JAMA 版權內容放進 public repo。
 
 ## 接手後可能會被問到的事

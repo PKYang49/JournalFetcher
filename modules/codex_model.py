@@ -7,8 +7,8 @@ import re
 import shutil
 from pathlib import Path
 
-FALLBACK_SUMMARY_MODEL = "gpt-5.4"
-FALLBACK_APPRAISAL_MODEL = "gpt-5.6"
+FALLBACK_SUMMARY_MODEL = "gpt-5.6-sol"
+FALLBACK_APPRAISAL_MODEL = "gpt-6.3-astra"
 SUMMARY_MODEL_ENV = "JOURNAL_FETCHER_CODEX_MODEL"
 APPRAISAL_MODEL_ENV = "JOURNAL_FETCHER_APPRAISAL_MODEL"
 CODEX_CONFIG_PATH = Path.home() / ".codex" / "config.toml"
