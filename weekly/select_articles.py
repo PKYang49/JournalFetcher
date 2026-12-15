@@ -1,7 +1,10 @@
 """Select weekly highlighted articles using local feedback.
 
-Curation runs on claude Opus (same model as summaries and appraisals);
-the codex CLI is the fallback, and a rule-based ranking is the last resort.
+Curation runs on claude Opus (same model as summaries and appraisals). In
+claude-only mode (the weekly default) a usage limit propagates so the runner
+waits for the reset window, and a bad / empty claude answer is retried once
+on claude; codex is tried only when codex fallback is explicitly allowed. A
+rule-based ranking is the last resort.
 """
 
 from __future__ import annotations
@@ -130,16 +133,24 @@ def _run_codex_prompt(prompt: str, timeout: int = 240) -> str | None:
 def _run_claude_prompt(prompt: str, timeout: int = 480) -> str | None:
     """Primary curator: claude -p Opus.
 
-    Errors are swallowed so the caller can try codex next. A ClaudeLimitError
-    here deliberately does NOT flip the process-wide exhausted flag — selection
-    runs before the appraisal stage, which has its own wait-and-resume window.
+    Transient errors are swallowed so the caller can try the next runner. In
+    claude-only mode usage-limit / auth errors propagate (the weekly runner
+    waits and resumes); otherwise they are swallowed too, and a
+    ClaudeLimitError deliberately does NOT flip the process-wide exhausted
+    flag — the appraisal stage has its own wait-and-resume window.
     """
+    claude_exec.raise_if_exhausted_claude_only("claude selection")
     try:
         text, _cost = claude_exec.run_claude_prompt(
             prompt,
             model=claude_exec.get_claude_selection_model(),
             timeout=timeout,
         )
+    except (claude_exec.ClaudeLimitError, claude_exec.ClaudeAuthError):
+        if claude_exec.claude_only_mode():
+            raise
+        print("  [warn] claude selection hit limit/auth error", file=sys.stderr)
+        return None
     except claude_exec.ClaudeError as e:
         print(f"  [warn] claude selection error: {str(e)[:300]}", file=sys.stderr)
         return None
@@ -310,7 +321,12 @@ def select_top_articles(
     selection_items: list[dict] = []
     response: str | None = None
     backend = "claude"
-    for name, runner in (("claude", _run_claude_prompt), ("codex", _run_codex_prompt)):
+    runners = (
+        (("claude", _run_claude_prompt), ("claude", _run_claude_prompt))
+        if claude_exec.claude_only_mode()
+        else (("claude", _run_claude_prompt), ("codex", _run_codex_prompt))
+    )
+    for name, runner in runners:
         try:
             response = runner(prompt)
             selection_items = _parse_selection(response) if response else []
@@ -328,7 +344,7 @@ def select_top_articles(
         print(f"  [warn] selection via {name} produced no picks", file=sys.stderr)
 
     if not selection_items:
-        print("  [warn] both selectors failed; using rule-based fallback", file=sys.stderr)
+        print("  [warn] all selector attempts failed; using rule-based fallback", file=sys.stderr)
 
     if out_dir is not None:
         _write_selection_raw(out_dir, response=response, items=selection_items, backend=backend)

@@ -1,8 +1,9 @@
 """Weekly report summarizer.
 
-Primary backend: `claude -p` with Opus (Agent SDK credit). Fallback: `codex
-exec` with GPT 5.6 sol, used automatically when claude reports a rate-limit /
-credit-exhausted error."""
+Primary backend: `claude -p` with Opus (Agent SDK credit). In claude-only
+mode (the weekly default) a usage limit propagates as ClaudeLimitError so the
+runner waits for the reset window and resumes; `codex exec` (GPT 5.6 sol) is
+used only when codex fallback is explicitly allowed."""
 
 import subprocess
 import sys
@@ -73,6 +74,23 @@ def _run_summary_prompt(prompt: str, timeout: int = 180) -> str | None:
     return text
 
 
+def _run_claude_only_with_retry(prompt: str) -> str | None:
+    """Run the summary prompt. In claude-only mode a transient claude error is
+    retried once and then reported as a failed summary; usage-limit and auth
+    errors propagate so the weekly runner can wait and resume."""
+    if not claude_exec.claude_only_mode():
+        return _run_summary_prompt(prompt)
+    for attempt in (1, 2):
+        try:
+            return _run_summary_prompt(prompt)
+        except (claude_exec.ClaudeLimitError, claude_exec.ClaudeAuthError):
+            raise
+        except claude_exec.ClaudeError as e:
+            if attempt == 2:
+                print(f"  [warn] summary failed after retry: {str(e)[:120]}", file=sys.stderr)
+    return None
+
+
 def summarize_one(abstract: str, title: str = "") -> tuple[str, str]:
     """Generate a Traditional Chinese summary and commentary.
 
@@ -85,7 +103,7 @@ def summarize_one(abstract: str, title: str = "") -> tuple[str, str]:
     prompt = f"{SYSTEM_PROMPT}\n\n{user_content}"
 
     try:
-        response = _run_summary_prompt(prompt)
+        response = _run_claude_only_with_retry(prompt)
         if response:
             summary, commentary = _parse_summary_response(response)
             if summary:
@@ -99,12 +117,24 @@ def summarize_one(abstract: str, title: str = "") -> tuple[str, str]:
         return "[摘要生成逾時]", ""
 
 
+def has_summary(article: dict) -> bool:
+    """True when the article already has a generated (non-placeholder) summary."""
+    summary = str(article.get("summary") or "").strip()
+    return bool(summary) and not summary.startswith("[")
+
+
 def summarize_articles(articles: list[dict]) -> list[dict]:
-    """Add 'summary' and 'commentary' keys to each article in-place."""
+    """Add 'summary' and 'commentary' keys to each article in-place.
+
+    Articles that already carry a real summary are skipped, so the weekly
+    runner can call this again after waiting out a claude usage limit.
+    """
     total = len(articles)
     for i, article in enumerate(articles, 1):
         title = article.get("title", "")
         abstract = article.get("abstract", "")
+        if has_summary(article):
+            continue
         print(f"  [{i}/{total}] 生成摘要：{title[:50]}...")
         if not abstract.strip():
             article["summary"] = "[PubMed 未提供摘要；請查看全文]"

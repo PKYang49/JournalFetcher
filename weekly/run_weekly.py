@@ -2,7 +2,9 @@
 
 Pipeline:
   1. fetch all matching articles for each journal in the configured date window
-  2. summarize each abstract via `claude -p`, falling back to `codex exec`
+  2. summarize each abstract via `claude -p` (claude-only by default: on a usage
+     limit wait for the reset window and resume; `--allow-codex` restores the
+     codex fallback for summaries / classify / curation)
   3. optionally select top articles, download PDFs, and generate full appraisals
   4. render HTML to docs/<YYYY>-Wxx.html and update docs/index.html
   5. (optional) git push
@@ -27,6 +29,7 @@ import re
 import sys
 import traceback
 from pathlib import Path
+from typing import Callable, TypeVar
 
 from dotenv import load_dotenv
 
@@ -39,6 +42,8 @@ from modules import crossref, pubmed  # noqa: E402
 from weekly import render, summarize_weekly  # noqa: E402
 
 DEFAULT_JOURNALS = list(pubmed.JOURNAL_QUERIES.keys())
+T = TypeVar("T")
+PHASE_LABELS = {"summaries": "摘要", "selection": "選文", "appraisal": "評讀"}
 WEEK_LABEL_RE = re.compile(r"^\d{4}-W(?:0[1-9]|[1-4]\d|5[0-3])$")
 
 # Appraisal usage-limit wait-and-resume tuning. The weekly appraisal phase runs
@@ -112,58 +117,39 @@ def fetch_all(
     return all_articles
 
 
-def appraise_with_resume(
-    selected_articles: list[dict],
-    download_results: dict,
-    appraisal_dir: Path,
-) -> None:
-    """Run the full appraisal phase claude-only on Opus, waiting out the
-    reported usage-limit reset and resuming until every article is appraised.
+def run_with_claude_resume(
+    phase: str,
+    step: Callable[[], T],
+    pending: Callable[[], int],
+) -> tuple[bool, T | None]:
+    """Run one pipeline phase claude-only, waiting out usage limits.
 
-    The dispatcher is forced into claude-only mode (no codex fallback) so a
-    usage-limit raises ClaudeLimitError instead of silently producing a codex
-    appraisal. On that error we sleep until Claude's reported reset time
-    (plus a short buffer) and re-run appraise_selected; finished reports are
-    skipped cheaply on re-entry. An expired OAuth login (ClaudeAuthError)
-    instead alerts Discord and polls until the user re-runs `claude /login`.
+    On ClaudeLimitError sleep until Claude's reported reset time (plus a short
+    buffer), clear the exhausted flag and call `step` again — each step skips
+    work it already finished. On ClaudeAuthError alert Discord and poll until
+    `claude /login` is redone. Returns (finished, result); finished is False
+    when the retry cycles or the login wait ran out.
     """
     import time
 
     from modules import claude_exec
-    from weekly import appraise_selected
-    from weekly.appraisal_status import AppraisalStatus
-
-    os.environ["JOURNAL_FETCHER_CLAUDE_ONLY"] = "1"
-    # Summaries (Haiku) may have tripped the process-local exhausted flag and
-    # fallen back to codex; reset it so the appraisal phase gets a fresh claude
-    # attempt before deciding to wait.
-    claude_exec.reset_claude_exhausted()
 
     limit_cycles = 0
     while True:
         try:
-            appraise_selected.appraise_selected(
-                selected_articles,
-                download_results,
-                appraisal_dir,
-            )
-            return
+            return True, step()
         except claude_exec.ClaudeAuthError as e:
-            pending = sum(
-                1 for a in selected_articles
-                if a.get("appraisal_status") != AppraisalStatus.DONE
-            )
-            if not _wait_for_claude_login(str(e), pending):
-                return
+            if not _wait_for_claude_login(phase, str(e), pending()):
+                return False, None
         except claude_exec.ClaudeLimitError as e:
             if limit_cycles >= APPRAISAL_RETRY_MAX_CYCLES:
                 print(
-                    f"[warn] appraisal hit claude usage limit and exhausted "
-                    f"{APPRAISAL_RETRY_MAX_CYCLES} retry cycle(s); leaving "
-                    f"remaining articles un-appraised. ({str(e)[:120]})",
+                    f"[warn] {phase} hit claude usage limit and exhausted "
+                    f"{APPRAISAL_RETRY_MAX_CYCLES} retry cycle(s); giving up on "
+                    f"{pending()} unfinished item(s). ({str(e)[:120]})",
                     file=sys.stderr,
                 )
-                return
+                return False, None
             limit_cycles += 1
             wait, reset_at = claude_exec.retry_wait_seconds(
                 str(e),
@@ -176,9 +162,9 @@ def appraise_with_resume(
                 else ", reset time unavailable; using fallback"
             )
             print(
-                f"[info] appraisal hit claude usage limit ({str(e)[:120]}); "
-                f"sleeping {wait}s (~{wait / 3600:.1f}h{reset_note}) then resuming the "
-                f"unfinished articles (cycle {limit_cycles}/"
+                f"[info] {phase} hit claude usage limit ({str(e)[:120]}); "
+                f"sleeping {wait}s (~{wait / 3600:.1f}h{reset_note}) then resuming "
+                f"{pending()} unfinished item(s) (cycle {limit_cycles}/"
                 f"{APPRAISAL_RETRY_MAX_CYCLES}).",
                 file=sys.stderr,
             )
@@ -186,7 +172,69 @@ def appraise_with_resume(
             claude_exec.reset_claude_exhausted()
 
 
-def _wait_for_claude_login(error: str, pending: int) -> bool:
+def summarize_with_resume(articles: list[dict]) -> None:
+    """Summaries claude-only; wait out usage limits and resume. Articles still
+    unsummarized after giving up get the standard failure placeholder."""
+    finished, _ = run_with_claude_resume(
+        "summaries",
+        lambda: summarize_weekly.summarize_articles(articles),
+        lambda: sum(1 for a in articles if not summarize_weekly.has_summary(a)),
+    )
+    if not finished:
+        for a in articles:
+            if not summarize_weekly.has_summary(a) and a.get("abstract", "").strip():
+                a["summary"] = "[摘要生成失敗]"
+                a.setdefault("commentary", "")
+
+
+def select_with_resume(articles: list[dict], limit: int, out_dir: Path) -> list[dict]:
+    """Curation claude-only; wait out usage limits and retry. Returns [] if the
+    waits ran out (no appraisals this run rather than a codex pick)."""
+    from weekly import select_articles
+
+    finished, selected = run_with_claude_resume(
+        "selection",
+        lambda: select_articles.select_top_articles(articles, limit=limit, out_dir=out_dir),
+        lambda: 1,
+    )
+    return selected if finished and selected is not None else []
+
+
+def appraise_with_resume(
+    selected_articles: list[dict],
+    download_results: dict,
+    appraisal_dir: Path,
+) -> None:
+    """Run the full appraisal phase claude-only on Opus, waiting out the
+    reported usage-limit reset and resuming until every article is appraised.
+
+    Finished reports are skipped cheaply on re-entry. An expired OAuth login
+    instead alerts Discord and polls until the user re-runs `claude /login`.
+    """
+    from modules import claude_exec
+    from weekly import appraise_selected
+    from weekly.appraisal_status import AppraisalStatus
+
+    os.environ["JOURNAL_FETCHER_CLAUDE_ONLY"] = "1"
+    # An earlier phase may have tripped the process-local exhausted flag (with
+    # --allow-codex it fell back to codex); give the appraisal a fresh claude
+    # attempt before deciding to wait.
+    claude_exec.reset_claude_exhausted()
+    run_with_claude_resume(
+        "appraisal",
+        lambda: appraise_selected.appraise_selected(
+            selected_articles,
+            download_results,
+            appraisal_dir,
+        ),
+        lambda: sum(
+            1 for a in selected_articles
+            if a.get("appraisal_status") != AppraisalStatus.DONE
+        ),
+    )
+
+
+def _wait_for_claude_login(phase: str, error: str, pending: int) -> bool:
     """Alert on Discord and poll until `claude /login` is redone.
 
     Returns True once claude authenticates again (caller resumes), False when
@@ -199,17 +247,17 @@ def _wait_for_claude_login(error: str, pending: int) -> bool:
 
     deadline = time.time() + AUTH_WAIT_MAX_SECONDS
     print(
-        f"[warn] appraisal: claude login expired ({error[:120]}); polling every "
+        f"[warn] {phase}: claude login expired ({error[:120]}); polling every "
         f"{AUTH_POLL_SECONDS // 60} min for up to "
         f"{AUTH_WAIT_MAX_SECONDS / 3600:.0f}h.",
         file=sys.stderr,
     )
     while True:
-        claude_auth_alert.report_auth_expired("週報評讀", error, pending)
+        claude_auth_alert.report_auth_expired(f"週報{PHASE_LABELS.get(phase, phase)}", error, pending)
         if time.time() + AUTH_POLL_SECONDS > deadline:
             print(
-                "[warn] claude login still expired at the wait deadline; leaving "
-                "remaining articles un-appraised.",
+                f"[warn] claude login still expired at the wait deadline; giving up "
+                f"on the remaining {phase} work.",
                 file=sys.stderr,
             )
             return False
@@ -220,7 +268,7 @@ def _wait_for_claude_login(error: str, pending: int) -> bool:
             error = str(e)
             continue
         claude_auth_alert.clear_auth_blocked()
-        print("[info] claude login restored; resuming appraisals.", file=sys.stderr)
+        print(f"[info] claude login restored; resuming {phase}.", file=sys.stderr)
         return True
 
 
@@ -298,6 +346,14 @@ def main() -> int:
         help="Skip pulling highlight feedback from the configured relay",
     )
     parser.add_argument(
+        "--allow-codex",
+        action="store_true",
+        help=(
+            "Allow codex fallback for summaries, classify and curation. Default "
+            "is claude-only: on a usage limit, wait for the reset and resume."
+        ),
+    )
+    parser.add_argument(
         "--appraise-allow-codex",
         action="store_true",
         help=(
@@ -313,6 +369,9 @@ def main() -> int:
     args = parser.parse_args()
 
     load_dotenv(ROOT / ".env")
+    # Claude-only unless codex is explicitly requested: every phase waits out
+    # usage limits instead of handing work to codex.
+    os.environ["JOURNAL_FETCHER_CLAUDE_ONLY"] = "0" if args.allow_codex else "1"
     feedback_endpoint = os.getenv("FEEDBACK_ENDPOINT_URL", "").strip()
 
     try:
@@ -331,8 +390,11 @@ def main() -> int:
         for a in articles:
             a["summary"] = "[--no-summarize 模式：未生成摘要]"
     else:
-        print(f"\nSummarizing {len(articles)} articles via claude/codex backends ...")
-        summarize_weekly.summarize_articles(articles)
+        print(f"\nSummarizing {len(articles)} articles via claude ...")
+        if args.allow_codex:
+            summarize_weekly.summarize_articles(articles)
+        else:
+            summarize_with_resume(articles)
 
     # Persist the full article list — sync_feedback uses it as the PMID
     # whitelist so feedback on 本週文章摘要 articles is not dropped as spam.
@@ -360,11 +422,16 @@ def main() -> int:
         appraisal_dir = weekly_out_dir / "appraisals"
 
         print(f"\nSelecting top {args.select_top} articles for full appraisal ...")
-        selected_articles = select_articles.select_top_articles(
-            articles,
-            limit=args.select_top,
-            out_dir=weekly_out_dir,
-        )
+        if args.allow_codex:
+            selected_articles = select_articles.select_top_articles(
+                articles,
+                limit=args.select_top,
+                out_dir=weekly_out_dir,
+            )
+        else:
+            selected_articles = select_with_resume(
+                articles, args.select_top, weekly_out_dir
+            )
         selected_meta = select_articles.write_selected_metadata(
             selected_articles,
             weekly_out_dir,
@@ -389,6 +456,7 @@ def main() -> int:
 
             print(f"\nGenerating full appraisals -> {appraisal_dir}")
             if args.appraise_allow_codex:
+                os.environ["JOURNAL_FETCHER_CLAUDE_ONLY"] = "0"
                 appraise_selected.appraise_selected(
                     selected_articles,
                     download_results,

@@ -45,8 +45,9 @@ modules/claude_exec.py :: try_claude_or_fallback
 - `ClaudeAuthError`（`Failed to authenticate` / `Not logged in` / `api_error_status` 401）→ OAuth 過期，**等不會好、要人工 `claude /login`**。claude-only 評讀不當成撞限：on-demand worker 記 `deferred`（reason `claude_auth_expired`，~10 分鐘後重試；仍過期時每輪只打一次 Haiku 探測 `verify_claude_auth`），週報 `appraise_with_resume` 每 15 分鐘探測、最多等 20h；兩者都經 `weekly/claude_auth_alert.py` 推 Discord 提醒（每 6h 最多一次，標記檔 `data/claude_auth_alert.json`）。⚠️ limit 判斷只看 `result` 訊息與 `api_error_status`，**不可對整段 raw JSON 比對**：CLI 的 JSON 永遠帶 `fallback_credit` 欄位，會誤中 `credit`（2026-W43 因此把 OAuth 過期誤判成撞限、白等 5h）。
 - 其他 `ClaudeError`（timeout、parse、暫時性 5xx）→ **單次 fallback**：本次走 codex，後續仍會繼續試 claude。
 - 設計刻意：使用者明確**不開 usage credits**，所以額度歸零時 claude 端會直接回錯，fallback 是唯一信號。**不要在程式內自己算用量**。
-- **例外：週報選文走自己的三層 cascade**（`select_top_articles`，不經 `try_claude_or_fallback`）：claude Sonnet → codex → 規則式 `_fallback_select`。因為「模型回了東西但不是合法 JSON」也要能換手，而 `try_claude_or_fallback` 只在 `ClaudeError` 時換。
-- **例外：完整評讀預設 claude-only**（`JOURNAL_FETCHER_CLAUDE_ONLY=1`），撞限不 fallback codex 而是等 ~5h 視窗重置續跑。摘要 / 短評 / classify 仍照上面的 fallback 規則。詳見 [launchd 排程 → 評讀的用量上限策略](#評讀的用量上限策略claude-only-opus--5h-續跑)。
+- **週報 / on-demand 預設全程 claude-only（2026-12-15 起）**：`run_weekly` 一開始就設 `JOURNAL_FETCHER_CLAUDE_ONLY=1`，摘要 / 短評 / classify / 選文 / 評讀撞限都**等下一個 5h 視窗續跑**，不交給 codex。上面的切換規則只在明確允許 codex 時適用：`run_weekly --allow-codex`（摘要 / classify / 選文）、`--appraise-allow-codex`（評讀）、`request_appraisal --backend codex`。
+- **選文走自己的 cascade**（`select_top_articles`，不經 `try_claude_or_fallback`）：claude-only 時 claude Opus → 再試一次 claude → 規則式 `_fallback_select`；允許 codex 時 claude → codex → 規則式。因為「模型回了東西但不是合法 JSON」也要能換手，而 `try_claude_or_fallback` 只在 `ClaudeError` 時換。
+- 等待續跑的細節詳見 [launchd 排程 → 評讀的用量上限策略](#評讀的用量上限策略claude-only-opus--5h-續跑)。
 
 ## 模型對照
 
@@ -140,7 +141,7 @@ launchd 啟動的 process env 幾乎是空的（只有 plist 裡寫的 PATH/HOME
 ### 流程（`weekly/run_weekly.py`）
 
 1. 每本期刊抓日期窗內所有符合條件的文章，不設內容篇數上限；單刊超過 `JOURNAL_FETCHER_WEEKLY_JOURNAL_SAFETY_LIMIT`（預設 100）時視為查詢異常並明確失敗，不靜默截斷。`--count N` 僅供 debug／手動限量。
-2. 對每篇 abstract 用 claude Opus（fallback codex GPT 5.6 sol）產生**四句**中文摘要：背景、方法、結果、結論。
+2. 對每篇 abstract 用 claude Opus（撞限等視窗續跑；`--allow-codex` 才 fallback codex GPT 5.6 sol）產生**四句**中文摘要：背景、方法、結果、結論。
 3. （可選）`select_articles.select_top_articles` 自選 N 篇，下載 PDF，跑完整評讀。
 4. 渲染 `docs/<YYYY>-W<week>.html`，三區由上而下：
    - **本週精選評讀**：系統自選並完成評讀
@@ -266,6 +267,7 @@ python3 -m weekly.run_weekly --dry-run --no-summarize --count 2 --journals NEJM 
 rm -f docs/2099-W01.html && git checkout HEAD -- docs/index.html docs/_index.json  # 清掉驗證產物
 python3 -m weekly.run_weekly --select-top 5          # 自選 5 篇做完整評讀
 python3 -m weekly.run_weekly --no-sync-feedback      # 跳過 feedback 同步
+python3 -m weekly.run_weekly --allow-codex           # 摘要 / classify / 選文撞限改走 codex（預設等視窗）
 python3 -m weekly.run_weekly --journals NEJM Lancet --count 5 --days 14
 
 # On-demand「請求評讀」worker
@@ -298,9 +300,9 @@ Mon 08:00   python3 -m weekly.notify_latest                   # Discord 推播
 
 ### 評讀的用量上限策略（claude-only Opus + 5h 續跑）
 
-- **週報評讀預設 claude-only**：`run_weekly` 進評讀階段前設 `JOURNAL_FETCHER_CLAUDE_ONLY=1`（摘要階段仍維持 claude→codex fallback，不受影響），全部用 Opus 5.5，**不 fallback codex**。
-- 撞 `ClaudeLimitError` 時 `appraise_with_resume` 同 process `time.sleep` 一個滾動視窗（預設 5h，`JOURNAL_FETCHER_APPRAISAL_RETRY_WAIT` 覆寫）後 reset exhausted flag、續跑沒評完的篇目（`appraise_pdf` 用 report 檔案存在判斷跳過已完成的，不重複燒 Opus）。最多 `JOURNAL_FETCHER_APPRAISAL_RETRY_MAX_CYCLES`（預設 5）輪，之後放棄剩餘篇目。
-- 想退回舊的 codex fallback 行為：`run_weekly --appraise-allow-codex`。
+- **週報全程 claude-only**：`run_weekly` 開頭設 `JOURNAL_FETCHER_CLAUDE_ONLY=1`，摘要、選文、評讀都用 Opus 5.5，**不 fallback codex**。三個階段共用 `run_with_claude_resume`（`summarize_with_resume` / `select_with_resume` / `appraise_with_resume`）；摘要續跑時跳過已有摘要的文章（`summarize_weekly.has_summary`），暫時性錯誤重試一次後記 `[摘要生成失敗]`；classify 撞限會 raise，由評讀那層等待。放棄（超過重試輪數）時：摘要剩下的標 `[摘要生成失敗]`、選文回空清單（本週不評讀）。
+- 撞 `ClaudeLimitError` 時同 process `time.sleep` 一個滾動視窗（預設 5h，`JOURNAL_FETCHER_APPRAISAL_RETRY_WAIT` 覆寫）後 reset exhausted flag、續跑沒評完的篇目（`appraise_pdf` 用 report 檔案存在判斷跳過已完成的，不重複燒 Opus）。最多 `JOURNAL_FETCHER_APPRAISAL_RETRY_MAX_CYCLES`（預設 5）輪，之後放棄剩餘篇目。
+- 想退回舊的 codex fallback 行為：`run_weekly --allow-codex`（摘要 / classify / 選文）、`--appraise-allow-codex`（評讀），可分開或一起用。
 - **on-demand「請求評讀」也 claude-only Opus**：`process_appraisal_requests` 開頭設同一 env。15 分鐘 worker 不能 in-process 睡 5h，所以撞限時寫 `status=deferred` + `retry_after`（now+5h）到 state，視窗未到就跳過、到了由後續 run 自動重試（`_state_blocks`）。
 
 ## 通知小工具

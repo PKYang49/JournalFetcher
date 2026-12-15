@@ -326,6 +326,9 @@ def _haiku_handler(ctx: "_ClassifyContext") -> tuple[str, str] | None:
     claude is exhausted / rate-limited / errors. A *successful* call with only
     low confidence terminates the chain at the "default" backstop instead of
     second-guessing it with codex."""
+    # claude-only (weekly / on-demand default): a usage limit propagates so
+    # the caller waits for the reset window, as the appraisal itself does.
+    claude_exec.raise_if_exhausted_claude_only("classify")
     if claude_exec.claude_exhausted_this_run():
         return None
     try:
@@ -336,10 +339,15 @@ def _haiku_handler(ctx: "_ClassifyContext") -> tuple[str, str] | None:
         )
     except claude_exec.ClaudeLimitError as e:
         # run_claude_prompt does not flip the flag itself; set it so later
-        # classify() calls skip Haiku and go straight to codex. Retain the
-        # message so a later claude-only appraisal can re-raise with the
-        # original reset hint instead of silently falling back to codex.
+        # classify() calls skip claude. Retain the message so a later
+        # claude-only call can re-raise with the original reset hint.
         claude_exec.mark_claude_exhausted(str(e))
+        if claude_exec.claude_only_mode():
+            raise
+        return None
+    except claude_exec.ClaudeAuthError:
+        if claude_exec.claude_only_mode():
+            raise
         return None
     except claude_exec.ClaudeError:
         # Transient (timeout / parse / 5xx): defer to codex this call.
@@ -353,7 +361,10 @@ def _haiku_handler(ctx: "_ClassifyContext") -> tuple[str, str] | None:
 
 
 def _codex_handler(ctx: "_ClassifyContext") -> tuple[str, str] | None:
-    """codex GPT 5.6 sol fallback when Haiku was unavailable."""
+    """codex GPT 5.6 sol fallback when claude was unavailable. Skipped in
+    claude-only mode (codex only when explicitly allowed)."""
+    if claude_exec.claude_only_mode():
+        return None
     route = _classify_with_codex(ctx.prompt)
     return (route, "codex") if route else None
 

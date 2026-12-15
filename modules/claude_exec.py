@@ -119,6 +119,27 @@ def _claude_only() -> bool:
     )
 
 
+def claude_only_mode() -> bool:
+    """Public view of JOURNAL_FETCHER_CLAUDE_ONLY for callers that run their
+    own claude → codex cascade (classify, curation)."""
+    return _claude_only()
+
+
+def raise_if_exhausted_claude_only(label: str) -> None:
+    """In claude-only mode, re-raise the remembered usage limit when an
+    earlier call this process already hit it, so the caller waits for the
+    reset window instead of falling through to codex."""
+    if _claude_only() and _session["claude_exhausted"]:
+        print(
+            f"  [info] {label}: 用量先前已達上限;claude-only 模式,不 fallback codex。",
+            file=sys.stderr,
+        )
+        raise ClaudeLimitError(
+            str(_session["claude_limit_message"])
+            or "claude usage limit reached earlier this process"
+        )
+
+
 class ClaudeError(RuntimeError):
     """Base for claude -p call failures."""
 
