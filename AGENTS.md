@@ -69,7 +69,7 @@ modules/claude_exec.py :: try_claude_or_fallback
 
 launchd 啟動的 process env 幾乎是空的（只有 plist 裡寫的 PATH/HOME）。macOS Keychain 需要 `USER` / `LOGNAME` 識別 owner，否則 `claude -p` 30ms 就回 `"Not logged in · Please run /login"`，整條 claude 路徑全部失效、100% fallback 到 codex。
 
-**修這段時務必保留 `USER` / `LOGNAME` 的 backfill 邏輯**，不然週日 08:50 launchd 跑出來的就只剩 codex。
+**修這段時務必保留 `USER` / `LOGNAME` 的 backfill 邏輯**，不然週日 03:00 launchd 跑出來的就只剩 codex。
 
 ## 檔案結構
 
@@ -202,7 +202,7 @@ appraisal.md → render.publish_appraisals → docs/<pmid>.html → git push →
 - 用 webhook（不是 bot），單向推播。
 - URL 存在 `.env` 的 `DISCORD_WEBHOOK_URL`。
 - Embed：標題、各期刊文章數、前 3 篇亮點、完整週報連結。
-- 週報生成（Sun 08:50）與 Discord 推播（Mon 08:00）拆開排程，讓 Cloudflare 部署完成；中間的時間差也吸收評讀撞限後的 5h 續跑。
+- 週報生成（Sun 03:00）與 Discord 推播（Mon 08:00）拆開排程，讓 Cloudflare 部署完成；中間的時間差也吸收評讀撞限後的 5h 續跑。
 
 ### 回饋迴路（feedback loop）
 
@@ -283,12 +283,12 @@ python3 -m weekly.classify_article
 ## launchd 排程（現況）
 
 ```
-Sun 08:50   python3 -m weekly.run_weekly --no-discord --select-top 5
+Sun 03:00   python3 -m weekly.run_weekly --no-discord --select-top 7
 Mon 08:00   python3 -m weekly.notify_latest                   # Discord 推播
 每 15 分鐘   python3 -m weekly.process_appraisal_requests
 ```
 
-- 週報主程式**週日 08:50** 起跑；評讀「撞限 → 等視窗 → 續跑」的 5h 緩衝到 Mon 08:00 推播前仍足夠。
+- 週報主程式**週日 03:00** 起跑（`~/Library/LaunchAgents/com.pokai.weekly-journal.plist`），自選 7 篇評讀；評讀常撞 1–2 次 5h 限（2026-W50 撞 2 次、約週日 18:30 跑完），到 Mon 08:00 推播前仍有緩衝。
 - launchd 不會主動喚醒 Mac；**週日凌晨到週一**都要保持機器醒著（或合蓋接電源 Power Nap）。
 - log：`output/logs/weekly.{out,err}.log` 等。
 
