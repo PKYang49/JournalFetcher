@@ -309,6 +309,7 @@ osascript -e 'display notification "完成：[任務名稱]" with title "Journal
 
 1. **不用 `--bare` 模式**：`--bare` 需要 `ANTHROPIC_API_KEY`（raw API 計費），違反「吃 Claude 訂閱 / Agent SDK 額度」的目的。接受 Claude Code base system prompt 的少量 token overhead。
 2. **subprocess `cwd` 設為 `tmpdir`**：避免 `claude -p` 自動載入專案 CLAUDE.md / skills，造成不必要的 token 開銷。
+2a. **`--strict-mcp-config` + `--disable-slash-commands`（2026-12-15）**：不加的話 `claude -p` 會載入使用者整套 MCP / plugin，skills 清單、MCP 說明、deferred tool 清單落在 user message、隨 MCP 連線時序變動 → 每次重寫快取（Opus 摘要實測每篇重寫 ~25–28k tokens，~$0.18 API 等價；加上後 ~$0.05–0.06）。**不要加 `--tools ""`**（或只給 `Read`）：Opus 5.5 約一半呼叫會跳過 extended thinking、把草稿寫進 result（「Summary ≤130 chars」「~45.」），破壞兩行摘要格式。
 3. **Prompt caching（v3.6 新接）**：用 `--append-system-prompt-file`，1h ephemeral cache。同 route 第二篇以後 cache_read（~10% 價）。`--exclude-dynamic-system-prompt-sections` 用來把 per-machine 段（cwd / git status）移到 user message，讓 cache key 跨次穩定。
 4. **`process_appraisal_requests` 與 `run_weekly` 共用 `appraise_selected`**：兩條路徑共用 PDF markdown backstop 與 references 機制。Claude / Codex 額度由 dispatcher 自動分配，不再手動分流。
 5. **訂閱優先於 batch**：使用者有現存 Claude / ChatGPT 訂閱，Batch API 是獨立 raw-API 計費，不採用。

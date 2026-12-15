@@ -325,6 +325,14 @@ def run_claude_prompt(
         # the system prompt so the cache key is identical across processes /
         # machines / weeks. Required for the cache to actually hit on reruns.
         "--exclude-dynamic-system-prompt-sections",
+        # No call here uses MCP servers or slash skills. Without these flags
+        # the CLI loads the user's whole MCP / plugin setup, and the skill
+        # listing + MCP instructions + deferred-tool list land in the user
+        # message, where they vary with MCP connect timing and miss the cache:
+        # measured 2026-12-15, Opus summary re-wrote ~25-28k tokens per call
+        # (~$0.18 API-eq) vs ~3-4k (~$0.04) with them stripped.
+        "--strict-mcp-config",
+        "--disable-slash-commands",
     ]
     if system_prompt:
         sys_file = tempfile.NamedTemporaryFile(
@@ -403,6 +411,10 @@ def run_claude_prompt(
         cmd.extend(["--tools", ",".join(tool_names)])
         if allowed:
             cmd.extend(["--allowedTools", ",".join(allowed)])
+    # Text-only calls deliberately keep the default tool set: with `--tools ""`
+    # (or a trimmed set such as "Read") Opus 5.5 skipped extended thinking on
+    # ~half the calls and wrote its scratch work into the result text
+    # (tested 2026-12-15), which breaks the two-line summary format.
 
     try:
         result = subprocess.run(
