@@ -35,8 +35,8 @@ modules/claude_exec.py :: try_claude_or_fallback
    ┌────┴────┐
    ▼         ▼
  claude -p   codex exec   ← Codex 是這條路徑
- (Haiku 4.5  (GPT 5.4 摘要
-  Opus 5.5)   GPT 5.6 評讀)
+ (Opus 5.5   (GPT 5.4 摘要
+  全角色)     GPT 5.6 評讀)
 ```
 
 **切換規則**：
@@ -52,13 +52,15 @@ modules/claude_exec.py :: try_claude_or_fallback
 
 | 角色 | Claude（主） | Codex（fallback） | 覆寫 env |
 |---|---|---|---|
-| 摘要 / 短評 / classify | `claude-haiku-4-5` | `gpt-5.4` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 摘要 / 短評 / classify | `claude-opus-5-5` | `gpt-5.4` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
 | 完整評讀 | `claude-opus-5-5` | `gpt-5.6` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
-| 週報選文（curation） | `claude-sonnet-5` | `gpt-5.4` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 週報選文（curation） | `claude-opus-5-5` | `gpt-5.4` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
 
 **評讀用最新 Opus 5.5**（2026-10-20 從 Opus 5 升上來；Opus 5 則是 2026-07-25 從 4.8 升）：`claude-opus-5-5` 已實測（2026-10-20，`modelUsage` 回報 `claude-opus-5-5`）。先前 Opus 5 的紀錄：可透過 `claude -p --model` 訂閱 CLI 服務（`modelUsage` 回報 `claude-opus-5`、非 alias；亂填 `claude-opus-99` 會 `is_error:true`）。評讀走 CLI 訂閱額度、非 raw API，故只需改 model 字串、無 API 參數變更（`modules/claude_exec.py::FALLBACK_CLAUDE_APPRAISAL_MODEL`）。⚠️ Opus 5 / 5.5 的正式定價與 tokenizer 尚未查證（單次小 prompt 實測成本與 4.8 同量級，但不足以當定價依據）；先前 4.8 那段「$5/$25、新 tokenizer +35% tokens」的成本估算未在 Opus 5 上重新驗證，月成本與撞限頻率需觀察首週實跑再校正。
 
-**選文用 Sonnet 5**（2026-09-07 起）：`weekly/select_articles.py` 原本是 codex-only，2026-W37 遇上 codex CLI 的 models cache 損毀 + refresh timeout，整週 7 篇全掉到 `_fallback_select` 規則式選文、卡片 reason 變成同一句樣板。現在改成 **claude Sonnet 主 → codex `gpt-5.4` 備 → 規則式**（三層都失敗才用規則式，且會印 warn）。選 Sonnet 的理由：選文要一次讀完 ~100 篇 abstract（實測 prompt ~305k 字元 / ~100k tokens），判斷比摘要重、比評讀輕，剛好夾在 Haiku 與 Opus 之間；實測單次 ~71 秒。`selection_raw.json` 多存 `backend` 欄位，事後可查當週是誰選的。
+**全角色改用 Opus 5.5（2026-12-15 起）**：摘要 / 短評 / classify 與選文的預設從 Haiku 4.5 / Sonnet 5 改成 `claude-opus-5-5`（`FALLBACK_CLAUDE_SUMMARY_MODEL` / `FALLBACK_CLAUDE_SELECTION_MODEL`），理由是品質優先。同日加上 `--strict-mcp-config` + `--disable-slash-commands` 後每次呼叫的 overhead 大減，實測 Opus 摘要每篇 ~$0.05–0.06 API 等價（≈ 原本 Haiku 帶 overhead 的量級），143 篇約佔一個 5h 窗口 25–30%；Opus 選文單次 ~30 秒。登入探測 `verify_claude_auth` 固定用 Haiku（`CLAUDE_AUTH_PROBE_MODEL`）。classify 的 `source` 值仍叫 `"haiku"`（歷史名稱，代表 claude 那層）。想退回：`.env` 設 `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL=claude-haiku-4-5`、`JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL=claude-sonnet-5`。
+
+**（歷史）選文用 Sonnet 5**（2026-09-07 – 2026-12-15）：`weekly/select_articles.py` 原本是 codex-only，2026-W37 遇上 codex CLI 的 models cache 損毀 + refresh timeout，整週 7 篇全掉到 `_fallback_select` 規則式選文、卡片 reason 變成同一句樣板。現在改成 **claude Sonnet 主 → codex `gpt-5.4` 備 → 規則式**（三層都失敗才用規則式，且會印 warn）。選 Sonnet 的理由：選文要一次讀完 ~100 篇 abstract（實測 prompt ~305k 字元 / ~100k tokens），判斷比摘要重、比評讀輕，剛好夾在 Haiku 與 Opus 之間；實測單次 ~71 秒。`selection_raw.json` 多存 `backend` 欄位，事後可查當週是誰選的。
 
 ## 一個一定不能踩的雷：launchd 環境的 claude auth
 
@@ -88,7 +90,7 @@ launchd 啟動的 process env 幾乎是空的（只有 plist 裡寫的 PATH/HOME
 - 輸出 dict：`{pmid, title, abstract, doi, journal, authors, year, volume, issue, pages, pub_type, pub_types}`。
 
 ### Phase 2a — 中文摘要（`modules/summarize.py`）
-- 主要：`claude -p --model claude-haiku-4-5 --output-format json`，prompt 透過 stdin，`cwd=tmpdir`。
+- 主要：`claude -p --model claude-opus-5-5 --output-format json`，prompt 透過 stdin，`cwd=tmpdir`。
 - Fallback：`codex exec` GPT 5.4（整個 process 永久切換）。
 - System prompt：三句話（研究設計/族群、主要發現、臨床意義），≤ 120 字。循序執行（避免 session 互搶）。
 
@@ -136,7 +138,7 @@ launchd 啟動的 process env 幾乎是空的（只有 plist 裡寫的 PATH/HOME
 ### 流程（`weekly/run_weekly.py`）
 
 1. 每本期刊抓日期窗內所有符合條件的文章，不設內容篇數上限；單刊超過 `JOURNAL_FETCHER_WEEKLY_JOURNAL_SAFETY_LIMIT`（預設 100）時視為查詢異常並明確失敗，不靜默截斷。`--count N` 僅供 debug／手動限量。
-2. 對每篇 abstract 用 claude Haiku（fallback codex GPT 5.4）產生**四句**中文摘要：背景、方法、結果、結論。
+2. 對每篇 abstract 用 claude Opus（fallback codex GPT 5.4）產生**四句**中文摘要：背景、方法、結果、結論。
 3. （可選）`select_articles.select_top_articles` 自選 N 篇，下載 PDF，跑完整評讀。
 4. 渲染 `docs/<YYYY>-W<week>.html`，三區由上而下：
    - **本週精選評讀**：系統自選並完成評讀
@@ -294,7 +296,7 @@ Mon 08:00   python3 -m weekly.notify_latest                   # Discord 推播
 
 ### 評讀的用量上限策略（claude-only Opus + 5h 續跑）
 
-- **週報評讀預設 claude-only**：`run_weekly` 進評讀階段前設 `JOURNAL_FETCHER_CLAUDE_ONLY=1`（摘要階段仍維持 Haiku→codex fallback，不受影響），全部用 Opus 5.5，**不 fallback codex**。
+- **週報評讀預設 claude-only**：`run_weekly` 進評讀階段前設 `JOURNAL_FETCHER_CLAUDE_ONLY=1`（摘要階段仍維持 claude→codex fallback，不受影響），全部用 Opus 5.5，**不 fallback codex**。
 - 撞 `ClaudeLimitError` 時 `appraise_with_resume` 同 process `time.sleep` 一個滾動視窗（預設 5h，`JOURNAL_FETCHER_APPRAISAL_RETRY_WAIT` 覆寫）後 reset exhausted flag、續跑沒評完的篇目（`appraise_pdf` 用 report 檔案存在判斷跳過已完成的，不重複燒 Opus）。最多 `JOURNAL_FETCHER_APPRAISAL_RETRY_MAX_CYCLES`（預設 5）輪，之後放棄剩餘篇目。
 - 想退回舊的 codex fallback 行為：`run_weekly --appraise-allow-codex`。
 - **on-demand「請求評讀」也 claude-only Opus**：`process_appraisal_requests` 開頭設同一 env。15 分鐘 worker 不能 in-process 睡 5h，所以撞限時寫 `status=deferred` + `retry_after`（now+5h）到 state，視窗未到就跳過、到了由後續 run 自動重試（`_state_blocks`）。

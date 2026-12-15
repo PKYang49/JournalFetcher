@@ -1,6 +1,6 @@
 """Weekly report summarizer.
 
-Primary backend: `claude -p` with Haiku (Agent SDK credit). Fallback: `codex
+Primary backend: `claude -p` with Opus (Agent SDK credit). Fallback: `codex
 exec` with GPT 5.4, used automatically when claude reports a rate-limit /
 credit-exhausted error."""
 
@@ -62,7 +62,7 @@ def _parse_summary_response(text: str) -> tuple[str, str]:
 
 
 def _run_summary_prompt(prompt: str, timeout: int = 180) -> str | None:
-    """Try claude -p Haiku first; fall back to codex GPT 5.4 on rate/credit error."""
+    """Try claude -p Opus first; fall back to codex GPT 5.4 on rate/credit error."""
     text, _backend = claude_exec.try_claude_or_fallback(
         prompt,
         claude_model=claude_exec.get_claude_summary_model(),
@@ -76,7 +76,7 @@ def _run_summary_prompt(prompt: str, timeout: int = 180) -> str | None:
 def summarize_one(abstract: str, title: str = "") -> tuple[str, str]:
     """Generate a Traditional Chinese summary and commentary.
 
-    claude -p Haiku primary, codex GPT 5.4 fallback.
+    claude -p Opus primary, codex GPT 5.4 fallback.
     """
     if not abstract:
         return "[無摘要]", ""

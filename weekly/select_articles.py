@@ -1,8 +1,7 @@
 """Select weekly highlighted articles using local feedback.
 
-Curation runs on claude Sonnet (one tier above the Haiku that writes the
-summaries, one below the Opus that writes the appraisals); the codex CLI is
-the fallback, and a rule-based ranking is the last resort.
+Curation runs on claude Opus (same model as summaries and appraisals);
+the codex CLI is the fallback, and a rule-based ranking is the last resort.
 """
 
 from __future__ import annotations
@@ -129,7 +128,7 @@ def _run_codex_prompt(prompt: str, timeout: int = 240) -> str | None:
 
 
 def _run_claude_prompt(prompt: str, timeout: int = 480) -> str | None:
-    """Primary curator: claude -p Sonnet.
+    """Primary curator: claude -p Opus.
 
     Errors are swallowed so the caller can try codex next. A ClaudeLimitError
     here deliberately does NOT flip the process-wide exhausted flag — selection

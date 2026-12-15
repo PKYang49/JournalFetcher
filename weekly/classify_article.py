@@ -6,8 +6,8 @@ Resolution chain:
   1. local heuristic on title + journal + pub_type — covers ~50% of articles
      directly because PubMed already tags Meta-Analysis / Systematic Review /
      Practice Guideline / RCT / Editorial etc. authoritatively.
-  2. claude -p Haiku 4.5 (~$0.005/article, 30-60ms) — only on heuristic miss.
-  3. codex exec GPT 5.4 — when Haiku is unavailable (claude exhausted / rate
+  2. claude -p Opus (summary model) — only on heuristic miss.
+  3. codex exec GPT 5.4 — when claude is unavailable (claude exhausted / rate
      limit / transient error). Mirrors the summary backend's claude→codex
      fallback so an ambiguous article still gets a real route instead of
      loading the full SKILL.

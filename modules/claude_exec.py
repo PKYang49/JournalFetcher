@@ -38,9 +38,13 @@ CLAUDE_SUMMARY_MODEL_ENV = "JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL"
 CLAUDE_APPRAISAL_MODEL_ENV = "JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL"
 CLAUDE_SELECTION_MODEL_ENV = "JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL"
 
-FALLBACK_CLAUDE_SUMMARY_MODEL = "claude-haiku-4-5"
+# All roles on Opus since 2026-12-15 (quality first; the lean CLI flags below
+# made per-call overhead small enough that Opus summaries cost ~Haiku-level).
+FALLBACK_CLAUDE_SUMMARY_MODEL = "claude-opus-5-5"
 FALLBACK_CLAUDE_APPRAISAL_MODEL = "claude-opus-5-5"
-FALLBACK_CLAUDE_SELECTION_MODEL = "claude-sonnet-5"
+FALLBACK_CLAUDE_SELECTION_MODEL = "claude-opus-5-5"
+# Login probe only needs a round-trip; keep it on the cheapest model.
+CLAUDE_AUTH_PROBE_MODEL = "claude-haiku-4-5"
 CLAUDE_RESET_TIME_RE = re.compile(
     r"\bresets?\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)\b",
     re.IGNORECASE,
@@ -176,7 +180,6 @@ def get_claude_appraisal_model() -> str:
 
 
 def get_claude_selection_model() -> str:
-    """Weekly curation model — Sonnet, between Haiku (summaries) and Opus."""
     return os.getenv(CLAUDE_SELECTION_MODEL_ENV) or FALLBACK_CLAUDE_SELECTION_MODEL
 
 
@@ -560,7 +563,7 @@ def verify_claude_auth(timeout: int = 120) -> None:
     try:
         run_claude_prompt(
             "Reply with OK.",
-            model=get_claude_summary_model(),
+            model=CLAUDE_AUTH_PROBE_MODEL,
             timeout=timeout,
         )
     except ClaudeAuthError:
