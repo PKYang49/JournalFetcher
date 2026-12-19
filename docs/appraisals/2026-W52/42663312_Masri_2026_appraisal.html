@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W52.html">← 回到 2026-W52 週報</a></nav>
+<main>
+<h1>Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.</h1>
+<h1>ACACIA-HCM 批判性評讀：Aficamten 用於有症狀的非阻塞性肥厚型心肌病</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy（ACACIA-HCM）</li>
+<li><strong>期刊／年份</strong>：N Engl J Med 2026;395:2412-23（2026/8/28 線上發表，紙本為 2026/12/17-24 期）[文內]</li>
+<li><strong>DOI</strong>：10.1056/NEJMoa2603021；PMID 42663312；ClinicalTrials.gov NCT06081894</li>
+<li><strong>文章類型</strong>：第 3 期、多國、雙盲、隨機、安慰劑對照試驗 → <strong>SKILL-A（RCT 主流程）</strong></li>
+<li><strong>特殊設計</strong>：雙主要終點（dual primary endpoints），α 平均分給兩個終點；用 graphical multiplicity 在終點間回收 α。劑量依 LVEF 調整至最大可耐受劑量。設計分兩段：所有人追蹤到第 36 週（Part 1），部分病人延長到最多 72 週（Part 2）。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Ahmad Masri，Oregon Health &amp; Science University（OHSU）Knight Cardiovascular Institute 肥厚型心肌病中心 [文內]。外部資料顯示他是 OHSU HCM Center 與 Cardiac Amyloidosis Program 主任，也是 MAPLE-HCM（aficamten vs metoprolol，NEJM 2025）共同作者、FOREST-HCM 非阻塞性 HCM 96 週分析的第一作者 [外部: Glasgow eprints / ACC / HCPLive]。本人也是全試驗收案最多的研究者（33 人）[Supplement p.6]。</li>
+<li><strong>團隊構成</strong>：成員幾乎涵蓋國際 HCM 核心研究者，包括 M.S. Maron、Olivotto、Elliott、Garcia-Pavia、C.Y. Ho、Michels、Owens；統計由 Claggett（BWH）負責，KCCQ 原創者 Spertus 也在列。<strong>作者中有 8 位是 Cytokinetics 員工兼股東</strong>（Divanji、Heitner、Jacoby、Kupfer、Malik、Salazar-Mendiguchía、Wohltman、Zhuo）[Supplement Disclosures]。</li>
+<li><strong>團隊過往研究</strong>：外部搜尋確認的有 MAPLE-HCM（NEJM 2025）、MAPLE-HCM 運動表現次分析（JAMA Cardiol 2026）、FOREST-HCM nHCM 96 週分析 [外部: Duke Scholars / Glasgow eprints]。文內提到的第 2 期試驗為 ref 10 [文內]。這是同一個藥物開發計畫的連續產出，不是跨領域首次切入。</li>
+<li><strong>作者立場史</strong>：同一團隊（加上贊助商）從第 2 期、開放標籤延伸試驗（FOREST-HCM）一路做到第 3 期，<strong>同一藥物的支持立場是一致的</strong>，存在 prior commitment bias 的結構性風險 [推論：依作者重疊與連續發表推得]。</li>
+<li><strong>利益揭露</strong> [Supplement Disclosures]：
+<ul>
+<li>試驗由 Cytokinetics 全額資助；贊助商與指導委員會共同設計試驗、選擇收案中心、監測試驗。<strong>資料分析由贊助商執行</strong>，再由 BWH 學術核心實驗室「獨立驗證」。但該實驗室的 Claggett、Solomon、Ho、Miao 都是本文作者，Solomon 與 Ho 也揭露與 Cytokinetics 有經費或顧問關係，<strong>驗證的獨立性有限</strong>。</li>
+<li>寫作協助（Engage Scientific Solutions）由贊助商付費。</li>
+<li>Spertus 擁有 KCCQ 著作權，並揭露為 Cytokinetics 提供 PRO 顧問服務。</li>
+<li><strong>評估</strong>：贊助商深度參與設計、分析與撰寫，而敘事框架（例如「約 5 分持續差距」「各亞群一致」）明顯偏向有利解讀，詳見 B、E 節。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received／Accepted date</strong>：[markdown 未保留，無法計算審查天數]。可確認的時間點：資料庫鎖定 2026/4/24 [文內]，線上發表 2026/8/28（同步於 ESC 2026 發表）[外部: ESC press release / ACC]，約 4 個月。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。NEJM 未公開官方中位數；第三方網站的估計彼此矛盾，不予採用 [外部: Manusights]。</li>
+<li><strong>Impact Factor</strong>：多數第三方網站引用 2025 JIF 84.5，但未能在 Clarivate JCR 直接核實 [外部: 第三方 IF 彙整網站]；屬一般內科 Q1。</li>
+<li><strong>Open Access</strong>：[推論] 非開放取用（PDF 標示為機構訂閱下載）。</li>
+<li><strong>邀稿或投稿</strong>：原始研究，未揭露邀稿；屬於大型會議同步發表的典型模式。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：非阻塞性 HCM 是 HCM 的重要次族群，部分病人症狀明顯，但沒有經證實的藥物治療。HCM 的核心病理是過多的 actin–myosin cross-bridge，導致收縮過強與舒張功能障礙；在沒有阻塞時，症狀來自心內壓升高、微血管缺血、心臟儲備下降與心肌能量代謝受損。</li>
+<li><strong>知識缺口</strong>：心肌肌凝蛋白抑制劑（CMI）對阻塞性 HCM 有效，但能否改善非阻塞性 HCM 仍未知。第 2 期試驗僅顯示「可能的臨床效益」。</li>
+<li><strong>Research question</strong>：在有症狀的非阻塞性 HCM 成人中，aficamten 和安慰劑相比，能否在第 36 週改善健康狀態（KCCQ-CSS）與運動能力（peak VO₂）？[推論：依 Introduction 末段與 Methods 歸納]</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：18–85 歲、NYHA II–III、有症狀的非阻塞性 HCM。條件包括：
+<ul>
+<li>左心室壁厚 ≥15 mm（帶致病變異或有家族史者 ≥13 mm）</li>
+<li>靜止 LVOT gradient &lt;30 mmHg，且 Valsalva &lt;50 mmHg</li>
+<li>LVEF ≥60%、KCCQ-CSS ≤85、NT-proBNP ≥300 pg/mL（AF 者 ≥900；黑人門檻較低）</li>
+<li>CPET 的 RER ≥1.00，且 pVO₂ ≤ 預測值 90% [Table S3]</li>
+</ul>
+</li>
+<li><strong>I</strong>：aficamten 5 mg 起始，於第 2、4、6 週依 site-read LVEF 每次加 5 mg，最高 20 mg。LVEF ≥60% 才加量，&lt;50% 減量，&lt;40% 暫停 [Table S4]。</li>
+<li><strong>C</strong>：安慰劑；背景治療維持不變（約 85% 使用 β-blocker 或 non-DHP CCB）。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：第 36 週 KCCQ-CSS 變化、第 36 週 peak VO₂ 變化（雙主要終點）。</li>
+<li>次要終點（依階層檢定順序）：NYHA 改善 ≥1 級 → CPET composite z score → NT-proBNP → LAVI（僅限無 AF 者）→ 首次心血管事件。</li>
+</ul>
+</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li>160 個中心、19 國；2023/8/30 至 2025/3/28 篩檢 948 人，隨機分派 517 人 [文內]。</li>
+<li>以 IWRS 隨機分派，依「持續性或永久性 AF」與「是否有心室腔內阻塞」分層。</li>
+<li>雙盲期最長 72 週，停藥後追蹤 4 週。</li>
+<li>統計方法：
+<ul>
+<li>KCCQ-CSS 用 MMRM；pVO₂ 用 ANCOVA。</li>
+<li>雙主要終點各分到 α=0.025（雙尾），「任一終點拒絕虛無假設即宣告成功」[Supplement Extended Methods；Protocol §9.1]。</li>
+<li>缺失資料：MNAR（如因 AE 中止）用 jump-to-reference（J2R）；MAR 依所屬隨機組別的分布補值。</li>
+</ul>
+</li>
+</ul>
+<p><strong>主要變項定義</strong></p>
+<ul>
+<li><strong>KCCQ-CSS</strong>：0–100 分，分數越高代表健康狀態越好。</li>
+<li><strong>pVO₂</strong>：由核心實驗室判讀；不合格的 CPET 在揭盲前剔除 [Supplement Extended Methods]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">Aficamten（n=258）</th>
+<th style="text-align:right">安慰劑（n=259）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LVEF</strong>：藥效學指標，CMI 會直接降低</td>
+<td style="text-align:right">基線 67.9%</td>
+<td style="text-align:right">基線 68.4%</td>
+<td style="text-align:right"><strong>−4.4%（−5.1 to −3.6）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>確認藥物作用；停藥後差距回到 −0.5%</td>
+</tr>
+<tr>
+<td><strong>NT-proBNP</strong>：心室壁張力標記，CMI 的直接藥效指標</td>
+<td style="text-align:right">第 36 週／基線比值 <strong>0.43</strong></td>
+<td style="text-align:right">比值 <strong>1.00</strong></td>
+<td style="text-align:right">幾何平均比 <strong>0.43（0.38–0.47）</strong></td>
+<td style="text-align:right">&lt;0.001</td>
+<td>下降約 57%；屬替代指標，不等於臨床預後</td>
+</tr>
+<tr>
+<td><strong>KCCQ-CSS</strong>（主要終點）：病人自評症狀與身體限制</td>
+<td style="text-align:right"><strong>＋11.4 分</strong>（9.6 to 13.2）</td>
+<td style="text-align:right"><strong>＋8.4 分</strong>（6.6 to 10.2）</td>
+<td style="text-align:right"><strong>3.0（0.5 to 5.5）</strong></td>
+<td style="text-align:right">0.02</td>
+<td>顯著，但點估計低於 5 分 MCID；安慰劑反應很大</td>
+</tr>
+<tr>
+<td><strong>pVO₂</strong>（主要終點）：最大攝氧量，客觀運動能力</td>
+<td style="text-align:right"><strong>＋0.64 mL/kg/min</strong></td>
+<td style="text-align:right"><strong>−0.03 mL/kg/min</strong></td>
+<td style="text-align:right"><strong>0.67（0.22 to 1.11）</strong></td>
+<td style="text-align:right">0.003</td>
+<td>顯著，但未達常用的 1.0 門檻</td>
+</tr>
+<tr>
+<td><strong>NYHA 改善 ≥1 級</strong>：醫師評定的功能分級（未完全盲）</td>
+<td style="text-align:right"><strong>41.9%</strong>（108/258）</td>
+<td style="text-align:right"><strong>27.8%</strong>（72/259）</td>
+<td style="text-align:right"><strong>14.1 個百分點（6.0 to 22.2）</strong></td>
+<td style="text-align:right">&lt;0.001</td>
+<td>NNT ≈ 7 [自行計算]</td>
+</tr>
+<tr>
+<td><strong>CPET composite z score</strong>：pVO₂ 與 VE/VCO₂ slope 各占一半的綜合分數</td>
+<td style="text-align:right"><strong>＋0.05</strong></td>
+<td style="text-align:right"><strong>−0.09</strong></td>
+<td style="text-align:right"><strong>0.14（0.07 to 0.22）</strong></td>
+<td style="text-align:right">&lt;0.001</td>
+<td>單位為標準差，臨床意義難以直接換算</td>
+</tr>
+<tr>
+<td><strong>LAVI</strong>（無 AF 者）：左心房容積指數</td>
+<td style="text-align:right"><strong>−0.17 mL/m²</strong></td>
+<td style="text-align:right"><strong>＋1.13 mL/m²</strong></td>
+<td style="text-align:right"><strong>−1.30（−2.64 to 0.04）</strong></td>
+<td style="text-align:right">0.06</td>
+<td>正式檢定未拒絕虛無假設，CI 跨越 0；結論為「無法判定」</td>
+</tr>
+<tr>
+<td><strong>首次心血管事件</strong>：以 RMST 比較</td>
+<td style="text-align:right"><strong>68.2 週</strong></td>
+<td style="text-align:right"><strong>68.8 週</strong></td>
+<td style="text-align:right"><strong>−0.6 週（−3.3 to 2.2）</strong></td>
+<td style="text-align:right">未正式檢定</td>
+<td>檢定力不足；文內未報事件數</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>劑量</strong>：第 8 週時 57.8% 用 20 mg、22.9% 用 15 mg，另有 5.8% 已停藥；試驗結束時 55.8% 仍用 20 mg [文內 Results]。</li>
+<li><strong>安全性</strong>（安全分析族群 258 vs 258）[Table 3、Table S7、Table S8]：
+<ul>
+<li>SAE：20.2% vs 14.7%（ARD ＋5.5 個百分點）。</li>
+<li>因 AE 停藥：7.0% vs 1.9%。</li>
+<li>核心實驗室判讀 LVEF &lt;50%：10.5% vs 0.8%；&lt;40%：5.4% vs 0.4%；&lt;30%：1% vs 0。</li>
+<li><strong>治療期心衰竭 SAE：11 例（4.3%）vs 1 例（0.4%）</strong>，其中心因性休克 2 vs 0。</li>
+<li><strong>AF 相關 SAE：10 例（3.9%）vs 5 例（1.9%）</strong>。</li>
+</ul>
+</li>
+<li><strong>流失</strong>：第 36 週缺 pVO₂ 44 人（8.5%；aficamten 25 人、安慰劑 19 人），缺 KCCQ-CSS 25 人（4.8%）。日本 31 名後期收案者未納入分析 [文內]。</li>
+<li><strong>文內數字不一致</strong>：
+<ul>
+<li>CONSORT 圖記錄 aficamten 因 AE 停藥 17 人，Table 3 為 18 人。</li>
+<li>CONSORT 記錄安慰劑組死亡 2 人，正文寫 3 人。</li>
+<li>Fig. S4 的 composite z score CI（0.05：−0.01 to <strong>0.11</strong>；安慰劑 −0.14 to <strong>−0.04</strong>）與 Table 2（0.12、−0.05）不同。</li>
+<li>Fig. S4 把 VE/VCO₂ slope 差值（−0.91）標成「mL/kg/min」，單位錯誤；VE/VCO₂ slope 本身沒有單位。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>作者主要訊息</strong>：aficamten 是第一個在非阻塞性 HCM 第 3 期試驗中同時改善運動能力與健康狀態的藥物，NYHA、z score、NT-proBNP 也都改善 [文內 Discussion]。</li>
+<li><strong>與文獻比較</strong>：
+<ul>
+<li>作者承認效果小於阻塞性 HCM，並以病理生理差異解釋。</li>
+<li>作者聲稱 KCCQ 效果量「大於其他 pivotal 心衰竭試驗」。</li>
+<li>作者聲稱同類藥 mavacamten 的 ODYSSEY-HCM 不顯著，且有 &gt;20% 因收縮功能下降中斷治療，而本試驗只有 3%。這屬跨試驗比較；兩試驗的中斷規則不同（ODYSSEY 在 LVEF &lt;50% 即中斷，本試驗 &lt;40% 才中斷），數字本來就不可比。</li>
+</ul>
+</li>
+<li><strong>作者列出的限制</strong>：
+<ul>
+<li>療效只評估到第 36 週。</li>
+<li>無法評估臨床事件。</li>
+<li>沒有做運動負荷超音波，可能收入運動誘發阻塞的病人。</li>
+<li>KCCQ 為病人自評。</li>
+</ul>
+</li>
+<li><strong>[評估] 作者避重就輕之處</strong>：
+<ol>
+<li><strong>「約 5 分的持續差距一直維持到 72 週」</strong>：這是從非主要時間點挑出的敘事。主要時間點（第 36 週）的差距是 3.0；第 72 週只剩 49/45 人。</li>
+<li><strong>「各亞群一致、可推廣」</strong>：沒有 interaction 檢定，而男性與女性的點估計差 4 倍以上（見 D 節）。</li>
+<li><strong>安全性</strong>：Discussion 沒提心衰竭 SAE 11 vs 1，也沒提 AF SAE 10 vs 5；反而寫「新發心房或心室心律不整無明顯差異」。</li>
+<li><strong>SAP 預先指定的缺失資料敏感度分析</strong>（KCCQ 3 項、pVO₂ 4 項），正文與 Supplement 都沒有報告。</li>
+</ol>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p><strong>Desai MY. Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the &quot;P&quot; in P Value Stand for &quot;Patient&quot;? N Engl J Med 2026;395:2478-80. DOI 10.1056/NEJMe2610380</strong> [外部: NEJM editorial 全文]</p>
+<ul>
+<li><strong>肯定</strong>：認為 ACACIA-HCM 是「重要進展」，為完全沒有療法的族群「打開了治療的門」，整體訊息是「謹慎樂觀」。</li>
+<li><strong>質疑一（表型定義）</strong>：只用靜止與 Valsalva gradient 定義非阻塞，沒有要求運動負荷超音波。過去研究顯示，靜止時被歸類為非阻塞的有症狀病人中，約 31% 在負荷下有潛在阻塞；Valsalva 的敏感度也低於運動測試。由於 CMI 對阻塞性 HCM 很有效，<strong>部分療效可能來自潛在阻塞者</strong>。</li>
+<li><strong>質疑二（效果量）</strong>：KCCQ 3 分低於常用的 5 分臨床意義門檻；pVO₂ 0.67 未達 1 mL/kg/min。aficamten 組 pVO₂ 上升 0.64，從 18.0 算起約 3.5%，<strong>落在已報告的 5.9% 測試–再測試變異內</strong>。安慰劑組 KCCQ 大幅改善，可能反映背景照護改善、參加試驗本身的效應，或 PRO 工具在 HCM 的限制。</li>
+<li><strong>與 ODYSSEY-HCM 合併解讀</strong>：ODYSSEY（mavacamten）的 KCCQ 差距約 3 分、pVO₂ 0.47，雖不顯著，但效果量相近。兩試驗是「互補而非矛盾」的證據，指向<strong>可重現但幅度小</strong>的類別效果。統計結論不同，可能與表型篩選（ODYSSEY 排除運動 gradient ≥50 mmHg）和藥物暴露（ODYSSEY 在 LVEF &lt;50% 即中斷）有關。</li>
+<li><strong>安全性</strong>：約 10% 出現 LVEF &lt;50%，對一個「效果不大、族群異質」的藥物值得注意；需要找出最可能獲益、風險最低的次族群。</li>
+<li><strong>結語</strong>：「每個臨床上重要的發現都應該有統計顯著；但反過來不一定成立。」</li>
+<li><strong>[評估]</strong>：Desai 同時是 ODYSSEY-HCM 的第一作者（editorial ref 9），對同類競品試驗有直接參與，讀者應知道這個背景。不過其論點都有文獻與數字支撐，和本評讀的獨立計算方向一致（見 C3）。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>符合 ACACIA 收案條件的病人：NYHA II–III、LVEF ≥60%、NT-proBNP 升高、KCCQ ≤85、客觀 pVO₂ 下降，且已排除潛在 LVOT 阻塞（建議做運動負荷超音波）。</li>
+<li>用既有治療（β-blocker、non-DHP CCB）後仍有症狀，且能配合頻繁超音波監測的病人。</li>
+<li>期待應設定為「平均小幅改善」，可以個別試用後評估反應。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>LVEF &lt;60% 或有收縮功能下降史者。</li>
+<li>控制不佳的 AF、高齡合併多重共病者：Table S9 Case 1 是 84 歲、永久性 AF 合併 CKD，治療中發生心因性休克。</li>
+<li>限制型表型，或終末期、正在評估換心者。</li>
+<li><strong>不應以預防死亡或住院為用藥理由</strong>：本試驗沒有這方面的證據。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>處方前先做運動負荷超音波，排除潛在 LVOT 阻塞；若有，該病人屬於阻塞性 HCM 的證據範圍，不應用本試驗結論。</li>
+<li>用藥初期密集追蹤 LVEF 與心衰竭症狀。本試驗約每 10 人有 1 人 LVEF &lt;50%，約每 26 人多 1 例心衰竭 SAE [自行計算]。新發或惡化的 AF 是需要提高警覺的時機。</li>
+<li>約 3–6 個月時用 KCCQ 加 CPET（或 6MWT）客觀評估個別反應；無明顯改善就停藥。停藥後效果約 4 週內消失（Fig. 1A EOS 差距 0.5），可逆性高。</li>
+</ol>
+</li>
+<li><strong>證據強度：中</strong>。理由：大型、雙盲、預先指定的 RCT，兩個主要終點都顯著，且與同類藥 ODYSSEY 方向一致。但效果量低於 MCID，安慰劑反應大，NYHA 與 KCCQ 都可能受功能性解盲影響，沒有硬終點，安全訊號（心衰竭 SAE、LVEF 下降）也不可忽略。</li>
+</ul>
+<hr />
+<h2>SKILL-A：原始研究批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong> [Protocol §9.2，Amendment 04]：
+<ul>
+<li>KCCQ 假設差 5 分（SD 15）、pVO₂ 假設差 1.0（SD 3）、缺失 10%，各終點 α=0.025、檢定力 90%，需約 500 人。實際隨機分派 517 人，已達標。</li>
+<li>原始計畫書（2023/4/3）<strong>只有 KCCQ-CSS 一個主要終點，樣本 420 人、α=0.05</strong>。<strong>Amendment 03（2025/2/27）才把 pVO₂ 升為第二主要終點，並把樣本擴大到 500</strong>，理由寫「納入 EMA 要求」[Protocol p.9946]。這次修訂發生在收案結束（2025/3/28）前 1 個月，屬於盲態下的修訂，沒有直接證據顯示是看結果後才改。但它是<strong>後期改變主要終點結構</strong>，必須透明交代；正文完全沒提。</li>
+</ul>
+</li>
+<li><strong>隨機分派</strong>：IWRS、分層。Allocation concealment 依 IWRS 推論為適當。</li>
+<li><strong>致盲</strong>：
+<ul>
+<li>正文寫劑量調整依「不知分組的心臟科醫師」判讀的 LVEF [文內 Randomization]。</li>
+<li>但 Table S5 footnote k 寫明，篩檢後的超音波「should only be read by the <strong>unmasked echocardiologist</strong>」，代表中心內有一位非盲的超音波判讀者。這與正文描述存在落差，並有資訊外洩的可能。</li>
+<li>安慰劑組是否有「假調整劑量」，正文沒有說明。</li>
+<li>沒有做致盲成功度檢查。</li>
+<li>藥效學效應（LVEF 下降 4.4%、NT-proBNP 降 57%）若被研究人員看到，可能造成功能性解盲。</li>
+</ul>
+</li>
+<li><strong>ITT vs per-protocol</strong>：
+<ul>
+<li>主要分析使用 FAS（全部隨機分派者），估計目標（estimand）採 treatment policy 策略 [SAP Table 4]。</li>
+<li><strong>SAP v3.0（2026/4/14，資料庫鎖定前 10 天）新增「停藥後蒐集的資料在 MCMC 補值步驟中設為缺失」</strong>，使實際操作偏離純 treatment policy [SAP v3.0 version history p.329–330]。</li>
+<li>正文沒有報告 per-protocol 或 on-treatment 分析，也沒有報告 SAP 預先指定的 KCCQ 敏感度分析 #1–#3 與 pVO₂ 敏感度分析 #1–#4。</li>
+</ul>
+</li>
+<li><strong>多重比較</strong>：graphical α 回收法（H1、H2 各 0.025，依序流向 H3→H4→H5，H6/H7 為 AND-gate）[Supplement Extended Methods]。
+<ul>
+<li>KCCQ p=0.02 &lt; 0.025，pVO₂ p=0.003 &lt; 0.025，H3–H5 依序拒絕。</li>
+<li>H6（LAVI）以 α=0.05 檢定，p=0.06，未拒絕 → <strong>H7 不正式檢定</strong>。</li>
+<li>原本是 sequential 設計，<strong>SAP v2.0 與 Amendment 04（2025/10/28）才改成 graphical α 回收</strong>；正式理由是「提高主要終點檢定力」[SAP version history]。</li>
+</ul>
+</li>
+<li><strong>缺失資料</strong>：
+<ul>
+<li>J2R 對試驗藥組相對保守。</li>
+<li>SAP v1.0 原本的設定是：MNAR 先用「兩組 retrieved dropouts 的分布」補值，不足時才用 J2R [SAP v1.0 Table 5/7]。正文只寫 J2R，最終採用哪一層無法判定。</li>
+<li>pVO₂ 缺失在兩組略有差異（aficamten 25/258 = 9.7%，安慰劑 19/259 = 7.3%）。</li>
+<li>Amendment 04 也允許第 36 週 CPET 不合格時，在第 36–72 週間重做 [Table S5 footnote j]。這使「第 36 週 pVO₂」實際上可能是更晚的量測。</li>
+</ul>
+</li>
+<li><strong>比例風險假設</strong>：CV 事件採 RMST，未正式檢定，影響不大。</li>
+</ul>
+<h4>A1. 特殊設計子模組</h4>
+<ul>
+<li><strong>雙主要終點、「任一成功即成功」</strong>：這種設計增加宣告成功的機會，但會讓讀者誤以為兩個終點都有臨床意義。兩者都顯著，所以本試驗沒有「挑終點」的問題。但兩個終點都未達 MCID，見 C1。</li>
+<li><strong>調整至最大劑量（而非最低有效劑量）</strong>：只要 LVEF ≥60% 就加量，所以 57.8% 用到 20 mg。這讓療效在暴露量上有最大機會顯現，<strong>但也直接造成 LVEF &lt;50% 的發生率（10.5%）高於阻塞性 HCM 試驗</strong>，作者自己也承認 [Discussion]。</li>
+<li><strong>Part 2（第 36–72 週）是不完整追蹤</strong>：所有人都追蹤到第 36 週；之後只追到「約 200 人滿 52 週」就結束。第 60、72 週的 n 驟降到 107 人與 49 人 [Fig. 1A number at risk]，<strong>後期資料只代表早期收案者</strong>，不能當作長期持續效果的證據。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>機轉合理</strong>：非阻塞性 HCM 的症狀有一部分來自收縮過強、舒張功能障礙與高充填壓，CMI 降低 cross-bridge 形成，理論上能改善。NT-proBNP 降 57% 支持「降低室壁張力」這個中介機轉 [Table 2；Fig. 3B]。</li>
+<li><strong>可能的機轉</strong>：
+<ol>
+<li>降低左心室充填壓，使運動時肺鬱血減少，VE/VCO₂ 改善（Fig. S4：VE/VCO₂ 差 −0.91，p=0.016，為名目 p 值）。</li>
+<li>降低心肌耗氧與微血管缺血。</li>
+<li><strong>潛在 LVOT 阻塞被消除</strong>：這是替代機轉，與「非阻塞性 HCM 的療效」無關（見 F）。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>「NT-proBNP 能獨立預測不良預後，所以降低 NT-proBNP 有意義」[Discussion]。藥物直接降低室壁張力所造成的 NT-proBNP 下降，不能等同於預後改善。沒有硬終點資料，而 CV 事件的 RMST 差 −0.6 週，方向不利。</li>
+<li>「pVO₂ 改善超過阻塞性 HCM 試驗中可察覺的門檻」[Discussion，ref 17]。這是借用其他族群的門檻；Desai 引用的 5.9% 測試–再測試變異顯示 0.64 落在雜訊範圍內。</li>
+<li>「KCCQ 效果大於其他 pivotal 心衰竭試驗」：HFrEF/HFpEF 試驗的病人、背景治療與 PRO 的變異結構都不同，這種跨族群比較沒有意義。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>外推性分級：中</strong>。</li>
+<li><strong>符合處</strong>：女性占 53.6%，有亞洲（13.3%）與南美病人，背景治療貼近指引 [Table 1、Table S1]。</li>
+<li><strong>限制</strong>：
+<ul>
+<li>白人占 75%，黑人只占 6.4%，Hispanic 74 人。持續性 AF 只占 7.5%。BMI ≥40 被排除。</li>
+<li>須能做 CPET 且 RER ≥1.0，等於排除較虛弱的病人。</li>
+<li>只收 LVEF ≥60%。</li>
+<li>948 人中排除 431 人（45%）[Fig. S2]。</li>
+</ul>
+</li>
+<li><strong>Table S2「具廣泛代表性」是作者自評</strong>，沒有和真實世界 nHCM 登錄資料做量化比較。</li>
+<li><strong>潛在阻塞問題</strong>：Table S1 顯示 25 人（4.8%）Valsalva gradient 達 30–49 mmHg；沒有運動負荷 gradient 的資料，無法量化有多少人實際上是潛在阻塞者 [Table S1；editorial]。</li>
+<li><strong>分族群評估</strong>：
+<ol>
+<li>一般健康族群：不適用。</li>
+<li>有症狀 nHCM、LVEF ≥60%、NT-proBNP 升高者：可外推，前提是已排除潛在阻塞，且能密集監測 LVEF。</li>
+<li>老年（≥65 歲）：亞群點估計明顯較小（KCCQ 1.4、pVO₂ 0.2），兩安全案例中有一例是 84 歲，<strong>外推應保守</strong>。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li>隨機分派與分派隱藏充分；基線大致平衡。</li>
+<li><strong>基線的機會性不平衡</strong>：糖尿病 15.5% vs 8.9%、loop diuretic 27.5% vs 21.6%、基因陽性 62.9% vs 55.4%、跑步機測試 58.5% vs 51.4%、NYHA III 32.6% vs 28.6% [Table 1、Table S1]。其中跑步機與腳踏車測得的 pVO₂ 系統性不同，但主要模型沒有把 CPET 方式納入共變項。</li>
+<li><strong>對照組適當性（Gyawali）</strong>：非阻塞性 HCM 沒有已證實的療法，以安慰劑加既有治療作對照合理。</li>
+<li><strong>最可能造成偏差的設計點</strong>：
+<ol>
+<li><strong>NYHA 與 KCCQ 的功能性解盲風險</strong>：藥效學訊號明顯（LVEF −4.4%、NT-proBNP −57%），且中心有非盲的超音波判讀者。NYHA 是醫師評定，更容易受影響。方向：<strong>高估</strong>主觀終點的效果。</li>
+<li><strong>KCCQ ≤85 收案門檻造成迴歸至平均</strong>：篩檢期約 6 週，SAP v2.0 自己也承認「症狀在篩檢期可能因訪視頻繁而改善」。結果有 49 人（9.5%）在 Day 1 時 KCCQ 已 &gt;85。安慰劑組 ＋8.4 分大部分可能來自這個機制。對組間差影響不大，但<strong>稀釋了效果，也讓「改善 11.4 分」的組內數字誤導讀者</strong>。</li>
+<li><strong>鎖定前 10 天的 SAP v3.0 修改</strong>：停藥後資料設為缺失、心衰竭定義改用判定後事件、新增 genotype 亞群。若當時確實保持盲態，偏差風險低；但贊助商主導分析，且這些修改沒有在正文揭露。方向無法判定。</li>
+</ol>
+</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>KCCQ-CSS</strong>：在心衰竭中驗證充分，但 SAP 寫明會「另行驗證 KCCQ-CSS 在 nHCM 的效度」[Protocol §9.4.5]，<strong>代表它在 nHCM 的心理計量性質尚未完全確立</strong>，本文也沒有報告驗證結果。</li>
+<li><strong>pVO₂</strong>：客觀，但兩組各有約一半用跑步機、一半用腳踏車；測試–再測試變異約 5.9%（editorial 引用）。</li>
+<li><strong>Waterfall plot（Fig. S3）的圖像判讀</strong>：兩組長條圖高度交錯，正負變化的分布大量重疊；兩組都有相當比例的人 KCCQ 惡化，也都有人 pVO₂ 下降超過 −5。<strong>看不出可清楚區分的「反應者群」</strong>。由於兩組顏色在高密度處難以分辨，圖解析度不足以估計各組反應者比例。SAP 預先指定的反應者分析（KCCQ 改善 &gt;5/10/15/20 分的比例、pVO₂ ≥1.0 加 NYHA 改善）<strong>正文沒有報告</strong>。</li>
+<li><strong>「就算結果是真的，真實世界有多大用處？」</strong>：平均 KCCQ 多 3 分，約等於 KCCQ 一個小題選項的差異；pVO₂ 多 0.67 mL/kg/min，約 0.2 METs [自行計算：1 MET = 3.5 mL/kg/min]。NYHA 改善的 NNT 約 7 是最直觀的效益，但它是醫師評定、未完全盲的終點。對應的代價是：LVEF &lt;50% 的 NNH 約 10，心衰竭 SAE 的 NNH 約 26 [自行計算]。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>MCID 來源</strong>：
+<ul>
+<li>KCCQ-CSS δ = 5 分：試驗樣本數計算本身的假設 [Protocol §9.2]，也是 editorial 引用的常用門檻。</li>
+<li>pVO₂ δ = 1.0 mL/kg/min：同樣是樣本數假設 [Protocol §9.2]；計畫書的探索性反應者定義也用 ≥1.0 [Protocol §9.4.4]。</li>
+<li>MCID-harm：文內沒有定義。</li>
+</ul>
+</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KCCQ-CSS 變化</td>
+<td>＋11.4</td>
+<td>＋8.4</td>
+<td>MD 3.0</td>
+<td>0.5 to 5.5</td>
+<td>—</td>
+<td>5</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>統計顯著；CI 下限接近無效（0.5），上限剛好觸及 MCID；平均效果很可能低於 MCID</td>
+</tr>
+<tr>
+<td>pVO₂ 變化</td>
+<td>＋0.64</td>
+<td>−0.03</td>
+<td>MD 0.67</td>
+<td>0.22 to 1.11</td>
+<td>—</td>
+<td>1.0</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>統計顯著；CI 大部分在 MCID 以下</td>
+</tr>
+<tr>
+<td>NYHA 改善 ≥1 級</td>
+<td>41.9%</td>
+<td>27.8%</td>
+<td>RD 14.1 個百分點</td>
+<td>6.0 to 22.2</td>
+<td>＋14.1 個百分點</td>
+<td>[推算] 約 10 個百分點</td>
+<td>IMPRECISE (+)</td>
+<td>NNT ≈ 7；終點偏主觀</td>
+</tr>
+<tr>
+<td>LAVI 變化</td>
+<td>−0.17</td>
+<td>＋1.13</td>
+<td>MD −1.30</td>
+<td>−2.64 to 0.04</td>
+<td>—</td>
+<td>未定義</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>CI 跨越 0，正式檢定未通過</td>
+</tr>
+<tr>
+<td>CV 事件（RMST）</td>
+<td>68.2 週</td>
+<td>68.8 週</td>
+<td>−0.6 週</td>
+<td>−3.3 to 2.2</td>
+<td>—</td>
+<td>未定義</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>檢定力不足、未正式檢定、未報事件數</td>
+</tr>
+<tr>
+<td>LVEF &lt;50%</td>
+<td>10.5%</td>
+<td>0.8%</td>
+<td>—</td>
+<td>未報告</td>
+<td>＋9.7 個百分點</td>
+<td>—</td>
+<td>傷害訊號</td>
+<td>NNH ≈ 10；多數可逆</td>
+</tr>
+<tr>
+<td>心衰竭 SAE</td>
+<td>4.3%</td>
+<td>0.4%</td>
+<td>—</td>
+<td>未報告</td>
+<td>＋3.9 個百分點</td>
+<td>—</td>
+<td>傷害訊號</td>
+<td>NNH ≈ 26；Discussion 未提及</td>
+</tr>
+<tr>
+<td>任何 SAE</td>
+<td>20.2%</td>
+<td>14.7%</td>
+<td>—</td>
+<td>未報告</td>
+<td>＋5.5 個百分點</td>
+<td>—</td>
+<td>傷害訊號</td>
+<td>NNH ≈ 18</td>
+</tr>
+</tbody>
+</table></div>
+<p>（NYHA 的 MCID 為 [推算]，ARD、NNT、NNH 為 [自行計算]。）</p>
+<ul>
+<li><strong>LAVI 屬 INCONCLUSIVE，不是「沒有差異」</strong>；CV 事件同樣無法下結論。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>試驗<strong>沒有檢定力不足</strong>：實際樣本達標，兩個主要終點的 CI 都排除 0。</li>
+<li>觀察到的效果量（3.0、0.67）<strong>都小於</strong>樣本數計算時的假設（5、1.0），與 Winner's Curse 方向相反。反過來代表<strong>原本的假設過度樂觀</strong>。後續若有確認性試驗，應以約 3 分與約 0.6 mL/kg/min 重新估算樣本數。</li>
+<li><strong>KCCQ 的 p=0.02 只比 α=0.025 低一點</strong>。正文沒有報告任何預先指定的敏感度分析，所以無法確認這個結論在不同缺失資料假設下是否穩健。這是本文<strong>最需要補上的統計資訊</strong>。</li>
+</ul>
+<h4>C3. Bayesian 補充分析（近似計算）</h4>
+<p>[自行計算：以 95% CI 回推 SE，常態近似]</p>
+<ul>
+<li><strong>單看 ACACIA，採 non-informative prior</strong>：
+<ul>
+<li>KCCQ（SE ≈ 1.28）：Pr(效果 &gt;0) ≈ 99%；<strong>Pr(效果 &gt;5 分) ≈ 6%</strong>。</li>
+<li>pVO₂（SE ≈ 0.23）：Pr(效果 &gt;0) ≈ 99.8%；<strong>Pr(效果 &gt;1.0) ≈ 7%</strong>。</li>
+</ul>
+</li>
+<li><strong>把 ODYSSEY-HCM（mavacamten）當作同類藥的 prior 合併</strong>：
+<ul>
+<li>ODYSSEY 數據：KCCQ 2.7（−0.1 to 5.6）、pVO₂ 0.47（−0.03 to 0.98）[外部: ACC ODYSSEY-HCM 摘要]。</li>
+<li>合併後 KCCQ ≈ 2.9（SE 0.96），<strong>Pr(&gt;5) ≈ 1%</strong>。</li>
+<li>合併後 pVO₂ ≈ 0.58（SE 0.17），<strong>Pr(&gt;1.0) ≈ 0.7%</strong>。</li>
+</ul>
+</li>
+<li><strong>解讀</strong>：「CMI 對 nHCM 有效果」的機率極高；但「平均效果達到 MCID」的機率很低。skeptical prior 只會讓這個機率更低，因此結論對 prior 選擇不敏感。這與 editorial「可重現但幅度小」的判斷一致。注意：類別效果的合併假設 aficamten 與 mavacamten 的療效可以互換，這只是探索性估計。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>非 KM 型的縱向圖判讀</strong>：
+<ul>
+<li>Fig. 1A 的 Y 軸從 0 起算，沒有誇大。</li>
+<li>但<strong>安慰劑組在第 36 週剛好出現局部高點</strong>（約 8.4，而第 24 週約 6.4、第 48 週約 7.7），所以主要時間點的差距（圖中標 3.1，正文寫 3.0）比相鄰時間點（第 24 週 4.8、第 48 週 5.1）還小。這反映 KCCQ 的隨機波動；作者因此改引用「約 5 分」，屬於<strong>選擇性強調非主要時間點</strong>。</li>
+<li>第 72 週的差距 7.0 只根據 49/45 人，且只有早期收案者，不可靠。</li>
+</ul>
+</li>
+<li><strong>Fig. 3B NT-proBNP</strong>：
+<ul>
+<li>安慰劑組第 72 週從約 860 掉到約 680（n=45），顯示後期子樣本有選擇效應。</li>
+<li><strong>aficamten 組停藥後 4 週（EOS）的幾何平均約 980 pg/mL，目視高於自身基線（約 880）</strong>，可能是反彈訊號 [圖像目視判讀，CI 重疊]。<strong>SAP v2.0 刪除了原本預先指定的 rebound effect 分析</strong>，理由是「先前試驗未見有臨床意義的反彈」[SAP version history]。這項刪除值得質疑。</li>
+</ul>
+</li>
+<li><strong>Fig. 3A NYHA</strong>：第 60、72 週差距較大（54 vs 37、53 vs 29），但 n 已降到約 108 與約 49，同樣有選擇性。</li>
+<li><strong>統計面紅旗</strong>：
+<ol>
+<li>SAP 預先指定的 KCCQ 敏感度分析 #1–#3、pVO₂ 敏感度分析 #1–#4 完全沒有報告；而 KCCQ 的 p 值只比 α 低一點。</li>
+<li>主要終點結構在試驗後期修改（Amendment 03 加入 pVO₂ 為主要終點）；多重比較策略改成 α 回收（Amendment 04 與 SAP v2.0）；SAP v3.0 在鎖定前 10 天修改缺失資料規則。正文都沒有揭露。</li>
+<li>預先指定的反應者分析（KCCQ &gt;5/10/15/20 分改善比例）沒有報告，無法判斷效益是「少數人大幅改善」還是「多數人小幅改善」。</li>
+<li>CV 複合終點沒有報告各組事件數；Table 2 只給 RMST。</li>
+<li>文內與 Supplement 數字不一致：因 AE 停藥 17 vs 18、安慰劑死亡 2 vs 3、z score 的 CI、Fig. S4 單位錯誤、Table S7 中「HFpEF 2 (0.9)」的百分比算錯（2/258 = 0.8%）。</li>
+<li>允許第 36 週 CPET 在第 36–72 週間重做，使「第 36 週」終點的時間點不一致。</li>
+<li>主要模型沒有把 CPET 方式（跑步機或腳踏車）納入，而兩組比例不平衡（58.5% vs 51.4%）。</li>
+</ol>
+</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<p>Fig. 2 沒有報告任何 interaction p 值；圖註寫「CI 未經多重比較校正，不應用來推論確定的治療效果」。作者卻在 Discussion 宣稱「各亞群一致、可推廣」，<strong>論述與自己的圖註矛盾</strong>。以下 interaction 是由 CI 回推的近似值 [自行計算]。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>1. interaction p</th>
+<th>2. 與其他研究一致</th>
+<th>3. 預先指定</th>
+<th>4. 生物機轉</th>
+<th>5. within-study</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>性別</strong>：KCCQ 男 5.2（1.7–8.7）vs 女 1.1（−2.5 to 4.8）；pVO₂ 1.0 vs 0.4</td>
+<td>未報告；近似 p ≈ 0.11（KCCQ）、0.20（pVO₂）</td>
+<td>無法判定</td>
+<td>是（SAP v1.0）</td>
+<td>不明；女性較常是非阻塞表型</td>
+<td>是</td>
+<td><strong>低到中</strong>：兩個終點方向一致，值得追蹤，但無法確認</td>
+</tr>
+<tr>
+<td><strong>年齡</strong>：&lt;65 歲 3.7 / 0.9；≥65 歲 1.4 / 0.2</td>
+<td>未報告；近似 p ≈ 0.12（pVO₂）</td>
+<td>無法判定</td>
+<td>是</td>
+<td>可能與老年共病、變時性反應不足有關</td>
+<td>是</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>基線 KCCQ &gt;85</strong>（n=49）：KCCQ −2.7（−8.2 to 2.9），但 pVO₂ 2.6（0.9–4.3）</td>
+<td>未報告</td>
+<td>—</td>
+<td><strong>SAP v2.0 才加入</strong></td>
+<td>天花板效應</td>
+<td>是</td>
+<td><strong>推測性</strong>：兩終點方向相反，屬於迴歸至平均的訊號</td>
+</tr>
+<tr>
+<td><strong>持續或永久性 AF</strong>（n=39）：KCCQ 11.9（3.3–20.6）</td>
+<td>未報告</td>
+<td>與 editorial 引用的 ODYSSEY 探索分析（無 AF 者反應較好）方向相反</td>
+<td>是（分層因子）</td>
+<td>不明</td>
+<td>是</td>
+<td>推測性（n 很小）</td>
+</tr>
+<tr>
+<td><strong>Genotype</strong></td>
+<td>未報告</td>
+<td>—</td>
+<td><strong>SAP v3.0（鎖定前 10 天）才加入</strong>，理由是先前「疏忽」</td>
+<td>—</td>
+<td>是</td>
+<td>推測性</td>
+</tr>
+<tr>
+<td><strong>LVEF &lt;65% vs ≥65%</strong></td>
+<td>未報告</td>
+<td>—</td>
+<td><strong>SAP v2.0 把切點從中位數改為 65%</strong></td>
+<td>—</td>
+<td>是</td>
+<td>低</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>【設計】</strong> 主要終點從單一 KCCQ（α=0.05、n=420）改成雙主要終點（各 α=0.025、n=500）。修訂發生在收案結束前 1 個月，正文沒有揭露。</li>
+<li><strong>【設計】</strong> 沒有要求運動負荷超音波，可能混入潛在阻塞者；而 CMI 在阻塞者身上效果強，可能「借用」了阻塞性 HCM 的療效。</li>
+<li><strong>【設計】</strong> 中心有非盲的超音波判讀者，與正文描述有落差；NYHA 與 KCCQ 有功能性解盲的風險。</li>
+<li><strong>【統計】</strong> 兩個主要終點的點估計都低於試驗自己設定的 MCID。KCCQ 的 p=0.02 只略低於 α=0.025，而預先指定的敏感度分析全部沒有報告。</li>
+<li><strong>【統計】</strong> SAP 在鎖定前 10 天修改缺失資料規則與亞群定義；rebound 分析被刪除，而 Fig. 3B 目視可見 NT-proBNP 反彈。</li>
+<li><strong>【敘事】</strong> 用「約 5 分持續到 72 週」取代主要時間點的 3.0 分；在沒有 interaction 檢定的情況下宣稱「各亞群一致」；與 HFrEF/HFpEF 試驗做跨族群比較。</li>
+<li><strong>【安全】</strong> 心衰竭 SAE 11 vs 1、心因性休克 2 vs 0、AF SAE 10 vs 5，Discussion 都沒提；Table 3 只呈現定義較窄的「LVEF &lt;50% 合併臨床心衰竭」2 vs 0。</li>
+<li><strong>【COI】</strong> 贊助商執行資料分析；負責「獨立驗證」的核心實驗室成員本身是作者，且與贊助商有財務關係；8 位作者是贊助商員工；寫作協助由贊助商付費；KCCQ 著作權人是作者之一。</li>
+<li><strong>【外推】</strong> 只收 LVEF ≥60%、能做 CPET 的病人；後期時間點只代表早期收案者；沒有硬終點。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>療效部分來自潛在阻塞者</strong>：
+<ul>
+<li>支持線索：沒有運動負荷超音波；25 人 Valsalva gradient 達 30–49 mmHg [Table S1]；文獻顯示約 31% 的「靜止非阻塞」病人有潛在阻塞 [editorial]。</li>
+<li>反對線索：平均 Valsalva gradient 只有約 11.6 mmHg，NT-proBNP 偏高、LAVI 輕度擴大 [作者 Discussion]。</li>
+<li>判定：<strong>無法排除</strong>，需要依 Valsalva 或運動 gradient 分層的分析。</li>
+</ul>
+</li>
+<li><strong>KCCQ 與 NYHA 的組間差部分來自功能性解盲</strong>：
+<ul>
+<li>支持線索：藥效學訊號明顯；中心有非盲判讀者；NYHA（主觀、醫師評定）的相對效果大於 pVO₂（客觀）。</li>
+<li>反對線索：客觀的 pVO₂ 也顯著；停藥後 KCCQ 差距消失（0.5），符合藥理可逆性。</li>
+<li>判定：<strong>可能使主觀終點被部分高估</strong>。</li>
+</ul>
+</li>
+<li><strong>pVO₂ 差異部分是測量雜訊或方法學人為因素</strong>：
+<ul>
+<li>支持線索：aficamten 組改善 3.5%，小於 5.9% 的測試–再測試變異；第 36 週 CPET 可以重做；不合格的測試被剔除後補值。</li>
+<li>反對線索：隨機雜訊應該兩組對稱；VE/VCO₂ 同方向改善（p=0.016）。</li>
+<li>判定：組間差大致可信，但<strong>個人層次的變化難以判讀</strong>。</li>
+</ul>
+</li>
+<li><strong>安慰劑組的大幅改善來自迴歸至平均與試驗參與效應</strong>：
+<ul>
+<li>支持線索：KCCQ ≤85 收案門檻；49 人在 Day 1 時已 &gt;85；SAP v2.0 自己承認這個現象。</li>
+<li>判定：這<strong>不影響組間差的效度</strong>，但說明組內 ＋11.4 分不能當作療效呈現。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度：中</strong>。內部效度大致良好（大型、雙盲、預先指定、低流失），結論的方向可信；但<strong>效果量的臨床意義、目標族群定義與安全性的權衡都不確定</strong>。</li>
+<li><strong>可採用的條件</strong>：
+<ul>
+<li>已排除潛在阻塞的有症狀 nHCM 病人，LVEF ≥60%、NT-proBNP 升高，且已用既有治療仍有限制。</li>
+<li>先告知病人：平均效益小、約 1/10 會出現 LVEF &lt;50%。</li>
+<li>能密集監測 LVEF，並設定 3–6 個月的個別療效評估與停藥機制。</li>
+</ul>
+</li>
+<li><strong>不建議的情境</strong>：
+<ul>
+<li>LVEF &lt;60%、控制不佳的 AF、高齡多重共病者。</li>
+<li>期待降低死亡或住院者。</li>
+<li>沒有能力做超音波監測的醫療環境。</li>
+</ul>
+</li>
+<li><strong>要讓評價改觀，最需要的 3 個改進</strong>：
+<ol>
+<li>公開 SAP 預先指定的全部敏感度分析與反應者分析（KCCQ &gt;5/10/15/20 分改善比例），以及 CV 複合終點的各組事件數。</li>
+<li>依 Valsalva 或運動誘發 gradient、AF、性別做正式 interaction 分析，或另做排除潛在阻塞的確認性試驗。</li>
+<li>提供長期資料（盲性或硬終點），涵蓋心衰竭事件、AF 負擔與 LVEF 安全性；並報告被刪除的停藥後反彈分析。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：Aficamten 讓非阻塞性 HCM 病人的症狀與運動能力確實有改善，但平均幅度小、未達臨床有感門檻，且需要承擔 LVEF 下降與心衰竭的風險。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.nejm.org/doi/10.1056/NEJMe2610380">Desai MY. Interpreting Aficamten in Nonobstructive HCM — Should the &quot;P&quot; in P Value Stand for &quot;Patient&quot;? NEJM editorial</a></li>
+<li><a href="https://www.acc.org/latest-in-cardiology/articles/2026/08/24/12/30/fri-545am-acacia-hcm-esc-2026">ACC: ACACIA-HCM ESC 2026 summary</a></li>
+<li><a href="https://www.escardio.org/news/press/press-releases/aficamten-trial-brings-positive-news-for-patients-living-with-non-obstructive-hypertrophic-cardiomyopathy/">ESC press release: Aficamten trial brings positive news</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2025/08/26/11/47/sat-318am-hcm-esc-2025">ACC: ODYSSEY-HCM ESC 2025 summary</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/40888717/">PubMed: Mavacamten in Symptomatic Nonobstructive HCM (ODYSSEY-HCM)</a></li>
+<li><a href="https://www.ovid.com/journals/nejm/fulltext/10.1056/nejmoa2504654~aficamten-or-metoprolol-monotherapy-for-obstructive">MAPLE-HCM (NEJM, via Ovid)</a></li>
+<li><a href="https://eprints.gla.ac.uk/394996/1/394996.pdf">Glasgow eprints (Masri, aficamten publications)</a></li>
+<li><a href="https://www.hcplive.com/view/fda-updates-aficamten-label-with-maple-hcm-data-in-obstructive-hcm">HCPLive: FDA updates aficamten label with MAPLE-HCM data</a></li>
+<li><a href="https://scholars.duke.edu/publication/1687056">Duke Scholars publication record</a></li>
+<li><a href="https://impactfactorforjournal.com/?p=637">NEJM impact factor (third-party aggregator)</a></li>
+<li><a href="https://manusights.com/blog/nejm-review-time">Manusights: NEJM review time (third-party, unverified)</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-20 04:45 CST</footer>
+</main>
+</body>
+</html>
