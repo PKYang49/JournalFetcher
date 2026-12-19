@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W52.html">← 回到 2026-W52 週報</a></nav>
+<main>
+<h1>Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.</h1>
+<h1>PEITHO-3 批判性評讀</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial</li>
+<li><strong>期刊 / 年份</strong>：The Lancet，2026（2026-12-14 線上發表）[文內]</li>
+<li><strong>DOI / PMID</strong>：10.1016/S0140-6736(26)02412-8 / 43186684</li>
+<li><strong>文章類型</strong>：學術主導、多國多中心、隨機、雙盲、安慰劑對照、採 adaptive sample size re-estimation 的 phase III 優越性 RCT → <strong>SKILL-A 主流程 + A1（Platform / Adaptive 段）</strong></li>
+<li><strong>登錄</strong>：NCT04430569；設計論文已於 2022 年發表於 <em>Thrombosis and Haemostasis</em>（122(5):857–866，原計畫收 650 人）[外部: Thieme / PMC]</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Olivier Sanchez，AP-HP Hôpital Européen Georges-Pompidou 呼吸胸腔暨重症科、Université Paris Cité、Inserm UMR 970 [文內]。</li>
+<li><strong>團隊構成</strong>：GM、SK、OS、GC、EV 負責研究設計；GC、EV 為方法學者；HP 為試驗統計師；OS、HP、SK 存取並驗證資料 [文內]。成員集中在法國 F-CRIN INNOVTE 網絡與德國 Mainz（Konstantinides）兩大 PE 研究群，是 PE 再灌流領域的核心研究團隊，不是跨領域初次切入的團隊。</li>
+<li><strong>團隊過往研究</strong>：本團隊主導 PEITHO（full-dose tenecteplase，文內 ref 3）、PEITHO post-hoc 風險分析（ref 10，也是本試驗樣本數假設的來源），也參與 HI-PEITHO（ref 6）[文內引用]。PEITHO-3 設計論文由 Sanchez 等人於 2022 年發表 [外部: Thromb Haemost 2022]。本次未逐一搜尋其他代表作，因此不另列 [無法取得完整清單]。</li>
+<li><strong>作者立場史</strong>：同一團隊從 PEITHO 走到 HI-PEITHO 再到 PEITHO-3，一路都在推動「找出 intermediate-high risk 中真正會惡化、值得再灌流的人」。本文 Discussion 把「HI-PEITHO 收更重病人所以有效」作為解釋框架，這與團隊既有路線一致 [推論]。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>經費來源包括法國衛生部、DFG、CIHR、CanVECTOR，以及 <strong>Boehringer Ingelheim 提供 alteplase 與 placebo（加拿大除外）</strong>。文內聲明資助者不參與設計、分析與撰寫。</li>
+<li><strong>最值得注意的 COI</strong>：資深作者 Stavros Konstantinides <strong>自 2026 年 7 月起受雇於 Boston Scientific</strong>（在試驗收案結束之後、論文發表之前）。Boston Scientific 是 catheter-directed therapy 的器材廠商，而 HI-PEITHO 用的就是 ultrasound-facilitated CDT。另有多位作者（NM、LH、MF、SB、AH、FAK）接受 Inari、Penumbra、Boston Scientific 等器材廠商的顧問費或研究經費。</li>
+<li><strong>評估</strong>：主要終點是預先設定且客觀判定，COI 很難影響主要結果的數字。可能受影響的是<strong>敘事框架</strong>：Discussion 花不少篇幅把 HI-PEITHO、PRAGUE-26 的 CDT 結果作為對照。不過作者也主動指出跨試驗不可比，語氣算是克制。FAK 是 2027 ESC PE guideline 共同主席，本文結論很可能直接進入指引。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received / Accepted date</strong>：markdown 未保留 → [無法取得]。最後一位病人完成 30 天訪視是 2026-04-17，線上發表是 2026-12-14，從資料完整到發表約 8 個月 [文內，自行計算]。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>期刊屬性</strong>：Lancet 2024 JCR IF 88.5；2025 JCR 有聚合網站列 109.0，但未經 Clarivate 原始頁面確認 [外部: bioxbio / impactfactorforjournal，僅聚合站]。屬於 General &amp; Internal Medicine Q1。本文是 CC BY-NC-ND 4.0 Open Access [文內]。</li>
+<li><strong>邀稿 vs 投稿</strong>：原始研究，非邀稿。</li>
+<li><strong>生成式 AI 揭露</strong>：作者使用 Claude Sonnet 5.5 協助語言編修與審稿回覆整理 [文內]，不影響內容評估。</li>
+</ul>
+<h3>3. 研究背景（僅依文內）</h3>
+<ul>
+<li><strong>既有證據</strong>：PEITHO 的 full-dose tenecteplase 把 7 天內死亡或血流動力學崩潰從 5.6% 降到 2.6%，但大出血與出血性中風明顯增加。HI-PEITHO 的 USCDT 降低 7 天複合終點，主要靠減少心肺失代償。PRAGUE-26 的 CDT 也降低複合終點，但終點判定未盲。</li>
+<li><strong>知識缺口</strong>：reduced-dose 全身性血栓溶解在臨床上已經普遍 off-label 使用，但「效果是否保留」從未在對 anticoagulation alone 的大型盲性 RCT 中被證實。過去證據只有小型 RCT 與一篇比較 reduced-dose 和 full-dose 的 meta-analysis。</li>
+<li><strong>Research question</strong>：在 intermediate-risk（實際上是 intermediate-high 加臨床嚴重度指標）的急性 PE 中，alteplase 0.6 mg/kg（上限 50 mg，15 分鐘內給完）加抗凝，是否比 placebo 加抗凝更能降低 30 天內死亡、血流動力學失代償或症狀性復發 PE？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>P</strong>：≥18 歲，24 小時內確診 PE，症狀 ≤2 週，且隨機分派前 6 小時內同時符合三項：
+<ul>
+<li>RV:LV &gt;1.0（echo 或 CTPA）</li>
+<li>troponin 高於正常上限</li>
+<li>≥1 項臨床嚴重度指標：SBP &lt;110 mmHg 持續 ≥15 分鐘；或呼吸速率 &gt;20 次/分或室內空氣 SpO₂ &lt;90%；或症狀性慢性心衰竭病史</li>
+<li>排除持續性血流動力學不穩定；但若 2 小時內可穩定，曾短暫需要輸液或升壓劑者仍可納入</li>
+</ul>
+</li>
+<li><strong>I</strong>：alteplase 0.6 mg/kg（上限 50 mg），15 分鐘內靜脈輸注，隨機後 30 分鐘內給藥，加治療劑量抗凝（以 LMWH / UFH 為主）</li>
+<li><strong>C</strong>：外觀相同的 placebo 加相同抗凝</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：30 天內全死因死亡、血流動力學失代償（需 CPR、阻塞性休克、或持續低血壓）、客觀確認的症狀性復發 PE</li>
+<li>次要終點（有排序但沒有正式 gatekeeping）：fatal 或 GUSTO severe / life-threatening bleeding → net clinical benefit → 全死因死亡；另有 PE 相關死亡、rescue 治療、中風、SAE</li>
+</ul>
+</li>
+<li><strong>關鍵設計細節</strong>：
+<ul>
+<li>58 家醫院、10 國；收案期間 2021-08 至 2026-03</li>
+<li>中央 IWRS，隨機區塊大小，依國家與年齡（≥75 / &lt;75）分層</li>
+<li>病人、研究者、判定委員會皆盲</li>
+<li>樣本數 610 → 650；期中分析時 conditional power 64% 落在 promising zone，因此擴增到預先設定的上限 800</li>
+<li>α = 0.049 雙尾</li>
+<li>主要分析：ITT logistic regression，只校正年齡層；ARD 以 g-computation 加 delta method 估計</li>
+<li>國家雖是分層因子，但未納入分析</li>
+<li>次要終點用 α = 0.05，未做多重比較校正；出現零事件時改用 Firth penalised logistic regression</li>
+</ul>
+</li>
+<li><strong>主要變項定義</strong>：血流動力學失代償必須符合硬性標準（SBP &lt;90 mmHg 加器官灌流不足、需升壓劑、持續低血壓或血壓下降 ≥40 mmHg 持續 15 分鐘）。只「惡化但未達標」而接受 rescue 的病人<strong>不算事件</strong>。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（ITT，各組 n=399，安全性分析除外）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">Alteplase</th>
+<th style="text-align:right">Placebo</th>
+<th style="text-align:right">組間差（95.1% / 95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>主要複合終點</strong>：30 天死亡、失代償或復發 PE</td>
+<td style="text-align:right"><strong>14（3.5%）</strong></td>
+<td style="text-align:right"><strong>20（5.0%）</strong></td>
+<td style="text-align:right">ARD <strong>−1.5 pp（−4.3 to 1.3）</strong>；OR 0.69（0.34–1.38）</td>
+<td style="text-align:right">0.29</td>
+<td>CI 跨越無效值，可能有中度利益，也可能略有傷害</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td style="text-align:right">6（1.5%）</td>
+<td style="text-align:right">8（2.0%）</td>
+<td style="text-align:right">OR 0.74（0.25–2.17）</td>
+<td style="text-align:right">未報告</td>
+<td>事件太少，無法判斷</td>
+</tr>
+<tr>
+<td><strong>血流動力學失代償</strong>（需 CPR、休克或持續低血壓）</td>
+<td style="text-align:right"><strong>6（1.5%）</strong></td>
+<td style="text-align:right"><strong>16（4.0%）</strong></td>
+<td style="text-align:right">OR <strong>0.37（0.14–0.95）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>只有這個組成項有訊號，約少 <strong>2.5 pp</strong> [自行計算]；屬探索性</td>
+</tr>
+<tr>
+<td>症狀性復發 PE</td>
+<td style="text-align:right">3（0.8%）</td>
+<td style="text-align:right">1（0.3%）</td>
+<td style="text-align:right">OR 3.01（0.31–29.31）</td>
+<td style="text-align:right">未報告</td>
+<td>方向和其他組成項相反，事件極少</td>
+</tr>
+<tr>
+<td>PE 相關死亡（判定委員會認定死因為 PE）</td>
+<td style="text-align:right">2（0.5%）</td>
+<td style="text-align:right">7（1.8%）</td>
+<td style="text-align:right">OR 0.28（0.06–1.35）</td>
+<td style="text-align:right">未報告</td>
+<td>方向有利，但 CI 很寬</td>
+</tr>
+<tr>
+<td><strong>GUSTO severe/LT bleeding</strong>（ITT）：致死、顱內出血或造成血流動力學受損的出血</td>
+<td style="text-align:right"><strong>6（1.5%）</strong></td>
+<td style="text-align:right"><strong>0</strong></td>
+<td style="text-align:right">OR 13.16（0.81–213.74，Firth）</td>
+<td style="text-align:right">0.07</td>
+<td>約 <strong>+1.5 pp</strong> [自行計算]；只有一組有事件，OR 本身沒有參考價值</td>
+</tr>
+<tr>
+<td>‧ 其中顱內出血（安全性族群 395 / 400）</td>
+<td style="text-align:right">2（0.5%）</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>約每 200 人多 1 例 ICH [自行計算]</td>
+</tr>
+<tr>
+<td><strong>Net clinical benefit</strong>：主要終點加 GUSTO 嚴重出血</td>
+<td style="text-align:right">18（4.5%）</td>
+<td style="text-align:right">20（5.0%）</td>
+<td style="text-align:right">OR 0.89（0.46–1.71）</td>
+<td style="text-align:right">未報告</td>
+<td>失代償的減少幾乎被出血抵銷</td>
+</tr>
+<tr>
+<td><strong>Rescue 再灌流</strong>：需要再給 thrombolysis、CDT 或手術取栓</td>
+<td style="text-align:right"><strong>6（1.5%）</strong></td>
+<td style="text-align:right"><strong>25（6.3%）</strong></td>
+<td style="text-align:right">OR <strong>0.23（0.09–0.56）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>其中 3 vs 11 人在<strong>未達主要終點</strong>時就接受 rescue</td>
+</tr>
+<tr>
+<td>至少 1 次 SAE（安全性族群）</td>
+<td style="text-align:right">47（12%）</td>
+<td style="text-align:right">58（15%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>沒有明確組間差異</td>
+</tr>
+<tr>
+<td>年齡 &lt;75（262 / 264）：主要終點</td>
+<td style="text-align:right">4（1.5%）</td>
+<td style="text-align:right">14（5.3%）</td>
+<td style="text-align:right">OR 0.28（0.09–0.86）</td>
+<td style="text-align:right">P_int 0.021</td>
+<td>亞組訊號；樣本數不足，屬假說生成</td>
+</tr>
+<tr>
+<td>年齡 ≥75（137 / 135）：主要終點</td>
+<td style="text-align:right">10（7.3%）[自行計算]</td>
+<td style="text-align:right">6（4.4%）[自行計算]</td>
+<td style="text-align:right">OR 1.69（0.59–4.82）</td>
+<td style="text-align:right">同上</td>
+<td>方向偏向傷害</td>
+</tr>
+<tr>
+<td>年齡 ≥75：NCB（post hoc）</td>
+<td style="text-align:right">13（9.5%）[自行計算]</td>
+<td style="text-align:right">6（4.4%）[自行計算]</td>
+<td style="text-align:right">OR 2.25（0.83–6.12）</td>
+<td style="text-align:right">P_int 0.011</td>
+<td>屬 post-hoc，但值得警惕</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充重點：</p>
+<ul>
+<li><strong>追蹤完整</strong>：798 人全部有 30 天主要與次要終點資料，沒有失訪 [文內 Results]。</li>
+<li><strong>基準事件率遠低於設計假設</strong>：樣本數計算假設 placebo 組 30 天事件率 11.2%、RRR 55%（即 alteplase 組約 5.0%）。實際 placebo 組只有 5.0%，<strong>剛好等於當初預設的 alteplase 組事件率</strong> [自行計算]。</li>
+<li><strong>兩個母群的數字不同</strong>：安全性族群的死亡是 5 vs 9（ITT 是 6 vs 8）。這是因為發藥錯誤：4 名分到 alteplase 的病人實際接受 placebo，1 名分到 placebo 的病人實際接受 alteplase（CONSORT 圖）。</li>
+<li><strong>把「失代償或未達標的 rescue」合計</strong>：alteplase 9/399（2.3%）vs placebo 27/399（6.8%）[自行計算]。臨床上「需要再介入」的差距，比主要終點呈現的更明顯。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：reduced-dose alteplase 沒有證明優越性，不支持作為一線例行再灌流；失代償減少與年齡亞組的發現都只是假說生成。</li>
+<li><strong>與現有文獻比較</strong>：
+<ul>
+<li>作者以 HI-PEITHO 收更重的病人（≥2 項窘迫指標、RV:LV 1.6、較年輕）解釋兩試驗結果的落差，並強調只能作跨試驗推論。</li>
+<li>與 PRAGUE-26 比較時，作者點出對方終點判定未盲。</li>
+<li>出血定義在各試驗之間不可比，作者也有明說。</li>
+</ul>
+</li>
+<li><strong>作者列出的限制</strong>：
+<ul>
+<li>事件率低造成 power 不足</li>
+<li>次要終點與亞組未做多重比較校正</li>
+<li>族群經過篩選</li>
+<li>未收集 ISTH major bleeding</li>
+<li>沒有與 CDT 直接比較</li>
+<li>Rescue 不均使 per-protocol 分析無法估計 hypothetical effect</li>
+<li>法國法規限制下未記錄族裔</li>
+<li>國家未納入分析</li>
+<li>只報告 30 天結果</li>
+</ul>
+</li>
+<li><strong>[評估]</strong> 限制列得相當完整，結論也沒有超出資料。真正避重就輕的地方有兩個：
+<ol>
+<li><strong>納入標準的「嚴重度加碼」實際上很弱</strong>：97–98% 的病人是靠呼吸速率 &gt;20 或低血氧入組，只有 15–17% 有 SBP &lt;110（Table 1）。作者把低事件率歸因於「PERT 等照護進步」，卻沒有正面承認收案族群本身可能偏輕。</li>
+<li><strong>ISTH major bleeding 和 GUSTO moderate bleeding 都沒收集</strong>：所以我們只知道嚴重出血，不知道整體出血負擔。這使 net clinical benefit 的判斷偏向對 alteplase 有利。</li>
+</ol>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>同期 Lancet Comment / editorial</strong>：經 extended search 與 Lancet 官網查詢（官網回應 403），<strong>都沒有找到針對本文的同期 Comment 的書目或 DOI</strong> → [無法取得]。因為沒有 DOI，所以沒有執行全文擷取。</li>
+<li><strong>非期刊來源的臨床評論</strong>（僅供參考，不屬於同儕審查意見）：
+<ul>
+<li><strong>EMCrit（&quot;The Case of the Needless Remedy&quot;）</strong>[外部: EMCrit 部落格全文]，論點有四：
+<ol>
+<li>利益只出現在失代償（1.5% vs 4.0%），沒有轉化成死亡率差異。</li>
+<li>11 名 placebo 組病人在未達失代償定義時就接受 rescue；若把失代償或 rescue 合計，是 2.3% vs 6.8%。</li>
+<li>讓約 400 人都暴露於出血風險、只為了預防約 10 例失代償，而這些失代償的病人本來就能用同樣的治療救回來，這樣不划算。</li>
+<li>族群「病得不夠重」，超過 9 成 placebo 病人從未失代償。</li>
+</ol>
+</li>
+<li>另有 &quot;Half the dose, half an answer&quot;（Substack）與 Medscape 2026-12-18 心臟科 podcast 討論本文，但沒有取得可引用的內容細節。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可參考本研究的情境</strong>：符合 PEITHO-3 納入條件、血壓正常且主要以呼吸急促或需要氧氣為嚴重度指標的病人。在這群人身上，<strong>不應例行給予 reduced-dose alteplase</strong>；30 天事件率在只用抗凝時大約 5%。</li>
+<li><strong>不宜直接套用的情境</strong>：
+<ul>
+<li>需要短暫升壓劑、SBP &lt;110 合併多項窘迫指標、RV:LV 明顯較高（≥1.5）的病人：本試驗收到的這類病人太少（≥2 項指標只有約 15%）。</li>
+<li>不能用本研究反過來證明「reduced-dose 在 high-risk PE 等同 full-dose」。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>對 intermediate-high PE，以抗凝加密切監測加 rescue-ready（PERT、隨時可行 CDT 或全身性溶栓）為預設策略。本試驗 placebo 組的失代償幾乎都靠 rescue 被救回，PE 相關死亡 7 例。</li>
+<li>≥75 歲病人更不應預防性使用 reduced-dose lysis：主要終點與 NCB 的點估計都偏向傷害，6 例嚴重出血中約 5 例發生在 ≥75 歲 [由 NCB 與主要終點差值推算，屬推論]。</li>
+<li>若病人在抗凝中出現客觀惡化，reduced-dose lysis 作為 rescue 選項並沒有被本研究否定。本研究測的是<strong>預防性</strong>使用，不是<strong>惡化時</strong>使用。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：中。內部效度高（雙盲、盲性判定、零失訪），但事件數只有 34，主要結果屬 Inconclusive，無法排除臨床上重要的利益。</li>
+</ul>
+<hr />
+<h2>SKILL-A：原始研究批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：
+<ul>
+<li>假設來自 PEITHO 的 <strong>post-hoc 亞群分析</strong>（placebo 11.2% vs lysis 3.7%），再取「較保守」的 RRR 55%，得出每組 305 人、80% power、α 0.049。</li>
+<li>這個假設本身就有 Winner's Curse 疑慮：post-hoc 篩出的高風險亞群，事件率與效果量都容易被高估。實際 placebo 事件率只有假設的 45%（5.0 / 11.2）[自行計算]。</li>
+</ul>
+</li>
+<li><strong>Adaptive SSR</strong>：50% 收案時 conditional power 64%（promising zone），擴增到 800。作者用 conditional error rate 保留型一錯誤，調整後 α 仍接近 0.049 [文內，Statistical analysis；appendix p 35 未提供]。擴增後 power 仍明顯不足（見 C2）。</li>
+<li><strong>隨機化與分派隱藏</strong>：中央 IWRS、隨機區塊大小、中央製備盲性藥盒，分派隱藏充分。不過 CONSORT 圖顯示 <strong>5 例發錯藥</strong>（4 例 alteplase 分組的病人拿到 placebo，1 例反向），在中央盲性藥盒設計下並不常見，可能是藥盒管理出錯，但對 ITT 影響極小（偏向 null）。</li>
+<li><strong>致盲</strong>：三方盲。文內沒有報告盲性成功度檢查。alteplase 的出血、穿刺處滲血等現象可能部分揭盲，但終點是硬性標準且由盲性委員會判定，風險低。</li>
+<li><strong>ITT vs PP</strong>：主要分析是 ITT（798 人），PP 各組 378 人，作者稱 PP 結果「一致」，但數字在 appendix p 41，未保留 → [限制：PDF 轉檔 markdown 未保留 appendix]。</li>
+<li><strong>多重比較</strong>：主要終點單一；次要終點有排序但<strong>沒有 gatekeeping</strong>，全部屬於探索性。</li>
+<li><strong>共變量</strong>：只校正年齡。國家雖是分層因子卻未納入（理由是各國收案極不平衡）；這違反「依分層因子校正」的原則，但對點估計影響應該不大。</li>
+<li><strong>Cox PH</strong>：用於存活分析（appendix），以 covariate × time 交互作用檢驗；結果未保留。</li>
+<li><strong>缺失資料</strong>：主要終點零缺失；未做 imputation。部分基線變項有缺失（例如 BMI n=373 / 383、呼吸速率 n=363 / 379）。</li>
+</ul>
+<h4>A1. Adaptive Trial 子模組</h4>
+<ul>
+<li>Master protocol 與適應規則有預先指定（promising zone、800 上限、Lan-DeMets O'Brien-Fleming），只有 DSMB 和獨立統計師看得到未盲資料。這部分執行規範。</li>
+<li><strong>問題 1</strong>：promising zone 的判斷仍以「設計時假設的效果量」或「當時觀察到的效果量」計算 conditional power（文內未說明是哪一種）；若用的是當時觀察到的效果，等於把期中隨機波動帶進決策。</li>
+<li><strong>問題 2</strong>：29 名病人因擴增樣本的 protocol amendment 與 IMPD 更新尚未完成而未能收案（CONSORT 註腳），顯示 amendment 期間曾經暫停收案，收案時序可能因此出現斷層。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>假說預先指定</strong>：主要終點、α、樣本數、主要亞群（年齡、嚴重度指標數）都已預先指定（Methods），沒有撒網式檢定的疑慮。</li>
+<li><strong>機轉合理性</strong>：reduced-dose 的邏輯是「部分溶栓就足以降低 RV 後負荷，而出血風險隨劑量下降」。
+<ul>
+<li><strong>疑點</strong>：作者自己也承認，劑量與出血的關係只有間接證據（STREAM 的類比）。本試驗沒有 RV 功能或血栓負荷的追蹤影像（Procedures：「No further cardiovascular imaging … was mandated」），<strong>無法確認 50 mg 是否真的達到有效再灌流</strong>。所以「效果不足」到底是劑量不夠，還是族群不需要再灌流，無法區分。</li>
+</ul>
+</li>
+<li><strong>可疑的敘事跳躍</strong>：
+<ol>
+<li>Discussion 用 HI-PEITHO 較年輕、RV:LV 較高的跨試驗差異，支持「接近失代償者才會受益」。這是跨試驗比較，作者雖有加上 &quot;do not establish&quot;，仍屬推測。</li>
+<li>作者把低事件率歸因於 PERT 與照護進步（ref 1, 12, 13），文內沒有任何資料支持；更簡單的解釋是收案族群偏輕（見 B2）。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>「臨床嚴重度加碼」的實質內容</strong>（Table 1，圖頁 p.6 可清楚判讀）：
+<ul>
+<li>呼吸速率 &gt;20 或低血氧：387 / 390（97–98%）</li>
+<li>SBP &lt;110：61 / 67（15–17%）</li>
+<li>慢性心衰竭：10 / 11（3%）</li>
+<li>只符合 1 項指標：86% / 84%</li>
+<li>平均 SBP 約 131 mmHg；sPESI 中位數 1（IQR 0–1）</li>
+<li>72–75% 已在使用氧氣；只有 112 / 99 人有室內空氣 SpO₂ 數據</li>
+<li><strong>方法學不一致</strong>：Methods 的亞群定義寫了「or need for supplemental oxygen as a surrogate」，但納入標準寫的是「SpO₂ &lt;90% on room air」。若實際執行時以「有在用氧氣」替代低血氧判定，嚴重度門檻會被進一步降低 [推論]。</li>
+<li>→ 實際族群比 &quot;intermediate-high&quot; 這個名稱暗示的更接近「血壓正常、輕度呼吸窘迫」。</li>
+</ul>
+</li>
+<li><strong>RV:LV 評估</strong>：52% 用 echo、48% 用 CTPA。echo 量 RV:LV &gt;1.0 的再現性比 CTPA 差，可能納入誤判的病人。</li>
+<li><strong>篩選比例</strong>：6123 人篩選，800 人隨機分派（13%）；另有 219 人「排除原因未記錄」。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般 intermediate-risk PE</strong>（含 intermediate-low）：不能外推出利益，只能外推出「不需要」。</li>
+<li><strong>intermediate-high 且有多項窘迫指標或臨界低血壓</strong>：證據不足，本試驗這類病人約 120 人，不能用來推論。</li>
+<li><strong>≥75 歲</strong>：點估計偏向傷害；只有 272 人，但從出血風險的方向看，應採保守態度。</li>
+</ol>
+</li>
+<li>地理上以歐洲（法、德為主）加加拿大為主，族裔未記錄，無法評估亞洲族群的出血風險；亞洲人對 tPA 的 ICH 風險常被認為較高，本試驗完全沒有相關資料 [推論]。</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li><strong>對照組適當性</strong>（Gyawali 框架）：placebo 加抗凝正是 intermediate-risk PE 的標準治療，對照適當。</li>
+<li><strong>Phase II 支撐</strong>：沒有對 placebo 的高品質 phase II；作者引用的小型試驗只是假說生成（Introduction）。</li>
+<li><strong>Rescue therapy 是最重要的設計議題</strong>：
+<ul>
+<li>25 vs 6 人接受 rescue，其中 <strong>11 vs 3 人在未達主要終點時就接受 rescue</strong>。</li>
+<li><strong>偏差方向</strong>：placebo 組病人在惡化但未達標時就被 rescue，可能因此避開了後續的正式失代償或死亡。這會<strong>降低 placebo 組事件率，讓效果偏向 null</strong>。</li>
+<li>也就是說，主要終點測的其實是「alteplase 預防性給予」vs「watchful waiting + 及早 rescue」的<strong>策略比較</strong>，而不是「alteplase vs 不溶栓」。對臨床來說這其實是有意義的 estimand，但讀者必須理解這一點。</li>
+<li>PP 分析排除這 14 人，屬於依結果排除（outcome-dependent exclusion），會造成選擇偏差，不能拿來校正上述問題；作者也承認這一點。</li>
+</ul>
+</li>
+<li><strong>早期停止</strong>：沒有。</li>
+<li><strong>共同介入</strong>：抗凝在試驗前就已開始；fondaparinux 3% / 2%；收案後 24 小時內禁用 DOAC。兩組抗凝分布接近（LMWH 60% / 59%）。</li>
+<li><strong>最可能造成偏差的設計點</strong>：
+<ol>
+<li>Rescue 不對稱，使效果偏向 null。</li>
+<li>族群偏輕，使絕對效果偏小（這屬於效果修飾，不是偏差）。</li>
+<li>只收集 GUSTO severe 出血，低估出血負擔，使 NCB 偏向對 alteplase 有利。</li>
+</ol>
+</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>主要終點</strong>：死亡加硬性失代償是對病人有意義的終點；但<strong>復發 PE</strong> 和溶栓的機轉無關，而且方向相反（3 vs 1），稀釋了訊號。</li>
+<li><strong>組成項重要性不一</strong>：死亡 &gt; 失代償 &gt; 復發 PE，但三者被等權處理。</li>
+<li><strong>出血</strong>：GUSTO severe 定義嚴格，有助客觀判定，但看不到中度出血、輸血負擔和住院天數。</li>
+<li><strong>就算 OR 0.69 是真的</strong>：ARD 約 1.5 pp，NNT 約 67 [自行計算]；同時每 66 人多 1 例嚴重出血、每 200 人多 1 例 ICH [自行計算]。<strong>利益與傷害的絕對值幾乎相當</strong>，這也是 NCB 為 4.5% vs 5.0% 的原因。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<p><strong>Step 1 — MCID</strong>：文內沒有預先指定 MCID。</p>
+<ul>
+<li>設計假設的效果是 ARD 約 −6.2 pp（11.2% → 5.0%）。</li>
+<li>臨床上合理的 MCID [推算]：至少要抵銷約 1.5 pp 的嚴重出血（含 0.5 pp ICH），因此取 <strong>ARD −2 pp</strong> 作為最小有意義利益。</li>
+<li>依據：死亡與失代償的嚴重度大致和 GUSTO severe bleeding 相當，淨利益至少需要大於出血增加量。</li>
+</ul>
+<p><strong>Step 2 — CI 位置</strong>：ARD −1.5 pp（95.1% CI −4.3 to +1.3）</p>
+<ul>
+<li>對照臨床 MCID（−2 pp）：CI 同時涵蓋 null 與 −2 pp → <strong>INCONCLUSIVE ❓</strong></li>
+<li>對照設計假設（−6.2 pp）：CI 下界 −4.3 已<strong>排除</strong>作者預期的大效果 → 對「大效果」假說而言是 <strong>NEGATIVE ❌</strong></li>
+<li><strong>結論</strong>：本試驗排除了當初預設的大效果，但<strong>無法排除 2–4 pp 的中度利益，也無法排除約 1 pp 的傷害</strong>。不能說成「reduced-dose alteplase 無效」，也不能說成「兩組相同」。</li>
+</ul>
+<p><strong>Step 3 — 謬誤檢查</strong>：</p>
+<ul>
+<li>作者用 &quot;did not show superiority&quot;，沒有寫成 &quot;no difference&quot;，用詞正確。</li>
+<li>作者寫 &quot;PEITHO-3 had less power than planned&quot;，這是以事件率為依據的設計層面陳述，<strong>不是 post-hoc power 計算</strong>，可以接受。</li>
+</ul>
+<h4>C2. Underpowered 判斷與 Winner's Curse</h4>
+<ul>
+<li>CI 同時包含 null 與 MCID → <strong>underpowered</strong>。</li>
+<li>以觀察到的 placebo 事件率 5%、RRR 30% 估算，要 80% power 每組需要約 3,000 人以上 [自行估算，數量級]；800 人遠遠不夠。</li>
+<li><strong>Winner's Curse 出現在設計端</strong>：樣本數假設取自 PEITHO 的 post-hoc 高風險亞群（11.2% vs 3.7%，RRR 67%）。這類事後篩出的極端亞群，事件率與效果量都容易被高估；本試驗事件率只剩一半，就是典型後果。</li>
+<li><strong>給未來試驗的教訓</strong>：不能再用 PEITHO-3 的 &lt;75 歲亞群 OR 0.28 當作下一個試驗的效果量假設，否則會重蹈覆轍。</li>
+</ul>
+<h4>C3. Bayesian 補充分析（近似估計，非文內資料）</h4>
+<p>以文內 OR 0.69（95.1% CI 0.34–1.38）反推 log-OR 的 SE 約 0.357，在 non-informative prior 與常態近似下估算 [自行估算]：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">近似值</th>
+<th>解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pr(OR &lt;1，任何利益)</td>
+<td style="text-align:right">約 85%</td>
+<td>方向上偏向有利</td>
+</tr>
+<tr>
+<td>Pr(ARD ≤ −2 pp，約 OR ≤0.59)</td>
+<td style="text-align:right">約 33%</td>
+<td>達到臨床意義的機率不到一半</td>
+</tr>
+<tr>
+<td>Pr(OR &gt;1，任何傷害)</td>
+<td style="text-align:right">約 15%</td>
+<td>主要終點上傷害的機率不高</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>若改用 skeptical prior（例如以 PEITHO 之外的中性證據為中心），Pr(benefit) 會再降低。</li>
+<li>這些機率還沒有把出血算進去；以 NCB（OR 0.89）計算，Pr(淨利益) 會明顯低於 85%。</li>
+<li>文內沒有 Bayesian 分析，以上僅供參考。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<ul>
+<li><strong>KM 曲線</strong>：在 appendix p 49，markdown 與圖頁都沒有收錄 → [限制：未取得 KM 圖，無法判讀曲線分離時點與 number at risk]。</li>
+<li><strong>CONSORT 圖數字一致性</strong>（圖頁 p.5 可清楚判讀）：
+<ul>
+<li>6123 − 5323 = 800 ✓；4913 + 159 + 32 + 219 = 5323 ✓</li>
+<li>安全性族群：399 − 5 + 1 = 395 ✓；399 − 3 + 4 = 400 ✓</li>
+<li>PP：399 − 21 = 378 ✓（兩組皆是）</li>
+<li>數字全部一致。</li>
+</ul>
+</li>
+<li><strong>不同母群與 CI 水準的數字有微小差異</strong>：
+<ul>
+<li>Table 3 用 95% CI、Table 2 用 95.1% CI（例如失代償 0.14–0.94 vs 0.14–0.95），屬於正常差異。</li>
+<li>出血 OR：Table 3（ITT）13.16，Table 4（安全性）13.39；摘要報的是安全性族群的 13.39。</li>
+</ul>
+</li>
+<li><strong>Discussion 的年齡數字與 Table 1 不同</strong>：Discussion 寫 PEITHO-3 平均年齡 67.6 歲，但 Table 1 只報中位數 70.9 / 69.1；67.6 未在 Table 1 出現，無法核對。</li>
+<li><strong>統計面紅旗</strong>：
+<ol>
+<li>樣本數假設取自 post-hoc 亞群（Winner's Curse）。</li>
+<li>事件數只有 34 件，主要分析卻用 OR；在事件罕見時 OR 約等於 RR，問題不大，但 CI 極寬。</li>
+<li>次要與亞群分析未校正多重比較，但作者在 Discussion 對失代償的強調，讀者容易誤讀成「部分有效」。</li>
+<li>Firth 回歸產生 OR 13 且 CI 上界 &gt;200 的數字，<strong>沒有解讀價值</strong>，應以絕對差 6 vs 0 為主。</li>
+<li>國家分層因子未納入模型。</li>
+<li>只收集 GUSTO severe 出血，缺少 ISTH major 與 GUSTO moderate，NCB 只是「部分 NCB」。</li>
+<li>沒有預先指定 MCID 或 ROPE，無法正式討論等效性。</li>
+</ol>
+</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<p><strong>年齡 &lt;75 vs ≥75（主要終點：OR 0.28 vs 1.69，P_int 0.021）</strong></p>
+<ol>
+<li><strong>交互作用檢定</strong>：有報告，P_int 0.021。</li>
+<li><strong>與外部一致性</strong>：作者稱 HI-PEITHO 也有類似方向；STREAM 的年齡與出血關係在機轉上相容。</li>
+<li><strong>預先指定</strong>：年齡是預先指定的亞群，但<strong>方向是否預先假設，文內沒有說明</strong>。</li>
+<li><strong>生物機轉</strong>：高齡者出血風險高，說得通；但主要終點本身（不含出血）在 ≥75 歲反而偏向傷害，機轉上較難解釋，需要回頭看是哪個組成項驅動。</li>
+<li><strong>within-study</strong>：是。</li>
+</ol>
+<ul>
+<li>可信度：<strong>中–低</strong>。只有 2 個預先指定亞群；≥75 歲的事件數 10 vs 6，極小。</li>
+</ul>
+<p><strong>年齡亞群 × NCB（P_int 0.011）</strong>：post hoc，可信度<strong>低（推測性）</strong>。</p>
+<p><strong>臨床嚴重度指標數（1 vs ≥2）</strong>：沒有交互作用。但 ≥2 項的病人只有約 120 人，<strong>這不代表沒有效果修飾</strong>；這正是最有臨床意義的亞群，卻是 power 最不足的地方。可信度：無法判定。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：樣本數建立在 PEITHO 的 post-hoc 亞群上，事件率只有預期的 45%。</li>
+<li><strong>族群</strong>：「嚴重度加碼」有 97% 是靠呼吸速率 &gt;20 或低血氧達成，實際族群偏輕。</li>
+<li><strong>Rescue</strong>：placebo 組有 11 例未達標就接受 rescue，主要終點因此變成「策略比較」，偏向 null。</li>
+<li><strong>出血資料不完整</strong>：沒有 ISTH major 和 GUSTO moderate；NCB 低估了 alteplase 的出血代價。</li>
+<li><strong>無影像中介</strong>：沒有追蹤 RV 功能，無法區分「劑量不夠」和「族群不需要再灌流」。</li>
+<li><strong>敘事</strong>：Discussion 對失代償與 &lt;75 歲亞群著墨較多，雖有 hypothesis-generating 但書，仍容易被引用成「年輕人可用」。</li>
+<li><strong>COI</strong>：資深作者在論文發表前轉任 Boston Scientific（CDT 廠商）；多位作者有器材廠商顧問關係；alteplase 與 placebo 由 BI 提供。</li>
+<li><strong>外推</strong>：族裔未記錄，沒有亞洲資料。</li>
+<li><strong>執行</strong>：中央盲性藥盒仍有 5 例發錯藥。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>「藥物有中度效果，但被低事件率與 rescue 稀釋」</strong>
+<ul>
+<li>支持：失代償 OR 0.37、PE 相關死亡 2 vs 7、rescue 6 vs 25，方向一致。</li>
+<li>反對：死亡總數 6 vs 8 差異很小；NCB 4.5% vs 5.0%。</li>
+</ul>
+</li>
+<li><strong>「族群根本不需要再灌流，任何劑量都很難看到淨利益」</strong>
+<ul>
+<li>支持：placebo 組 30 天事件率只有 5%，sPESI 中位數 1，平均 SBP 131，97% 靠呼吸指標入組。</li>
+<li>反對：placebo 組仍有 4% 失代償、1.8% PE 相關死亡，並非沒有風險。</li>
+</ul>
+</li>
+<li><strong>「劑量不夠，沒有達到有效再灌流」</strong>
+<ul>
+<li>支持：沒有任何溶栓效果的影像證據；alteplase 組仍有 6 人需要 rescue。</li>
+<li>反對：失代償確實減少，提示有一定生物效果。</li>
+</ul>
+</li>
+<li><strong>「&lt;75 歲的利益是隨機波動」</strong>
+<ul>
+<li>支持：只有 2 個亞群、事件少（4 vs 14）、方向假設沒有預先說明；P_int 0.021 在多個檢定下並不穩。</li>
+<li>反對：與 HI-PEITHO 方向一致，且有機轉支持。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>中</strong>。內部效度高（雙盲、盲性判定、零失訪），但精確度不足，主要結果屬 Inconclusive。</li>
+<li><strong>可採用的條件</strong>：對血壓正常、主要以呼吸窘迫入組的 intermediate-risk PE，支持「<strong>不要例行給予</strong>預防性 reduced-dose alteplase」，改採抗凝、密切監測、隨時準備 rescue。</li>
+<li><strong>不建議據此下結論的情境</strong>：
+<ul>
+<li>「reduced-dose 等效或無效」：CI 無法支持。</li>
+<li>「&lt;75 歲可以給」：屬亞群假說。</li>
+<li>「reduced-dose 在 high-risk PE 可取代 full-dose」：本研究未測試。</li>
+<li>「alteplase 比 CDT 差」：沒有直接比較。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的 3 個改進</strong>：
+<ol>
+<li>以更嚴格的高風險定義（例如 ≥2 項窘迫指標、臨界低血壓、乳酸上升）重做試驗，樣本數依實際事件率估計。</li>
+<li>完整收集 ISTH major bleeding，並建立含出血在內的分層 NCB 或 win ratio 終點。</li>
+<li>加入 RV 功能或血栓負荷的追蹤影像，區分劑量問題與族群問題；並針對 &lt;75 歲亞群設計確認性試驗。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：半劑量 alteplase 沒有證明能降低這群「中度高風險」肺栓塞病人的死亡或惡化，卻增加嚴重出血；臨床上應以抗凝和密切監測為主。</li>
+</ul>
+<hr />
+<h3>CONDITIONAL OUTPUT：效果量與結果分類</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">介入組</th>
+<th style="text-align:right">對照組</th>
+<th style="text-align:right">效果量</th>
+<th style="text-align:right">95% CI</th>
+<th style="text-align:right">ARD</th>
+<th style="text-align:right">MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要複合終點</td>
+<td style="text-align:right">3.5%</td>
+<td style="text-align:right">5.0%</td>
+<td style="text-align:right">OR 0.69</td>
+<td style="text-align:right">0.34–1.38（95.1%）</td>
+<td style="text-align:right">−1.5 pp（−4.3 to +1.3）</td>
+<td style="text-align:right">−2 pp [推算]</td>
+<td><strong>INCONCLUSIVE ❓</strong>（對設計假設 −6.2 pp 則為 NEGATIVE）</td>
+<td>排除了大效果，但無法排除中度利益或輕度傷害</td>
+</tr>
+<tr>
+<td>血流動力學失代償</td>
+<td style="text-align:right">1.5%</td>
+<td style="text-align:right">4.0%</td>
+<td style="text-align:right">OR 0.37</td>
+<td style="text-align:right">0.14–0.95</td>
+<td style="text-align:right">−2.5 pp [自行計算]</td>
+<td style="text-align:right">未定</td>
+<td>IMPRECISE (+)，探索性</td>
+<td>NNT 約 40 [自行計算]；未校正多重比較</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td style="text-align:right">1.5%</td>
+<td style="text-align:right">2.0%</td>
+<td style="text-align:right">OR 0.74</td>
+<td style="text-align:right">0.25–2.17</td>
+<td style="text-align:right">−0.5 pp</td>
+<td style="text-align:right">未定</td>
+<td>INCONCLUSIVE</td>
+<td>事件太少</td>
+</tr>
+<tr>
+<td>GUSTO severe/LT bleeding</td>
+<td style="text-align:right">1.5%</td>
+<td style="text-align:right">0%</td>
+<td style="text-align:right">OR 13.4（Firth）</td>
+<td style="text-align:right">0.82–217.6</td>
+<td style="text-align:right">+1.5 pp</td>
+<td style="text-align:right">—</td>
+<td>傷害訊號（統計不精確）</td>
+<td>NNH 約 66、ICH 約 1/200 [自行計算]</td>
+</tr>
+<tr>
+<td>Net clinical benefit</td>
+<td style="text-align:right">4.5%</td>
+<td style="text-align:right">5.0%</td>
+<td style="text-align:right">OR 0.89</td>
+<td style="text-align:right">0.46–1.71</td>
+<td style="text-align:right">−0.5 pp</td>
+<td style="text-align:right">—</td>
+<td>INCONCLUSIVE，接近中性</td>
+<td>利益幾乎被出血抵銷</td>
+</tr>
+</tbody>
+</table></div>
+<p>[參考：本評讀的 CI + MCID 分類框架依 SKILL 內建 Harrell / Zampieri 框架；未另行引用 JAMA Users' Guide 原文段落。]</p>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43186684/">PubMed: PEITHO-3 (PMID 43186684)</a></li>
+<li><a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02412-8/fulltext?rss=yes">The Lancet: PEITHO-3 full text</a></li>
+<li><a href="https://emcrit.org/emnerd/the-case-of-the-needless-remedy/">EMCrit: The Case of the Needless Remedy</a></li>
+<li><a href="https://lorneporayko.substack.com/p/half-the-dose-half-an-answer">Lorne Porayko Substack: Half the dose, half an answer</a></li>
+<li><a href="https://www.medscape.com/p04/dec-18-2026-this-week-cardiology-podcast-2026a1001dck">Medscape: Dec 18, 2026 This Week in Cardiology Podcast</a></li>
+<li><a href="https://criticalcarereviews.com/trial-summaries-critiques/peitho-3">Critical Care Reviews: PEITHO-3</a></li>
+<li><a href="https://www.thieme-connect.de/products/ejournals/html/10.1055/a-1653-4699">PEITHO-3 design paper, Thromb Haemost 2022 (Thieme)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9197594/">PMC: PEITHO-3 rationale and design</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT04430569">ClinicalTrials.gov NCT04430569</a></li>
+<li><a href="https://www.bioxbio.com/journal/LANCET">bioxbio: Lancet IF</a></li>
+<li><a href="https://impactfactorforjournal.com/lancet-impact-factor">impactfactorforjournal: Lancet IF</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：rct  ·  產出時間：2026-12-20 03:18 CST</footer>
+</main>
+</body>
+</html>

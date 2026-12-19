@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>European Infective Endocarditis (EURO-ENDO) score for predicting 30-day mortality in left-sided infective endocarditis.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W52.html">← 回到 2026-W52 週報</a></nav>
+<main>
+<h1>European Infective Endocarditis (EURO-ENDO) score for predicting 30-day mortality in left-sided infective endocarditis.</h1>
+<h1>EURO-ENDO score 批判性評讀</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：European Infective Endocarditis (EURO-ENDO) score for predicting 30-day mortality in left-sided infective endocarditis</li>
+<li><strong>期刊／年份</strong>：<em>Heart</em>（BMJ／British Cardiovascular Society），2026，Epub ahead of print [文內]；線上發表日為 2026-09-18 [外部: Bohbot et al., JACC Case Rep 2026 的參考文獻條目]</li>
+<li><strong>DOI</strong>：10.1136/heartjnl-2026-328064；PMID 42760106</li>
+<li><strong>文章類型（路由）</strong>：臨床預測模型（prognostic model），包含模型建立、bootstrap 內部驗證，以及外部時間驗證（TRIPOD type 4）。走 <strong>SKILL-C</strong> 主流程，以 D 節（預測模型）為主。</li>
+<li>不屬於 review 類，不適用混血文章警示。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Antonia Sambola，任職 Hospital Universitari Vall d'Hebron（Barcelona）心臟科急性心臟照護單位 [文內；外部: ESC 2024 選舉 CV]。</li>
+<li><strong>團隊構成</strong>（依 Contributors）[文內]：
+<ul>
+<li>AS、JL-T 負責構想；AS 撰稿並督導分析；JL-T 開發線上計算器。</li>
+<li>EB（Boersma，Erasmus MC）設計並協調統計分析。</li>
+<li>ER-A 執行外部驗證分析。CE、LA、CP、AM-W 收集外部驗證資料，他們來自 Vall d'Hebron 與 Germans Trias，也就是第一作者與 Delgado 所屬的兩家醫院。</li>
+<li>GH（Habib）為 guarantor，也是 EURO-ENDO 主論文（EHJ 2019）的第一作者 [外部: EHJ 2019 Habib et al.]。</li>
+<li>Victoria Delgado 是 2023 ESC Endocarditis Guidelines 的共同主席 [外部: ESC 2023 Guidelines, PubMed 37622656]。</li>
+</ul>
+</li>
+<li><strong>團隊過往研究</strong>（同一資料庫反覆發表）：
+<ul>
+<li>Habib G, et al. EURO-ENDO 主結果。<em>Eur Heart J</em> 2019;40:3222–33 [外部]</li>
+<li>Sambola A, et al. Predictors of embolism and death in LSIE。<em>Eur Heart J</em> 2023;44:4566–75。該文以 vegetation &gt;10 mm 為切點，未手術 HR 1.30 [外部]</li>
+<li>Bohbot Y, et al. LSIE 合併心衰竭 substudy。<em>Eur J Heart Fail</em> 2022 [外部]</li>
+<li>Lozano-Torres J, Sambola A, et al. ESC Congress 2022 摘要（EHJ Suppl ehac544.1662）。這是本模型的<strong>前一版本</strong> [外部]</li>
+<li>團隊確實是 IE 領域的核心研究者，不是跨領域首次切入。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：
+<ul>
+<li>2023 年同一資料庫的論文已主張 vegetation &gt;10 mm 是預後因子。本文把 vegetation「強制納入」模型，與作者既有立場一致。</li>
+<li>2022 摘要與 2026 正式版本的變數組合不同（見 E 節）。</li>
+<li>這些都屬於 <strong>prior commitment／同一資料集反覆建模</strong>的風險。</li>
+</ul>
+</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>Competing interests：none declared。</li>
+<li>EORP 計畫層級接受 18 家公司的 unrestricted grant，包括 Abbott、Edwards、Boston Scientific 等瓣膜／器材廠，並聲明廠商不參與本分析。</li>
+<li>[評估]：這是預後分數，沒有直接的產品利益，商業偏差風險低。真正需要擔心的是<strong>學術立場偏差</strong>：作者群同時是指引制定者，模型又以「手術適應症分類」為核心。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received／Accepted</strong>：2026-02-21 → 2026-08-06，審查期 <strong>166 天</strong>（自行計算）[文內]。</li>
+<li><strong>期刊平均</strong>：第三方工具估計 <em>Heart</em> 近期論文由投稿到接受的中位數約 122 天 [外部: journalmetrics.org]。BMJ 頁面列出 first decision with review 約 27–38 天，但未註明年份 [外部: BMJ Heart about 頁面鏡像]。</li>
+<li><strong>比較</strong>：本篇比中位數慢約 1.5 個月。推測經過一輪以上實質修改 [推論]，例如正文出現「This cohort was temporally non-overlapping… This cohort was temporally independent…」重複句，以及敏感度分析段落位置錯置，都像是修稿時補寫留下的痕跡。</li>
+<li><strong>Impact Factor</strong>：各來源不一致。BMJ 頁面列出 5.1（年份未明）、第三方列 4.4 [外部]。最新 JCR 數值 [無法取得]。期刊屬心血管 Q1–Q2 [推論，依排名 38/220]。</li>
+<li><strong>OA 狀態</strong>：混合型（hybrid）期刊；本篇標示「No commercial re-use」[文內]。</li>
+<li><strong>邀稿／投稿</strong>：「Not commissioned; externally peer reviewed」[文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>：LSIE 院內死亡率高；心衰竭、膿瘍、栓塞是手術適應症，也與死亡相關。現有 12 個風險分數中，3 個是一般心臟手術分數（如 EuroSCORE），9 個為 IE 專屬（RISK-E、APORTEI 等），多半只納入手術病人，或為回溯性資料、缺乏外部驗證。</li>
+<li><strong>知識缺口</strong>：沒有一個模型能涵蓋「有手術適應症但因風險過高而不開」的病人，並在初步診斷完成後估計 30 天死亡率。</li>
+<li><strong>Research question</strong>：在 LSIE 病人中，利用初步診斷評估時可取得的變數（含手術適應症／意圖），能否建立並外部驗證 30 天全死因死亡的預測模型？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：EURO-ENDO 前瞻性登錄（2016-01 至 2018-03，156 中心、40 國 [外部: Habib 2019]），依 ESC 2015 準則診斷為 definite 或 possible LSIE，共 2171 人，分析 2140 人。外部驗證為巴塞隆納兩家三級醫院 2019–2024 的連續病人，377 人。</li>
+<li><strong>I（預測因子）</strong>：11 個變數。手術狀態為三分類；另有既往心臟手術、既往 stroke/TIA、肌酸酐 &gt;2 mg/dL、<em>S. aureus</em>、血液培養陰性、心衰竭或心因性休克、膿瘍、嚴重逆流、vegetation &gt;10 mm。</li>
+<li><strong>C</strong>：模型的參考類別為「有手術適應症且有開刀意圖」。</li>
+<li><strong>O</strong>：30 天全死因死亡（由入院起算）。</li>
+</ul>
+</li>
+<li><strong>統計方法</strong>：
+<ul>
+<li>單變量 logistic 迴歸先篩選 p&lt;0.10 的變數，再做 backward elimination 至 p&lt;0.05；vegetation 強制納入。</li>
+<li>缺失值聲稱採 complete-case。</li>
+<li>鑑別力用 C-statistic；校準用 Hosmer-Lemeshow、Spiegelhalter z、Brier score 與 calibration plot。</li>
+<li>內部驗證為 1000 次 bootstrap；另有 5 項自稱「prespecified」的敏感度分析。</li>
+<li>點數化後，分數 0–16 對照死亡風險，並建置線上計算器。</li>
+</ul>
+</li>
+<li><strong>主要 outcome 定義</strong>：30 天全死因死亡，屬於硬終點。</li>
+<li><strong>手術狀態分類</strong>：在初步診斷評估時依 CRF 記錄分類，但<strong>未說明由誰判定、何時判定、判定標準是否統一</strong>。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（推導族群 n=2140；外部驗證族群 n=377）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">推導族群</th>
+<th style="text-align:right">外部驗證族群</th>
+<th style="text-align:right">效果量（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30 天死亡（全體）</td>
+<td style="text-align:right"><strong>254/2140（11.9%）</strong></td>
+<td style="text-align:right"><strong>48/377（12.7%）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>兩族群基線風險相近，對外部驗證是有利條件</td>
+</tr>
+<tr>
+<td>無手術適應症</td>
+<td style="text-align:right"><strong>56/600（9.3%）</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">調整後 OR <strong>1.56（1.06–2.30）</strong></td>
+<td style="text-align:right">0.025</td>
+<td>調整後風險反而高於「有適應症且要開」，反映參考組中有 90.7% 實際接受手術</td>
+</tr>
+<tr>
+<td>有適應症且有開刀意圖（參考組）</td>
+<td style="text-align:right"><strong>110/1254（8.8%）</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">參考</td>
+<td style="text-align:right">—</td>
+<td>這組實際手術率 90.7%；實際手術者 30 天死亡 6.4%</td>
+</tr>
+<tr>
+<td><strong>有適應症但不開</strong>：醫師決定不開刀</td>
+<td style="text-align:right"><strong>88/286（30.8%）</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">調整後 OR <strong>4.08（2.88–5.77）</strong></td>
+<td style="text-align:right">&lt;0.001</td>
+<td>最強預測因子，但它本身是醫師判斷，不是生物學特徵</td>
+</tr>
+<tr>
+<td>肌酸酐 &gt;2 mg/dL</td>
+<td style="text-align:right">300/2140（14.0%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">OR <strong>2.30（1.65–3.20）</strong></td>
+<td style="text-align:right">&lt;0.001</td>
+<td>腎功能不全使風險加倍</td>
+</tr>
+<tr>
+<td>心衰竭或心因性休克</td>
+<td style="text-align:right">806/2011（40.1%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">OR <strong>2.42（1.81–3.24）</strong></td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>分母 2011，與「complete-case 2140」的說法不符</td>
+</tr>
+<tr>
+<td>Vegetation &gt;10 mm</td>
+<td style="text-align:right">908/2140（42.4%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">OR <strong>2.08（1.55–2.79）</strong></td>
+<td style="text-align:right">&lt;0.001</td>
+<td>只有 1827 人有實際測量值，分母卻是 2140（見 A 節）</td>
+</tr>
+<tr>
+<td><em>S. aureus</em></td>
+<td style="text-align:right">433/2140（20.2%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">OR <strong>1.83（1.29–2.58）</strong></td>
+<td style="text-align:right">0.001</td>
+<td>符合既有知識</td>
+</tr>
+<tr>
+<td>既往心臟手術／stroke/TIA</td>
+<td style="text-align:right">895/2048；252/1997</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">OR 1.58（1.16–2.16）／1.55（1.04–2.30）</td>
+<td style="text-align:right">0.004／0.030</td>
+<td>效果中等；stroke 的 CI 下限接近 1</td>
+</tr>
+<tr>
+<td>血液培養陰性／膿瘍／嚴重逆流</td>
+<td style="text-align:right">447/2140；309/2076；911/2140</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">OR 1.49（1.05–2.12）／<strong>1.47（1.00–2.15）</strong>／1.57（1.12–2.18）</td>
+<td style="text-align:right">0.027／0.047／0.008</td>
+<td>膿瘍 CI 下限剛好為 1.00，效果不穩</td>
+</tr>
+<tr>
+<td><strong>AUROC</strong>：模型區分死與不死的能力</td>
+<td style="text-align:right"><strong>0.763</strong>（bootstrap 0.767，73.1–79.9）</td>
+<td style="text-align:right"><strong>0.799（0.730–0.868）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>中上程度；外部 CI 寬，下限 0.73</td>
+</tr>
+<tr>
+<td><strong>Brier score</strong>：預測機率與實際結果差距的平方平均</td>
+<td style="text-align:right"><strong>0.09</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>不預測時的 Brier 約 0.105，換算 scaled Brier 約 0.14 [自行計算]，改善有限</td>
+</tr>
+<tr>
+<td><strong>校準斜率</strong>：理想值為 1</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right"><strong>1.017</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>接近理想</td>
+</tr>
+<tr>
+<td><strong>E:O</strong>：預期死亡數 ÷ 實際死亡數</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right"><strong>1.124</strong>（CITL −0.159）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>整體高估約 12%，約預期 54 例、實際 48 例 [自行計算]</td>
+</tr>
+<tr>
+<td>拿掉手術狀態變數的模型</td>
+<td style="text-align:right">C <strong>0.737</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>只降 0.026，見 E 節解讀</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充重點：</p>
+<ul>
+<li><strong>死因</strong>：死亡個案中敗血症成分 114/148（77%），心衰竭成分 131/179（73%）。不開刀組有 50% 為心血管與非心血管死因並存，與「病況過重已無手術機會」的解讀一致。</li>
+<li><strong>年齡</strong>：單變量 OR 每 10 歲 <strong>1.01（0.93–1.10）</strong>，幾乎無關。但「不開刀組」的中位年齡為 73 歲，比有意圖組多 13 歲。年齡的效應很可能被「醫師決定不開」這個變數吸收（見 E 節）。</li>
+<li><strong>外部驗證族群</strong>：基線特徵、手術狀態分布、各變數盛行率都沒有出現在正文 [限制：supplement 未提供於 markdown]。</li>
+<li><strong>外部 ROC 圖（Figure 5B）</strong>：只有 48 例事件，所以曲線呈明顯階梯狀 [圖]。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：第一個由大型前瞻性國際登錄建立、專門針對 LSIE 的 30 天死亡模型。首度把「有適應症但不開」納入，並通過外部驗證。</li>
+<li><strong>與既有文獻的比較</strong>：作者認為 APORTEI、RISK-E 只涵蓋手術族群，而 EURO-ENDO 分數可以「互補」。以族群、定義、時點不同為由，未做 head-to-head 比較。</li>
+<li><strong>作者列出的限制</strong> [文內]：
+<ul>
+<li>自願參與的三級中心造成選擇偏差</li>
+<li>無法推論手術的因果效果</li>
+<li>未收集轉院與手術時點，所以不做 time-dependent 分析</li>
+<li>只預測 30 天死亡</li>
+<li>需在非三級、非歐洲族群驗證</li>
+<li>未做 decision curve analysis</li>
+</ul>
+</li>
+<li><strong>作者沒有談到的限制</strong>：
+<ul>
+<li>主要預測因子本身是醫師決策，可能形成循環</li>
+<li>EPV 偏低且採 stepwise 選模</li>
+<li>缺失值處理前後矛盾</li>
+<li>外部驗證只有 48 例事件，且由同一團隊在作者自己的醫院執行</li>
+<li>模型版本自 2022 年摘要以來有變動</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li>「accurately predicts individualised 30-day mortality」與「discrimination remained excellent」用詞過強。AUROC 0.76–0.80 一般只算 acceptable to good。</li>
+<li>「support discussions regarding surgical candidacy and operative risk」與「risk-adjusted comparisons between centres」<strong>超出模型的設計目的</strong>（見 E 節）。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>未找到 <em>Heart</em> 同期針對本文的 editorial 或 commentary [無法取得]。</li>
+<li>Bohbot Y、Enriquez-Sarano M、Tribouilloy C 在 <em>JACC Case Reports</em> 2026;31(48):111409 的 editorial 簡短引用本文。該文的評論對象是同期 5 篇病例報告，不是本文。它只提到「有適應症但不開」是 30 天死亡的獨立預測因子，<strong>沒有對本文提出方法學評論</strong> [外部: PMC 摘要頁]。Tribouilloy 也是本文共同作者，即使該文有評論也不算獨立意見。</li>
+<li><strong>2022 ESC 摘要</strong>（同一團隊）[外部: EHJ Suppl 2022 ehac544.1662]：
+<ul>
+<li>當時的 11 個變數包含入院時栓塞事件、vegetation &gt;14 mm、雙瓣膜 LSIE、「未接受左側瓣膜手術」。</li>
+<li>含手術變數的模型 AUC 0.798，不含時 0.758。</li>
+<li>該摘要 Methods 寫 Cox、Results 寫 logistic，前後不一。</li>
+<li>這份摘要是判讀本文選模過程的關鍵外部證據（見 E 節）。</li>
+</ul>
+</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：歐洲三級轉診中心的 LSIE 病人，在初步診斷完成後，用來做<strong>溝通與分層</strong>：讓 endocarditis team 對 30 天死亡率有一個大致的共同語言，並辨識需要加強監測或轉診的高風險病人。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>用分數決定要不要開刀。「不開刀」本身就加 4 分，會形成自我實現預言。</li>
+<li>用來評估「如果開刀的手術風險」。模型不提供反事實預測。</li>
+<li>跨院比較死亡率（benchmarking）。各院對「不開」的判定門檻不同，可被操弄。</li>
+<li>右側 IE、CIED 感染。</li>
+<li>非三級醫院或亞洲族群（包括台灣），目前尚未驗證。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>計算時<strong>先拿掉手術狀態</strong>，只用臨床／微生物／超音波變數來看「疾病本身的嚴重度」（作者的敏感度分析 C=0.737），再與團隊的手術判斷分開討論，避免循環推理。</li>
+<li>分數 ≥8 分時，預測風險約 30% 以上 [圖: Figure 3B 目視]，但外部驗證中預測 &gt;40% 的區段會高估。高分病人不應因此被貼上「沒救」標籤而放棄手術。</li>
+<li>在台灣使用前，用院內 IE 資料做一次 calibration check，至少要算 E:O。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>中偏弱</strong>。優點是前瞻性多國登錄、硬終點、有外部驗證。缺點包括：核心變數是醫師決策、EPV 低又用 stepwise、缺失值處理矛盾、外部驗證只有 48 例且不獨立、沒有臨床效益證據。</li>
+</ul>
+<hr />
+<h2>SKILL-C：臨床預測模型評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>Reference standard（結局判定）</strong>：30 天全死因死亡，客觀，沒有判讀偏差的問題。但有 31 人因「結局或核心變數缺失」被排除，兩者各佔多少沒有分開報告。</li>
+<li><strong>預測因子判讀是否盲於結局</strong>：前瞻性 CRF 理論上先於結局。但「有適應症但不開」的判定時點不明，而 30 天是從<strong>入院</strong>起算，模型卻聲稱在「初步診斷完成後」使用。若病人在 workup 期間惡化、瀕死，醫師因此標記為「不開」，就會產生 <strong>incorporation／reverse causation</strong>：預測因子其實已經部分反映了結局正在發生。</li>
+<li><strong>Spectrum</strong>：三級手術中心、58.6% 有適應症且要開、實際手術率 53.2%，屬於偏重症、偏手術的族群。基層或區域醫院的 LSIE 病人組成不同。</li>
+<li><strong>切點設定</strong>：
+<ul>
+<li>肌酸酐 &gt;2 mg/dL、vegetation &gt;10 mm 為二分化切點。把連續變數二分會損失資訊。</li>
+<li>vegetation 切點來自同一資料集的 2023 論文，2022 摘要則用 &gt;14 mm。<strong>切點是由同一資料推導出來的</strong>，有 optimism bias。</li>
+</ul>
+</li>
+<li><strong>缺失值處理的內部矛盾</strong>（重要）：
+<ul>
+<li>Methods 說採 complete-case，且「missing values were not recoded as absence」。</li>
+<li>但 Table 3 顯示 vegetation 只有 1827/2140（85.4%）有資料，心衰竭或休克 2011、既往 stroke 1997、既往手術 2048、膿瘍 2076。</li>
+<li>若真的做 complete-case，模型樣本應明顯少於 2140（估計約 1600–1800 人、事件數 &lt;254 [推論]）。正文卻從頭到尾以 2140／254 報告，<strong>實際建模的 n 與事件數從未交代</strong>。</li>
+<li>Table 1 的「vegetation &gt;10 mm 908/2140」以 2140 為分母，暗示缺失者被當成「無」，與 Methods 的聲明直接衝突。</li>
+</ul>
+</li>
+<li><strong>TTE／TEE 分母混用</strong>：「TTE 2922（89.8%）」用的應是全部 3116 人的分母（2922/3116 實為 93.8%，比例也對不上），而「TEE 1243（58.1%）」用的是 2140。屬於報告品質問題。</li>
+<li><strong>可重複性</strong>：
+<ul>
+<li>「severe regurgitation」「abscess」「vegetation size」由各中心超音波醫師判讀，沒有 core lab。</li>
+<li>「indication」依 ESC 2015 準則判定，但「intention」完全是各中心的主觀判斷。</li>
+</ul>
+</li>
+</ul>
+<h3>B. 準確度核心評估</h3>
+<p>本文沒有報告任何切點的 sensitivity/specificity，只能就可取得的資料推算。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>數值</th>
+<th>95% CI</th>
+<th>臨床解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AUROC（推導）</td>
+<td>0.763；bootstrap 0.767</td>
+<td>0.731–0.799</td>
+<td>中上</td>
+</tr>
+<tr>
+<td>AUROC（外部）</td>
+<td>0.799</td>
+<td>0.730–0.868</td>
+<td>中上；以 48 例事件估計，CI 寬</td>
+</tr>
+<tr>
+<td>單一變數「有適應症但不開」的 Sensitivity</td>
+<td>88/254 = <strong>34.6%</strong> [自行計算]</td>
+<td>未報告</td>
+<td>2/3 的死者不在這組</td>
+</tr>
+<tr>
+<td>同上，Specificity</td>
+<td>1 − 198/1886 = <strong>89.5%</strong> [自行計算]</td>
+<td>未報告</td>
+<td>—</td>
+</tr>
+<tr>
+<td>同上，<strong>LR+</strong></td>
+<td>0.346/0.105 = <strong>3.3</strong> [自行計算]</td>
+<td>未報告</td>
+<td>中度提高風險</td>
+</tr>
+<tr>
+<td>同上，<strong>LR−</strong></td>
+<td>0.654/0.895 = <strong>0.73</strong> [自行計算]</td>
+<td>未報告</td>
+<td>幾乎無法排除風險</td>
+</tr>
+<tr>
+<td>整體模型 LR+（目測）</td>
+<td>在 1−spec≈0.10 時 sens≈0.48，LR+≈<strong>4.8</strong> [推論: Figure 2A 目視]</td>
+<td>—</td>
+<td>中度</td>
+</tr>
+<tr>
+<td>整體模型 LR−（目測）</td>
+<td>在 1−spec≈0.50 時 sens≈0.85，LR−≈<strong>0.30</strong> [推論: Figure 2A 目視]</td>
+<td>—</td>
+<td>中度；無法可靠排除</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pre-test 到 post-test 的轉換</strong>（以推導族群盛行率 12% 為 pre-test，用目測的 LR 換算）：</p>
+<ul>
+<li>高分（LR+≈4.8）：post-test 約 <strong>39%</strong></li>
+<li>低分（LR−≈0.30）：post-test 約 <strong>4%</strong></li>
+</ul>
+<p>模型在 12% 的基線上能把病人分出「約 4%」與「約 40%」兩群，對分層有用。但<strong>沒有任何區段的 LR 超過 10 或低於 0.1</strong>，所以不足以單獨作為排除或確認決策的依據。這也是作者以「沒有預先定義決策門檻」為由不做 DCA 的反面意義：沒有門檻，就沒有證據顯示能改善決策。</p>
+<h3>C. AI / ML 評估</h3>
+<p>不適用。本文為傳統 logistic 迴歸，沒有使用 ML。</p>
+<h3>D. 臨床預測模型評估</h3>
+<p><strong>辨別力</strong></p>
+<ul>
+<li>推導與外部 AUROC 都在 0.76–0.80。外部值較高可能是<strong>族群組成差異造成的 case-mix 效果</strong>，不代表模型更好。作為比較，2022 摘要的版本 AUC 為 0.798。</li>
+<li><strong>Bootstrap 數值異常</strong>：文內寫 bootstrap 結果為「76.7（73.1–79.9）」，<strong>高於</strong> apparent C 0.763。正確的 optimism correction（Harrell 法）應該讓 C 值<strong>下降或持平</strong>。這表示作者報告的可能只是 bootstrap 的平均值與 percentile CI，<strong>不是 optimism-corrected C</strong>。也沒有做 shrinkage 或 penalization。</li>
+<li><strong>拿掉手術狀態後 C=0.737</strong>：作者說這只是「modest reduction」。換個角度看，<strong>11 個變數中有 9 個臨床變數就能達到 0.737</strong>。手術狀態只增加 0.026 的鑑別力，卻佔最高 4 分、也是全文主打的「最強預測因子」。它的增量價值遠小於敘事上的份量。</li>
+</ul>
+<p><strong>校準</strong></p>
+<ul>
+<li><strong>推導族群（Figure 2B 目視）</strong>：
+<ul>
+<li>Spiegelhalter z −0.061（p=0.95），HL p=0.825。</li>
+<li>Loess 曲線在預測 &lt;0.2 區間大致貼近對角線，預測 0.2–0.3 略高估。</li>
+<li>預測 &gt;0.5 後，曲線位於對角線<strong>上方</strong>，也就是觀察值高於預測，<strong>低估</strong>。但信賴帶極寬，資料稀少。</li>
+<li>下緣 rug plot 顯示絕大多數病人的預測機率 &lt;0.3。</li>
+</ul>
+</li>
+<li><strong>外部族群（Figure 5A 目視）</strong>：
+<ul>
+<li>約 10 個分位組。最高組預期約 0.47、觀察約 0.42，95% CI 約 0.26–0.58。</li>
+<li>Lowess 在預期 &gt;0.45 後明顯彎到對角線下方，到預期 0.78 時觀察僅約 0.55。高風險端<strong>高估</strong>，與作者文字一致。</li>
+</ul>
+</li>
+<li><strong>兩個族群的高風險端方向相反</strong>：推導低估、外部高估。這正是高風險區資料稀少、估計不穩的典型表現。偏偏<strong>這個區段就是模型宣稱最有臨床用途的地方</strong>（討論是否手術、是否轉診）。</li>
+<li><strong>方法學錯誤一：校準斜率的定義寫錯</strong>。文內寫「values &gt;1 indicate risk overestimation and values &lt;1 indicate risk underestimation」，這是錯的。
+<ul>
+<li>斜率 &lt;1 代表預測過於極端（overfitting：高風險高估、低風險低估）；斜率 &gt;1 代表預測過於保守。</li>
+<li>整體高估或低估要看 calibration-in-the-large 或 E:O。</li>
+<li>本文斜率 1.017 實際上接近理想，結論不受影響，但這個錯誤顯示統計報告審查不夠嚴謹。</li>
+</ul>
+</li>
+<li><strong>方法學錯誤二：Figure 5 圖說把 CITL 解釋為「conditional independence test likelihood」</strong>，正確是 <em>calibration-in-the-large</em>。CITL −0.159 與 E:O 1.124 方向一致，都代表整體高估。</li>
+<li><strong>HL 檢定在 n=2140 時的檢定力與分組都有已知問題</strong>，「p=0.825 所以校準良好」不能當作校準的主要證據。</li>
+</ul>
+<p><strong>外部驗證</strong></p>
+<ul>
+<li><strong>類型</strong>：時間驗證（2019–2024 vs 2016–2018）加上<strong>部分地理</strong>驗證，但只限西班牙兩家醫院。</li>
+<li><strong>獨立性不足</strong>：
+<ul>
+<li>驗證醫院是第一作者（Vall d'Hebron）與 Delgado（Germans Trias）的醫院，由同一團隊收案與分析。</li>
+<li>這兩家醫院是否也是 EURO-ENDO 的參與中心，文內未說明。若是，則屬於「同中心、不同時期」，獨立性更弱 [推論]。</li>
+</ul>
+</li>
+<li><strong>樣本量不足</strong>：48 例事件，低於外部驗證常用的「至少約 100 例事件」建議（Collins／Riley 等方法學文獻），校準曲線的高風險端只有個位數事件支撐。</li>
+<li><strong>關鍵資訊缺失</strong>：外部族群中「有適應症但不開」怎麼判定、是否為前瞻性記錄、比例多少，正文都沒有交代。這個變數權重最大，在回溯性資料中又最容易受<strong>事後判定</strong>影響。</li>
+<li>「Validation」使用的是線性預測式（linear predictor），<strong>床邊使用的卻是點數表與線上計算器</strong>。點數版本本身沒有獨立的驗證數據。</li>
+</ul>
+<p>依 JAMA Users' Guide 對預測模型的要求：除了鑑別力與校準，模型必須「在大型且異質的族群中驗證，並證明使用後能改善臨床結果」[參考: jama_liu_2019_ug_190001.md 引言段（discrimination／calibration 與 TRIPOD 段落）]。本文只到「單一國家小規模驗證」，離 clinical effectiveness 還很遠。</p>
+<h3>E. 紅旗清單</h3>
+<p><strong>設計</strong></p>
+<ol>
+<li><strong>以治療決策作為預測因子（treatment paradox／self-fulfilling prophecy）</strong>：
+<ul>
+<li>「有適應症但不開」是醫師綜合判斷病人太老、太虛弱、預後太差後做出的決定。它同時預測死亡，也<strong>部分造成死亡</strong>（沒開刀的瓣膜破壞會持續惡化）。</li>
+<li>參考組「有意圖」中有 90.7% 實際開刀，所以「無適應症」的調整後 OR 為 1.56，比要開刀的人還高。這說明模型係數裡<strong>嵌入了手術的治療效果</strong>。</li>
+<li>因此這個模型預測的是「在當時歐洲中心的實際處置下」的死亡率，<strong>不是</strong>「如果開刀／不開刀」的風險，不能用來輔助手術決策。</li>
+</ul>
+</li>
+<li><strong>年齡被吸收進主觀決策</strong>：年齡單變量 OR 1.01，與 IE 文獻普遍認知相悖。最合理的解釋是年齡、衰弱、共病的效應都被「不開」變數吸收了。結果是模型表面上排除了客觀的年齡，實際上依賴主觀判斷。</li>
+<li><strong>時間零點不一致</strong>：結局從入院算起，預測因子卻在「初步診斷完成後」取得，兩者的間隔與期間內的早期死亡沒有交代。</li>
+</ol>
+<p><strong>統計</strong></p>
+<ol start="4">
+<li><strong>EPV 偏低且採 stepwise</strong>：
+<ul>
+<li>候選變數約 44 個（Table 3），254 例事件，EPV 約 5.8；若真做 complete-case，事件更少。</li>
+<li>單變量 p&lt;0.10 篩選加上 backward elimination，加上沒有 shrinkage，是已知會造成過擬合與係數膨脹的組合。</li>
+<li>作者自稱的「bootstrap 變數選擇穩定性」分析結果只在 supplement，無法檢視。</li>
+</ul>
+</li>
+<li><strong>選模歷程的分岔（garden of forking paths）</strong>：
+<ul>
+<li>2022 摘要的版本包含「入院栓塞事件」「vegetation &gt;14 mm」「雙瓣膜 IE」「未接受瓣膜手術」（術後才知道的變數）。</li>
+<li>2026 版本換成手術意圖三分類，vegetation 改 &gt;10 mm 並強制納入，同時刪除栓塞與雙瓣膜。</li>
+<li>同一資料集在 4 年間經過多次重新設定。本文卻稱敏感度分析為「prespecified」，也沒有預先註冊的分析計畫。</li>
+</ul>
+</li>
+<li><strong>缺失值處理自相矛盾</strong>，建模的 n 與事件數不明（見 A 節）。</li>
+<li><strong>Bootstrap C 高於 apparent C</strong>，顯示 optimism 校正沒有正確執行。</li>
+<li><strong>校準斜率定義錯誤、CITL 縮寫錯誤</strong>，但通過了同行審查。</li>
+<li>膿瘍 OR 的 CI 下限為 1.00、既往 stroke 為 1.04，這些「邊緣顯著」的變數在新族群中很可能不穩定。</li>
+</ol>
+<p><strong>敘事</strong></p>
+<ol start="10">
+<li>外部 AUROC 0.799 被描述為「excellent」，這是<strong>措辭膨脹</strong>。</li>
+<li>「Unlike prior research, no previous model has incorporated surgical intent」被包裝成創新。但前一句已經說明，這個變數只帶來 0.026 的 AUC 增量，且本質上是循環資訊。</li>
+<li>正文 Results 寫「protective factors were <em>S. viridans</em>、<em>S. bovis</em>、other organisms」，但這些變數<strong>不在最終模型</strong>（Table 4、Figure 1 都沒有），屬於文字殘留錯誤。Figure 1 的 forest plot 也只畫了 11 個危險因子，沒有保護因子。</li>
+</ol>
+<p><strong>外推</strong></p>
+<ol start="13">
+<li>作者建議用於「risk-adjusted comparisons between centres」。但「不開」比例高的中心預期死亡數也會被拉高，O/E 因此看起來較好，等於<strong>獎勵保守的手術決策</strong>。這是用作品質指標時的根本缺陷。</li>
+<li>三級手術中心、歐洲為主、外部驗證只在西班牙。對亞洲（含台灣）的菌種分布（streptococci 比例較高）與手術可近性都沒有證據。</li>
+<li>沒有與 EuroSCORE II、APORTEI、RISK-E 做任何比較，即使是在 1138 名實際開刀者的子集中也沒有。說「complements them」缺乏證據。</li>
+</ol>
+<h3>F. 最終裁決</h3>
+<ul>
+<li><strong>模型可信度：中偏低</strong>。
+<ul>
+<li>作為「描述現行歐洲實務下 30 天死亡風險」的分層工具，鑑別力尚可、整體校準可以接受。</li>
+<li>作為「輔助手術決策」或「中心間比較」的工具，<strong>目前不可信</strong>，因為核心變數是醫師決策，有循環與自我實現的問題。</li>
+</ul>
+</li>
+<li><strong>在何種情境有用</strong>：
+<ul>
+<li>三級中心 LSIE 病人完成初步 workup 後，作為團隊溝通與家屬說明的大致風險參考。</li>
+<li>pre-test 約 10–15% 的一般 LSIE 族群中，最能區分出「約 4% 的相對低風險」與「約 40% 的高風險」兩群。</li>
+</ul>
+</li>
+<li><strong>不建議使用的情境</strong>：
+<ul>
+<li>決定是否開刀</li>
+<li>估計手術風險</li>
+<li>高分（預測 &gt;40%）病人的放棄治療決策，因為高風險端校準不穩，外部驗證顯示高估</li>
+<li>跨院 benchmarking</li>
+<li>未經在地校準的非歐洲族群</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的三項改進</strong>：
+<ol>
+<li>建立<strong>不含手術意圖</strong>的「疾病嚴重度」模型，並採 penalized regression、multiple imputation，完整報告 optimism-corrected 表現。手術意圖可另外當作分層，而不是預測因子。</li>
+<li>在<strong>獨立團隊、多國、非三級醫院、≥100–200 例事件</strong>的族群做外部驗證（例如 ICE、西班牙 GAMES、亞洲登錄），報告點數版本的校準，並與 EuroSCORE II、APORTEI 做 head-to-head 比較。</li>
+<li>定義臨床決策門檻並做 decision curve analysis；最終以前瞻性 impact study 檢驗使用分數是否改善轉診或手術時機與存活。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：EURO-ENDO 分數能大致分出 LSIE 病人 30 天死亡的高低風險，但最強的預測因子是醫師「決定不開刀」，因此不能拿來決定要不要開刀。</li>
+</ul>
+<hr />
+<p>Sources:</p>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/42760106/">PubMed 42760106</a></li>
+<li><a href="https://orbi.uliege.be/handle/2268/350095">ORBi record of the 2026 paper</a></li>
+<li><a href="https://academic.oup.com/eurheartj/article/43/Supplement_2/ehac544.1662/6745446">Lozano-Torres J, et al. ESC Congress 2022 abstract, EHJ Suppl</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13864331">Bohbot Y, et al. JACC Case Rep 2026 editorial (PMC13864331)</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2023/11/22/17/28/predictors-of-embolism">Sambola A, et al. EHJ 2023 vegetation size／embolism（ACC Journal Scan）</a></li>
+<li><a href="https://cris.maastrichtuniversity.nl/en/publications/clinical-presentation-aetiology-and-outcome-of-infective-endocard">Habib G, et al. EHJ 2019 EURO-ENDO</a></li>
+<li><a href="https://academic.oup.com/eurheartj/article/43/Supplement_2/ehac544.1663/6745445">Bohbot Y, et al. EJHF 2022 heart failure substudy</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37622656/">2023 ESC Guidelines for endocarditis (PubMed 37622656)</a></li>
+<li><a href="https://Www.escardio.org/static-file/Escardio/About%20the%20ESC/Board%20and%20Elections/2024%20Elections/CVs/Sambola-Antonia-CV-election-2024%20.pdf">Sambola A — ESC 2024 election CV</a></li>
+<li><a href="https://www.journalmetrics.org/journal/heart">Heart journal metrics (journalmetrics.org)</a></li>
+<li><a href="https://heartsite-20a3a77.vercel.bmj.com/pages/about">Heart about page (BMJ mirror)</a></li>
+<li><a href="https://thelimbic.com/cardiology/researchers-develop-simple-bed-side-risk-score-for-endocarditis/">The Limbic news coverage</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：claude-opus-5-5 (claude)  ·  route：diagnostic  ·  產出時間：2026-12-20 03:31 CST</footer>
+</main>
+</body>
+</html>
