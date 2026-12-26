@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outpatient Oral Diuretic Intensification as an End Point in Heart Failure Clinical Trials.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Outpatient Oral Diuretic Intensification as an End Point in Heart Failure Clinical Trials.</h1>
+<h1>批判性評讀：Outpatient Oral Diuretic Intensification as an End Point in Heart Failure Clinical Trials（JAMA Cardiol 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Outpatient Oral Diuretic Intensification as an End Point in Heart Failure Clinical Trials</li>
+<li><strong>期刊／年份</strong>：<em>JAMA Cardiology</em>，2026 年 12 月 23 日線上發表</li>
+<li><strong>DOI</strong>：10.1001/jamacardio.2026.5858；PMID 43231480</li>
+<li><strong>文章類型（路由判斷）</strong>：三個 HFmrEF/HFpEF 樞紐 RCT（PARAGON-HF、DELIVER、FINEARTS-HF）的<strong>事後跨試驗次級分析</strong>（post hoc cross-trial secondary analysis）。文章內有三種證據層級，需要分開評讀：
+<ol>
+<li><strong>治療效果</strong>：隨機分派組之間的比較，屬 RCT 層級證據，但終點 ODI 是事後從用藥紀錄推導出來的。</li>
+<li><strong>ODI 後的預後</strong>：試驗內的觀察性世代分析（time-updated Cox）。</li>
+<li><strong>縮短試驗時程的模擬</strong>：拿同一批資料截斷後重算（resampling-free truncation）。
+依路由規則，以 SKILL-A 觀察性子模組為主軸，RCT 規則用在隨機比較的部分。</li>
+</ol>
+</li>
+<li><strong>自稱與實際的落差</strong>：作者寫「The studies followed CONSORT reporting guidelines」（Methods，p.E2），但 CONSORT 是原始試驗的報告規範，不適用於本篇事後次級分析。本文沒有預先登錄的分析計畫，也沒有提到 SAP [文內]。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Scott D. Solomon，Brigham and Women's Hospital／Harvard Medical School [文內]。外部資料顯示他是 HMS Edward D. Frohlich Distinguished Chair、BWH 非侵入性心臟學主任，也是 PARAGON-HF 的 executive committee co-chair [外部: HMS faculty page；Healio 2019；Brigham press release]。他是 DELIVER baseline characteristics 論文的第一作者 [外部: 搜尋結果]。搜尋結果沒有明確寫出他在 DELIVER／FINEARTS-HF 的委員會職稱，因此以 [無法取得] 處理。</li>
+<li><strong>團隊構成</strong>：Chatur 與 Vaduganathan 為共同第一作者；Claggett 為統計學者；McMurray、Jhund、Docherty 來自 Glasgow；Lam、Shah、Zannad 為國際 HF 試驗領袖。統計分析由 Chatur、Lu、Cunningham、Solomon 執行 [文內 Author Contributions]。</li>
+<li><strong>團隊過往研究（同主題）</strong>：
+<ul>
+<li>Chatur S 等，DELIVER 的 outpatient worsening 分析，<em>Circulation</em> 2023（加入 ODI 後事件數由 1122 增為 1731，+54%）[外部: AHA Journals]。</li>
+<li>Chatur 等回應該文的讀者來函，<em>Circulation</em> 2024 [外部: AHA Journals]。</li>
+<li>FINEARTS-HF 的 outpatient ODI 分析，<em>JAMA Cardiology</em> 2025。該分析的 ODI 定義<strong>納入 thiazide 起始</strong>，finerenone 對 ODI 的 HR 為 0.89（0.80–0.98），加入 ODI 後首次事件增加 67% [外部: ACC Journal Scan 2025；HCPLive]。完整作者名單在搜尋結果中無法確認。</li>
+<li>Van Spall、Trullàs、McGuire、<strong>Zannad、McMurray</strong>：主張把 ODI 列為 HF 試驗主要終點中的 worsening HF event，<em>NEJM Evidence</em> 2026 [外部: Fonarow editorial 參考文獻 5]。</li>
+<li>結論：這是該領域最核心的團隊，不是跨領域新進者。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：本團隊已用同一批資料庫反覆發表「ODI 很常見、具預後意義、可被藥物降低」的論點（DELIVER 2023、FINEARTS 2025），兩位共同作者也已公開倡議把 ODI 納入主要終點。本篇結論與既有立場<strong>高度一致</strong>，存在 prior-commitment／確認偏差的風險 [推論]。</li>
+<li><strong>利益揭露</strong>：
+<ul>
+<li>[文內] 三個母試驗分別由 Novartis、AstraZeneca、Bayer 資助。sponsor 宣稱未參與本次分析，「<strong>除了 Bayer 審閱了稿件</strong>」。幾乎所有作者都揭露與這三家及其他多家 HF 藥廠有顧問、研究經費或試驗委員會關係。McMurray 是 <em>JAMA Cardiology</em> 副主編（聲明未參與審稿決策）。</li>
+<li>[評估] 「擴大終點、縮短試驗」直接有利於產業開發新藥的效率；三家 sponsor 的藥物在擴大終點下也都呈現顯著效益。PARAGON-HF 的 CVD/HHF 首次事件原本 HR 0.92（0.81–1.03），擴大後變為 0.90（0.82–0.98），由不顯著轉為顯著。這種敘事對 sponsor 有利。資金來源不至於改變數據，但可能影響「該不該採用」的論述重心。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received date</strong>：[文內未報告]；Accepted 2026-11-06；Published online 2026-12-23。接受到上線為 47 天；<strong>審查天數無法計算</strong>。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>Impact Factor</strong>：2025 JIF 15.2 [外部: JAMA Network for-authors 頁面、Wolters Kluwer]；Cardiac &amp; Cardiovascular Systems 類別 Q1（9/237）[外部: manusights，次級來源]。</li>
+<li><strong>Open Access</strong>：PDF 標示「All rights reserved」，經機構訂閱下載，[推論] 為非 OA。</li>
+<li><strong>邀稿或投稿</strong>：文內未揭露。同期有副主編 Fonarow 撰寫的 Editor's Note；作者之一是副主編。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：HF 樞紐試驗慣用的終點是 CV death 或 HHF；FDA 已把需要靜脈利尿劑的 urgent HF visit 納入定義，但這類事件少，不到 HHF 的 15%（Introduction，p.E2）。實務上相當比例的 worsening HF 在門診以口服利尿劑處理。</li>
+<li><strong>知識缺口</strong>：各試驗的 ODI 定義不一；除了 SUMMIT 與 PARADISE-MI，很少試驗系統性收集這類事件。</li>
+<li><strong>Research question</strong>：用統一定義描述三個 HFmrEF/HFpEF 試驗中 ODI 的頻率、預後意義、治療反應，以及擴大終點能帶來多少試驗效率（Introduction 末段）。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：PARAGON-HF（n=4796，LVEF ≥45%）、DELIVER（n=6263，LVEF &gt;40%）、FINEARTS-HF（n=6001，LVEF ≥40%），共 17,060 人。</li>
+<li><strong>I／C</strong>：sacubitril/valsartan vs valsartan；dapagliflozin vs placebo；finerenone vs placebo。預後分析的「暴露」是發生首次 ODI。</li>
+<li><strong>O</strong>：ODI；CVD/HHF；CVD/WHF（HHF 或需靜脈治療的 urgent visit）；擴大複合終點（CVD/WHF/ODI）；ODI 後的全死因死亡與 CV death；NYHA、KCCQ-TSS、NT-proBNP 軌跡；模擬的試驗縮短時間。</li>
+</ul>
+</li>
+<li><strong>ODI 的操作型定義</strong>：依每次訪視的用藥資料判定。原本未使用 loop diuretic 者，新開始 loop；或原本已使用者，劑量增加且持續 ≥30 天。<strong>不論 HF 症狀或臨床情境</strong>。作者自承這不是公認或法規定義（Methods，p.E2）。ODI <strong>未經判定委員會判定</strong>（Limitations，p.E9）。劑量以 furosemide 80 mg 換算（bumetanide 1 mg、torsemide 20 mg 等）。</li>
+<li><strong>統計方法</strong>：
+<ul>
+<li>分布：首次 WHF 事件依互斥類別分類。</li>
+<li>預後：time-updated Cox，病人在事件前後分屬不同風險集。Methods <strong>沒有說明調整哪些共變項</strong>。</li>
+<li>劑量反應：在 ODI 病人中，以 restricted cubic spline 分析劑量增加幅度，模型於加量時點做 landmark，並調整基線劑量。</li>
+<li>軌跡：linear mixed model（隨機截距加 spline）。對照組的時間軸用 mean-centering 對齊。</li>
+<li>治療效果：Cox time-to-first；win ratio 階層依序為 CV death → HHF → urgent visit → ODI。</li>
+<li>試驗縮短：找出擴大終點達到「trial-level primary composite」事件數的日期，與原始最後事件日期相比。</li>
+<li>雙尾 p&lt;0.05，<strong>未做多重比較校正</strong>，使用 Stata 16。</li>
+</ul>
+</li>
+<li><strong>Protocol 查核</strong>：
+<ul>
+<li>PARAGON-HF 原始主要終點為 <strong>CV death 加總 HHF（first and recurrent）</strong>，目標 1847 個事件 [Protocol supp_01 p.127]。</li>
+<li>FINEARTS-HF 主要終點為 <strong>CV death 加總 HF events（first and recurrent）</strong>，目標約 2375 個事件 [Protocol supp_02 p.175]。其事件定義明文規定「<strong>significant augmentation of oral diuretic therapy will NOT be enough</strong>」才能算 urgent HF visit [Protocol supp_02 p.157]。</li>
+<li>DELIVER 主要終點為 time-to-first CVD/WHF；假設 HR 0.80、檢定力 90%，需 844 個事件 [Protocol supp_03 p.17]。</li>
+<li>三份 protocol 都<strong>沒有把本文定義的 ODI 列為事前終點</strong>。本文是事後推導的終點。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<blockquote>
+<p>本文三個試驗各自分析，沒有合併。下表的組別欄改為三個試驗，每格即為該試驗的組間效果量（95% CI）或比例；p 值除 win ratio 外，文內都未報告。</p>
+</blockquote>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">PARAGON-HF</th>
+<th style="text-align:right">DELIVER</th>
+<th style="text-align:right">FINEARTS-HF</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>首次 WHF 事件中 ODI 比例</strong>：以 ODI 為第一個惡化事件的人占比</td>
+<td style="text-align:right"><strong>65.4%</strong>（1400）</td>
+<td style="text-align:right"><strong>45.6%</strong>（789）</td>
+<td style="text-align:right"><strong>47.1%</strong>（958）</td>
+<td style="text-align:right">未報告</td>
+<td>ODI 是最常見的首次事件；PARAGON 高出約 20 個百分點</td>
+</tr>
+<tr>
+<td><strong>ODI 後未再發生 HHF/CV death</strong>：ODI 病人中的比例</td>
+<td style="text-align:right"><strong>73.7%</strong>（1032/1400）</td>
+<td style="text-align:right"><strong>78.7%</strong>（621/789）</td>
+<td style="text-align:right"><strong>74.0%</strong>（709/958）</td>
+<td style="text-align:right">未報告</td>
+<td>約 3/4 是「單獨事件」，但追蹤期有限</td>
+</tr>
+<tr>
+<td>ODI 後全死因死亡（vs 無 WHF）</td>
+<td style="text-align:right"><strong>HR 2.15</strong>（1.80–2.58）</td>
+<td style="text-align:right"><strong>HR 1.66</strong>（1.36–2.02）</td>
+<td style="text-align:right"><strong>HR 2.60</strong>（2.21–3.07）</td>
+<td style="text-align:right">未報告</td>
+<td>風險約增 1.7–2.6 倍；可能未調整共變項</td>
+</tr>
+<tr>
+<td>HHF 後全死因死亡（vs 無 WHF）</td>
+<td style="text-align:right">HR 5.09（4.16–6.22）</td>
+<td style="text-align:right">HR 5.99（5.15–6.98）</td>
+<td style="text-align:right">HR 6.06（5.19–7.08）</td>
+<td style="text-align:right">未報告</td>
+<td>ODI 的預後風險約只有 HHF 的 1/3</td>
+</tr>
+<tr>
+<td>Urgent visit 後全死因死亡</td>
+<td style="text-align:right">HR 3.48（1.64–7.37）</td>
+<td style="text-align:right">HR 1.68（0.95–2.97）</td>
+<td style="text-align:right">HR 3.73（2.53–5.50）</td>
+<td style="text-align:right">未報告</td>
+<td>DELIVER 的 CI 跨越 1；「與 ODI 相近」只在 DELIVER 成立</td>
+</tr>
+<tr>
+<td>ODI 後 CV death（vs 無 WHF）</td>
+<td style="text-align:right"><strong>HR 2.61</strong>（2.07–3.31）</td>
+<td style="text-align:right"><strong>HR 2.23</strong>（1.67–2.94）</td>
+<td style="text-align:right"><strong>HR 2.65</strong>（2.08–3.38）</td>
+<td style="text-align:right">未報告</td>
+<td>方向一致；HHF 後為 7.1–10.3</td>
+</tr>
+<tr>
+<td><strong>治療對 ODI 的效果</strong></td>
+<td style="text-align:right"><strong>HR 0.91</strong>（0.83–0.99）；eTable 4 為 0.90（0.81–0.99）</td>
+<td style="text-align:right"><strong>HR 0.72</strong>（0.64–0.82）</td>
+<td style="text-align:right"><strong>HR 0.86</strong>（0.77–0.96）</td>
+<td style="text-align:right">未報告</td>
+<td>三類藥都降低 ODI；PARAGON 正文與 eTable 數字不一致</td>
+</tr>
+<tr>
+<td>CVD/HHF（首次事件）</td>
+<td style="text-align:right">HR 0.92（0.81–1.03），1083 件</td>
+<td style="text-align:right">HR 0.80（0.71–0.91），1052 件</td>
+<td style="text-align:right">HR 0.89（0.79–0.99），1263 件</td>
+<td style="text-align:right">未報告</td>
+<td>PARAGON 的 CI 跨越 1</td>
+</tr>
+<tr>
+<td>CVD/WHF（加 urgent visit）</td>
+<td style="text-align:right">HR 0.90（0.80–1.01），1127 件</td>
+<td style="text-align:right">HR 0.82（0.73–0.92），1122 件</td>
+<td style="text-align:right">HR 0.84（0.76–0.94），1343 件</td>
+<td style="text-align:right">未報告</td>
+<td>加入 urgent visit 只增加 4–7% 事件</td>
+</tr>
+<tr>
+<td><strong>擴大複合終點</strong>（加 ODI）</td>
+<td style="text-align:right"><strong>HR 0.90</strong>（0.82–0.98），2149 件</td>
+<td style="text-align:right"><strong>HR 0.76</strong>（0.69–0.84），1731 件</td>
+<td style="text-align:right"><strong>HR 0.85</strong>（0.78–0.93），2034 件</td>
+<td style="text-align:right">未報告</td>
+<td>事件數 +91% / +54% / +51%；PARAGON 由不顯著轉為顯著</td>
+</tr>
+<tr>
+<td><strong>Win ratio</strong>（擴大階層）</td>
+<td style="text-align:right">1.10（1.01–1.22）</td>
+<td style="text-align:right">1.30（1.18–1.44）</td>
+<td style="text-align:right">1.17（1.06–1.29）</td>
+<td style="text-align:right">0.03 / &lt;0.001 / 0.001</td>
+<td>方向一致；PARAGON 的 CVD/WHF 版本為 1.11（0.98–1.27）</td>
+</tr>
+<tr>
+<td><strong>估計試驗縮短時間</strong></td>
+<td style="text-align:right"><strong>25 個月</strong></td>
+<td style="text-align:right"><strong>15 個月</strong></td>
+<td style="text-align:right"><strong>17 個月</strong></td>
+<td style="text-align:right">—</td>
+<td>模擬結果；以 time-to-first 為錨點</td>
+</tr>
+<tr>
+<td>截斷試驗中保留的 CV death 數與 HR</td>
+<td style="text-align:right">120（29%）；HR 0.79（0.55–1.14）</td>
+<td style="text-align:right">215（44%）；HR 0.99（0.76–1.30）</td>
+<td style="text-align:right">243（48%）；HR 0.87（0.68–1.13）</td>
+<td style="text-align:right">未報告</td>
+<td>死亡資訊大幅流失；DELIVER 點估計移到 1</td>
+</tr>
+<tr>
+<td>截斷試驗中保留的 HHF 數與 HR</td>
+<td style="text-align:right">353（42%）；HR 0.80（0.65–0.99）</td>
+<td style="text-align:right">449（60%）；HR 0.65（0.54–0.79）</td>
+<td style="text-align:right">573（59%）；HR 0.84（0.72–1.00）</td>
+<td style="text-align:right">未報告</td>
+<td>HHF 效果仍可見，但精確度下降</td>
+</tr>
+<tr>
+<td>截斷試驗的 CVD/HHF</td>
+<td style="text-align:right">435 件；HR 0.83（0.69–1.00）</td>
+<td style="text-align:right">595 件；HR 0.77（0.65–0.90）</td>
+<td style="text-align:right">728 件；HR 0.86（0.75–1.00）</td>
+<td style="text-align:right">未報告</td>
+<td>兩個試驗的 CI 上限剛好是 1.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>[Supplement eTable 2、3、4；Figure 1–5]</p>
+<ul>
+<li><strong>劑量反應（eFigure 4，圖片判讀）</strong>：大多數加量集中在 20–40 mg furosemide 等效劑量（直方圖）。spline 在約 60–80 mg 後趨於平台。不過 <strong>PARAGON-HF 的 95% CI 下緣在整個劑量範圍都落在 HR=1 以下</strong>，FINEARTS-HF 的下緣也大致貼近或低於 1，<strong>只有 DELIVER 的 CI 明確高於 1</strong>。正文說「up to ~80 mg incremental risk across trials」，與圖不符。圖中也沒有標示 HR 的參照劑量；spline 最左端已高於 1，參照點不明。</li>
+<li><strong>臨床軌跡（eFigure 5A PARAGON-HF，圖片判讀）</strong>：
+<ul>
+<li>ODI 組在事件前 18 個月 NYHA 就已較高（約 2.1 vs 2.04），KCCQ-TSS 也已較低（約 75 vs 80），代表 ODI 病人本來就較病重。</li>
+<li>事件前 6 個月 KCCQ-TSS 由約 75 降到約 64，組內下降約 10 分以上；正文寫 PARAGON「約 5 分」，<strong>圖目測與正文不完全吻合</strong>，作者也沒定義是組內變化還是相對差。</li>
+<li>事件後 KCCQ 回升到約 68，NYHA 由 2.34 降到約 2.21，<strong>都沒有回到事件前水準</strong>，而且事件後的面板沒有對照組。「recovery」只能算部分恢復。</li>
+<li>[限制：提供的圖頁只有 eFigure 5A（PARAGON-HF），DELIVER 與 FINEARTS-HF 的 eFigure 5B/5C 圖像內容未保留，無法查核 NT-proBNP「上升約 20–25%」與 DELIVER「約 10 分」的說法]</li>
+</ul>
+</li>
+<li><strong>數字不一致處</strong>：
+<ul>
+<li>Discussion 寫 PARAGON ODI 占比 <strong>67.4%</strong>，Results 與 Figure 1 為 <strong>65.4%</strong>。</li>
+<li>截斷後 FINEARTS 的 HHF 與 ODI 正文寫「26% vs 26%」相對風險降低，eTable 4 為 HR 0.84 與 0.84，即 <strong>16%</strong>。</li>
+<li>eTable 3 中 FINEARTS 的 CV death wins 一處為 58,252、兩處為 57,252。我依各階層加總重算 win ratio，58,252 才能重現 1.20 與 1.16，57,252 應為誤植 [自行計算]。</li>
+<li>Abstract 把 finerenone 寫成「mineralocorticoid receptor <strong>agonist</strong>」，應為 antagonist。</li>
+<li>Editorial 引述的總人數為 16,820，本文為 17,060。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：ODI 常見、具預後意義、事件前有生物標記與症狀惡化、可被三類藥物降低。納入終點可縮短試驗，但會減少 CV death 與 HHF 的貢獻。</li>
+<li><strong>與現有文獻</strong>：與團隊先前的 DELIVER、FINEARTS 分析一致，也引用 SUMMIT 把 ODI 事前納入主要終點的經驗。</li>
+<li><strong>作者列出的限制</strong> [文內]：ODI 未判定；不要求症狀或徵象；未納入 thiazide 等非 loop 利尿劑；ODI 頻率可能受訪視頻率影響。</li>
+<li><strong>[評估]</strong> 作者對「量測偏差」的限制寫得相對誠實，但有三點避重就輕：
+<ol>
+<li><strong>沒有討論藥物本身的利尿或省利尿劑效應</strong>（diuretic-sparing）會直接降低 ODI，使治療效果被誤讀為疾病修飾。SGLT2i 與 MRA 都有促尿鈉排泄作用。</li>
+<li><strong>沒有提到預後 HR 是否調整共變項</strong>。</li>
+<li>試驗縮短模擬的錨點是 time-to-first，<strong>但 PARAGON-HF 與 FINEARTS-HF 的原始主要終點是 total events</strong>（protocol 查核），所以「每個試驗縮短 15–25 個月」並不是相對於原本實際的 event-driven 設計。</li>
+</ol>
+<ul>
+<li>結論段寫「should be considered in future HF clinical trials」，措辭還算節制；Key Points 寫「could shorten trial duration by 1 to 2 years」則是把模擬結果過度確定化。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p><strong>Fonarow GC. Outpatient Oral Diuretic Intensification—Toward Capturing the Full Spectrum of Worsening Heart Failure. <em>JAMA Cardiol</em>. 2026（Editor's Note）. doi:10.1001/jamacardio.2026.5881</strong> [外部: JAMA Cardiology editorial 全文]</p>
+<ul>
+<li><strong>肯定</strong>：認為本文是「迄今最完整」的 ODI 評估，令人信服地說明 ODI 是有臨床意義的事件。他也指出領域正在往這個方向走：已有標準化定義的提案（NEJM Evid 2026）、FDA 承認部分門診事件可納入主要複合終點、SUMMIT 已事前納入 ODI，且排除只以 ODI 處理的事件後效果仍存在。</li>
+<li><strong>質疑與方法學批評</strong>：
+<ol>
+<li><strong>ODI 的預後不等同於 HHF</strong>：死亡 HR 1.66–2.60，HHF 為 5.09–6.06。</li>
+<li>縮短後的試驗只保留 29–48% 的 CV death 與 42–60% 的 HHF，精確度下降；長期療效與安全性的曝露也減少。</li>
+<li>ODI 是臨床醫師的決定，比 HHF 更容易受 <strong>detection bias 與 functional unblinding</strong> 影響。</li>
+<li>具內在利尿作用的藥物可能<strong>透過省利尿劑而非疾病修飾</strong>降低 ODI。</li>
+<li>ODI 隨訪視頻率、醫療體系結構與可近性而變。</li>
+<li>付費方會先看 HHF 與死亡的效益。</li>
+</ol>
+</li>
+<li><strong>建議</strong>：
+<ul>
+<li>ODI 事件應要求有記錄的症狀惡化、客觀充血證據、事前指定的劑量增幅與持續時間。</li>
+<li>ODI 應放在階層分析的最低層。</li>
+<li>試驗仍應以足夠的 CV death／HHF 事件數做 power 估算，並事前指定排除 ODI 的分析。</li>
+<li>ODI 是「硬終點的補充，而非替代」。</li>
+</ul>
+</li>
+<li>Editorial 作者也是 <em>JAMA Cardiology</em> 副主編，並揭露與 AstraZeneca、Bayer、Novartis 等公司有財務關係 [外部: editorial 全文]。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：在 HFmrEF/HFpEF 門診，病人需要加 loop 劑量或開始使用 loop，就是一個<strong>預後警訊</strong>（死亡風險約 2 倍）。此時應重新評估充血狀態，並檢討 GDMT 是否已最佳化，包括 SGLT2i 與 finerenone。這個用法只依賴「ODI 是預後標記」，證據相對穩固。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>不要把「藥物降低 ODI」解讀為「藥物降低死亡」。三個試驗的 CV death HR 為 0.95、0.88、0.93，CI 全都跨越 1 [eTable 4]。</li>
+<li>HFrEF、非試驗族群、訪視頻率低的真實世界場景，不能直接外推。</li>
+<li>試驗設計方面，不應以 ODI 主導的擴大終點<strong>取代</strong> CVD/HHF 的 power 估算。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>：
+<ol>
+<li>門診加利尿劑時，在病歷記錄觸發原因（症狀、體重、NT-proBNP），以區分 HF 惡化與其他用途，例如高血鉀或非 HF 水腫。</li>
+<li>ODI 後 1–3 個月安排密集追蹤。本文顯示事件後 KCCQ 與 NYHA 只部分恢復，約 1/4 的病人後續發生 HHF 或 CV death。</li>
+<li>解讀未來以擴大終點為主的 HF 試驗時，一定要看各組成的拆解 HR 與事件數，尤其是 CV death 和 HHF 的 CI。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li><strong>中</strong>：「ODI 是預後標記」與「這三類藥物降低 ODI」。後者屬隨機比較，但終點是事後推導、未經判定的。</li>
+<li><strong>弱</strong>：「ODI 適合作為主要終點組成並能縮短試驗」。這個結論來自單一團隊、事後模擬，而且錨點與原始設計不符。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數／power</strong>：本文為次級分析，沒有自己的 power 計算。原試驗的設計假設：DELIVER 為 HR 0.80，需 844 個首次事件 [Protocol supp_03 p.17]；PARAGON-HF 需 1847 個 total events [Protocol supp_01 p.127]；FINEARTS-HF 約 2375 個 total events [Protocol supp_02 p.175]。</li>
+<li><strong>隨機化與致盲</strong>：繼承自原試驗，均為雙盲。<strong>雙盲保護了組間比較不受 ODI 的 detection bias 影響</strong>，這是本文治療效果部分最大的強項。但仍可能有 functional unblinding，例如 SGLT2i 造成糖尿與體液變化、sac/val 降血壓，進而影響醫師是否加利尿劑。</li>
+<li><strong>分析族群</strong>：Methods 寫「All patients with information on diuretic use were included」，但三個試驗的 N 與完整 FAS 相同。<strong>沒有報告因缺少利尿劑資料而被排除的人數</strong>；劑量分析排除「無可靠劑量資訊」者，人數同樣未報告。</li>
+<li><strong>CONSORT 人數查核</strong>（eFigure 1–3，圖片判讀）：
+<ul>
+<li>PARAGON-HF：隨機分派 4822 人，排除 26 人（因 GCP 違規關閉的試驗點），分析 4796 = 2407 + 2389 ✓。</li>
+<li>DELIVER：6263 = 3131 + 3132 ✓。</li>
+<li>FINEARTS-HF：隨機分派 6016 人，排除 15 人（無效隨機化或 GCP 違規），分析 6001 = 3003 + 2998 ✓。</li>
+<li>三個試驗的失訪極少（生命狀態不明 2–9 人），流程圖人數與正文一致。</li>
+</ul>
+</li>
+<li><strong>多重比較</strong>：3 個試驗 × 多個終點 × 預後、軌跡、劑量、win ratio、截斷分析，全部未校正。</li>
+<li><strong>比例風險假設</strong>：未報告 PH 檢定。Figure 3C 的 PARAGON 擴大終點曲線在前約 1 個月就分離，之後絕對差距大致平行，可能違反 PH（見 B3）。</li>
+<li><strong>Time-updated Cox 的調整</strong>：Methods 只描述風險集的切換，<strong>沒有說明調整哪些共變項</strong>；[推論] 預後 HR 可能是未調整或僅最小調整。</li>
+<li><strong>劑量 spline</strong>：參照值未定義，CI 寬，事件數未報告。</li>
+<li><strong>軌跡模型</strong>：對照組沒有「事件時點」，作者用 mean-centering 對齊時間，屬於人為建構的時間軸。對照組只納入「沒有事件且存活、未住院」者，<strong>以結果條件化選取</strong>（conditioning on the future）。</li>
+<li><strong>Win ratio</strong>：沒有說明配對方式。PARAGON 的總配對數約 1,475,647（ties 加首層勝負，自行計算），遠小於 2407×2389≈5.75 百萬，[推論] 可能採分層配對，但 Methods 未交代 [Supplement eTable 3]。</li>
+</ul>
+<p><strong>混淆控制方法</strong>（針對預後分析）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>本文是否使用</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多變量迴歸</td>
+<td><strong>未說明</strong></td>
+<td>若未調整，HR 2.15–2.60 混雜了 ODI 病人基線較病重的效應（eFigure 5A 顯示 18 個月前就有差異）</td>
+</tr>
+<tr>
+<td>Propensity score</td>
+<td>否</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Instrumental variable</td>
+<td>否</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>注意：本文的預後問題本質上是<strong>預後標記（prognostic marker）</strong>，不是因果效應。「ODI 是否導致死亡」在臨床上不是重點，因此殘餘混淆對「ODI 是高風險訊號」這個結論的威脅不大。但它削弱了「ODI 與 urgent visit 預後相近」這類<strong>跨事件類型比較</strong>，因為不同事件類型的病人背景不同。</p>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>問題：終點建構先於驗證，屬事後定義</strong>。文內證據：三份 protocol 都沒有這個 ODI 定義；FINEARTS 的 protocol 甚至明定口服加量不算 urgent visit [Protocol supp_02 p.157]。同團隊 2025 年的 FINEARTS 分析用了<strong>不同定義</strong>（含 thiazide 起始），得到 HR 0.89 與事件 +67%；本文改為 loop-only 後，得到 HR 0.86 與 +51% [外部: ACC Journal Scan]。<strong>風險方向</strong>：定義的自由度會影響效果量與事件增加幅度，屬於 researcher degrees of freedom。<strong>需要什麼才放心</strong>：在新試驗中事前指定定義，並做外部獨立驗證。</li>
+<li><strong>最可能成立的機轉</strong>：
+<ol>
+<li>ODI 反映亞臨床充血惡化，事件前 KCCQ 下降、NYHA 上升（eFigure 5A）支持這一點。</li>
+<li>有效藥物減緩疾病進展，因而降低 ODI。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>：
+<ol>
+<li>從「藥物降低 ODI 的幅度與降低 HHF 相當」跳到「ODI 是有效的終點組成」。<strong>降低 ODI 可能是藥理性的省利尿劑效應</strong>：dapagliflozin 對 ODI 的 HR 0.72，比對 HHF 的 0.77 更強 [eTable 4]，與 SGLT2i 的促尿鈉排泄作用相符 [推論]。</li>
+<li>從「事件前症狀惡化」跳到「所有 ODI 都是 HF 惡化」。軌跡是群體平均，無法排除相當比例的 ODI 是為了其他目的，例如高血鉀、CCB 引起的水腫、腎功能波動。</li>
+<li>從「點估計大致不變」跳到「截斷後仍可辨識組成效果」。截斷後 DELIVER 的 CV death HR 由 0.88 變成 0.99 [eTable 4]。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li>三個試驗都是高度篩選的 HFmrEF/HFpEF 族群：平均 72–73 歲、約 50% 女性；需要 NP 升高、結構性心臟病、使用利尿劑（eTable 1）。</li>
+<li><strong>時代與背景治療差異</strong>：PARAGON 收案期間為 2014–2016，SGLT2i 使用率只有 0.6%；FINEARTS 收案期間為 2020–2023，SGLT2i 使用率 14%。ODI 比例的跨試驗差異（65% vs 46%）無法區分是 EF 門檻、背景治療、訪視頻率還是時代造成的。作者也承認這一點（Discussion，p.E9）。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群</strong>：不適用。</li>
+<li><strong>HFmrEF/HFpEF 門診病人</strong>：「ODI 是預後警訊」可外推。但真實世界的回診頻率較低，且常有遠距或電話調藥，ODI 的捕捉率與意義可能不同。</li>
+<li><strong>特殊族群</strong>：
+<ul>
+<li>HFrEF：本文未涵蓋，不可外推。</li>
+<li>高齡或 CKD：利尿劑加量常因腎功能或高血鉀調整，ODI 的特異性可能更差。</li>
+<li>不同地區：國際試驗的利尿劑使用習慣差異大，種族與族群<strong>未做分析</strong>（Methods，p.E2）。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p>最可能造成偏差的設計點（三點）：</p>
+<ol>
+<li><strong>藥物機轉污染終點（mechanism contamination）</strong>，方向是<strong>誇大</strong>治療效果（若把 ODI 當作疾病進展的指標）。SGLT2i、MRA、ARNI 都有促尿鈉排泄或降壓作用；sac/val 的低血壓也可能讓醫師不願加利尿劑。Figure 3C（PARAGON 擴大終點，圖片判讀）中，兩條曲線<strong>在隨機分派後約 1 個月內就分離</strong>，之後維持約 3 個百分點的平行差距；CVD/HHF 曲線（Figure 3A）則是逐漸分離。早期即分離、之後平行，較符合藥效學上的立即省利尿劑效應，而非逐漸累積的疾病修飾 [推論]。反方向的力量是 finerenone 造成的高血鉀，可能促使醫師增加 loop 劑量以排鉀，使 finerenone 組 ODI 增加，<strong>低估</strong>效果 [推論]。</li>
+<li><strong>以訪視為基礎的區間確認（interval-censored ascertainment）</strong>，方向是組內<strong>非差異性</strong>（隨機化後趨向無效值），但跨試驗比較會受影響。Figure 3C 與 5C 的擴大終點 KM 曲線可見<strong>階梯狀跳升</strong>。PARAGON 約在 0.08、0.33、1.0、1.5 年（對應第 1、4、12、18 個月訪視）；FINEARTS 在 t≈0 附近兩組就幾乎垂直跳到約 3.5%，之後在約 0.25、0.5、0.75 年也有階梯。這證實 ODI 的時間是「被訪視日程決定」，而不是事件真正發生的時間。FINEARTS 起點附近的垂直跳升，代表隨機分派後第一次訪視的劑量調整（可能與試驗流程或停用舊藥有關）就被計為事件 [推論]，這些事件的 HF 意義存疑。</li>
+<li><strong>試驗縮短模擬的錨點錯置與資料重用</strong>，方向是<strong>誇大</strong>效率增益。錨點是 time-to-first 的 CVD/HHF（PARAGON 1083）或 CVD/WHF（DELIVER 1122、FINEARTS 1343）；截斷後擴大終點的事件數為 1054、1105、1344，與錨點吻合 [eTable 4]。但 PARAGON 與 FINEARTS 原本是以 <strong>total events</strong> 為主要終點的 event-driven 試驗 [Protocol supp_01 p.127；supp_02 p.175]，recurrent events 本來就已提升效率，所以「縮短 25 個月」並不是相對於原試驗的真實設計。此外，截斷試驗的 HR 來自同一批資料的子集，不是獨立驗證。PARAGON 截斷後 CVD/WHF 的 HR（0.81）反而比原始（0.90）<strong>更有利</strong>，顯示短期估計的變異大。</li>
+</ol>
+<p><strong>對照組適當性</strong>：PARAGON 用 valsartan（active comparator），DELIVER 與 FINEARTS 用 placebo 加 SoC，對各自的研究問題都合理。但這也代表三個試驗的「治療對 ODI 的效果」不能互相比大小。</p>
+<p><strong>預後分析的比較組</strong>：比較對象是「沒有 WHF 事件」的 person-time。PARAGON 的軌跡對照組定義為「無 HHF」，與另外兩個試驗的「無 WHF」不同（Methods，p.E3），定義不一致。</p>
+<p><strong>Crossover／後續治療</strong>：不適用。</p>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>測量信度</strong>：ODI 依賴研究訪視時的 con-med 記錄，沒有判定，也不要求症狀。劑量「持續 ≥30 天」需要下一次訪視確認，訪視間隔 1–6 個月不等，持續時間的判定精度有限。</li>
+<li><strong>終點層級</strong>：ODI 是<strong>軟終點</strong>，而且是<strong>醫師行為終點</strong>，不是病人事件。它對死亡的預後強度約為 HHF 的 1/3–1/4（Figure 2）。</li>
+<li><strong>就算結果是真的，實務上的用處</strong>：
+<ul>
+<li>擴大終點的絕對效益，大約有一半以上由 ODI 貢獻。以 DELIVER 為例，Figure 4 目測 3 年時 CVD/HHF 差距約 3%（0.225 vs 0.195），擴大終點差距約 6.5%（0.355 vs 0.29）。也就是說，「多出來的效益」主要是少加幾次利尿劑。</li>
+<li>對病人而言，少一次門診加量的價值遠低於少一次住院。對試驗而言，效率提升的代價是 CV death 的資訊量減半：截斷後三個試驗的 CV death CI 全部跨越 1，DELIVER 為 0.99（0.76–1.30）[eTable 4]。</li>
+</ul>
+</li>
+<li><strong>圖表呈現</strong>：Figure 2 的 forest plot 採用對數軸 0.5–20，呈現恰當。eFigure 5A 的 NYHA 縱軸從 2.0 起、範圍只到 2.6，在視覺上<strong>放大</strong>了約 0.2 個 class 的變化，而 0.2 個 NYHA class 的臨床意義有限。KCCQ 縱軸 50–80 尚可。KM 圖的縱軸都從 0 開始。</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li><strong>Step 1：MCID</strong>。文內沒有指定。[推算] 以 DELIVER 的設計假設 <strong>HR 0.80</strong> 作為 δ（benefit）[Protocol supp_03 p.17]；PARAGON 的設計目標約為 22% 相對風險降低，接近此值。ODI 本身沒有公認的 MCID，此 δ 只是借用試驗設計的效應門檻。</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD（圖目測）</th>
+<th>MCID（δ）</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PARAGON 擴大終點</td>
+<td>sac/val</td>
+<td>valsartan</td>
+<td>HR 0.90</td>
+<td>0.82–0.98</td>
+<td>約 3%（4 年）</td>
+<td>0.80 [推算]</td>
+<td>顯著，但 CI 完全落在 null 與 δ 之間，效應<strong>小於設計目標</strong></td>
+<td>加入 ODI 只是讓 CI 變窄，點估計沒有變好</td>
+</tr>
+<tr>
+<td>PARAGON 對 ODI</td>
+<td>sac/val</td>
+<td>valsartan</td>
+<td>HR 0.91 / 0.90</td>
+<td>0.83–0.99 / 0.81–0.99</td>
+<td>未報告</td>
+<td>0.80</td>
+<td>同上</td>
+<td>效應小，正文與 eTable 數字不一</td>
+</tr>
+<tr>
+<td>PARAGON CVD/HHF</td>
+<td>sac/val</td>
+<td>valsartan</td>
+<td>HR 0.92</td>
+<td>0.81–1.03</td>
+<td>約 2%（4 年）</td>
+<td>0.80</td>
+<td><strong>NEGATIVE</strong>：CI 跨越 null，但排除 δ</td>
+<td>沒有達到設計目標等級的利益；不等於沒有效</td>
+</tr>
+<tr>
+<td>DELIVER 擴大終點</td>
+<td>dapa</td>
+<td>placebo</td>
+<td>HR 0.76</td>
+<td>0.69–0.84</td>
+<td>約 6.5%（3 年）</td>
+<td>0.80</td>
+<td><strong>IMPRECISE（+）</strong>：顯著，CI 跨越 δ</td>
+<td>點估計超過 δ，但約一半的絕對差來自 ODI</td>
+</tr>
+<tr>
+<td>DELIVER 對 ODI</td>
+<td>dapa</td>
+<td>placebo</td>
+<td>HR 0.72</td>
+<td>0.64–0.82</td>
+<td>未報告</td>
+<td>0.80</td>
+<td>IMPRECISE（+）</td>
+<td>可能混有省利尿劑的藥效</td>
+</tr>
+<tr>
+<td>DELIVER CVD/HHF</td>
+<td>dapa</td>
+<td>placebo</td>
+<td>HR 0.80</td>
+<td>0.71–0.91</td>
+<td>約 3%（3 年）</td>
+<td>0.80</td>
+<td>IMPRECISE（+）</td>
+<td>原試驗結論穩固</td>
+</tr>
+<tr>
+<td>FINEARTS 擴大終點</td>
+<td>finerenone</td>
+<td>placebo</td>
+<td>HR 0.85</td>
+<td>0.78–0.93</td>
+<td>約 4.5%（3 年）</td>
+<td>0.80</td>
+<td>IMPRECISE（+）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>FINEARTS 對 ODI</td>
+<td>finerenone</td>
+<td>placebo</td>
+<td>HR 0.86</td>
+<td>0.77–0.96</td>
+<td>未報告</td>
+<td>0.80</td>
+<td>IMPRECISE（+）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>FINEARTS CVD/HHF</td>
+<td>finerenone</td>
+<td>placebo</td>
+<td>HR 0.89</td>
+<td>0.79–0.99</td>
+<td>約 2%（3 年）</td>
+<td>0.80</td>
+<td>IMPRECISE（+）（CI 下緣 0.79 剛好跨越 δ）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>截斷後 CV death（三個試驗）</td>
+<td>—</td>
+<td>—</td>
+<td>HR 0.79 / 0.99 / 0.87</td>
+<td>全部跨越 1</td>
+<td>—</td>
+<td>0.80</td>
+<td><strong>INCONCLUSIVE</strong>：CI 同時含 null 與 δ</td>
+<td>縮短試驗後，對死亡完全無法下結論</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>ARD 說明</strong>：ARD 是由 Figure 3–5 的 KM 曲線目測，文內沒有報告；組別事件數也未分組報告。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>截斷試驗本質上是「事件較少的子試驗」。PARAGON 截斷後 CVD/WHF 的 HR 為 0.81（0.67–0.98），比完整試驗的 0.90（0.80–1.01）更有利；CV death 由 0.95 變成 0.79。這正是小樣本估計值被隨機高估的典型表現。若未來試驗以這類截斷估計來設定效應假設，會<strong>低估所需事件數</strong>。</li>
+<li>ODI 在 PARAGON 的效應（0.90）明顯小於 DELIVER（0.72）。若以 DELIVER 的 ODI 效應去規劃其他藥物的擴大終點試驗，也有類似風險。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>主要比較都不是邊緣性 p 值；PARAGON CVD/HHF 的 Neutral vs Negative 問題已屬原試驗範疇，本次不執行。</p>
+<h4>C4. 報告完整性與其他統計紅旗</h4>
+<ul>
+<li><strong>KM 圖判讀（Figure 3–5）</strong>：
+<ul>
+<li>Numbers at risk 在 PARAGON 第 4 年只剩 108/112（擴大終點為 76/74），曲線尾端不可靠。DELIVER 在 3.5 年降到 0。FINEARTS 第 3 年仍有約 700 人，相對穩定。</li>
+<li>擴大終點的 at-risk 人數下降較快（PARAGON 第 2 年 1435 vs CVD/HHF 1922），符合事件較多的預期。</li>
+<li>沒有 censoring 原因的資訊。</li>
+</ul>
+</li>
+</ul>
+<p><strong>統計面紅旗</strong>：</p>
+<ol>
+<li>預後 HR 沒有說明調整哪些共變項。</li>
+<li>多重比較完全未校正，主張卻以「all therapeutic classes significantly reduced」呈現。</li>
+<li>劑量反應的結論與 eFigure 4 不符：兩個試驗的 CI 包含 1。</li>
+<li>正文、Discussion 與 eTable 之間有至少 4 處數字不一致：65.4% vs 67.4%；PARAGON 對 ODI 的 HR 0.91 vs 0.90；FINEARTS 截斷後 26% vs 16%；eTable 3 的 58,252 vs 57,252。</li>
+<li>試驗縮短模擬的錨點（time-to-first）與 PARAGON、FINEARTS 原設計（total events）不符，而且沒有說明「最後事件日期」法的不確定性（沒有 CI 或 bootstrap）。</li>
+<li>Win ratio 的配對方式未說明，總配對數與 N1×N2 不符。</li>
+<li>軌跡分析的對照組以「未來無事件」選取，屬 immortal-time 或 future-conditioning 類型的偏差，會誇大兩組差異。</li>
+<li>因缺少利尿劑資料而被排除的人數未報告。</li>
+<li>每組的事件數與發生率（per 100 patient-years）沒有呈現在正文。</li>
+</ol>
+<h4>Win ratio 的額外洞察 [自行計算，Supplement eTable 3]</h4>
+<p>在 PARAGON-HF，ODI 這一層決定了約 <strong>43%</strong> 的已分勝負配對（397,100/929,292）；DELIVER 約 34%，FINEARTS 約 31%。PARAGON 擴大階層的 win ratio 為 1.10（1.01–1.22），CVD/WHF 階層為 1.11（0.98–1.27），<strong>點估計並沒有改善</strong>，只是因為 ties 減少使 CI 變窄而跨過顯著門檻。FINEARTS 加入 ODI 後，win ratio 由 1.20 <strong>略降</strong>為 1.17。所謂「win ratio 結果一致」，實際上是 ODI 層增加了統計精確度，而不是讓效益更強。</p>
+<h3>D. 次組分析評估</h3>
+<p>本文沒有正式的次組分析。唯一類似次組的推論，是作者用 EF 門檻、背景治療、追蹤長度與訪視頻率來解釋跨試驗差異（PARAGON 65.4% vs 46–47%）：</p>
+<ol>
+<li>Interaction p 值：無。</li>
+<li>外部一致性：無資料。</li>
+<li>事前指定：否。</li>
+<li>生物機轉：EF 與訪視頻率都說得通，但無法互相區分。</li>
+<li>這是 <strong>between-study</strong> 比較，不是 within-study。</li>
+</ol>
+<p><strong>可信度：推測性</strong>。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：事後推導、未判定、不要求症狀的終點；定義與同團隊 2025 年的版本不同（thiazide 去留）。</li>
+<li><strong>設計</strong>：藥物本身的利尿或降壓作用可能直接降低 ODI，這是終點的建構效度問題。</li>
+<li><strong>設計</strong>：ODI 時間受訪視日程決定；KM 曲線呈階梯狀，FINEARTS 起點出現垂直跳升。</li>
+<li><strong>統計</strong>：模擬錨點與原試驗的 total-events 設計不符，「縮短 15–25 個月」被高估且沒有不確定度。</li>
+<li><strong>統計</strong>：劑量反應的敘述與 eFigure 4 的 CI 不符；至少 4 處數字不一致。</li>
+<li><strong>敘事</strong>：「point estimates remained largely unchanged」與截斷後 DELIVER 的 CV death 由 0.88 變成 0.99 矛盾。</li>
+<li><strong>敘事</strong>：事件後「recovery」實際上只是部分恢復，事件後面板也沒有對照組。</li>
+<li><strong>COI</strong>：所有作者都與三家 sponsor 有財務關係；Bayer 審閱過稿件；共同作者已公開倡議 ODI 終點；作者與 editorial 撰寫者都是該刊編輯。</li>
+<li><strong>外推</strong>：只涵蓋 HFmrEF/HFpEF；未分析種族；不同試驗時代的背景治療差異大。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>ODI 的降低是藥理性的省利尿劑效應，而非疾病修飾</strong>。
+<ul>
+<li>支持：dapagliflozin 對 ODI（0.72）比對 HHF（0.77）更強；PARAGON 擴大終點的 KM 曲線在約 1 個月內就分離，之後平行；三類藥物都有促尿鈉排泄作用。</li>
+<li>反對：FINEARTS 中 ODI 與 HHF 的效應相同（0.86 vs 0.86）；事件前有 KCCQ 惡化（eFigure 5A）。</li>
+</ul>
+</li>
+<li><strong>ODI 的預後意義主要反映病人本來較病重，而非事件本身代表的惡化</strong>。
+<ul>
+<li>支持：eFigure 5A 顯示 ODI 組在事件前 18 個月 KCCQ 就低約 5 分、NYHA 也較高；預後 HR 沒有說明調整。</li>
+<li>反對：事件前 6 個月有明顯的加速惡化，不只是平行偏移。</li>
+</ul>
+</li>
+<li><strong>跨試驗的 ODI 比例差異（65% vs 46%）是訪視頻率與定義實作差異的產物，而非疾病型態差異</strong>。
+<ul>
+<li>支持：KM 階梯與訪視日程吻合；PARAGON 的追蹤最長（35 個月）。</li>
+<li>反對：作者指出三個試驗的方向一致。不過「方向一致」並不能排除量級是人為造成的。</li>
+</ul>
+</li>
+<li><strong>部分 ODI 與 HF 無關</strong>（例如高血鉀處置、CCB 水腫、腎功能波動）。
+<ul>
+<li>支持：定義明文「不論症狀或情境」；FINEARTS 起點附近有大量早期事件。</li>
+<li>反對：群體層級的 NT-proBNP 與 KCCQ 惡化。但群體平均無法排除相當比例的個案屬於非 HF 用途。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>中</strong>。拆開來看，「ODI 是預後標記，且這三類藥物都降低它」屬中等可信；「ODI 應納入主要複合終點並可縮短試驗 1–2 年」屬低可信。</li>
+<li><strong>可採用的條件</strong>：
+<ul>
+<li>臨床上把門診利尿劑加量視為高風險訊號，觸發 GDMT 檢討與密集追蹤。</li>
+<li>試驗設計上把 ODI 當作<strong>事前指定、要求症狀加客觀充血證據、放在階層分析最低層</strong>的補充組成；試驗 power 仍以 CV death／HHF 為準，並事前指定排除 ODI 的敏感度分析。</li>
+</ul>
+</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>以 ODI 主導的擴大終點作為 HFpEF 新藥的唯一或主要療效證據。</li>
+<li>把「降低 ODI」等同於「降低死亡或住院」。</li>
+<li>用本文的縮短月數規劃以 total events 為主要終點的試驗。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的三項改進</strong>：
+<ol>
+<li>在新的 RCT 中<strong>事前指定</strong>並<strong>判定</strong> ODI，要求症狀、體徵或 NP 佐證；同時報告排除 ODI 後的效果，參考 SUMMIT 的做法。</li>
+<li>釐清省利尿劑效應與疾病修飾：例如比較同一藥物對 ODI 與對 NP、KCCQ、HHF 的效應時間型態，或用 landmark 分析排除隨機分派後早期的 ODI。</li>
+<li>以獨立團隊、非本團隊主導的試驗（包括陰性試驗與 HFrEF）做外部驗證；縮短試驗的模擬以原始的 total-events 設計為錨點，並用 bootstrap 給出不確定度。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：門診加利尿劑是預後不佳的訊號，三類藥物都能降低它；但把它納入主要終點主要換來的是較快的試驗，不是更確定的病人效益。</li>
+</ul>
+<hr />
+<h3>APPENDIX：因果推論框架（只用於預後分析）</h3>
+<ul>
+<li><strong>Target trial 思維</strong>：「ODI 是否導致死亡」無法、也不需要以 target trial 回答，因為 ODI 不是可介入的暴露。本文真正需要驗證的是<strong>ODI 能否作為替代終點（surrogate）</strong>，也就是治療降低 ODI 是否能預測治療降低死亡或住院。這需要 trial-level 的 surrogacy 分析，涵蓋多個試驗與多種效果量。只有 3 個試驗，而且三個試驗的 CV death 效果都不顯著（0.95、0.88、0.93），<strong>完全無法支持 ODI 作為死亡的 surrogate</strong>。</li>
+<li><strong>Exchangeability</strong>：預後 HR 的比較組（無 WHF 的 person-time）與 ODI 組基線不可交換（eFigure 5A），而且是否調整共變項未說明。</li>
+<li><strong>Positivity</strong>：ODI 只能發生在存活、仍在研究中、且有回診的病人身上。死亡或住院者無法發生 ODI，構成 competing risk 結構，但本文沒有使用 Fine-Gray 或 competing risk 方法。</li>
+<li><strong>Consistency</strong>：ODI 這個「暴露」本身就有多種版本（新開始 vs 加量、20 mg vs 80 mg、HF 用途 vs 非 HF 用途），treatment version 不一致的問題明顯。eFigure 4 顯示的劑量異質性正是這個問題的體現。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/article-abstract/2858304">Fonarow GC. Outpatient Oral Diuretic Intensification—Toward Capturing the Full Spectrum of Worsening Heart Failure. JAMA Cardiol 2026 (Editor's Note)</a></li>
+<li><a href="https://www.ahajournals.org/doi/abs/10.1161/CIRCULATIONAHA.123.066506">Chatur S, et al. Outpatient Worsening Among Patients With HFmrEF/HFpEF in the DELIVER Trial. Circulation 2023</a></li>
+<li><a href="https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.124.069376">Response by Chatur et al to Letter, Circulation 2024</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2025/03/05/17/27/FINEARTS-HF-Analysis">ACC Journal Scan: FINEARTS-HF Analysis Shows Finerenone Reduces Worsening HF Symptoms in Outpatients (2025)</a></li>
+<li><a href="https://www.hcplive.com/view/finerenone-limits-outpatient-oral-diuretic-intensification-in-heart-failure">HCPLive: Finerenone Limits Outpatient Oral Diuretic Intensification in Heart Failure (2025)</a></li>
+<li><a href="https://postgraduateeducation.hms.harvard.edu/faculty-staff/scott-solomon">Harvard Medical School faculty page: Scott Solomon, MD</a></li>
+<li><a href="https://www.healio.com/news/cardiology/20190901/paragonhf-sacubitrilvalsartan-misses-primary-endpoint-for-hfpef-may-still-provide-insight-into-unmet">Healio: PARAGON-HF sacubitril/valsartan misses primary endpoint (2019)</a></li>
+<li><a href="https://www.brighamandwomens.org/about-bwh/newsroom/press-releases-detail?id=3420">Brigham and Women's Hospital press release</a></li>
+<li><a href="https://www.wolterskluwer.com/solutions/ovid/jama-cardiology-13841">Wolters Kluwer: JAMA Cardiology journal information (JIF)</a></li>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/pages/for-authors?linkId=310540894">JAMA Cardiology for Authors page</a></li>
+<li><a href="https://manusights.com/blog/jama-cardiology-impact-factor">manusights: JAMA Cardiology impact factor</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：observational  ·  產出時間：2026-12-27 03:51 CST</footer>
+</main>
+</body>
+</html>

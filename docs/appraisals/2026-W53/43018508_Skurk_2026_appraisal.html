@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Left Atrial Appendage Closure in Atrial Fibrillation Patients With High Risk of Stroke and Bleeding: An Individual Participant Data Meta-Analysis of Randomized Trials.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Left Atrial Appendage Closure in Atrial Fibrillation Patients With High Risk of Stroke and Bleeding: An Individual Participant Data Meta-Analysis of Randomized Trials.</h1>
+<h1>批判性評讀：LAAC 用於中風與出血雙高風險 AF 病人——2 篇 RCT 的 IPD 統合分析（JACC 2026）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Left Atrial Appendage Closure in Atrial Fibrillation Patients With High Risk of Stroke and Bleeding: An Individual Participant Data Meta-Analysis of Randomized Trials</li>
+<li><strong>期刊 / 年份</strong>：J Am Coll Cardiol 2026;88(25):2696–2714（2026 年 12 月 22/29 日 LAAC focus issue）[文內]</li>
+<li><strong>DOI / PMID</strong>：10.1016/j.jacc.2026.09.033 / 43018508</li>
+<li><strong>文章類型（路由判斷）</strong>：SKILL-B → A1（量化合成型）。這是 1-stage IPD meta-analysis，納入 2 篇 RCT（CLOSURE-AF、PRAGUE-17），共 1,290 人。</li>
+<li><strong>Review 子型</strong>：systematic review + IPD meta-analysis。有搜尋策略、雙人篩選、RoB 2、PRISMA-IPD，也有 PROSPERO 編號 CRD420261335972。</li>
+<li><strong>⚠️ 混血文章警示：自稱的方法學類別與實際執行有落差</strong>
+<ul>
+<li>形式上是 SR，但實際上是「兩個試驗主持團隊合併自家數據」的 pooled analysis。納入的 2 篇試驗主持人（Landmesser = CLOSURE-AF，Osmancik = PRAGUE-17）都是本文共同通訊作者 [文內][外部: DZHK 試驗頁]。</li>
+<li>納入標準（試驗層級平均 CHA₂DS₂-VASc ≥4）是在 2026 年 2 月、<strong>CLOSURE-AF 分析完成之後</strong>才訂的。當時 PRAGUE-17 結果早已公開，CHAMPION-AF（平均 3.5）也已發表 [文內 Methods]。所以篩選門檻是在已知所有候選試驗結果的情況下訂出來的。</li>
+<li>PROSPERO 寫的是 &quot;submitted&quot;，不是 &quot;registered&quot;，登錄時間點未揭露 [文內]。</li>
+</ul>
+</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>共同通訊作者</strong>
+<ul>
+<li>Ulf Landmesser：Deutsches Herzzentrum der Charité 心臟科主任，CLOSURE-AF 主持人。共同主持人為 Ingo Eitel（Lübeck）、Leif-Hendrik Boldt（Berlin）[外部: DZHK CLOSURE-AF 試驗頁]。</li>
+<li>Pavel Osmancik：Charles University Prague，PRAGUE-17 主持人 [文內；外部: PRAGUE-17 JACC 2022 書目]。</li>
+</ul>
+</li>
+<li><strong>團隊構成</strong>：德國 DZHK 多中心介入/電生理心臟科醫師為主，加上神經科（Endres、Haeusler）與生統（Friede、Wegscheider、Benesova）。markdown 未保留 Author Contributions。</li>
+<li><strong>團隊過往代表作</strong>（以本文引用為主，[文內 References]）
+<ul>
+<li>Landmesser U, Skurk C, et al. CLOSURE-AF. <em>N Engl J Med</em> 2026;394:1270–1280</li>
+<li>Osmancik P, et al. PRAGUE-17 4-year outcomes. <em>J Am Coll Cardiol</em> 2022;79:1–14</li>
+<li>Landmesser U, Skurk C, Tzikas A, Falk V, Reddy VY, Windecker S. LAAC 現況綜論. <em>Eur Heart J</em> 2024;45:2914–2932</li>
+<li>Landmesser U, et al. Amulet observational registry. <em>EuroIntervention</em> 2018</li>
+<li>Reddy VY, et al. PROTECT-AF/PREVAIL 5 年結果. <em>J Am Coll Cardiol</em> 2017</li>
+<li>結論：這是本領域的核心研究群，不是跨領域初次切入。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>
+<ul>
+<li>Landmesser、Skurk、Reddy 長期發表支持 LAAC 的綜論與 registry。</li>
+<li>但 CLOSURE-AF 本身未達非劣性，主文結論是「個人化最佳藥物治療應維持標準」[外部: TCTMD/ACC 報導]。</li>
+<li>本 IPD 的敘事有個特點：一再強調出血效果隨時間改變、後期條件 hazard 較低，可以解讀為替 LAAC 保留「長期可能有益」的空間。這與團隊過往立場一致，有確認偏差的可能 [推論]。</li>
+<li>另外，作為「高風險」門檻依據的 ref 18（Rillig、Kirchhof，EAST-AFNET 4 次分析）出自本文共同作者 [文內]，ref 19 可能也出自同一 AFNET 團隊 [推論]。門檻的「文獻先例」屬於自我引用。</li>
+</ul>
+</li>
+<li><strong>利益揭露</strong> [文內]
+<ul>
+<li>本 IPD 無外部資助。CLOSURE-AF 由 DZHK 贊助，PRAGUE-17 由捷克衛生部資助。</li>
+<li>Skurk：Boston Scientific、Abbott 講者費，Boston Scientific proctoring 費</li>
+<li>Eitel：Boston Scientific、Abbott 與各 DOAC 廠商講者費</li>
+<li>Reddy：Boston Scientific 顧問與研究經費、Abbott 顧問</li>
+<li>Osmancik：Boston Scientific advisory board</li>
+<li>Xhepa：Abbott Vascular proctor 費</li>
+<li><strong>評估</strong>：兩篇試驗都由公部門贊助，數據層級的廠商干預風險低。但多位核心作者與 Watchman 和 Amulet 兩大廠商有財務關係，可能影響「長期條件效益」一類敘事的強調程度。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>收稿與審查</strong>：Received 2026-08-18，revised 2026-09-23，accepted 2026-09-24 [文內]。
+<ul>
+<li>自收稿到接受 <strong>37 天</strong> [自行計算]。</li>
+<li>文獻搜尋截止日是 2026-08-05，距投稿僅 13 天。</li>
+</ul>
+</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>比較</strong>：37 天對 JACC 原著論文偏快 [推論]。可能原因是 LAAC 專題號的排程，同期還有 Bikdeli 等人的 JACC Evidence Review [外部: JACC LAAC special collection／ACC 新聞]。</li>
+<li><strong>期刊屬性</strong>：Impact Factor 22.3，Q1，Cardiac &amp; Cardiovascular Systems 排名 4/237 [外部: ACC 2026-06 公告；Manusights]。JIF 標示年份在不同來源有出入。屬於訂閱制、非 OA [推論]。</li>
+<li><strong>邀稿 vs 投稿</strong>：文內未揭露。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有證據</strong>
+<ul>
+<li>DOAC 是 AF 中風預防的標準治療，但常因出血、順從性差、衰弱、腎功能不全、病人偏好而受限。</li>
+<li>PROTECT-AF/PREVAIL 在 warfarin 時代顯示 LAAC 長期效果大致相當。</li>
+<li>DOAC 時代的低風險族群試驗（OPTION、CHAMPION-AF）顯示出血有利，但效果隨時間變化。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>
+<ul>
+<li>中風與出血雙高風險族群可能對圍術期併發症更脆弱。</li>
+<li>PRAGUE-17 達非劣性，CLOSURE-AF 未達，兩者結論矛盾。</li>
+</ul>
+</li>
+<li><strong>Research question</strong>：在 CHA₂DS₂-VASc 高的 AF 病人，LAAC 與當代藥物治療（以 DOAC 為主）相比，療效與重大出血如何？出血效果是否隨時間改變？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>
+<ul>
+<li><strong>P</strong>：非瓣膜性 AF，來自試驗層級平均 CHA₂DS₂-VASc ≥4 的 RCT。實際為 CLOSURE-AF 888 人 + PRAGUE-17 402 人。</li>
+<li><strong>I</strong>：經皮 LAAC。器材為 Amulet 47.7%、Watchman FLX 31.6%、Watchman 2.5 18.0%、LAmbre 2.7%。</li>
+<li><strong>C</strong>：「當代藥物治療」。PRAGUE-17 為 DOAC（外部資料指出約 95% 為 apixaban）；CLOSURE-AF 為醫師決定的最佳藥物治療，可含 VKA、抗血小板或不用藥 [文內；外部]。</li>
+<li><strong>O</strong>：兩個獨立主要終點
+<ul>
+<li>療效：首次中風、全身性栓塞或心血管/不明原因死亡</li>
+<li>安全：首次重大出血</li>
+<li>次要終點：各組成、全死因死亡、療效 + 出血複合終點</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>設計細節</strong>
+<ul>
+<li>1-stage common-effect Cox 模型（cause-specific hazards），依試驗分層，校正年齡、性別、CHA₂DS₂-VASc、HAS-BLED。</li>
+<li>Modified ITT。</li>
+<li>出血不符比例風險假設（Schoenfeld P = 0.0023），改用 log time 的 3 參數 natural cubic spline。內部 knots 設在 60 與 557 天，取自出血事件時間的百分位，屬於資料驅動。</li>
+<li>Post hoc landmark 區間為 0–7 天、&gt;7 天–6 個月、&gt;6 個月，未事先指定、未做多重比較校正。</li>
+<li>2-stage Bayesian random effects 作為敏感度分析，τ 先驗為 half-normal(0.5)。</li>
+<li>累積發生率用 Aalen-Johansen 類方法，處理 competing risk。這部分是<strong>未校正、未分層</strong>的合併 cohort，Gray test。</li>
+<li>中位追蹤 3.4 年（Q1–Q3 2.2–4.5）。</li>
+</ul>
+</li>
+<li><strong>主要變項定義</strong>
+<ul>
+<li>重大出血：CLOSURE-AF 用 BARC 3–5，PRAGUE-17 用 ISTH major。兩者定義不同，未重新判定。</li>
+<li>CRNMB：CLOSURE-AF 無資料，未能分析。</li>
+<li>心血管死亡與不明原因死亡無法在兩個數據集間一致分開。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">研究數 / 人數；事件 LAAC vs 對照</th>
+<th style="text-align:right">異質性（I² / P_trial-int）</th>
+<th style="text-align:right">Pooled effect（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>主要療效終點</strong>：中風 + 全身性栓塞 + 心血管/不明原因死亡</td>
+<td style="text-align:right">2 / 1,290；<strong>142/647（21.9%）vs 133/643（20.7%）</strong></td>
+<td style="text-align:right">I² 未報告；P_int 0.222</td>
+<td style="text-align:right">aHR <strong>0.98（0.77–1.24）</strong></td>
+<td style="text-align:right">0.842</td>
+<td>沒有明確差異；69.8% 事件是死亡，不是中風</td>
+</tr>
+<tr>
+<td>CLOSURE-AF 單篇</td>
+<td style="text-align:right">888；114（25.6%）vs 96（21.7%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告單篇 HR</td>
+<td style="text-align:right">未報告</td>
+<td>LAAC 數字較差 <strong>＋3.9 pp</strong> [自行計算]</td>
+</tr>
+<tr>
+<td>PRAGUE-17 單篇</td>
+<td style="text-align:right">402；28（13.9%）vs 37（18.4%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告單篇 HR</td>
+<td style="text-align:right">未報告</td>
+<td>LAAC 數字較佳 <strong>−4.5 pp</strong> [自行計算]；兩篇方向相反</td>
+</tr>
+<tr>
+<td>Bayesian random effects（療效）</td>
+<td style="text-align:right">2 / 1,290</td>
+<td style="text-align:right">τ ~ HN(0.5)</td>
+<td style="text-align:right">HR 0.94（95% CrI <strong>0.46–1.77</strong>）</td>
+<td style="text-align:right">—</td>
+<td>考慮試驗間異質性後，不確定性大約加倍</td>
+</tr>
+<tr>
+<td><strong>主要安全終點</strong>：重大出血（BARC 3–5 / ISTH major）</td>
+<td style="text-align:right">2 / 1,290；<strong>86（13.3%）vs 80（12.4%）</strong></td>
+<td style="text-align:right">P_int 0.424</td>
+<td style="text-align:right">aHR <strong>1.03（0.75–1.39）</strong></td>
+<td style="text-align:right">0.874</td>
+<td>不符 PH 假設，單一 HR 不能代表全程</td>
+</tr>
+<tr>
+<td>圍術期 / 非術期出血（LAAC 組）</td>
+<td style="text-align:right">19（2.9%）/ 67（10.4%）vs 對照 80（12.4%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>非術期出血數字較少 <strong>−2.0 pp</strong> [自行計算]，屬非隨機拆分</td>
+</tr>
+<tr>
+<td>0–7 天（以隨機分派為起點）</td>
+<td style="text-align:right">18/647（2.8%）vs 1/643（0.2%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">RR 17.89（3.06–105.14）；ARD <strong>＋2.6 pp（1.4–4.2）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>早期出血過多是確定的</td>
+</tr>
+<tr>
+<td>&gt;7 天–6 個月</td>
+<td style="text-align:right">landmark</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR 1.34（0.81–2.20）</td>
+<td style="text-align:right">未報告</td>
+<td>數字仍偏向對照；CI 跨 1</td>
+</tr>
+<tr>
+<td>&gt;6 個月（存活且未出血者）</td>
+<td style="text-align:right">landmark</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR <strong>0.57（0.37–0.89）</strong></td>
+<td style="text-align:right">未報告（P_int 跨期 &lt;0.001）</td>
+<td>條件性 hazard，有存活者選擇；post hoc</td>
+</tr>
+<tr>
+<td>累積出血 1 年</td>
+<td style="text-align:right">9.4% vs 6.0%</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">ARD <strong>＋3.4 pp（0.4–6.3）</strong></td>
+<td style="text-align:right">—</td>
+<td>1 年時 LAAC 較差</td>
+</tr>
+<tr>
+<td>累積出血 3 年</td>
+<td style="text-align:right">13.2% vs 12.1%</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">ARD ＋1.1 pp（−2.8 to 5.0）</td>
+<td style="text-align:right">—</td>
+<td>差距縮小，但 3 年內沒有回本</td>
+</tr>
+<tr>
+<td>缺血性中風</td>
+<td style="text-align:right">31（4.8%）vs 25（3.9%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR 1.22（0.71–2.09）</td>
+<td style="text-align:right">0.469</td>
+<td>CI 相容於缺血性中風<strong>增加約 2 倍</strong></td>
+</tr>
+<tr>
+<td>出血性中風</td>
+<td style="text-align:right">11（1.7%）vs 15（2.3%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR 0.68（0.31–1.50）</td>
+<td style="text-align:right">0.340</td>
+<td>數字較少，事件數太少</td>
+</tr>
+<tr>
+<td>中風（缺血或出血）</td>
+<td style="text-align:right">41（6.3%）vs 38（5.9%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR 1.03（0.66–1.62）</td>
+<td style="text-align:right">0.890</td>
+<td>CI 很寬，沒有明確差異</td>
+</tr>
+<tr>
+<td>心血管/不明原因死亡</td>
+<td style="text-align:right">119（18.4%）vs 111（17.3%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR 0.97（0.75–1.26）</td>
+<td style="text-align:right">0.817</td>
+<td>沒有明確差異</td>
+</tr>
+<tr>
+<td>全死因死亡</td>
+<td style="text-align:right">197（30.4%）vs 194（30.2%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR 0.92（0.75–1.12）</td>
+<td style="text-align:right">0.413</td>
+<td>約 30% 在 3.4 年內死亡，competing risk 很重</td>
+</tr>
+<tr>
+<td>療效 + 出血複合終點</td>
+<td style="text-align:right">192（29.7%）vs 173（26.9%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">aHR 1.05（0.86–1.30）</td>
+<td style="text-align:right">0.619</td>
+<td>數字偏向對照 ＋2.8 pp [自行計算]</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>權重集中</strong>：CLOSURE-AF 占療效事件 210/275（76%）、出血事件 131/166（79%）[自行計算]。pooled 估計實質上就是 CLOSURE-AF 的結果。</li>
+<li><strong>術式差異大</strong>：7 天內重大出血 CLOSURE-AF 4.3% vs PRAGUE-17 0.5%，相差約 8 倍。TEE 導引 96.2% vs 57.2%，ICE 4.8% vs 47.6%。</li>
+<li><strong>出院用藥</strong>：DAPT 占 78.2%，出院帶 DOAC 只有 8.0%，對雙高風險族群是很重的早期抗血栓負擔。</li>
+<li><strong>亞組</strong>：療效依年齡 P_int 0.012，&lt;65 歲 HR 3.19（0.84–12.10），只有 80 人、11 件事件。出血依體重 P_int 0.050，&lt;81 kg HR 1.36 vs ≥81 kg HR 0.72。兩者都未做多重比較校正。</li>
+<li><strong>[外部] 樣本缺口</strong>：CLOSURE-AF 原始隨機分派 912 人 [外部: TCTMD/ACC]，本 IPD 只納入 888 人。24 人（2.6%）未進入「harmonized dataset」，文內沒有說明原因。</li>
+</ul>
+<p><strong>圖表判讀（依 PDF 圖頁實際可見內容）</strong></p>
+<ul>
+<li><strong>Figure 1A（療效）</strong>
+<ul>
+<li>兩條曲線約 4 年前幾乎重疊。之後 LAAC 曲線往上跳到約 42%。</li>
+<li>該段 number at risk 只剩 60/54（第 5 年）、7/11（第 6 年）。</li>
+<li>晚期分離沒有解讀價值。</li>
+</ul>
+</li>
+<li><strong>Figure 1B（重大出血）</strong>
+<ul>
+<li>LAAC 在前約 0.3 年陡升到約 9%，對照緩升。</li>
+<li>約第 3 年兩條曲線交會，之後交錯重疊。</li>
+<li>4 年時 at risk 降到 142/145（約 22%），所以「後期回本」的時段正好落在資料最稀疏處。</li>
+</ul>
+</li>
+<li><strong>Figure 1C（全身性栓塞）</strong>：y 軸所有刻度都顯示「0%」，是四捨五入的格式錯誤。無法從圖讀出量級。</li>
+<li><strong>Figure 1D（中風）</strong>
+<ul>
+<li>前約 2 年 LAAC 曲線<strong>低於</strong>對照，約第 4 年後才高於對照。</li>
+<li>這與「早期出血性中風較少、晚期缺血性中風較多」的機轉假說相容，但事件數太少，不能下結論。</li>
+</ul>
+</li>
+<li><strong>Figure 1E（TIA）</strong>：約 2 年後對照較高，最終約 3.7% vs 1.9%，但事件極少。</li>
+<li><strong>Figure 1H（全死因死亡）</strong>：約 5 年前兩條曲線重疊，曲線上升速度約每年 9–10%。</li>
+<li><strong>Figure 2（亞組 forest plot）</strong>
+<ul>
+<li>x 軸為 0.25–4 的對數尺度，對稱，沒有誇大。</li>
+<li>除年齡 &lt;65 歲外，所有亞組 CI 都跨過 1。</li>
+<li>&lt;65 歲的 CI 也跨過 1（下界 0.84）。</li>
+</ul>
+</li>
+<li><strong>Figure 3A（spline HR）</strong>
+<ul>
+<li>y 軸標示為「HR for LAAC <strong>Versus DOAC</strong>」，但對照組並非全是 DOAC（CLOSURE-AF 是醫師決定的藥物治療），標示有誤。</li>
+<li>圖上 CI 下界只在最初數週內高於 1。</li>
+<li>約 3 個月後 CI 上界大致貼著或略高於 1.0。依圖解析度無法確認哪一段時間完全排除 1。</li>
+<li>約 36 個月後上界上升到約 1.6。</li>
+</ul>
+</li>
+<li><strong>Central Illustration</strong>
+<ul>
+<li>「Major Bleeding Risk Over Time」小圖把 3 個月以後整片塗成綠色並標「Lower Instantaneous Hazard」。</li>
+<li>但同一張圖的灰色 CI 帶涵蓋 1。</li>
+<li>圖說雖有免責文字，<strong>視覺上仍誇大了後期效益</strong>。</li>
+</ul>
+</li>
+<li><strong>Figure 3B（landmark）</strong>
+<ul>
+<li>0–7 天：LAAC 曲線終點目測約 2.3–2.4%，與文字 2.8% 略有出入，可能是目測誤差。</li>
+<li>
+<blockquote>
+<p>7 天–6 個月：LAAC 約 5.9% vs 對照約 4.2%。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p>6 個月：對照約 14% vs LAAC 約 10.5%（到約 6 年）。曲線約在 landmark 後 1 年開始分開，但後段事件稀疏。</p>
+</blockquote>
+</li>
+</ul>
+</li>
+<li><strong>Table 1（PDF 圖頁）</strong>
+<ul>
+<li>CLOSURE-AF 的 LAAC 組「入院用藥」整欄 Not available，兩組資料收集不對稱。</li>
+<li>PRAGUE-17 入院時只有 25.9% 用 DOAC、41.8% 用 VKA。這是隨機分派前的用藥，不代表分派後治療。</li>
+</ul>
+</li>
+<li><strong>[限制]</strong>：PRISMA flow（Supplemental Figure 2）、RoB 2 表（Supplemental Table 5）、單篇試驗 forest plot（Supplemental Figure 3/4）都在 supplement，本次不可得，無法核對。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：在雙高風險族群，LAAC 對療效與重大出血都沒有統計顯著差異。出血效果隨時間改變：早期傷害、後期條件 hazard 較低，3 年內累積出血未見效益。應透過共病評估、降低術式風險、優化術後抗血栓來做共享決策。</li>
+<li><strong>與既有文獻</strong>
+<ul>
+<li>HR 跨過 1 的時間（約 3 個月）比 warfarin 時代的 pooled 資料（約 6 個月，ref 31）早。</li>
+<li>缺血性中風數字較多、出血性中風較少，與 CHAMPION-AF 等研究方向一致。</li>
+</ul>
+</li>
+<li><strong>作者自述限制</strong> [文內]：
+<ul>
+<li>器材與術後抗血栓多樣</li>
+<li>只有 2 篇試驗</li>
+<li>試驗間可能有固有差異</li>
+<li>不符 PH 假設，早期與晚期估計不精確</li>
+<li>無 CRNMB</li>
+<li>長期抗血栓暴露資料不完整</li>
+<li>未做多重比較校正</li>
+<li>出血定義不同</li>
+<li>影像追蹤完整度不同</li>
+<li>心血管與不明原因死亡無法分開</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>
+<ul>
+<li>作者整體用語相當克制，多處明說「未建立等效性」「不可解讀為累積效益」，這點值得肯定。</li>
+<li>但限制段有避重就輕之處：
+<ul>
+<li>沒有承認「納入標準在已知所有試驗結果後才訂、只納入自家試驗」的選擇偏差。</li>
+<li>沒有說明 CLOSURE-AF 有 24 人缺漏。</li>
+<li>說「事件數較多提升了統計檢定力」，與 Bayesian CrI 0.46–1.77 的實際精確度不符。</li>
+</ul>
+</li>
+<li>Key Points 寫「治療決策應權衡早期術式風險與<strong>較低的後期條件出血 hazard</strong>」，等於把 post hoc、條件性、選擇性族群的 landmark 估計當成決策依據，已經超出數據能支持的範圍。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p>本期有兩篇針對本文的同期評論（正文標示「SEE PAGES 2715 AND 2717」）[文內]：</p>
+<ol>
+<li><strong>Dhruva SS, Bikdeli B.</strong> <em>Individual Participant Data Meta-Analyses of Left Atrial Appendage Closure Trials: The Needed Next Step to Inform Clinical Decision-Making.</em> J Am Coll Cardiol 2026;88(25)。PMID 43018510，DOI 10.1016/j.jacc.2026.09.038 [外部: PubMed／搜尋結果]。
+<ul>
+<li><strong>[無法取得全文]</strong>：本機全文擷取在 Cloudflare 驗證階段失敗，所有方法都沒有成功。</li>
+<li>只能確認書目資訊，不推測其論點。</li>
+</ul>
+</li>
+<li><strong>Bhatt DL.</strong> <em>Percutaneous Left Atrial Appendage Closure vs Anticoagulation: More Shared Decision-Making or More Randomized Data?</em> J Am Coll Cardiol 2026;88(25):2717–2719。PMID 43018509，DOI 10.1016/j.jacc.2026.09.036 [外部: PubMed／搜尋結果]。
+<ul>
+<li><strong>[無法取得全文]</strong>：全文擷取同樣失敗，不推測其論點。</li>
+</ul>
+</li>
+</ol>
+<p>背景補充：同一專題號另有 Bikdeli 等人的 JACC Evidence Review（DOI 10.1016/j.jacc.2026.09.018）。該文主張在 LAAC 試驗高度異質的情況下，應以 IPD 分析與共享決策處理 [外部: TCTMD／搜尋摘要]。這不是針對本文的評論。</p>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>
+<ul>
+<li>與德國/捷克相似的歐洲白人族群：高齡（中位 77 歲）、CHA₂DS₂-VASc 約 5、HAS-BLED 約 3、慢性腎病比例高。</li>
+<li>可以用本文向病人說明：LAAC「不會比藥物差很多、也看不出比較好」。</li>
+<li>而且<strong>第 1 年要先承擔約 3.4 個百分點的額外重大出血</strong>。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>
+<ul>
+<li>用本文主張 LAAC 長期出血有益。&gt;6 個月 HR 0.57 屬條件性、post hoc，3 年累積差距仍是 ＋1.1 pp。</li>
+<li>推論到亞洲族群（本文亞洲人只有 2 人）。</li>
+<li>推論到高經驗中心、全面使用 Watchman FLX/Amulet 新一代器材、術後用低劑量 DOAC 而非 DAPT 的情境。</li>
+<li>推論到真正不能用抗凝的病人（兩篇試驗都要求可隨機分到藥物組）。</li>
+</ul>
+</li>
+<li><strong>給臨床醫師的實務建議</strong>
+<ol>
+<li>對預期餘命有限（本族群每年全死因死亡約 9%）的雙高風險病人，LAAC 的早期出血代價可能在病人存活期間都回不了本。若病人可耐受 DOAC，仍應以 DOAC 為預設。</li>
+<li>若決定做 LAAC，應把早期出血降到最低：有經驗的術者、新一代器材、最小化 DAPT 期間。本文 7 天出血在不同試驗間相差 8 倍，說明術式品質才是主要變數。</li>
+<li>共享決策時，用絕對數字溝通：「1 年多約 3 人/100 人重大出血；3 年差距縮小到約 1 人/100 人，但不確定」。不要用「後期 HR 0.57」。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱至中</strong>。資料來自 RCT 的 IPD，但只有 2 篇試驗，方向相反，對照組定義不一致，納入標準在已知結果後才訂，關鍵時間效應為 post hoc，精確度不足。</li>
+</ul>
+<hr />
+<h2>SKILL-B：Review Article 批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>宣稱範疇</strong>
+<ul>
+<li>目標族群是「中風與出血雙高風險」，但操作上是「試驗層級平均 CHA₂DS₂-VASc ≥4」。這是試驗篩選條件，不是病人篩選條件，所以合併族群中有 470 人（36%）CHA₂DS₂-VASc ≤4。</li>
+<li>「出血高風險」沒有正式門檻：HAS-BLED ≤3 的有 942 人（73%）。</li>
+<li>結論套用到「高出血風險族群」的範圍界定並不精確。</li>
+</ul>
+</li>
+<li><strong>引用文獻的時間範圍</strong>
+<ul>
+<li>涵蓋到 2026 年（CHAMPION-AF、CLOSURE-AF、ANDES、SIMPLAAFY），算是新近。</li>
+<li>但 ASAP-TOO（真正不能用抗凝的族群，同專題號發表 5 年結果）[外部: ACC 新聞] 沒有在納入/排除說明中出現。可能因為它的對照是 aspirin/無治療，依定義本來就會排除，但文內沒有交代。</li>
+</ul>
+</li>
+</ul>
+<h4>A1. Systematic Review / Meta-analysis 子模組</h4>
+<p><strong>搜尋策略與選擇流程</strong></p>
+<ul>
+<li>搜尋 MEDLINE、CENTRAL、Embase、SCI、Scopus、ClinicalTrials.gov 等，自建庫至 2026-08-05。語言限英文與德文 [文內]。</li>
+<li>雙人獨立篩選（T.T.、C.S.），第三人（U.L.）仲裁。<strong>未報告 κ 值</strong>。</li>
+<li>仲裁者 U.L. 是 CLOSURE-AF 主持人，篩選者 C.S. 是 CLOSURE-AF 共同作者。<strong>篩選者沒有獨立於被篩選的試驗</strong>。</li>
+<li>PROSPERO：CRD420261335972，狀態是「submitted」。eligibility criteria 在 2026 年 2 月、CLOSURE-AF 分析完成後才訂定 [文內]。</li>
+<li><strong>核心問題</strong>：在已知候選試驗結果的情況下，以 CHA₂DS₂-VASc ≥4 為切點，等於把結果偏向 LAAC 的 CHAMPION-AF 與 OPTION 排除在外。作者補了一個納入 CHAMPION-AF 的 aggregate-data 敏感度分析（Supplemental Figure 1），但主文<strong>沒有報告這個敏感度分析的數值</strong>。</li>
+</ul>
+<p><strong>GRADE 五大降級因素</strong>（以主要療效與重大出血為對象）</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因素</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>偏差風險</td>
+<td><strong>輕至中度疑慮</strong>。兩篇都是開放標籤 RCT，終點經判定，RoB 2 表在 supplement，不可見。另外，CLOSURE-AF 有 24 人未納入 IPD，LAAC 組入院用藥缺漏，資料收集不對稱。降 0–1 級。</td>
+</tr>
+<tr>
+<td>不一致性</td>
+<td><strong>嚴重</strong>。療效方向相反（CLOSURE-AF ＋3.9 pp vs PRAGUE-17 −4.5 pp），7 天出血 4.3% vs 0.5%。只有 2 篇試驗時，P_int 0.222 的檢定力極低，不能據此認定同質。I² 未報告。[參考: jug140001.md〈Are the Results Consistent Across Studies?〉節]——點估計差異大時，應降低對單一合併估計的信心。降 1 級。</td>
+</tr>
+<tr>
+<td>間接性</td>
+<td><strong>嚴重</strong>。對照組不一致（DOAC vs 醫師決定的治療，含 7.6% 不用藥）。器材以舊款 Watchman 2.5 與 Amulet 為主。術後以 DAPT 為主。95% 白人、只在德捷兩國。出血定義不同（BARC vs ISTH）。降 1 級。</td>
+</tr>
+<tr>
+<td>不精確性</td>
+<td><strong>嚴重</strong>。療效 HR 0.77–1.24，Bayesian CrI 0.46–1.77。缺血性中風 0.71–2.09。3 年累積出血 ARD −2.8 to ＋5.0 pp。降 1 級。</td>
+</tr>
+<tr>
+<td>發表偏差</td>
+<td>只有 2 篇，無法評估。真正的問題是<strong>研究選擇偏差</strong>：納入標準在已知結果後訂立，且只納入作者自家試驗。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>整體確定性</strong>：<strong>低</strong>（主要療效與重大出血）。0–7 天出血過多那一項，確定性為中至高。</p>
+<p><strong>IPD 特有方法學問題</strong></p>
+<ul>
+<li>1-stage common-effect 模型配上只有 2 個試驗：這實際上是「假設兩篇真實效果相同」的條件推論。作者也在文中多次承認。</li>
+<li>累積發生率（Table 4、Figure 1）用<strong>未分層、未校正</strong>的合併 cohort。兩篇試驗的基線風險差距大（CLOSURE-AF 死亡率較高、出血率較高），而 CLOSURE-AF LAAC 與對照的人數比（446:442）與 PRAGUE-17（201:201）相近，所以混淆有限。但 Simpson's paradox 型偏差仍未排除，嚴格來說應以試驗分層估計。</li>
+<li>Spline knots 依事件時間百分位設定，boundary 在 1 天。0–7 天 18 vs 1 件事件對 log-time spline 的起點有極大槓桿，曲線開頭的 HR 約 8 很大部分是外推。</li>
+</ul>
+<hr />
+<h3>B. 論證架構重建（第一階段——純描述）</h3>
+<p><strong>主論點</strong>：在中風與出血雙高風險的 AF 病人，LAAC 與當代藥物治療的療效和重大出血沒有統計顯著差異。出血效果呈時間依賴：早期高、後期條件 hazard 較低。因此臨床決策應權衡早期術式風險與後期可能較低的出血 hazard，並需要長期 RCT 數據。</p>
+<pre><code>1. 前提 A：雙高風險 AF 病人用 DOAC 受限，需要替代策略
+   └─ 支撐：refs 1–9（ESC/ACC 指引、DOAC 試驗、順從性綜論）
+   └─ 推論：A → 值得評估 LAAC
+
+2. 前提 B：PRAGUE-17 與 CLOSURE-AF 結論矛盾，但都屬高風險族群，可視為「互補」的隨機證據
+   └─ 支撐：refs 16、17；CHA₂DS₂-VASc ≥4 的先例 refs 18–19
+   └─ 推論：B → 可合併做 IPD
+
+3. 前提 C：BARC 3–5 與 ISTH major 高度重疊，可合併
+   └─ 支撐：ref 21（加拿大 population cohort）
+
+4. 中間結論 1：pooled 療效 HR 0.98、出血 HR 1.03，兩者都無顯著差異
+
+5. 中間結論 2：出血 HR 隨時間下降，約 3 個月跨過 1；&gt;6 個月 landmark HR 0.57；
+   但 3 年累積 ARD ＋1.1 pp（CI 跨 0）
+   └─ 支撐：spline、landmark、Table 4
+
+6. 中間結論 3：早期出血受器材、術者經驗與 DAPT 影響
+   └─ 支撐：refs 29–30（Watchman FLX 降低 tamponade）、refs 32–34（DAPT 增加出血）
+
+7. 最終結論：沒有證據顯示 LAAC 較好或較差；早期風險必須納入共享決策；
+   病人選擇與降低術式風險是關鍵；需要長期 RCT
+</code></pre>
+<p><strong>敘事策略</strong>：問題到解方（DOAC 有限制 → LAAC 有早期風險 → 如何降低早期風險），並以「時間依賴」作為整合敘事的主軸。</p>
+<p><strong>作者承認的限制</strong>：見 SECTION-0 第 6 節（Study Limitations 段，p.2711–2712）。</p>
+<hr />
+<h3>C. 引用品質評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>論點編號</th>
+<th>引用文獻類型</th>
+<th>證據層級</th>
+<th>與論點關聯性</th>
+<th>問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>指引、DOAC 樞紐 RCT、綜論</td>
+<td>高</td>
+<td>直接</td>
+<td>無</td>
+</tr>
+<tr>
+<td>2（可合併）</td>
+<td>2 篇 RCT + 觀察性先例（refs 18–19）</td>
+<td>中</td>
+<td>間接</td>
+<td>ref 18 出自共同作者團隊；它是早期節律控制研究的門檻，套用到 LAAC 屬類推</td>
+</tr>
+<tr>
+<td>3（出血定義可合併）</td>
+<td>單一 population cohort（ref 21）</td>
+<td>低至中</td>
+<td>類推</td>
+<td>該研究比較的是 OAC 相關出血，不是 LAAC 術式出血；BARC 對術式出血的敏感度可能不同</td>
+</tr>
+<tr>
+<td>5（時間效應）</td>
+<td>本研究 post hoc 分析 + warfarin 時代 pooled（ref 31）</td>
+<td>低</td>
+<td>直接但探索性</td>
+<td>landmark 未事先指定；與 ref 31 比較「跨 1 時間點」沒有正式檢定</td>
+</tr>
+<tr>
+<td>6（器材/DAPT）</td>
+<td>NCDR registry（refs 29–30）、小型 RCT（refs 32–33）、NMA（ref 34）</td>
+<td>低至中</td>
+<td>間接</td>
+<td>registry 不是同一族群；本文本身沒有分析器材效應</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>引用品質紅旗</strong></p>
+<ul>
+<li><strong>自我引用</strong>：refs 10、11、13、16、17、18 都出自共同作者團隊。</li>
+<li><strong>忽略反面證據</strong>：CHAMPION-AF 與 OPTION（LAAC 出血有利）只在排除理由與討論中出現。主文沒有給出把 CHAMPION-AF 納入後的估計值。</li>
+<li>討論用 NCDR 的 Watchman FLX 數據暗示「新一代器材可降低早期風險」，但本文沒有器材分層分析。這是用 registry 類推 RCT 族群。</li>
+</ul>
+<hr />
+<h3>D. 過度推論分析</h3>
+<p><strong>推論 1：「後期條件出血 hazard 較低」可作為決策依據</strong></p>
+<ul>
+<li><strong>原始數據</strong>：&gt;6 個月 landmark aHR 0.57（0.37–0.89）。條件是存活且 6 個月內未出血，屬 post hoc、名目 p 值。spline CI 約 3 個月後大致涵蓋 1（Figure 3A）。</li>
+<li><strong>作者結論</strong>：Key Points 與 Discussion 末段寫「should be incorporated into shared decision-making」。</li>
+<li><strong>跳躍</strong>
+<ul>
+<li>條件性 hazard 會受存活者偏差影響：LAAC 組易出血者已在早期出過血，被移出 risk set。</li>
+<li>加上 post hoc 切點、未校正多重比較，不能轉譯成病人層級的預期效益。</li>
+<li>作者自己也承認 3 年累積沒有回本。</li>
+<li>Central Illustration 把全段塗成綠色，加深了這個印象。</li>
+</ul>
+</li>
+<li><strong>嚴重程度</strong>：<strong>中度</strong></li>
+</ul>
+<p><strong>推論 2：PRAGUE-17 與 CLOSURE-AF「提供互補的隨機證據」，適合以 common effect 合併</strong></p>
+<ul>
+<li><strong>原始數據</strong>：療效方向相反；7 天出血相差 8 倍；對照組（純 DOAC vs 醫師決定的治療）與術式條件差異大。</li>
+<li><strong>作者結論</strong>：Introduction 稱兩者互補，主分析採 common effect。</li>
+<li><strong>跳躍</strong>：互補不等於可交換（exchangeable）。在只有 2 篇的情況下，P_int 不顯著不能證明同質。Bayesian CrI 寬了約一倍，才是誠實的不確定性。</li>
+<li><strong>嚴重程度</strong>：<strong>中度</strong></li>
+</ul>
+<p><strong>推論 3：療效終點代表「中風預防效果」</strong></p>
+<ul>
+<li><strong>原始數據</strong>：69.8% 首發事件是心血管/不明原因死亡。缺血性中風 aHR 1.22（0.71–2.09）。</li>
+<li><strong>作者結論</strong>：「療效無顯著差異」。作者有說明終點以死亡為主，但摘要與結論仍以「efficacy」概括。</li>
+<li><strong>跳躍</strong>：LAAC 的機轉只針對心耳來源的栓塞。終點被大量非機轉相關的死亡稀釋，HR 被拉向 1。「療效相近」的訊息實際上是在說「死亡相近」。</li>
+<li><strong>嚴重程度</strong>：<strong>中度</strong></li>
+</ul>
+<p><strong>推論 4：「事件數較多，提升了統計檢定力」（Limitations）</strong></p>
+<ul>
+<li><strong>原始數據</strong>：療效 CI 0.77–1.24；Bayesian CrI 0.46–1.77；中風只有 79 件。</li>
+<li><strong>跳躍</strong>：事件以死亡為主，對機轉相關終點的檢定力仍然不足。</li>
+<li><strong>嚴重程度</strong>：<strong>輕微至中度</strong></li>
+</ul>
+<hr />
+<h3>E. 論證結構完整性評估</h3>
+<ul>
+<li><strong>隱含假設</strong>
+<ol>
+<li>BARC 3–5 與 ISTH major 可交換。</li>
+<li>兩篇試驗的「當代藥物治療」可視為同一個比較組。</li>
+<li>試驗層級 CHA₂DS₂-VASc ≥4 等於病人層級高風險。</li>
+<li>CLOSURE-AF 那 24 位未納入者是隨機缺失。</li>
+</ol>
+</li>
+<li><strong>邏輯斷層</strong>：作者一方面說結果「不能推論累積效益」，另一方面在 Key Points 把後期條件 hazard 列為決策要素，前後不一致。</li>
+<li><strong>結論是否超出證據</strong>：主結論（無顯著差異、未建立等效性）合理且克制。超出證據的是時間效應的臨床詮釋，以及 Central Illustration 的視覺呈現。</li>
+</ul>
+<p><strong>替代解釋</strong></p>
+<ol>
+<li><strong>術式品質或出血定義造成的異質性，而非 LAAC 本身的效果</strong>
+<ul>
+<li>CLOSURE-AF 7 天出血 4.3% vs PRAGUE-17 0.5%。</li>
+<li>可能反映 BARC 3a（Hb 下降 3–5 g/dL）對術式相關失血較敏感，或兩試驗的通報與判定文化不同，未必是病人風險差異。</li>
+<li>若是定義或通報差異，pooled「早期傷害」的量級主要由 CLOSURE-AF 的定義決定 [推論；依據：Table 2 導引方式差異、Supplemental Table 2 定義不同]。</li>
+</ul>
+</li>
+<li><strong>後期出血 hazard 下降反映的是 risk set 組成改變</strong>
+<ul>
+<li>LAAC 組易出血者（DAPT 不耐受者）在前 6 個月出血後被移出 landmark。</li>
+<li>對照組易出血者則持續留在 risk set 中、持續用 DOAC。</li>
+<li>兩組在 6 個月時已不再是隨機可比的族群（作者在 Discussion 有提到，但沒有量化）。</li>
+</ul>
+</li>
+<li><strong>CLOSURE-AF 對照組的「醫師決定治療」可能讓對照組出血較少</strong>
+<ul>
+<li>對照組有 7.6% 不用藥，部分只用抗血小板 [Table 1，入院時用藥]。若對照組追蹤期間也有類似比例未抗凝，這會讓對照組出血較少、中風較多。</li>
+<li>但這也讓「LAAC vs DOAC」的比較被稀釋；Figure 3A 的 y 軸標示「Versus DOAC」不正確 [推論]。</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h3>F. 最終裁決</h3>
+<ul>
+<li><strong>論證結構完整性</strong>：<strong>中</strong>。主結論克制正確；時間效應的臨床詮釋與試驗選擇過程是弱點。</li>
+<li><strong>引用品質</strong>：<strong>部分適當</strong>。自我引用比例高，納入門檻依據屬類推。</li>
+<li><strong>過度推論嚴重程度</strong>：<strong>中度</strong>。主要集中在後期條件 hazard、common-effect 合併、mortality-driven 療效終點。</li>
+<li><strong>可採用這篇文章的情境</strong>：向歐洲型高齡、高共病 AF 病人說明 LAAC 的早期出血代價（1 年 ＋3.4 pp），以及長期效益的不確定性。也可作為「LAAC 不應取代可耐受的 DOAC」的佐證之一。</li>
+<li><strong>不建議直接引用的情境</strong>
+<ul>
+<li>主張 LAAC 在高風險族群長期出血有益，或主張與 DOAC「等效」。</li>
+<li>推論到亞洲族群、新一代器材加低劑量 DOAC 的術後方案。</li>
+<li>推論到真正有抗凝禁忌的病人。</li>
+<li>用年齡或體重亞組篩選病人。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要</strong>
+<ol>
+<li>由獨立團隊執行、事先註冊門檻、納入所有 DOAC 時代 LAAC RCT 的 IPD（含 CHAMPION-AF、OPTION），以病人層級風險分層取代試驗層級門檻。</li>
+<li>統一重新判定出血（同一定義，區分術式與非術式），並報告 CRNMB。</li>
+<li>兩篇試驗 ≥5 年延長追蹤，以 RMST 或累積 ARD 呈現 break-even 時間，並做存活者偏差敏感度分析。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：高風險 AF 病人做 LAAC，看不出比藥物好或差；第一年出血較多，三年內也沒有扳回。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://www.jacc.org/special-collection/laac">JACC LAAC Special Collection</a></li>
+<li><a href="https://www.jacc.org/toc/jacc/current">JACC Vol 88, No 25 TOC</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43018510/">PubMed 43018510 — Dhruva &amp; Bikdeli editorial</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43018509/">PubMed 43018509 — Bhatt editorial</a></li>
+<li><a href="https://www.jacc.org/doi/10.1016/j.jacc.2026.09.018">JACC Evidence Review (Bikdeli et al.)</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2026/11/10/15/21/JACC-LAAC-Special-Issue">JACC LAAC Special Issue — ACC</a></li>
+<li><a href="https://www.tctmd.com/news/now-published-laao-doesnt-match-medical-therapy-high-risk-af-patients-closure-af">TCTMD: CLOSURE-AF published</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/03/24/17/43/CLOSURE-AF">ACC Journal Scan: CLOSURE-AF</a></li>
+<li><a href="https://dzhk.de/en/research/clinical-research/dzhk-studies/study/detail/closureafdzhk16/">DZHK CLOSURE-AF study page</a></li>
+<li><a href="https://scholars.mssm.edu/en/publications/4-year-outcomes-after-left-atrial-appendage-closure-versus-nonwar-2/">PRAGUE-17 4-year outcomes (Mount Sinai Scholars)</a></li>
+<li><a href="https://www.acc.org/Latest-in-Cardiology/Articles/2026/06/17/17/26/just-announced">ACC: 2025 Journal Impact Factor Scores Announced</a></li>
+<li><a href="https://manusights.com/blog/jacc-impact-factor">Manusights: JACC impact factor</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：sr  ·  產出時間：2026-12-27 03:28 CST</footer>
+</main>
+</body>
+</html>

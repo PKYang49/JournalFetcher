@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natural History of Atrial Fibrillation After Patent Foramen Ovale Closure.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Natural History of Atrial Fibrillation After Patent Foramen Ovale Closure.</h1>
+<h1>批判性評讀：Natural History of Atrial Fibrillation After Patent Foramen Ovale Closure（PFO-AF）</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Natural History of Atrial Fibrillation After Patent Foramen Ovale Closure</li>
+<li><strong>期刊 / 年份</strong>：<em>JAMA Cardiology</em>，2026 年 12 月 23 日線上發表 [文內]</li>
+<li><strong>DOI / PMID</strong>：10.1001/jamacardio.2026.5817 / 43231475</li>
+<li><strong>文章類型（路由判斷）</strong>：前瞻性、多中心、單臂觀察性世代研究 → SKILL-A，套用主流程、觀察性子模組與因果推論 Appendix</li>
+<li><strong>補充說明</strong>：本研究沒有未關閉 PFO 的對照組。作者的主要工具是關閉前 2 個月的 ILR 監測，等同「自身前後對照」。它是描述性 natural history 研究，不是因果比較研究；但標題與討論用了「transient/procedural AF」這類帶因果意味的標籤，必須留意。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Marc Badoz，MD, PhD，University Hospital Besançon 心臟科 [文內]。他是 PFO-AF protocol（<em>BMJ Open</em> 2023）的第一作者 [外部: DOAJ / BMJ Open protocol]，2024 年在 ESC Congress 報告過 PFO-AF 的初步結果 [外部: ESC365]。</li>
+<li><strong>作者構成</strong>：心臟科（電生理、介入）與神經科（Vuillier、Béjot、Wolff）共同組成。研究設計由 Badoz、Serzian、Chopard、Meneveau 負責；統計分析由 Badoz、Besutti、Chopard 執行 [文內 Author Contributions]。<strong>統計分析由臨床作者自己做，沒有獨立統計師。</strong></li>
+<li><strong>機構</strong>：Besançon（收 114 人）與 Lyon（收 105 人）共收了 219/250 人（87.6%）[Supplement eTable 1]，其餘 3 個中心各收 8–12 人。實質上是「兩中心研究」，外推性受這兩個團隊的手術習慣（例如 device 選擇）主導。</li>
+<li><strong>團隊過往研究</strong>：Meneveau 是 2026 年 <em>Archives of Cardiovascular Diseases</em> 一篇「PFO 關閉後 supraventricular arrhythmia 預測分數」的共同作者 [外部: em-consulte, DOI 10.1016/j.acvd.2026.07.001]。其餘代表著作搜尋不完整 [無法取得完整清單]。</li>
+<li><strong>立場史</strong>：團隊從 protocol 階段就以「PFO 關閉後 AF 的發生率與意義」為核心題目，並曾在 ESC 報告初步結果。本篇結論延續先前方向，有 prior commitment 的可能 [推論]。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>研究部分由 <strong>Medtronic（Reveal LINQ ILR 製造商）資助</strong>。Badoz、Serzian、Meneveau 在研究期間領 Medtronic grant。</li>
+<li>Besutti、Meneveau、Marijon 在研究外與 <strong>Abbott、Occlutech（PFO occluder 製造商）</strong> 有顧問或 grant 關係。</li>
+<li><strong>評估</strong>：雖然聲明 funder 不參與設計與分析，但本文兩個核心敘事剛好各有商業受益者：
+<ul>
+<li>「AF 多為暫時性、不挑戰 PFO 關閉的效益」（討論段）有利於 occluder 廠商。</li>
+<li>「術前系統性節律監測有臨床價值」有利於 ILR 廠商。</li>
+</ul>
+</li>
+<li>這不代表數據有誤，但作者在詮釋層面偏向「兩者都好」，值得警惕。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received date</strong>：文內未提供 [文內；外部: JAMA 網頁亦未列出]，因此審查天數無法計算。</li>
+<li><strong>其他時程</strong>：Accepted 2026-11-05，線上發表 2026-12-23（接受到出版 48 天）[文內]。數據分析期間為 2026 年 3–7 月 [文內]，最後一位病人收案在 2023 年 6 月，所以 24 個月追蹤約在 2025 年中結束 [推論]。</li>
+<li><strong>期刊審查速度</strong>：JAMA Cardiology 送外審者到 first decision 的中位數為 37 天 [外部: JAMA Network For Authors]。沒有找到 submission-to-acceptance 的中位數 [無法取得]。</li>
+<li><strong>Impact Factor</strong>：15.2（2025 JCR）[外部: JAMA Network / Wolters Kluwer]。分區應屬 Q1 [推論：依 IF 在心血管類的位置]。</li>
+<li><strong>Open Access</strong>：CC-BY-NC-ND [文內]。</li>
+<li><strong>邀稿 vs 投稿</strong>：Original Investigation，屬一般投稿。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>PFO 關閉能降低經嚴格篩選之 PFO 相關中風病人的再中風風險。</li>
+<li>效益的前提是排除 AF 等其他栓塞來源。</li>
+<li>文獻報告的術後 AF 發生率差距很大（2.7%–28.6%），主要反映監測方式不同。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：既往研究多用間歇性 ECG 或短期追蹤，無法分辨「術後暫時性 AF」與「持續性心房疾病」，超過 1 年的連續監測資料缺乏。</li>
+<li><strong>Research question</strong>：以 ILR 從術前 2 個月連續監測到術後 24 個月，描述 PFO 關閉後 AF 的發生率、時間分布、負荷（burden）、復發與長期演變。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：MRI 確認、經多專科會議判定與 PFO 相關的缺血性中風成人，無 AF 病史 [Supplement eTable 2]。</li>
+<li><strong>I（Exposure）</strong>：經皮 PFO 關閉。使用 Amplatzer（37.0%）、Occlutech Figulla Flex（60.9%）或 Gore Cardioform（2.1%），由術者選擇 [Supplement eTable 7]。</li>
+<li><strong>C</strong>：沒有外部對照。唯一的內部參照是同一批人關閉前 2 個月的 ILR 監測。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：關閉後 2 個月內任何 AF/AT/AFL ≥30 秒。</li>
+<li>次要終點：第一年 AF（early AF）、&gt;12 個月的 late recurrent AF、late first-detected AF、AF burden。</li>
+<li>Exploratory 終點：中風、栓塞、出血。</li>
+</ul>
+</li>
+</ul>
+<p><strong>設計細節</strong></p>
+<ul>
+<li>5 家法國醫院；收案期間 2021/07–2023/06。</li>
+<li>ILR 在關閉前約 2 個月植入。在 2、12、24 個月門診 interrogation，「若有」remote monitoring 則併同審閱 [文內 Methods]。</li>
+<li>術後 DAPT 3 個月，之後 aspirin。發生 AF 後是否抗凝由主治醫師決定。</li>
+<li>統計：Kaplan-Meier 累積發生率、多變量 Cox（6 個變項）、以 AF 時長門檻做敏感度分析；late recurrence 的亞組比較未校正多重比較。</li>
+</ul>
+<p><strong>變項定義的落差</strong></p>
+<ul>
+<li><strong>AF 定義與 ILR 程式設定不一致</strong>：AF 定義包含 atrial tachycardia / flutter，但 ILR 程式設為「AT/AF → AF Only」[Supplement eMethods 2]。規則的 AT/AFL 只能靠 12 導程 ECG 抓到。</li>
+<li><strong>ILR 偵測事件是否人工逐筆審核 EGM，文內未說明。</strong></li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（postclosure cohort n = 238；比較欄只在有組間比較時填）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">主要數值</th>
+<th style="text-align:right">比較組</th>
+<th style="text-align:right">組間差 / 效果量（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>術前 AF</strong>：關閉前 2 個月 ILR 新發現的 AF</td>
+<td style="text-align:right"><strong>3/241（1.2%）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">—</td>
+<td>術前基線很低，可作為自身前後對照</td>
+</tr>
+<tr>
+<td><strong>主要終點</strong>：關閉後 0–2 個月 AF ≥30 秒</td>
+<td style="text-align:right"><strong>66/238（27.7%；22.1–33.9）</strong></td>
+<td style="text-align:right">術前 1.2%</td>
+<td style="text-align:right">約 22 倍 [自行計算]</td>
+<td style="text-align:right">未報告</td>
+<td>時間窗都是 2 個月，強烈指向與手術有關</td>
+</tr>
+<tr>
+<td>2–12 個月新發第一次 AF</td>
+<td style="text-align:right"><strong>11（4.6%；2.3–8.1）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>第 2 個月後新發明顯減少</td>
+</tr>
+<tr>
+<td><strong>Early AF</strong>：第一年累積</td>
+<td style="text-align:right"><strong>77（32.3%；26.5–38.7）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Late first-detected AF</strong>：&gt;12 個月才首次出現</td>
+<td style="text-align:right"><strong>4（1.7%；0.5–4.2）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>少見；18 個月後沒有新發</td>
+</tr>
+<tr>
+<td>24 個月累積 AF ≥30 秒</td>
+<td style="text-align:right"><strong>81（34.0%；28.0–40.4）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>每 3 人約 1 人</td>
+</tr>
+<tr>
+<td>最長一次 AF ≥6 分鐘</td>
+<td style="text-align:right">68（28.6%；22.9–34.8）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>多數不是極短暫事件</td>
+</tr>
+<tr>
+<td>最長一次 AF ≥1 小時</td>
+<td style="text-align:right">47（19.7%；14.9–25.4）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>最長一次 AF ≥24 小時</td>
+<td style="text-align:right"><strong>12（5.0%；2.6–8.6）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>真正長時間 AF 約 1/20</td>
+</tr>
+<tr>
+<td><strong>0–2 月 AF burden</strong>：AF 佔監測時間比例</td>
+<td style="text-align:right">中位數 <strong>0.17%（0.04–0.61）</strong>；152 分鐘</td>
+<td style="text-align:right">13–24 月 0.001%</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">—</td>
+<td>負荷極低且隨時間下降</td>
+</tr>
+<tr>
+<td><strong>Late recurrent AF</strong>：第一年有 AF、&gt;12 個月再發</td>
+<td style="text-align:right"><strong>6/77（7.8%；2.9–16.2）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>CI 很寬；約每 13 人有 1 人</td>
+</tr>
+<tr>
+<td>亞組：&gt;55 歲男性比例</td>
+<td style="text-align:right">5/6（83.3%）</td>
+<td style="text-align:right">20/71（28.2%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>只有 6 個事件，屬探索性</td>
+</tr>
+<tr>
+<td>亞組：有症狀比例</td>
+<td style="text-align:right">6/6（100%）</td>
+<td style="text-align:right">11/71（15.5%）</td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>可能是「發作次數多」造成的偏差，見 B4</td>
+</tr>
+<tr>
+<td>年齡（每增 1 歲）</td>
+<td style="text-align:right"><strong>aHR 1.03（1.01–1.05）</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">每 10 歲約 1.34 [自行計算]</td>
+<td style="text-align:right">0.007</td>
+<td>關聯中等</td>
+</tr>
+<tr>
+<td>男性</td>
+<td style="text-align:right"><strong>aHR 1.78（1.03–3.08）</strong></td>
+<td style="text-align:right">女性</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.04</td>
+<td>CI 下界接近 1</td>
+</tr>
+<tr>
+<td><strong>左房 disc 直徑 &gt;25 mm</strong></td>
+<td style="text-align:right"><strong>aHR 1.93（1.20–3.09）</strong></td>
+<td style="text-align:right">≤25 mm</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.006</td>
+<td>可能代表 device 種類或解剖，不一定是 disc 本身</td>
+</tr>
+<tr>
+<td>Diabetes</td>
+<td style="text-align:right">aHR 2.24（0.79–6.36）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.13</td>
+<td>只有 5 人，無法判定</td>
+</tr>
+<tr>
+<td>開始抗凝</td>
+<td style="text-align:right">61/81（75.3%）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>之後 20/61（32.8%）停藥</td>
+</tr>
+<tr>
+<td>再中風</td>
+<td style="text-align:right"><strong>1/238</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>這位病人只有 1 次 6 分鐘 AF，未抗凝</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>表後補充</strong></p>
+<ul>
+<li><strong>Figure 2 KM 曲線</strong>：
+<ul>
+<li>曲線在約 60 天內陡升到約 27%，之後趨平；第 1 年附近約 32%，約 18 個月後停在約 34%。</li>
+<li>number at risk 依序為 238 → 170（第 100 天）→ 160（第 400 天）→ 157（第 600–800 天）。157 = 238 − 81，與事件數吻合；<strong>後期 at-risk 人數沒有因失訪而銳減</strong>，因為無人失訪。</li>
+<li>Y 軸從 0 起算，沒有誇大。曲線只呈現「第一次 AF」，<strong>看不出復發</strong>。</li>
+</ul>
+</li>
+<li><strong>Figure 3 每月盛行率</strong>：
+<ul>
+<li>第 1、2、3 個月分別為 24.8%、9.7%、4.6%，第 4 個月約 2.5%，第 11 個月為 0。</li>
+<li><strong>第 12–24 個月每月仍穩定有約 0.4–1.7% 的病人有 AF，並沒有歸零</strong>。這反映 10 位病人（6 位 late recurrent + 4 位 late first-detected）[Supplement eTable 9：M13–M24 共 10 人] 持續有發作，長期來看是一群「慢性化」病人，不是零星雜訊。</li>
+</ul>
+</li>
+<li><strong>Figure 4 個別軌跡</strong>：被標為「Transient/procedural AF」（橘色，71 人）的病人中，<strong>至少有 8–10 條軌跡的第一次 AF 落在第 5–12 個月</strong>，不是在術後早期。這些人被歸入「procedural」只是因為 12 個月後沒有再發。分類完全依時間切點，具循環論證性質；若最後一次 AF 剛好在第 11 個月，追蹤 2 年也很難斷定「不會再發」。
+<ul>
+<li>6 位 late recurrent（深色）多數在術後 2 個月內就開始發作，且整段追蹤期分布密集。</li>
+<li>4 位 late first-detected（淺藍）首發約在第 13、15、16–17、16 個月 [圖中目測，精確時點圖解析度不足以判讀]。</li>
+</ul>
+</li>
+<li><strong>Flow diagram 數字一致</strong>：507 → 257 拒絕 → 250 → 排除 9 → 241 → 術前 AF 3 → 238。eTable 4（n=241）與正文 Table（n=238）之間的差值都能由 eTable 5 的 3 人解釋（男性 161−158=3、ASA 119−118=1、severe shunt 155−153=2）。</li>
+<li><strong>安全性</strong>：2 例術中栓塞事件，其中 1 例為腦栓塞；1 例 device 栓塞到腹主動脈 [Supplement eTable 6]。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：術後 AF 不是同質實體。多數是早期、暫時、自限的；少數（6 人）會 late recurrence，可能代表潛在心房基質。術前監測發現 1.2% 未知 AF，凸顯系統性節律評估的價值。</li>
+<li><strong>與文獻比較</strong>：RCT 報告新發 AF 3–6.8%，靠的是非系統性監測。本研究約 1/3，與先前小型 ILR 研究一致，作者解讀為「偵測改善，而非真實負荷較高」。</li>
+<li><strong>作者列出的限制</strong> [文內]：
+<ol>
+<li>不能決定抗凝策略。</li>
+<li>單臂觀察無法做因果推論。</li>
+<li>30 秒門檻的臨床意義不明。</li>
+<li>抗凝與抗心律不整藥物可能影響病程。</li>
+<li>不足以評估中風與出血。</li>
+</ol>
+</li>
+<li><strong>[評估] 作者沒有提的限制</strong>：
+<ul>
+<li>50.7% 合格病人拒絕參加，且沒有報告拒絕者的特徵。</li>
+<li>ILR 事件是否經人工審核未說明。</li>
+<li>AF 定義與 ILR「AF only」設定不一致。</li>
+<li>唯一一例再中風，正好發生在被歸為「transient」的極短 AF 病人身上。</li>
+<li>兩家中心收了 88% 的病人。</li>
+</ul>
+</li>
+<li><strong>[評估] 超出數據的主張</strong>：
+<ul>
+<li>「Rather than challenging the benefit of PFO closure」：單臂研究無法評估 PFO 關閉的效益。</li>
+<li>「identified clinically relevant late events」：沒有顯示任何 late AF 與臨床結果的關聯，「clinically relevant」沒有依據。</li>
+<li>「highlighting the clinical value of systematic rhythm assessment before intervention」：3/241 的發現率，加上沒有任何結果數據，不足以支持「價值」主張；換算約每 80 個 ILR 才找到 1 例 [自行計算]。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>[無法取得]：已搜尋 JAMA Cardiology 網頁（related articles 欄空白）、PubMed 與一般網頁，<strong>未發現同期 editorial 或 invited commentary</strong>，因此沒有可下載全文的 DOI。</li>
+<li>僅找到新聞摘要網站（medicaldialogues.in）轉述本文，不作為專業意見來源。</li>
+<li>背景參考：<em>JACC: Cardiovascular Interventions</em> 2022 曾有 editorial（Baron）討論 ILR 偵測到的術後 SVA 負荷高於預期 [外部: Healio 轉述；非本文評論]。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：與病人做術前諮詢時，可以告知「以 ILR 連續監測，約 1/3 會偵測到 ≥30 秒 AF，絕大多數在術後 2 個月內，≥24 小時者約 5%」。適用條件是 50 多歲、CHA₂DS₂-VASc 約 2、無 AF 病史、PFO 相關中風的族群。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>據此決定「早期短暫 AF 可以停抗凝或不抗凝」。本研究不能回答這個問題，作者也明說了；而唯一一例再中風恰好就是短暫 AF、未抗凝的病人。</li>
+<li>用 Gore 或其他 device 的族群，或年長族群。</li>
+<li>以 disc &gt;25 mm 作為選擇 device 尺寸的依據。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>術後 AF 的抗凝決策應比照 device-detected / trigger-induced AF 的一般原則個別化，不要因為「發生在早期」就自動視為良性。</li>
+<li>第一年就有 AF、最長發作 &gt;1 小時、或第 3 個月後仍持續發作者，應延長節律追蹤，並慎重考慮長期抗凝。</li>
+<li>不需要因本研究而對所有 PFO 關閉候選者常規術前植入 ILR；術前 2 個月的發現率只有 1.2%。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>「發生率與時間分布」為中：前瞻、連續監測、無失訪，但單臂、選擇偏差、事件未確認人工審核。</li>
+<li>「軌跡分型、late recurrence 預測因子與處置意涵」為弱：只有 6 + 4 個事件，屬事後分類。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：正文未提供 power 或精確度計算，只知道 protocol 規劃 250 人 [外部: ClinicalTrials.gov NCT04926142 / BMJ Open protocol]。依 protocol 的估算假設，本次輸入未包含 → 無法判定。</li>
+<li><strong>致盲</strong>：ILR 判讀者是否對 device 尺寸、臨床特徵致盲未說明。臨床事件由獨立 CEC 判定 [文內]，但 AF 事件本身是否由 CEC 或核心實驗室審核 EGM 未說明。</li>
+<li><strong>缺失資料</strong>：無失訪。1 位病人在第 22 個月取出 ILR，改用延長型 Holter 補足 [文內]。</li>
+<li><strong>AF 事件的偵測斷點</strong>：門診 interrogation 只在第 2、12、24 個月；remote monitoring「若有」才併用。ILR 記憶體有容量上限，若沒有 remote 傳輸，第 2–12 個月、12–24 個月之間的事件 EGM 可能被覆蓋，而有 remote 的病人比例未報告。</li>
+<li><strong>Cox 模型</strong>：
+<ul>
+<li>81 事件 / 6 變項，EPV 約 13.5，尚可。</li>
+<li>Schoenfeld 檢定全部 p &gt;0.20；C-index 0.66 [Supplement eTable 11]，區辨力中等偏弱。</li>
+<li>在 0–60 天事件高度集中的情況下，PH 假設在統計上通過，不代表 HR 在早期與晚期意義相同。</li>
+</ul>
+</li>
+<li><strong>disc 直徑門檻定義不一致</strong>：
+<ul>
+<li>Methods 寫「25 mm or more」，Table 與 eTable 11 寫「&gt;25 mm」。</li>
+<li>以 eTable 7 重算 &gt;25 mm：Amplatzer 30/35 mm 共 29 人、Occlutech 27/31 mm 共 58 人、Gore 30 mm 共 4 人，合計 91 人，與 Table 吻合。所以實際門檻是 <strong>&gt;25 mm</strong>（Amplatzer 25 mm 與 Gore 25 mm 歸在低值組）[自行計算]。</li>
+<li>eTable 13 註腳又說 Gore「all had ≥25 mm」。三處用語不一致。</li>
+</ul>
+</li>
+<li><strong>Sensitivity model 的調整集合不同</strong>：eTable 13（排除 Gore 後，n=233）<strong>只調整 ASA、severe shunt 與 occluder type，沒有放年齡與性別</strong>，與主模型 eTable 11 不同。「調整 device 種類後關聯仍存在」（aHR 1.80，1.09–2.95）因此不是同時控制人口學與 device 的結果。</li>
+</ul>
+<h4>觀察性研究混淆控制</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分析</th>
+<th>方法</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>發生率 / natural history</td>
+<td>描述性 KM</td>
+<td>不需要調整混淆；但「procedural」的歸因需要對照組</td>
+</tr>
+<tr>
+<td>disc 直徑與 AF</td>
+<td>多變量 Cox（6 變項）</td>
+<td>未納入 septal thickness、PFO tunnel length、LA 大小、術者 / 中心、device 型別（主模型）；殘餘混淆可能大</td>
+</tr>
+<tr>
+<td>late recurrence 特徵</td>
+<td>未調整的描述比較</td>
+<td>6 個事件無法做任何調整</td>
+</tr>
+</tbody>
+</table></div>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>Device 植入造成心房機械刺激與局部發炎，表現為時間高度集中在術後 1 個月內（Figure 3 第 1 個月 24.8%）。</li>
+<li>較大的 disc 接觸面積更大（aHR 1.93）。</li>
+<li>少數病人本身有心房病變（年長男性、長時間發作）。</li>
+</ol>
+</li>
+<li><strong>可疑的敘事跳躍</strong>：
+<ol>
+<li><strong>把「時間分類」當成「機轉分類」</strong>：「Transient/procedural AF」是以 12 個月切點事後定義的 [Figure 4]，標籤直接隱含「由手術引起」，但沒有對照組，無法分辨「手術引起」與「中風後本來就會出現的 AF 偵測曲線」。不過術前 2 個月只有 1.2%（3/241），這個自身對照相當有力地支持手術相關，作者其實可以更強調它，而不是用標籤代替論證。</li>
+<li><strong>「self-limited」與治療混雜</strong>：12 位病人用了抗心律不整藥物，其中 8 位不屬於 late recurrent（12 − 4 = 8）[自行計算，依 66.7% × 6 = 4]。他們「沒有再發」可能部分是被藥物壓住，不完全是自然病程。</li>
+<li><strong>「Disc 直徑支持 procedural 機轉」</strong>：disc 直徑由術者依解剖與 device 種類選擇；Gore 5/5 全部有 AF，且都是 ≥25 mm。Disc 直徑可能只是 device 種類或解剖的代理變項，作者雖有提到，但仍在討論中把它當成支持證據。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>選擇偏差</strong>：507 位合格者中 257 位（50.7%）拒絕參加 [Figure 1]，沒有報告其特徵。願意植入 ILR 者可能較年輕、較關注心悸，方向不明。</li>
+<li><strong>族群特性</strong>：
+<ul>
+<li>中位年齡 53 歲，66.4% 男性，CHA₂DS₂-VASc 中位數 2，LVEF 62.7%，LA area 16 cm²，全部 GFR ≥60。</li>
+<li>Occlutech 佔 60.9%，與美國以 Amplatzer / Gore 為主的實務不同。</li>
+<li>兩家中心收了 87.6% 的病人 [Supplement eTable 1]。</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般 PFO 關閉族群（&lt;60 歲、PFO 相關中風）</strong>：發生率與時間分布可以參考。實際 AF 偵測率取決於監測工具；沒有 ILR 的臨床常規下，偵測率會遠低於本研究。</li>
+<li><strong>年長、有心房擴大或 AF 危險因子者</strong>：不宜外推。他們的 late recurrence 比例可能更高。</li>
+<li><strong>使用 Gore 或其他 device 者</strong>：資料極少（n=5），無法外推。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p>最可能造成偏差的 3 個設計點：</p>
+<ol>
+<li><strong>沒有外部對照組（未關閉 PFO + ILR）</strong>。「AF 是手術造成的」與「18 個月後沒有新發」都缺少基準比較。術前 2 個月的自身對照只能涵蓋中風後某一段時間（中風到植入 ILR 的間隔未報告），也無法排除 AF 偵測會隨中風後時間變化。方向：可能讓「procedural」的比例看起來更確定。</li>
+<li><strong>ILR 事件沒有明確的人工審核</strong>。Reveal LINQ 設定為 Balanced Sensitivity / Aggressive Ectopy Rejection [Supplement eMethods 2]，但短時間事件的偽陽性比例是未知數。若事件沒有經 EGM 審核，≥30 秒的 34% 可能高估；只有 ≥1 小時（19.7%）與 ≥24 小時（5.0%）比較穩健。方向：使發生率變大。</li>
+<li><strong>治療混雜（OAC 不影響 AF 本身，但 AAD 會）</strong>。有 12 人使用 AAD，抗凝與 AAD 的選擇依臨床判斷，而判斷又與發作長度有關 [Supplement eTable 10：&lt;1 h 50% 抗凝，&gt;24 h 100%]。方向：使「self-limited」比例與「無 late recurrence」比例變大。</li>
+</ol>
+<ul>
+<li><strong>對照組適當性（Gyawali）</strong>：本研究沒有對照組，所以「這是我日常會給的治療嗎？」的問題不適用；但作者所有比較性的語句（例如「不挑戰 PFO 關閉效益」）都缺少對照組的支撐。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>「全部有症狀」「全部 &gt;1 小時」是偏差的訊號，不是預測因子</strong>：
+<ul>
+<li>Late recurrent 病人在 24 個月內有更多次發作。發作越多，有任何一次被記錄為「有症狀」或「&gt;1 小時」的機會就越高（opportunity / length bias）。</li>
+<li>eTable 10 的「最長發作」看起來是用整段追蹤計算的，包含 late recurrence 期間本身，這構成<strong>部分的反向因果</strong>。要做成有效的預測因子，必須只用第一年（或前 2 個月）的資訊來預測第 12 個月之後的事件。</li>
+</ul>
+</li>
+<li><strong>burden 的意義</strong>：0–2 月中位數 0.17%（約 152 分鐘），第 13–24 月 0.001%。和 device-detected subclinical AF 文獻常用的門檻（例如 ≥6 分鐘、≥24 小時）相比，絕大多數病人的負荷都極低。</li>
+<li><strong>臨床意義</strong>：「就算結果是真的，有多大用處？」
+<ul>
+<li>本研究能提供病人諮詢用的發生率與時間分布。</li>
+<li>本研究<strong>不能</strong>告訴醫師哪些人可以不抗凝。唯一一例再中風發生在只有 1 次 6 分鐘 AF（第 7 個月）、未抗凝的病人身上，這正好落在作者所謂「transient」的類別。單一事件雖然不能下結論，但足以否定「短暫 AF = 安全」的直覺推論。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<ul>
+<li>本研究的主要結果是單臂發生率，沒有組間介入比較，<strong>CI + MCID 結果分類不適用</strong>。改評估估計值的精確度：
+<ul>
+<li>主要終點 27.7%（22.1–33.9），精確度可以接受。</li>
+<li><strong>Late recurrent 7.8%（2.9–16.2），CI 很寬</strong>，上界相當於每 6 人就有 1 人。「&gt;90% 不會再發」的敘述，其 95% 下界約只有 84% [自行計算：1 − 16.2%]。</li>
+<li>「沒有任何病人在 18 個月後首次發生 AF」：at-risk 157 人、觀察 6 個月、0 事件，依 rule of three，95% 上界約 1.9% [自行計算：3/157]。可以說「很少」，不能說「不會」。</li>
+</ul>
+</li>
+<li><strong>Cox HR</strong>：年齡 aHR 1.03 / 年（1.01–1.05）、男性 1.78（1.03–3.08）、disc &gt;25 mm 1.93（1.20–3.09）。後兩者 CI 下界接近 1。這些是關聯，不是因果（作者在 eTable 11 註腳也這樣說明）。</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li><strong>Late recurrence 亞組</strong>（n=6）：「&gt;55 歲男性 83% vs 28%」「有症狀 100% vs 15.5%」都是在 6 個事件上取得的極端比例，Type M error（效果量被誇大）的風險極高。若用來規劃下一個研究的樣本數，所需樣本會被嚴重低估。</li>
+<li><strong>Diabetes</strong>：未調整 HR 3.01（1.10–8.23），調整後 2.24（0.79–6.36），只有 5 人。原本的訊號屬於典型的小樣本誇大，現在只能判為無法判定。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<ul>
+<li>不適用：沒有接近 0.05 的介入比較。</li>
+</ul>
+<h4>C4. 報告完整性與統計紅旗</h4>
+<ol>
+<li><strong>ILR 偵測事件是否人工審核未報告</strong>；30 秒門檻下偽陽性比例未知。</li>
+<li><strong>eTable 13 的 sensitivity model 調整集合與主模型不同</strong>（缺年齡、性別），作者卻以此支持「disc 直徑的關聯獨立於 device 種類」。</li>
+<li><strong>Disc 門檻在 Methods（≥25 mm）、Table（&gt;25 mm）、eTable 13 註腳之間不一致</strong>。</li>
+<li><strong>Late recurrence 預測特徵用了整段追蹤期的資訊</strong>，有反向因果與機會偏差，作者只以「exploratory」帶過。</li>
+<li><strong>軌跡分型（transient/procedural、late recurrent、late first-detected）不是 protocol 預先命名的類別</strong>。eTable 3 的次要終點雖有 late recurrent / late first-detected，但沒有「procedural」這個類別；這個標籤屬於事後敘事。</li>
+<li><strong>eTable 10 的 late recurrence p = 0.06 與 OAC 停藥 p = 0.69，不能解讀為「沒有關係」</strong>。作者以「discontinuation did not differ」為基礎推論臨床醫師依時間性做決策；在每格 4–6 人的情況下，這是 inconclusive，而不是 no difference。</li>
+<li><strong>未報告拒絕參加者特徵、中風到植入 ILR 的間隔、remote monitoring 覆蓋率</strong>。</li>
+<li><strong>KM 適用性</strong>：無失訪、無死亡（未報告死亡數，推論為 0），所以 KM 等同 cumulative incidence，沒有 competing risk 問題 [推論]。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組 / 關聯</th>
+<th>Interaction 檢定</th>
+<th>與其他研究一致</th>
+<th>預先指定</th>
+<th>生物機轉</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Late recurrence：&gt;55 歲男性（5/6 vs 20/71）</td>
+<td>無</td>
+<td>部分一致（年齡、男性是 AF 危險因子）</td>
+<td>否</td>
+<td>合理</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>Late recurrence：有症狀（6/6 vs 11/71）</td>
+<td>無</td>
+<td>不明</td>
+<td>否</td>
+<td>有機會偏差</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>Late recurrence：最長發作 &gt;1 小時（0/31 vs 6/46）</td>
+<td>無；整體 p = 0.06</td>
+<td>與 burden 和進展的文獻相符</td>
+<td>部分（時長門檻有預先指定）</td>
+<td>合理，但有反向因果</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>Disc &gt;25 mm 與 AF</td>
+<td>不適用</td>
+<td>與文獻提到的 device 尺寸效應相符</td>
+<td>是（exposure of interest）</td>
+<td>合理，但與 device 種類、解剖混雜</td>
+<td><strong>中低</strong></td>
+</tr>
+<tr>
+<td>Device 種類（Gore 5/5；Amplatzer 29.5% vs Occlutech 34.5%，p = 0.47）</td>
+<td>不適用</td>
+<td>不明</td>
+<td>否</td>
+<td>不明</td>
+<td><strong>推測性</strong>（Gore n = 5）</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：單臂、無外部對照；50.7% 拒絕參加；兩中心佔 88%。</li>
+<li><strong>測量</strong>：AF 定義包含 AT/AFL，但 ILR 設為「AF only」；未說明事件是否人工審核；remote monitoring 覆蓋率未知。</li>
+<li><strong>統計</strong>：late recurrence 只有 6 例卻做特徵描述；預測特徵用了結果期的資訊；sensitivity model 調整集合不一致；disc 門檻定義前後不一。</li>
+<li><strong>敘事</strong>：「procedural」標籤代替因果證據；「clinically relevant late events」沒有結果資料支撐；「不挑戰 PFO 關閉效益」超出單臂設計能回答的範圍；「術前監測有價值」只依據 3/241 且沒有結果數據。</li>
+<li><strong>安全訊號被淡化</strong>：唯一的再中風發生在短暫 AF、未抗凝者身上，討論段沒有正面處理。</li>
+<li><strong>COI</strong>：ILR 製造商出資，多位作者與 occluder 廠商有財務關係；兩邊的商業敘事都被結論照顧到了。</li>
+<li><strong>外推</strong>：Occlutech 為主、低風險族群、法國。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>術後 AF 偵測升高部分來自「中風後時間」與「追蹤強度」，而不只是手術</strong>：
+<ul>
+<li>支持：沒有未關閉 PFO 的對照組。</li>
+<li>反對：術前 2 個月同樣用 ILR 連續監測，只偵測到 1.2%；術後第 1 個月就跳到 24.8%。這個時間對應性很強，因此這個解釋的可能性低。</li>
+</ul>
+</li>
+<li><strong>「暫時性」部分是治療造成的假象</strong>：
+<ul>
+<li>支持：12 人使用 AAD；抗凝與長發作相關，臨床醫師可能對長發作者更積極治療。</li>
+<li>反對：AAD 只有 14.8%，大多數 transient 病人沒有用藥。</li>
+</ul>
+</li>
+<li><strong>Disc 直徑只是 device 種類或解剖的代理變項</strong>：
+<ul>
+<li>支持：Gore 5/5 有 AF 且 disc 較大；尺寸由術者依解剖選擇；sensitivity model 沒有放年齡與性別。</li>
+<li>反對：排除 Gore、調整 occluder type 後，HR 仍為 1.80（1.09–2.95）。</li>
+</ul>
+</li>
+<li><strong>「Late recurrent」與「transient」其實是同一連續譜上、發作頻率不同的病人，不是兩種實體</strong>：
+<ul>
+<li>支持：分類依時間切點；Figure 4 中部分 transient 病人在第 5–12 個月才首發。</li>
+<li>反對：late recurrent 病人的軌跡從早期到晚期都很密集，型態確實不同；但只有 6 人。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度：中</strong>
+<ul>
+<li>「發生率與時間分布」為中至高：前瞻、連續監測、無失訪，並有術前自身對照。</li>
+<li>「軌跡分型的臨床意涵與 late recurrence 預測」為低。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：作為術前諮詢的數據依據；作為設計 RCT（例如早期 AF 是否需要長期抗凝）的發生率參數；以 ≥1 小時或 ≥24 小時門檻看待「有意義的 AF」比例（19.7% / 5.0%）。</li>
+<li><strong>不建議採用的情境</strong>：作為停止或不給抗凝的依據；作為選擇 device 尺寸的依據；外推到年長或高 CHA₂DS₂-VASc 族群。</li>
+<li><strong>最需要的 3 個改進</strong>：
+<ol>
+<li>報告 ILR 事件是否經人工 EGM 審核，並以審核後的事件重新分析。</li>
+<li>用「只有基線與第一年的資訊」建立 late recurrence 的預測模型，並在獨立世代驗證。</li>
+<li>以 RCT 比較早期自限性 AF 病人的抗凝 vs 不抗凝（或做 target trial emulation），並以中風為終點。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：PFO 關閉後約三分之一的人會偵測到心房顫動，多數集中在術後兩個月；但哪些人可以安全不吃抗凝血劑，本研究還無法回答。</li>
+</ul>
+<h3>CONDITIONAL OUTPUT：效果量表</h3>
+<p>本研究沒有介入 vs 對照的比較，MCID 與結果分類欄不適用。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>暴露組</th>
+<th>參照</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>術後 vs 術前 2 個月 AF（自身對照）</td>
+<td>66/238（27.7%）</td>
+<td>3/241（1.2%）</td>
+<td>約 22 倍 [自行計算]</td>
+<td>未報告</td>
+<td>約 +26.5% [自行計算]</td>
+<td>不適用</td>
+<td>描述性</td>
+<td>強烈指向與手術相關</td>
+</tr>
+<tr>
+<td>Disc &gt;25 mm</td>
+<td>42/91 有 AF（46.2%）[自行計算]</td>
+<td>39/147（26.5%）[自行計算]</td>
+<td>aHR 1.93</td>
+<td>1.20–3.09</td>
+<td>約 +19.6% [自行計算，未調整]</td>
+<td>不適用</td>
+<td>關聯</td>
+<td>不能當作選尺寸的依據</td>
+</tr>
+<tr>
+<td>男性</td>
+<td>64/158（40.5%）</td>
+<td>17/80（21.3%）</td>
+<td>aHR 1.78</td>
+<td>1.03–3.08</td>
+<td>約 +19.3% [自行計算，未調整]</td>
+<td>不適用</td>
+<td>關聯</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>APPENDIX：因果推論框架</h2>
+<ul>
+<li><strong>Target trial 1（PFO 關閉是否造成 AF）</strong>：理想設計是隨機分派 PFO 關閉 vs 單純藥物治療，兩組都在隨機化前植入 ILR，並以相同頻率判讀，主要終點為 24 個月 AF ≥6 分鐘。本研究缺少對照組，因此 exchangeability 無從談起，只能靠術前自身對照作為弱替代。</li>
+<li><strong>Target trial 2（早期 AF 後是否需要長期抗凝）</strong>：需要隨機分派「抗凝 3 個月後停藥」vs「持續抗凝」。本研究的停藥決策受病人特徵強烈影響（停藥者全部是無其他危險因子、LA &lt;20 cm²、LAA velocity &gt;40 cm/s 的人）[文內]，屬於 confounding by indication，<strong>完全無法從本研究推論停藥的安全性</strong>。</li>
+<li><strong>Positivity</strong>：Gore device 5 人全部有 AF，disc 尺寸與 device 種類高度共線，在「Gore + 小 disc」這一層沒有人，出現結構性 positivity violation（作者在 eTable 13 改以排除 Gore 處理）。</li>
+<li><strong>Consistency</strong>：「PFO 關閉」涵蓋 3 種 device 與 7 種尺寸；「AF 處置」由醫師自行決定，治療版本定義不清。</li>
+</ul>
+<hr />
+<p>Sources:</p>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43231475">PubMed 43231475</a></li>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/fullarticle/2858302">JAMA Cardiology full article page</a></li>
+<li><a href="https://jamanetwork.com/journals/jamacardiology/pages/for-authors?linkId=310540894">JAMA Cardiology For Authors</a></li>
+<li><a href="https://www.wolterskluwer.com/ko-kr/solutions/ovid/jama-cardiology-13841">Wolters Kluwer – JAMA Cardiology</a></li>
+<li><a href="https://doaj.org/article/9714260b1f5d4620b05cc0d2e99c6a05">PFO-AF protocol, BMJ Open 2023 (DOAJ)</a></li>
+<li><a href="https://ichgcp.net/clinical-trials-registry/NCT04926142">ClinicalTrials registry NCT04926142</a></li>
+<li><a href="https://esc365.escardio.org/presentation/290368">ESC365 presentation</a></li>
+<li><a href="https://www.em-consulte.com/article/1856726">Archives of Cardiovascular Diseases (em-consulte)</a></li>
+<li><a href="https://www.healio.com/news/cardiology/20220826/supraventricular-arrhythmias-more-common-than-thought-after-percutaneous-pfo-closure">Healio – Baron editorial coverage</a></li>
+<li><a href="https://medicaldialogues.in/cardiology-ctvs/news/atrial-fibrillation-after-pfo-closure-doesnt-show-uniform-clinical-arrhythmic-patterns-jama-185935">Medical Dialogues news summary</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：observational  ·  產出時間：2026-12-27 03:43 CST</footer>
+</main>
+</body>
+</html>
