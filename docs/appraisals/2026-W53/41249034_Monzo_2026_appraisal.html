@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparing diagnostic tools for heart failure with preserved ejection fraction across community and clinical cohorts.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Comparing diagnostic tools for heart failure with preserved ejection fraction across community and clinical cohorts.</h1>
+<h1>批判性評讀：Comparing diagnostic tools for heart failure with preserved ejection fraction across community and clinical cohorts</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Comparing diagnostic tools for heart failure with preserved ejection fraction across community and clinical cohorts</li>
+<li><strong>期刊 / 年份</strong>：<em>Heart</em>（BMJ Group / British Cardiovascular Society），2025 年線上先行刊出（epub ahead of print），metadata 列為 2026 年 [文內]</li>
+<li><strong>DOI</strong>：10.1136/heartjnl-2025-326517；PMID 41249034</li>
+<li><strong>文章類型（路由結果）</strong>：<strong>診斷準確度研究 → SKILL-C</strong>。文章比較六種診斷工具：HFA-PEFF、H2FPEF、age-adjusted NT-proBNP、EMPEROR-Preserved 收案條件、DELIVER 收案條件、HF universal definition。</li>
+<li><strong>實際設計</strong>：<strong>雙門（two-gate）診斷性病例對照設計</strong>，作者在結論自己寫明 &quot;In this case-control study&quot; [文內]。病例取自兩個既有 HFpEF 世代（MEDIA、KaRen），對照取自兩個沒有 HF 的社區世代（STANISLAS、Malmö）。屬於次級分析。</li>
+<li><strong>方法學提醒</strong>：標題和 Abstract 用的是 &quot;diagnostic accuracy&quot;，但設計並不是在「臨床上真的被懷疑 HFpEF 的病人」（例如呼吸困難門診）中，前瞻、連續收案再接受同一個 reference standard。真正的對照組是「無症狀社區居民」，和臨床上真正需要鑑別的族群差距很大。這點會在 A、E 節詳細討論。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Nicolas Girerd，法國 Université de Lorraine、CHRU Nancy、CIC-P 1433、INSERM U1116 [文內]。專長是心衰竭流行病學與 biomarker / 影像預後，是 STANISLAS 世代的核心研究者 [推論：依機構與 STANISLAS 資助說明]。</li>
+<li><strong>第一作者</strong>：Luca Monzo（Nancy）。依 Contributors 段，LM 與 NG 構思設計，KD（Kévin Duarte）負責統計，其餘作者負責資料取得與解讀 [文內]。</li>
+<li><strong>團隊構成</strong>：Nancy（Girerd、Zannad、Huttin）、Karolinska（Lund、Linde、Hage：KaRen）、Rennes（Donal：KaRen）、Lund/Malmö（Magnusson、Nilsson、Leosdottir：Malmö Preventive Project）、Baylor（Bozkurt）[文內]。各世代的擁有者都在作者群內，資料取得的正當性沒有問題。</li>
+<li><strong>團隊過往研究</strong>：
+<ul>
+<li>同一團隊（Monzo、Girerd 等）2026 年在 <em>European Journal of Heart Failure</em> 發表研究，以 STANISLAS 2,017 人比較 machine learning 與 HFpEF scores：RF AUC 0.98、XGBoost 0.96、HFA-PEFF 0.86、H2FPEF 0.79 [外部: Lund University Publications 書目／搜尋摘要]。</li>
+<li>其他代表作（MEDIA、KaRen、STANISLAS 的世代設計論文）見本文 ref 10–13 [文內]。完整發表清單：[無法取得]（未逐一搜尋確認）。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：同一團隊在同一批世代（STANISLAS）上反覆主張「既有 HFpEF scores 表現不足」，另一篇則推 ML 替代方案。這是<strong>同一資料集、同一團隊反覆發表的 prior commitment 風險</strong>。另外，Bozkurt 是 HF universal definition（ref 14、16）的主要作者之一 [推論：Bozkurt 為 universal definition 主筆者，屬公開周知，但本次未逐一外部查證]。本文的主要結論正是「universal definition 表現最平衡」，存在<strong>作者與被評工具之間的智識利益衝突</strong>，文內沒有揭露這一層。</li>
+<li><strong>利益揭露</strong> [文內]：
+<ul>
+<li>Funding 全部來自公部門與 EU 計畫（PHRC、ANR、FP7 等），沒有藥廠直接資助。</li>
+<li>多位作者與 SGLT2i 廠商（AstraZeneca、Boehringer Ingelheim）及 NT-proBNP 檢驗廠（Roche Diagnostics：CL、CH、NG）有財務關係。</li>
+<li>評估：文章主張「SGLT2i 試驗收案條件就足以找出該治療的病人」「NPs 應加重權重」。這兩個敘事分別與 SGLT2i 廠商和 NT-proBNP 檢驗廠的商業利益一致。沒有證據顯示資金影響了分析，但<strong>敘事方向與 COI 方向重疊</strong>，讀者應知情。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received</strong> 2025-05-24；<strong>Accepted</strong> 2025-10-25 [文內]。審查歷時 <strong>154 天</strong> [自行計算]。</li>
+<li><strong>該期刊平均審查天數</strong>：[無法取得]</li>
+<li><strong>比較</strong>：沒有期刊基準可比。約 5 個月屬心血管期刊常見範圍，不另作解讀 [推論]。</li>
+<li><strong>Impact Factor</strong>：BMJ 期刊頁列出 JCR IF 5.1、5 年 IF 5.6，排名 38/220（Cardiac &amp; Cardiovascular Systems），但頁面沒有標明年份。各第三方彙整站數字互相矛盾 [外部: heart.bmj.com about 頁]。依此排名推為 <strong>Q1</strong> [推論]。</li>
+<li><strong>Open Access</strong>：版權頁寫 &quot;No commercial re-use. See rights and permissions&quot;，推論非完全 OA [推論]。</li>
+<li><strong>邀稿 vs 投稿</strong>：&quot;Not commissioned; externally peer reviewed&quot; [文內]，屬一般投稿。</li>
+</ul>
+<h3>3. 研究背景</h3>
+<ul>
+<li><strong>既有事實</strong>：HFpEF 約占 HF 的一半。非侵入性檢查的 cut-off 常落在無法下診斷的中間區，高齡族群因共病而症狀不具特異性。SGLT2i 已證實能改善預後，因此及早準確辨識 HFpEF 很重要 [文內]。</li>
+<li><strong>知識缺口</strong>：
+<ul>
+<li>HFA-PEFF 與 H2FPEF 主要在小型世代中驗證，臨床使用率低。</li>
+<li>EMPEROR-Preserved、DELIVER 等成功試驗並沒有用這些分數，而是用簡單的臨床條件。</li>
+<li>universal definition 是為第一線臨床醫師設計的。</li>
+<li>這些工具之間缺乏直接比較 [文內]。</li>
+</ul>
+</li>
+<li><strong>Research question</strong>：在 60–80 歲族群中，比較 HFpEF scores、SGLT2i 試驗收案條件、age-adjusted NT-proBNP 與 universal definition 的診斷準確度 [文內]。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：60–80 歲、LVEF &gt;50%、HFpEF score 變項至少有 6 項可計算。
+<ul>
+<li>病例：MEDIA n=297、KaRen n=174，共 471 人。</li>
+<li>對照：STANISLAS n=461、Malmö n=1030，並排除有 HF 徵候、症狀或病史者 [文內]。</li>
+</ul>
+</li>
+<li><strong>I（index tests）</strong>：
+<ul>
+<li>HFA-PEFF（0–4 vs 5–6）</li>
+<li>H2FPEF（0–5 vs 6–9）</li>
+<li>age-adjusted NT-proBNP（50–74 歲 ≥250、≥75 歲 ≥500 pg/mL）</li>
+<li>EMPEROR-Preserved / DELIVER 收案條件（不含症狀項）</li>
+<li>HF universal definition</li>
+<li>前兩者的低分與中間區（grey zone）<strong>一律併入「陰性」</strong> [文內]</li>
+</ul>
+</li>
+<li><strong>C（reference standard）</strong>：<strong>世代身份本身</strong>，也就是「被 MEDIA / KaRen 收為 HFpEF」= 病例，「屬於社區世代」= 非病例。沒有侵入性血行動力學，也沒有 exercise echo 作為共同 reference standard [文內：Limitations 承認缺乏 invasive haemodynamics]。</li>
+<li><strong>O</strong>：C-index（Harrell's C）、accuracy、sensitivity、specificity；另報告各工具的分類分布（Figure 1）[文內]。</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li>回溯套用診斷條件。部分變項因測量方法不同做了「harmonisation corrections」，細節在 supplement [文內]，[限制：markdown 未含 supplement，無法檢視校正方式]。</li>
+<li>以多項 logistic regression 估 PS，再做 <strong>IPTW，只調整年齡與性別</strong>。分成兩組三世代模型：STANISLAS+MEDIA+KaRen、Malmö+MEDIA+KaRen。計算 C-index 時把兩個 HFpEF 世代合併，但沿用原三世代模型的權重，沒有重算 [文內]。</li>
+<li>任一條件缺資料就視為「不符合」，也就是判為陰性 [文內]。</li>
+<li>有 C-index 兩兩比較（supplementary table 5），沒有多重比較校正 [文內]。</li>
+</ul>
+<p><strong>主要變項定義</strong></p>
+<ul>
+<li><strong>陽性</strong>：HFA-PEFF ≥5；H2FPEF ≥6；age-adjusted NT-proBNP 超過門檻；試驗條件全部符合；universal definition 符合 [文內]。</li>
+<li><strong>[外部: 搜尋摘要]</strong>：
+<ul>
+<li>KaRen 原始收案條件：因 HF 徵候急性就醫（Framingham 標準）、LVEF ≥45%，<strong>且 BNP &gt;100 或 NT-proBNP &gt;300 pg/mL</strong>（72 小時內）。</li>
+<li>MEDIA 收案依 2007 ESC consensus，條件含 <strong>BNP &gt;100 或 NT-proBNP &gt;300 pg/mL</strong>。</li>
+<li>這代表 <strong>reference standard（世代身份）本身就以 NP 定義</strong>，見 A 節。MEDIA 的完整收案清單在搜尋摘要中被截斷，此點應以原始 MEDIA 論文為準。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（Table 3，IPTW 加權後；C-index、sensitivity、specificity 單位為 %）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">STANISLAS vs HFpEF：C-index（95% CI）</th>
+<th style="text-align:right">Sens / Spec</th>
+<th style="text-align:right">Malmö vs HFpEF：C-index（95% CI）</th>
+<th style="text-align:right">Sens / Spec</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>H2FPEF</strong>（0–5 vs 6–9）</td>
+<td style="text-align:right"><strong>62.7</strong>（表列 77.3–82.1，<strong>CI 與點估計不符</strong>）</td>
+<td style="text-align:right">25.5 / <strong>100.0</strong></td>
+<td style="text-align:right"><strong>63.8</strong>（61.7–65.8）</td>
+<td style="text-align:right">28.2 / 99.3</td>
+<td style="text-align:right">對其他工具均 &lt;0.0001（suppl. T5）</td>
+<td>切在 ≥6 後幾乎只有特異度，敏感度僅約四分之一</td>
+</tr>
+<tr>
+<td><strong>HFA-PEFF</strong>（0–4 vs 5–6）</td>
+<td style="text-align:right"><strong>79.7</strong>（表列 60.8–64.7，<strong>CI 與點估計不符</strong>）</td>
+<td style="text-align:right">65.3 / 94.1</td>
+<td style="text-align:right"><strong>86.3</strong>（84.2–88.3）</td>
+<td style="text-align:right">73.3 / 99.3</td>
+<td style="text-align:right">對 H2FPEF &lt;0.0001</td>
+<td>兩個對照組中都屬表現最好的一群</td>
+</tr>
+<tr>
+<td><strong>Age-adj NT-proBNP</strong></td>
+<td style="text-align:right"><strong>78.7</strong>（76.3–81.2）</td>
+<td style="text-align:right">63.2 / 94.3</td>
+<td style="text-align:right"><strong>84.9</strong>（82.8–87.0）</td>
+<td style="text-align:right">70.1 / 99.7</td>
+<td style="text-align:right">對 H2FPEF &lt;0.0001</td>
+<td>單一抽血就與 HFA-PEFF 相當</td>
+</tr>
+<tr>
+<td><strong>EMPEROR-Preserved 條件</strong></td>
+<td style="text-align:right">74.5（72.1–76.8）</td>
+<td style="text-align:right">52.3 / 96.6</td>
+<td style="text-align:right">79.2（76.9–81.4）</td>
+<td style="text-align:right">58.5 / 99.8</td>
+<td style="text-align:right">未報告</td>
+<td>敏感度約一半，漏掉近半數 HFpEF</td>
+</tr>
+<tr>
+<td>└ Echo 條件單獨</td>
+<td style="text-align:right">59.4（57.4–61.4）</td>
+<td style="text-align:right">97.9 / <strong>20.9</strong></td>
+<td style="text-align:right">55.1（54.0–56.2）</td>
+<td style="text-align:right">98.6 / <strong>11.5</strong></td>
+<td style="text-align:right">未報告</td>
+<td>社區居民八至九成也符合 echo 條件，幾乎無鑑別力</td>
+</tr>
+<tr>
+<td><strong>DELIVER 條件</strong></td>
+<td style="text-align:right">75.8（73.5–78.2）</td>
+<td style="text-align:right">54.4 / 97.3</td>
+<td style="text-align:right">79.5（77.3–81.7）</td>
+<td style="text-align:right">59.2 / 99.8</td>
+<td style="text-align:right">未報告</td>
+<td>與 EMPEROR 相近</td>
+</tr>
+<tr>
+<td>└ Echo 條件單獨</td>
+<td style="text-align:right">67.9（65.3–70.5）</td>
+<td style="text-align:right">92.1 / 43.7</td>
+<td style="text-align:right">56.4（54.8–57.9）</td>
+<td style="text-align:right">94.8 / 18.0</td>
+<td style="text-align:right">未報告</td>
+<td>同上，特異度低</td>
+</tr>
+<tr>
+<td><strong>Universal definition of HF</strong></td>
+<td style="text-align:right"><strong>78.5</strong>（75.9–81.1）</td>
+<td style="text-align:right"><strong>72.6 / 84.4</strong></td>
+<td style="text-align:right"><strong>88.7</strong>（86.8–90.6）</td>
+<td style="text-align:right"><strong>78.9 / 98.5</strong></td>
+<td style="text-align:right">對 H2FPEF &lt;0.0001；對 HFA-PEFF「不一致顯著」</td>
+<td>敏感度最高，但 STANISLAS 中 15.6% 無症狀者被判陽性</td>
+</tr>
+<tr>
+<td>└ NPs 條件單獨</td>
+<td style="text-align:right">73.0（70.2–75.8）</td>
+<td style="text-align:right">80.1 / 65.9</td>
+<td style="text-align:right"><strong>91.4</strong>（89.7–93.0）</td>
+<td style="text-align:right">84.6 / 98.2</td>
+<td style="text-align:right">未報告</td>
+<td>在 Malmö 異常地高，見 E 節 NT-proBNP 分布疑點</td>
+</tr>
+<tr>
+<td>└ Echo 條件單獨</td>
+<td style="text-align:right">77.0（74.4–79.7）</td>
+<td style="text-align:right">88.2 / 65.9</td>
+<td style="text-align:right">73.3（71.3–75.2）</td>
+<td style="text-align:right">92.0 / 54.5</td>
+<td style="text-align:right">未報告</td>
+<td>約三分之一至近半數社區居民 echo 異常</td>
+</tr>
+</tbody>
+</table></div>
+<p>表格補充：</p>
+<ul>
+<li><strong>C-index 其實就是 balanced accuracy</strong>。驗算：HFA-PEFF（94.1+65.3）/2 = 79.7；universal definition（84.4+72.6）/2 = 78.5；H2FPEF（100+25.5）/2 = 62.75，全部吻合 [自行計算]。也就是說，所有「C-index」都是在<strong>二分化後</strong>算出來的，與 ROC 曲線下面積是不同概念。連續分數的資訊被刻意丟掉，H2FPEF 尤其吃虧。</li>
+<li><strong>Table 3 第一、二列（STANISLAS 組 H2FPEF 與 HFA-PEFF）的 CI 明顯對調</strong>：62.7 配 77.3–82.1，79.7 配 60.8–64.7，點估計都不在自己的 CI 內。圖頁 page_008 也是如此，證實不是轉檔錯誤，而是原文排版或校對錯誤。Figure 2A 的誤差棒則顯示正確方向：H2FPEF 約 61–65，HFA-PEFF 約 77–82。</li>
+<li><strong>Grey zone 比例</strong>（Figure 1，依目視估計，只能精確到約 ±3%）：
+<ul>
+<li>H2FPEF：MEDIA 約 75%、KaRen 約 70% 落在 grey zone；Malmö 約 87%、STANISLAS 約 63%。</li>
+<li>HFA-PEFF：Malmö 約 78%、STANISLAS 約 73%；MEDIA 約 38%、KaRen 約 26%。</li>
+<li>Abstract 說「最高 81%（Malmö）」，但圖上 Malmö 的 H2FPEF grey 區段目視接近 85–88%，數字對不太上。[限制：無法從長條圖精確讀值]</li>
+</ul>
+</li>
+<li><strong>內文與表格互相矛盾</strong>：Results 寫 universal definition &quot;correctly identified nearly all patients in the MEDIA and KaRen cohorts&quot;，但 Table 3 敏感度只有 72.6–78.9%。Figure 1 中 universal definition 在 MEDIA 約 29%、KaRen 約 24% 判為「No HFpEF」，也就是<strong>約四分之一 HFpEF 病例被漏判</strong>，不是「nearly all」。</li>
+<li><strong>加權前後的「病例」不是同一群</strong>：兩組 IPTW 模型讓 MEDIA / KaRen 的加權平均年齡從 67.7 歲（Table 1）變為 70.3 歲（Table 2）。兩組比較中的「HFpEF 族群」是不同的加權樣本，因此 STANISLAS 與 Malmö 兩組結果不能直接並列比較。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong> [文內]：
+<ul>
+<li>HFpEF scores 讓大量受試者落入 grey zone。</li>
+<li>簡單工具（universal definition、age-adj NT-proBNP、SGLT2i 試驗條件）表現相當甚至更好。</li>
+<li>作者認為「實用、易用的臨床條件可能就足以找出適合接受 SGLT2i 的病人」，並建議提高 NPs 在分數中的權重。</li>
+</ul>
+</li>
+<li><strong>與現有文獻比較</strong> [文內]：
+<ul>
+<li>一致處：PROMIS-HFpEF 中 grey zone 占三分之一到二分之一；ARIC 呼吸困難族群中 HFA-PEFF 33%、H2FPEF 41% 落在中間區；Alberta HEART 中 H2FPEF AUC 0.72。</li>
+<li>作者把 H2FPEF 表現差解釋為 MEDIA / KaRen 的 BMI 與 AF 盛行率偏低。但 Table 1 顯示 MEDIA 平均 BMI 32.3，KaRen 的 AF 約 23%，其實並不低。這個解釋只有部分說服力。</li>
+</ul>
+</li>
+<li><strong>作者自述限制</strong> [文內]：
+<ul>
+<li>回溯套用、跨世代需做 harmonisation</li>
+<li>沒有侵入性血行動力學</li>
+<li>排除缺資料者</li>
+<li>BMI、共病、biomarker 殘餘不平衡</li>
+<li>沒有長期結果、時序差異</li>
+</ul>
+</li>
+<li><strong>[評估] 避重就輕之處</strong>：
+<ul>
+<li>沒有提到 <strong>incorporation bias</strong>：KaRen 與 MEDIA 都以 NP 門檻收案。這是本文最關鍵的偏差，也直接決定「NPs 表現最好」這個結論。</li>
+<li>沒有提到 <strong>two-gate 病例對照會高估準確度</strong>。</li>
+<li>沒有提到<strong>把 grey zone 併入陰性</strong>對分數類工具不公平。</li>
+<li>沒有提到 <strong>Table 3 的 CI 錯置</strong>。</li>
+<li>結論寫 &quot;NPs represent a reliable tool in the diagnostic workup of <strong>non-obese</strong> patients&quot;，但全文沒有做任何肥胖分層分析，屬於<strong>數據外延</strong>。</li>
+<li>Abstract 宣稱 universal definition 有 &quot;superior … rule-out performances&quot;，但它的 LR− 只有 0.21–0.33（B 節），達不到 rule-out 等級。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>[無法取得]：未發現同期 editorial 或公開評論。搜尋本文標題、作者加 editorial、<em>Heart</em> 2026 HFpEF editorial，都只找到原文書目紀錄與同團隊其他論文 [外部: Lund University Publications、Baylor digital commons 書目]。沒有找到 editorial DOI，因此沒有執行全文擷取。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>在「已被高度懷疑 HFpEF、且臨床脈絡明確」（症狀明確、門診心臟科）的 60–80 歲病人身上，NT-proBNP 明顯升高可作為強力的支持證據。</li>
+<li>「HFA-PEFF 與 H2FPEF 中間區比例很高」這個描述性發現本身可信，與 PROMIS、ARIC 一致。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>不應據此把 universal definition 或 age-adjusted NT-proBNP 當作<strong>排除 HFpEF</strong> 的單一工具。LR− 0.21–0.39，在中等 pre-test probability 下仍留下兩到三成殘餘機率。</li>
+<li>不應據此放棄 H2FPEF。本文是在 ≥6 二分化下評估，並不代表它的連續分數表現。</li>
+<li>肥胖、CKD、AF 族群：NP 受影響最大，本文沒有分層資料。</li>
+<li>一般呼吸困難初診族群：本文沒有收這類人。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>疑似 HFpEF 時，NT-proBNP 低於年齡門檻只能把機率「降低」，不能直接排除。中間區或 BMI ≥35 的病人仍應考慮 exercise echo 或侵入性血行動力學。</li>
+<li>判讀 H2FPEF 時用完整分數（0–9）對應的機率，不要只看 ≥6；2–5 分是需要進一步檢查的訊號，不等於陰性。</li>
+<li>SGLT2i 試驗收案條件只抓到約 52–59% 的 HFpEF 病例。在 SGLT2i 已有 HFpEF 適應症的前提下，不應把「是否符合 EMPEROR / DELIVER 條件」當成開藥門檻，否則會漏掉近半數病人。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>弱</strong>。理由：
+<ul>
+<li>two-gate 病例對照，對照為無症狀社區居民</li>
+<li>reference standard 即世代身份，且與 NP 有 incorporation</li>
+<li>只校正年齡與性別，殘餘不平衡大（log NT-proBNP 的 ASMD 1.4–3.9）</li>
+<li>二分化 C-index</li>
+<li>主要結果表有 CI 錯置</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-C：診斷研究評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>Reference standard</strong>：
+<ul>
+<li>本研究<strong>沒有獨立的 reference standard</strong>，病例或非病例由「來自哪個世代」決定。</li>
+<li>HFpEF 世代的入組診斷依當年標準（2007 ESC consensus 或 Framingham 加 NP），社區世代則是「無 HF 症狀或病史」。</li>
+<li>公認較接近黃金標準的是侵入性 PCWP（靜息或運動時），本研究沒有 [文內]。</li>
+<li><strong>Incorporation bias</strong>：KaRen 收案必須 BNP &gt;100 或 NT-proBNP &gt;300 pg/mL，MEDIA 收案也含相同 NP 門檻 [外部: 搜尋摘要；MEDIA 部分待原始論文確認]。凡是 NT-proBNP ≥300 的人都已經超過 age-adjusted 門檻（250 / 500），因此 NP 類工具在病例組的敏感度<strong>一部分是由設計保證的</strong>。</li>
+<li>文中「≥75 歲門檻 500」的人在病例組可能低於門檻，所以敏感度不是 100%。另外，BNP 入組者的 NT-proBNP 可能偏低，加上 harmonisation，這些都是 NP 工具敏感度只有 63–70% 而非接近 100% 的可能原因 [推論]。</li>
+<li>這個偏差直接動搖「NPs 是最強指標」「universal definition（含 NP）最平衡」兩個主結論，作者卻沒有討論。</li>
+</ul>
+</li>
+<li><strong>Blinding</strong>：index test 是事後由資料計算，不存在施測者盲性問題。但 echo 由各世代原始中心判讀，病例組的超音波技師知道病人是 HFpEF，可能更積極去找異常（review bias）[推論]。</li>
+<li><strong>Spectrum bias</strong>：屬典型的「重症病例 vs 健康對照」。
+<ul>
+<li>病例端：KaRen 是急性失代償入院族群，NT-proBNP 中位數 879–1188 pg/mL。</li>
+<li>對照端：排除所有 HF 症狀者，Malmö NT-proBNP 中位數只有 <strong>14 pg/mL</strong>（IQR 7–25）。</li>
+<li>真正的臨床難題是「有呼吸困難、肥胖、高血壓、NT-proBNP 100–400 的老人」，這段光譜幾乎沒有被抽樣。診斷性病例對照設計已知會高估準確度 [推論：方法學通論]。</li>
+</ul>
+</li>
+<li><strong>Malmö NT-proBNP 可信度疑點</strong>：70 歲社區居民 NT-proBNP 中位數 14 pg/mL 遠低於同齡 STANISLAS 的 74 pg/mL，也低於一般族群資料預期 [推論]。這提示 Malmö 可能使用不同檢驗平台（例如相對定量的 proteomics），而且 harmonisation 可能不足 [推論：supplement 未見，無法確認]。如果屬實：
+<ul>
+<li>Malmö 組 NP 相關工具的特異度 98–99.8% 會被人為抬高。</li>
+<li>「universal definition NPs 條件 C-index 91.4」「universal definition 88.7 優於 HFA-PEFF 86.3」這兩個數字的可信度都受影響。</li>
+</ul>
+</li>
+<li><strong>Cut-off 設定</strong>：都採用既有建議值（預先指定），沒有 data-driven optimism。但作者<strong>主動把 grey zone 併入陰性</strong>，等於把原本三分類的工具硬拆成二分類，而且只用最嚴格的「rule-in」閾值。這樣做系統性壓低了 HFA-PEFF、H2FPEF 的敏感度，比較基礎不公平。</li>
+<li><strong>缺資料即判陰性</strong>：Malmö 沒有 LAVi、TR velocity、sPAP、GLS，STANISLAS 沒有部分 HFA-PEFF 變項（Table 2 的 &quot;–&quot;）。對照組因此 echo 分數被系統性低估，特異度被高估。病例組資料較完整，形成 <strong>differential verification</strong>。</li>
+<li><strong>加權方法的適切性</strong>：IPTW 是因果推論工具，用在診斷準確度研究上是<strong>概念錯置</strong>。加權只會改變樣本在年齡與性別上的組成，相當於人為重塑 spectrum，並不會「消除干擾」，因為診斷準確度沒有因果干擾可言。加權後的分數型 n（例如 152.6）用來計算 CI 時是否考慮了 design effect 也沒有說明，CI 可能過窄 [推論]。</li>
+</ul>
+<h3>B. 診斷準確度核心評估</h3>
+<p><strong>LR 計算</strong>（依 Table 3 的 sens/spec 計算：LR+ = sens / (1 − spec)，LR− = (1 − sens) / spec；[自行計算]。原文未報告 LR 與其 CI，sens/spec 也沒有 CI。spec 接近 100% 時 LR+ 對四捨五入極度敏感，數值只能看量級）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th style="text-align:right">STANISLAS LR+</th>
+<th style="text-align:right">STANISLAS LR−</th>
+<th style="text-align:right">Malmö LR+</th>
+<th style="text-align:right">Malmö LR−</th>
+<th>臨床解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H2FPEF ≥6</td>
+<td style="text-align:right">無法計算（spec 100%）</td>
+<td style="text-align:right">0.75</td>
+<td style="text-align:right">≈40</td>
+<td style="text-align:right">0.72</td>
+<td>陽性有意義，陰性幾乎不提供資訊</td>
+</tr>
+<tr>
+<td>HFA-PEFF ≥5</td>
+<td style="text-align:right">11.1</td>
+<td style="text-align:right">0.37</td>
+<td style="text-align:right">≈105</td>
+<td style="text-align:right">0.27</td>
+<td>陽性強力 rule-in，陰性屬中度</td>
+</tr>
+<tr>
+<td>Age-adj NT-proBNP</td>
+<td style="text-align:right">11.1</td>
+<td style="text-align:right">0.39</td>
+<td style="text-align:right">≈234</td>
+<td style="text-align:right">0.30</td>
+<td>同上；Malmö 的極端值受疑似 NP 分布異常影響</td>
+</tr>
+<tr>
+<td>EMPEROR-Preserved</td>
+<td style="text-align:right">15.4</td>
+<td style="text-align:right">0.49</td>
+<td style="text-align:right">≈293</td>
+<td style="text-align:right">0.42</td>
+<td>陰性幾乎無法排除</td>
+</tr>
+<tr>
+<td>DELIVER</td>
+<td style="text-align:right">20.1</td>
+<td style="text-align:right">0.47</td>
+<td style="text-align:right">≈296</td>
+<td style="text-align:right">0.41</td>
+<td>同上</td>
+</tr>
+<tr>
+<td><strong>Universal definition</strong></td>
+<td style="text-align:right"><strong>4.7</strong></td>
+<td style="text-align:right"><strong>0.33</strong></td>
+<td style="text-align:right">≈53</td>
+<td style="text-align:right"><strong>0.21</strong></td>
+<td>陰性在本文工具中最好，但仍未達 &lt;0.1</td>
+</tr>
+<tr>
+<td>Universal def NPs 條件單獨</td>
+<td style="text-align:right">2.3</td>
+<td style="text-align:right">0.30</td>
+<td style="text-align:right">≈47</td>
+<td style="text-align:right">0.16</td>
+<td>同上</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>關鍵判讀</strong>：</p>
+<ul>
+<li><strong>沒有任何一個工具的 LR− 低於 0.1</strong>。Abstract 宣稱 universal definition 有「更好的 rule-out performance」，就 LR 而言並不成立，只能說是本文工具中相對最好。</li>
+<li>STANISLAS 與 Malmö 的 LR+ 差距可達一個數量級（HFA-PEFF 11 vs 105），顯示結果<strong>高度依賴對照組的組成</strong>。這正是 spectrum effect 的指紋：同一工具在不同對照組下準確度差異巨大，因此任一數字都不能外推到真實臨床族群。</li>
+<li>把 C-index 定義為 balanced accuracy，又把三分類工具二分化，等於在比較「單一切點」而非「工具」。如果用連續分數算 ROC AUC，H2FPEF 的結果很可能不一樣：同團隊 EJHF 2026 在 STANISLAS 報告 H2FPEF AUC 0.79 [外部: 搜尋摘要]，明顯高於本文的 0.63。</li>
+</ul>
+<p><strong>Pre-test → post-test probability</strong>（以 universal definition 為例 [自行計算]；STANISLAS LR+ 4.7 / LR− 0.33）：</p>
+<ul>
+<li><strong>低 pre-test 10%</strong>（無症狀高齡篩檢）：陽性 → 約 34%，陰性 → 約 3.5%。陽性結果的偽陽性比例高，不適合用於篩檢。</li>
+<li><strong>中 pre-test 30%</strong>（門診不明原因呼吸困難）：陽性 → 約 67%，陰性 → 約 12%。陰性仍有約八分之一的殘餘機率，不能直接排除。</li>
+<li><strong>高 pre-test 60%</strong>（肥胖、高血壓、AF、典型症狀）：陽性 → 約 88%，陰性 → 約 33%。陰性結果完全不足以排除，必須接續 exercise echo 或侵入性檢查。</li>
+<li>如果改用 Malmö 數據（LR− 0.21），中 pre-test 下陰性 → 約 8%，仍未達一般能接受的排除門檻（&lt;2–5%）。</li>
+</ul>
+<p>用 Fagan nomogram 的概念來說：LR− 0.2–0.4 只能把機率往下「推一格」，無法單獨收斂到可以安心不處理的區間。</p>
+<p><strong>Clinical manifestations 子模組</strong>：本文刻意排除試驗條件中的症狀項，也排除有症狀的社區居民。因此沒有評估任何臨床表徵的診斷價值，且讓 universal definition 失去了它定義中的必要成分「症狀或徵候」，所評估的其實是「universal definition 的客觀證據部分」。這一點作者沒有清楚說明 [推論]。</p>
+<h3>C. AI / ML 診斷模型評估</h3>
+<p>不適用：本文沒有 ML 模型。同團隊的 ML 研究另見 EJHF 2026。</p>
+<h3>D. 臨床預測模型評估</h3>
+<ul>
+<li><strong>辨別力</strong>：只報告二分化後的 balanced accuracy，標成「C-index」並附 95% CI。STANISLAS 組 HFA-PEFF 與 H2FPEF 的 CI 錯置，表內數據不可直接引用。沒有報告連續分數的 ROC AUC。</li>
+<li><strong>校準度</strong>：完全沒有評估。HFA-PEFF 與 H2FPEF 本質上是機率分層工具（H2FPEF 原設計可對應連續的 HFpEF 機率），本文沒有比較「預測機率 vs 實際比例」。在病例對照設計下，盛行率由研究者決定，<strong>絕對機率本來就無法校準</strong>，因此本文也無法回答「這些工具在真實族群中給的機率準不準」。</li>
+<li><strong>外部驗證</strong>：本文本身算是對這些工具的「外部套用」，但對照組不屬於目標族群，不構成有效的外部驗證。沒有 temporal 或 geographic validation 設計。</li>
+</ul>
+<h3>E. 紅旗清單</h3>
+<p><strong>設計</strong></p>
+<ul>
+<li>雙門病例對照：病例是急性入院或已確診的 HFpEF，對照是無症狀社區居民。關鍵的「有症狀但非 HFpEF」族群缺席，sens/spec 系統性高估。</li>
+<li><strong>Incorporation bias</strong>：病例世代（至少 KaRen，很可能 MEDIA）以 NP 門檻收案，NP 類工具（age-adj NT-proBNP、universal definition、試驗 NP 條件）先天有優勢。這直接解釋了「NPs 條件一致優於 echo 條件」的發現。</li>
+<li>沒有獨立、一致的 reference standard，也沒有侵入性血行動力學。</li>
+<li>缺資料即判陰性，加上對照世代 echo 變項明顯較少（Malmö 缺 LAVi、TR、sPAP），形成 differential verification，抬高特異度。</li>
+<li>把 grey zone 併入陰性、只用 rule-in 切點，對三分類工具不公平。</li>
+</ul>
+<p><strong>統計</strong></p>
+<ul>
+<li>「C-index」實為二分化 balanced accuracy [自行驗算]，名不副實，也丟掉了分數的序位資訊。</li>
+<li><strong>Table 3 STANISLAS 組 H2FPEF 與 HFA-PEFF 的 95% CI 對調</strong>，原文 PDF（page_008）證實是排版或校對錯誤，通過了 peer review。</li>
+<li>IPTW 只校正年齡與性別，用於診斷研究屬概念錯置。加權後 BMI、eGFR、AF、LV mass、LAVi、NT-proBNP 的 ASMD 多數 &gt;0.25（log NT-proBNP 在 Malmö 組 ASMD 2.568）。作者稱「statistical weighting was successful」只對年齡與性別成立。</li>
+<li>兩組 IPTW 讓「病例組」在兩組比較中是不同的加權樣本，結果不可直接並列。</li>
+<li>兩兩比較 p&lt;0.0001 沒有多重比較校正，加權樣本的 CI 是否考慮 design effect 也不明。</li>
+<li>只報告 C-index 的 CI，sens、spec、accuracy 沒有 CI，也沒有報告 LR。</li>
+<li>Accuracy 依賴研究者決定的加權盛行率（Malmö 組對照約 1030 vs 病例約 471），不具外推意義。</li>
+</ul>
+<p><strong>敘事</strong></p>
+<ul>
+<li>Results 稱 universal definition &quot;correctly identified nearly all patients&quot;，與 Table 3 敏感度 72.6–78.9% 矛盾。</li>
+<li>Abstract 稱 &quot;superior … rule-out performances&quot;，但 LR− 0.21–0.33，沒有達到 rule-out 等級。</li>
+<li>Universal definition 與 HFA-PEFF 的差異在 STANISLAS 組是 78.5 vs 79.7（CI 重疊），在 Malmö 組是 88.7 vs 86.3。方向不一致，作者自己也承認 &quot;not consistently significant&quot;，但 &quot;What this study adds&quot; 寫成「matched … offering the most balanced」，修辭偏向 universal definition。</li>
+<li>作者群含 universal definition 的主要作者（Bozkurt），沒有揭露這一層智識 COI。</li>
+<li>「SGLT2i 試驗條件足以找出受益者」的推論是<strong>邏輯跳躍</strong>：
+<ul>
+<li>本文顯示試驗條件只抓到 52–59% 的 HFpEF，等於漏掉四到五成。</li>
+<li>本文沒有任何治療反應或預後資料，無法支持「足以找出受益者」。</li>
+<li>敘事方向又與多位作者的 SGLT2i 廠商 COI 一致。</li>
+</ul>
+</li>
+<li>Figure 2 的 y 軸從 50 起算。C-index 50 等於隨機，這個起點有其合理性，但視覺上會把 79 vs 89 的差距放大成「長條高度差約 1.3 倍」，讀者應以數字為準。</li>
+</ul>
+<p><strong>外推</strong></p>
+<ul>
+<li>只限 60–80 歲、歐洲白人為主的法國與瑞典世代。</li>
+<li>結論中「non-obese patients」的說法沒有任何分層分析支持。</li>
+<li>Malmö NT-proBNP 中位數 14 pg/mL 明顯異常偏低，疑有檢驗平台或 harmonisation 問題，Malmö 組所有含 NP 的指標可信度存疑。</li>
+<li>收案年代較早（MEDIA 2011–2014 前後），HFpEF 表型（肥胖比例）可能與現今不同 [推論]。</li>
+</ul>
+<h3>F. 最終裁決</h3>
+<ul>
+<li><strong>診斷測試可信度</strong>：<strong>低</strong>。
+<ul>
+<li>可信的部分：描述性發現「HFA-PEFF / H2FPEF 讓大量人落入 grey zone」「trial echo 條件幾乎沒有特異度（11.5–43.7%）」。</li>
+<li>不可信的部分：工具之間的準確度排名，以及「universal definition / NP 最佳」的結論。前者受 spectrum bias、incorporation bias、二分化與 differential verification 共同扭曲，後者首當其衝。</li>
+</ul>
+</li>
+<li><strong>有用的臨床情境</strong>：
+<ul>
+<li>pre-test probability 已屬中高（約 30–60%）時，NT-proBNP 超過年齡門檻或 HFA-PEFF ≥5 可作為支持診斷的 rule-in 證據（LR+ 約 11 以上，在本文對照組下）。</li>
+<li>任何情境下，單一陰性結果都不足以排除。</li>
+</ul>
+</li>
+<li><strong>不建議使用的情境</strong>：
+<ul>
+<li>以 universal definition 或 NP 單獨排除 HFpEF，尤其是肥胖、高 pre-test 的病人。</li>
+<li>以 SGLT2i 試驗收案條件作為 HFpEF 診斷或用藥門檻。</li>
+<li>以本文的 H2FPEF 數字否定其連續分數的價值。</li>
+<li>無症狀社區篩檢。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的三項改進</strong>：
+<ol>
+<li>在<strong>前瞻、連續收案的不明原因呼吸困難族群</strong>中，以<strong>侵入性靜息 + 運動 PCWP</strong> 作為共同、獨立的 reference standard，同步評估全部工具。</li>
+<li>用<strong>連續分數 ROC AUC 與三分類（rule-out / grey / rule-in）的分層 LR</strong>比較，並報告 sens/spec 和 LR 的 CI 與 calibration；依 BMI、AF、eGFR 分層，特別是 NP 在肥胖者的表現。</li>
+<li>釐清並修正 NP 檢驗平台與 harmonisation（特別是 Malmö），更正 Table 3 的 CI 錯置，並做排除「以 NP 收案的病例」的敏感度分析，量化 incorporation bias。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：HFpEF 分數的灰色地帶確實很大，但本文以健康對照與 NP 收案病例比較，高估了 NT-proBNP 與 universal definition 的價值；這兩者都不能單獨排除 HFpEF。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://lup.lub.lu.se/search/publication/1fa2ea4b-3e1d-46e0-a776-18d091346ad1">Lund University Publications – Monzo et al. Heart 2025 書目紀錄</a></li>
+<li><a href="https://lup.lub.lu.se/record/4f4df661-fd47-4862-b0e3-e0e1176fbde4">Lund University Publications – 相關紀錄</a></li>
+<li><a href="https://digitalcommons.library.tmc.edu/baylor_docs/6816">Baylor digital commons 書目</a></li>
+<li><a href="https://epidemiologie-france.aviesan.fr/en/epidemiology/records/cohorte-karolinska-rennes-asynchronisme-cardiaque-chez-les-patients-insuffisants-cardiaque-a-fraction-d-ejection-preservee">KaRen cohort 介紹（Aviesan）</a></li>
+<li><a href="https://ctv.veeva.com/study/karolinska-rennes-karen-prospective-study-of-exercise-stress-echocardiography-in-heart-failure-wit">KaRen study registry（Veeva CTV）</a></li>
+<li><a href="https://doaj.org/article/0e702c7234f64b5ba09973d140a89c2b">Persson et al. ESC Heart Failure 2024（KaRen 長期結果）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4713836">MEDIA cohort 相關文獻（PMC4713836）</a></li>
+<li><a href="https://heart-frontend.bmj.com/pages/about">Heart 期刊 About 頁（IF 資訊）</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：diagnostic  ·  產出時間：2026-12-27 20:32 CST</footer>
+</main>
+</body>
+</html>
