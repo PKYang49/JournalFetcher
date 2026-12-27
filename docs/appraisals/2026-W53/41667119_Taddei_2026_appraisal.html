@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quadruple vs triple therapy for resistant hypertension: the QUADRO trial.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Quadruple vs triple therapy for resistant hypertension: the QUADRO trial.</h1>
+<h1>QUADRO 試驗批判性評讀</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Quadruple vs triple therapy for resistant hypertension: the QUADRO trial</li>
+<li><strong>期刊／年份</strong>：<em>European Heart Journal</em> 2026;47:7315–7326</li>
+<li><strong>DOI</strong>：10.1093/eurheartj/ehag022；PMID 41667119；EudraCT 2020-004891-16</li>
+<li><strong>文章類型（路由）</strong>：原始研究，屬 Phase 3 多中心、隨機、雙盲、平行組 RCT（superiority）。依路由執行 SKILL-A 主流程與 A1。另外因為試驗提早停止收案，C2 的 Winner's Curse 評估一併執行。</li>
+<li><strong>設計本質</strong>：進入 run-in 前已在用三種降壓藥（無論藥名）的病人，先統一換成 PER/IND/AML 自由組合 8 週，之後隨機分到「加 bisoprolol 5 mg」或「加 placebo」。所以這實質上是一個<strong>加 bisoprolol 對比加安慰劑的 add-on 試驗</strong>，不是 SPC 和自由組合的比較。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：Stefano Taddei，Pisa 大學 Department of Clinical and Experimental Medicine [文內]。他是內科學正教授，主要研究高血壓的內皮功能異常與 NO 生物可用性 [外部: University of Pisa 個人頁、Frontiers / Circulation 相關論文]。<strong>同一頁面寫明他是 <em>European Heart Journal</em> 的 Deputy Editor</strong>（原文：&quot;E' Deputy Editor dell'European Heart Journal&quot;）[外部: University of Pisa 官方個人頁]。</li>
+<li><strong>其他作者</strong>：
+<ul>
+<li>Krzysztof Narkiewicz（Gdańsk）：長期研究交感神經系統與高血壓，曾獲 ESH Sympathetic Nervous System Research Award，曾任 Polish Society of Hypertension 理事長 [外部: Academia Europaea CV]。</li>
+<li>Roland Asmar（Geneva, Foundation-Medical Research Institutes）[文內]。</li>
+<li>6 位作者中有 3 位是 Servier 員工：Bricout-Hennel、Batailler 屬 R&amp;D Institut；Petrova 屬 Global Medical Affairs [文內]。</li>
+</ul>
+</li>
+<li><strong>作者團隊過往研究</strong>：我沒有找到這個團隊以 PER/IND/AML 系列 SPC 共同發表的論文。Servier 先前的 PER/IND/AML 三合一 SPC 試驗由其他作者發表（Nedogoda 等）[外部: PMC5446818]。團隊 3–5 篇代表作的完整清單 [無法取得]。Servier 試驗登錄網站記載 Taddei 是本試驗（protocol CL3-05179-002）的 international coordinator [外部: Servier clinical trials synopsis 搜尋摘要]。</li>
+<li><strong>作者立場史</strong>：本文選 bisoprolol 當第四線藥物，第一個理由是「交感神經過度活化」(Introduction)。這和 Narkiewicz 長期的研究主軸高度一致 [推論]。立場一致本身不是錯，但要留意解讀時可能偏向機轉敘事。</li>
+<li><strong>利益揭露與資金</strong> [文內]：
+<ul>
+<li>Servier 全額資助。</li>
+<li>Taddei、Narkiewicz 收受 Servier 研究經費、顧問費與演講費；Asmar 收受顧問費；其餘 3 位是 Servier 員工。</li>
+<li>統計分析由 Servier 的 Global Biometric Department 監督執行；隨機化名單由 sponsor 製作並保管。</li>
+<li>Medical writing 由 Servier 付費（Porterhouse Medical）。</li>
+<li>決定提早停止收案的也是 sponsor。</li>
+</ul>
+</li>
+<li><strong>評估</strong>：從設計（選哪個比較組）、執行、分析、寫作到終止決策，<strong>全部掌握在產品擁有者手中，沒有獨立統計分析</strong>。再加上通訊作者是刊登期刊的 Deputy Editor，文內沒有說明編輯流程如何迴避 [推論：無法判定實際處理方式]。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>時程</strong>：Received 2025-07-03；revised 2025-10-22；accepted 2026-01-07；online 2026-02-11 [文內]。</li>
+<li><strong>審查天數</strong>：投稿到接受 <strong>188 天</strong> [自行計算]。</li>
+<li><strong>期刊平均審查天數</strong>：沒有官方的 submission-to-acceptance 統計 [無法取得]。第三方估計首次決定約 20 天 [外部: Manusights]，但和投稿到接受的天數不可比較。</li>
+<li><strong>審查速度比較</strong>：188 天含一次大修，對頂級期刊來說不算異常快。不過通訊作者是該刊 Deputy Editor，審查獨立性無法從文內驗證。</li>
+<li><strong>期刊屬性</strong>：
+<ul>
+<li>2025 IF 約 43.5–45.3，各來源不一；2024 為 35.6 [外部: OUP About page、ESC Impact Factors]。</li>
+<li>Cardiac &amp; Cardiovascular Systems 排名 2/237，屬 Q1 [外部: OUP]。</li>
+<li>本文以 CC-BY 開放取用 [文內]。</li>
+</ul>
+</li>
+<li><strong>邀稿或投稿</strong>：屬一般 Clinical Research 投稿，有同期 editorial 配刊 [文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>：
+<ul>
+<li>真性頑固性高血壓的心血管風險較高。ACCORD 子分析中盛行率 27%，複合終點 HR 1.65（1.13–2.42）。</li>
+<li>指引建議第四線用 spironolactone；不耐受時可用 beta blocker。</li>
+<li>SPC 可改善服藥順從性。</li>
+<li>PATHWAY-2 中有 40% 以上病人用 spironolactone 仍未控制。</li>
+</ul>
+</li>
+<li><strong>作者指出的知識缺口</strong>：目前 SPC 最多只有三合一；頑固性高血壓缺少可減少藥丸數的第四線選項。</li>
+<li><strong>Research question</strong>：在 PER/IND/AML 三合一下仍未控制的病人，加上 bisoprolol 的四合一 SPC，8 週時降診間 SBP 的效果是否優於三合一。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：
+<ul>
+<li>年齡 ≥18 歲，中至高心血管風險，用三種降壓藥 ≥1 個月仍未控制。</li>
+<li>再經 8 週 PER 10/IND 2.5/AML 5 或 10 mg run-in，以藥片計數確認順從性 ≥90%。</li>
+<li>基線診間 SBP ≥140 且 24 h ambulatory SBP ≥130 mmHg。</li>
+<li>排除次發性高血壓與心率 &lt;60 bpm。</li>
+</ul>
+</li>
+<li><strong>I</strong>：PER/IND/AML/BIS（10/2.5/5 或 10/5 mg）四合一，外加 2 顆 placebo。</li>
+<li><strong>C</strong>：PER/IND/AML 自由組合，共 3 顆。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：第 8 週診間 SBP 相對基線的變化。</li>
+<li>次要終點：24 h ambulatory SBP/DBP、診間 DBP、診間／ambulatory／居家血壓控制率、反應率。</li>
+<li>探索性：停藥一天後的 ABPM。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>設計細節</strong>：
+<ul>
+<li>13 國；2022-02 至 2023-12。</li>
+<li>中央 IWRS 隨機分派，依國家與 amlodipine 劑量分層。</li>
+<li>雙盲，用 double-dummy 方式維持外觀一致。</li>
+<li>分析用 ANCOVA，校正基線、國家與 amlodipine 劑量；缺失值以 multiple imputation 處理。</li>
+</ul>
+</li>
+<li><strong>主要變項定義</strong>：
+<ul>
+<li>診間 SBP 以 Microlife WatchBP Office 在 trough 測量（服藥後 24 ± 3 h）。第一次讀數捨棄，取之後 2–3 次的平均。</li>
+<li>ABPM 用 Mobil-O-Graph；HBPM 為 4 天、早晚各 3 次。</li>
+</ul>
+</li>
+<li><strong>[圖 1 判讀]</strong>：
+<ul>
+<li>四合一組實際服用「SPC capsule + placebo tablet + placebo capsule」；三合一組為 PER capsule、IND tablet、AML capsule。</li>
+<li>正文寫三合一是「three separate tablets」，與圖 1 的「2 capsules and 1 tablet」有小落差。</li>
+<li><strong>兩組藥丸數相同，所以 SPC 的核心賣點（減少藥丸、改善順從性）在本試驗中完全沒有被檢驗</strong>；作者在 Discussion 也承認這點。</li>
+</ul>
+</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（分析集：四合一 n=80、三合一 n=82 或 83，文內不一致，見下方條列）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">四合一 SPC</th>
+<th style="text-align:right">三合一</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>診間心率</td>
+<td style="text-align:right">基線 75 → <strong>67 bpm</strong>（ambulatory 中位數）</td>
+<td style="text-align:right">76 → <strong>76 bpm</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>確認 bisoprolol 有藥理作用，但也是解盲線索</td>
+</tr>
+<tr>
+<td><strong>診間 SBP</strong>（主要終點）</td>
+<td style="text-align:right">151 → <strong>130 mmHg，−21 ± 15</strong></td>
+<td style="text-align:right">150 → <strong>139 mmHg，−11 ± 15</strong></td>
+<td style="text-align:right"><strong>−8（−11.99 to −4.09）</strong></td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>原始差約 10，校正後為 8 mmHg；CI 未跨 0</td>
+</tr>
+<tr>
+<td>診間 SBP（全隨機集 N=183，post hoc）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">−8（−12.01 to −4.46）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>把 20 位基線已控制者納回後，結論不變</td>
+</tr>
+<tr>
+<td><strong>24 h ambulatory SBP</strong>：24 小時平均收縮壓，不受白袍效應影響</td>
+<td style="text-align:right">141 → <strong>127，−14 ± 13</strong></td>
+<td style="text-align:right">141 → <strong>134，−7 ± 12</strong></td>
+<td style="text-align:right"><strong>−8（−10.95 to −4.11）</strong></td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>和診間結果一致，支持效果不是白袍效應造成</td>
+</tr>
+<tr>
+<td>診間 DBP</td>
+<td style="text-align:right">90 → <strong>79</strong></td>
+<td style="text-align:right">91 → <strong>86</strong></td>
+<td style="text-align:right">−6（−9.00 to −3.27）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>舒張壓同方向下降</td>
+</tr>
+<tr>
+<td>24 h ambulatory DBP（post hoc）</td>
+<td style="text-align:right">87 → <strong>78</strong></td>
+<td style="text-align:right">87 → <strong>83</strong></td>
+<td style="text-align:right">−5（−6.62 to −2.33）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>屬 post hoc 分析</td>
+</tr>
+<tr>
+<td><strong>診間血壓控制</strong>（&lt;140/90）</td>
+<td style="text-align:right">基線 2 → <strong>53/80（66%）</strong></td>
+<td style="text-align:right">0 → <strong>35/82（43%）</strong></td>
+<td style="text-align:right">OR 3.12（1.51–6.44）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>絕對差 <strong>＋23 個百分點</strong>，8 週 NNT 約 4.4 [自行計算]</td>
+</tr>
+<tr>
+<td>Ambulatory 血壓控制（&lt;130/80）</td>
+<td style="text-align:right">基線 5 → <strong>43（51%）</strong></td>
+<td style="text-align:right">4 → <strong>17（21%）</strong></td>
+<td style="text-align:right">OR 4.12（2.05–8.27）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>絕對差＋30 個百分點；分母不一致（見條列）</td>
+</tr>
+<tr>
+<td>居家血壓控制（&lt;135/85）</td>
+<td style="text-align:right">8 → <strong>37（61%）</strong></td>
+<td style="text-align:right">7 → <strong>16（25%）</strong></td>
+<td style="text-align:right">OR 4.99（2.24–11.13）</td>
+<td style="text-align:right">&lt;0.0001</td>
+<td>居家血壓資料只有約 60/63 人</td>
+</tr>
+<tr>
+<td><strong>BP response</strong>：達控制、或 SBP 降 ≥20、或 DBP 降 ≥10</td>
+<td style="text-align:right"><strong>59（74%）</strong></td>
+<td style="text-align:right"><strong>44（54%）</strong></td>
+<td style="text-align:right">OR 2.78（1.34–5.74）</td>
+<td style="text-align:right">0.003</td>
+<td>寬鬆的複合定義，數值比控制率好看</td>
+</tr>
+<tr>
+<td>診間 SBP &lt;130</td>
+<td style="text-align:right"><strong>42（53%）</strong></td>
+<td style="text-align:right"><strong>24（29%）</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">0.0026</td>
+<td>這個門檻接近 2024 ESC 目標</td>
+</tr>
+<tr>
+<td>至少一件 TEAE</td>
+<td style="text-align:right"><strong>10/88（11%）</strong></td>
+<td style="text-align:right"><strong>8/95（8%）</strong></td>
+<td style="text-align:right">未報告</td>
+<td style="text-align:right">未報告</td>
+<td>樣本太少，無法排除差異</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充重點：</p>
+<ul>
+<li><strong>分母前後不一致</strong>（綜合正文與圖頁）：
+<ul>
+<li>三合一組主要分析人數：Results 寫 n=82，Figure 2、3、4 寫 83。</li>
+<li>安全性分析：Figure 2 為 89/94，Table 3 與正文為 88/95。很可能有一人實際服用了另一組藥物，但文內沒有解釋。</li>
+<li>Figure 5 的 ambulatory control 四合一組 n=84，比主要分析集的 80 人還多。</li>
+</ul>
+</li>
+<li><strong>Table 2 基線數字和收案條件矛盾</strong>：
+<ul>
+<li>收案要求 ambulatory SBP ≥130，但基線 ambulatory 已控制的人數為 5 與 4。</li>
+<li>四合一組基線診間已控制 2 人。</li>
+<li>這表示表格分母可能不是正文所說的「未控制隨機集」，或者收案條件執行有漏洞。</li>
+</ul>
+</li>
+<li><strong>三合一組 8 週降了 11 mmHg</strong>：處方完全沒變卻降這麼多，提示明顯的 regression to the mean 或 Hawthorne／順從性效應。隨機分派加 ANCOVA 可以處理組間比較，但這也說明以單次基線認定「真性頑固」並不穩。另有 20/183（11%）位隨機後被認定基線已控制。</li>
+<li><strong>安全性數字前後不一</strong>：
+<ul>
+<li>Orthostatic hypotension：Table 3 為 3 對 1，正文寫「每組 4 人」。</li>
+<li>高膽固醇：Table 3 為 2 對 0，正文的 PCSA 為 6（7%）對 3（3%）。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：第一個全劑量四合一 SPC 的 Phase 3 試驗，降壓優於三合一，耐受性良好，可作為頑固性高血壓的替代選擇。</li>
+<li><strong>與文獻比較</strong>：
+<ul>
+<li>作者引用 beta blocker 統合分析（office SBP 比 placebo 低 8 mmHg）、lorundrostat（−9）、baxdrostat（−9），主張效果「相近」。</li>
+<li>但這些是跨試驗比較，族群、基線與測量方式都不同。</li>
+<li>作者也承認 −8 大於 PATHWAY-2 中 bisoprolol 的效果。</li>
+</ul>
+</li>
+<li><strong>作者自述的限制</strong>：
+<ul>
+<li>未達收案目標。</li>
+<li>排除有 beta blocker 必要適應症的病人。</li>
+<li>只追蹤 8 週。</li>
+<li>沒有 withdrawal phase。</li>
+<li>96% 為白人。</li>
+</ul>
+</li>
+<li><strong>[評估]</strong>：
+<ul>
+<li><strong>作者避重就輕的部分</strong>：
+<ol>
+<li>沒有和 spironolactone 這個指引首選比較，卻在結論主張是「effective alternative」。</li>
+<li>「SPC 改善順從性」並未被檢驗，Discussion 卻花大量篇幅引用觀察性資料說明 SPC 的好處。</li>
+<li>把效果量大於預期歸因於「嚴格篩選真性頑固族群」。這是事後解釋，沒有資料支持；另一個可能是隨機波動或 Winner's Curse。</li>
+<li>「bisoprolol 5 mg」被稱為「full-dose」，但 bisoprolol 可用到 10 mg 以上，5 mg 只是中等劑量 [推論]。</li>
+<li>Discussion 引用的硬終點、死亡率與醫療成本，都來自其他觀察性研究，和本試驗無關。</li>
+</ol>
+</li>
+<li>Graphical Abstract 的 take-home 寫「may be considered」，比 Conclusion 的「demonstrated superiority … effective alternative」保守，兩者語氣不一致。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p><strong>An DW, Zhang DY, Staessen JA. Single-pill combinations in the management of hypertension. <em>Eur Heart J</em> 2026;47:7327–7330（doi:10.1093/eurheartj/ehag274）</strong> [外部: 期刊 editorial 全文]</p>
+<ul>
+<li><strong>核心批評</strong>：
+<ol>
+<li><strong>「SPC」一詞名不符實</strong>：所有病人都服用 3 顆藥，SPC 的好處無從評估。
+<ul>
+<li>注意：editorial 描述四合一組服用「PER/IND 一顆、AML 一顆、BIS 一顆」，和本文 Figure 1 的「SPC capsule + 2 placebo」不一致。不過不管哪種描述正確，都不影響「藥丸數相同、無法測試 SPC 優勢」的結論。</li>
+</ul>
+</li>
+<li><strong>提早停止</strong>：實際收案只有原計畫的 37.8%。事後的樣本數計算「無法確定若收滿 484 人結果會如何」。</li>
+<li><strong>追蹤只有 8 週</strong>：無法推論長期降壓持續性與硬終點。</li>
+<li><strong>藥片計數</strong>是評估順從性最不客觀的方法；不過介入組心率較低，間接支持病人有服藥。</li>
+</ol>
+</li>
+<li><strong>與 PATHWAY-2 對照</strong>：spironolactone 降居家 SBP 比 bisoprolol 多 4 mmHg（95% CI 3–5），比 placebo 多 9 mmHg。在各 renin 層級中 spironolactone 都最有效，所以 QUADRO 選第四線藥物的方向和 PATHWAY-2 相左。</li>
+<li><strong>其他論點</strong>：
+<ul>
+<li>固定劑量 SPC 缺乏調整單一成分的彈性。</li>
+<li>個別病人對不同藥物類別的反應異質（renin 狀態、年齡、種族）。</li>
+<li>理想做法是先找到有效組合，再改用劑量可調整的 SPC。</li>
+<li>也提到 QUARTET USA 的低劑量 quadpill 策略。</li>
+</ul>
+</li>
+<li><strong>肯定之處</strong>：QUADRO 支持 2024 ESC 指引中「spironolactone 無效或不耐受時，可加 beta blocker」的建議。</li>
+<li><strong>COI</strong>：editorial 作者聲明無利益衝突；其所屬非營利組織曾獲 OMRON 的非約束性補助。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：
+<ul>
+<li>已確認順從性、已排除白袍效應與次發性高血壓。</li>
+<li>在 PER/IND/AML 下仍未控制。</li>
+<li><strong>spironolactone（或其他 MRA）不耐受或有禁忌</strong>，例如 eGFR 偏低、高血鉀、男性乳房發育。</li>
+<li>或者本來就有 beta blocker 合理適應症（心房顫動心率控制、冠心病心絞痛）但目前沒用。</li>
+<li>在這些情況下，加上 bisoprolol 預期可讓診間 SBP 多降約 4–12 mmHg。</li>
+</ul>
+</li>
+<li><strong>不建議直接套用</strong>：
+<ul>
+<li>還沒試過 spironolactone 的病人：本試驗沒有和 MRA 比較。</li>
+<li>心率 &lt;60 bpm、傳導阻滯、嚴重氣喘。</li>
+<li>黑人族群，或亞洲族群：本試驗中僅 3 位亞洲人，台灣病人缺乏資料。</li>
+<li>衰弱或高齡、需要逐一調整劑量者。</li>
+<li>以預防中風為主要目標時：beta blocker 的中風預防較弱。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>第四線仍以 spironolactone 為首選。只有在 MRA 不適用時，才把「PER/IND/AML + bisoprolol 5 mg」視為合理的替代方案。</li>
+<li>上市後若要換成四合一 SPC，先確認病人已穩定使用各單方，並在 2–4 週內追蹤心率、orthostatic BP 與血脂。</li>
+<li>不要用本試驗主張四合一 SPC 能改善順從性或預後：兩者都沒有被測試。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：<strong>中等</strong>。
+<ul>
+<li>降壓效果的內部效度良好：雙盲、double-dummy、三種血壓測量方式一致。</li>
+<li>但收案只有 38%，由 sponsor 全權主導，追蹤 8 週，比較組不是第四線標準治療。</li>
+<li>對「臨床替代選擇」這個主張的支持度為<strong>弱</strong>。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>：
+<ul>
+<li>原計畫假設組間差 3 mmHg、SD 14，單側 α 0.025、power 90%，需 459 人/組；含 5% 流失共 484 人/組。檢算約 457 人/組，算式合理 [自行計算]。</li>
+<li>實際收 183 人，分析約 80+83 人。</li>
+<li>作者另做「事後樣本數計算」：以觀察到的效果量計算，每組 75 人即足夠。這是用觀察效果反推的循環論證，沒有資訊量（屬禁止的 post-hoc power 類謬誤）。</li>
+</ul>
+</li>
+<li><strong>隨機化</strong>：
+<ul>
+<li>用中央 IWRS，依國家與 amlodipine 劑量分層，分派隱藏合理。</li>
+<li>但隨機化名單由 sponsor 的 R&amp;D Chief Medical Office 製作並保管。</li>
+<li>區組大小 [無法判定——文內未提供，見 Protocol supplement，markdown 未保留]。</li>
+</ul>
+</li>
+<li><strong>致盲</strong>：
+<ul>
+<li>採 double-dummy，外觀一致。</li>
+<li><strong>沒有做盲法成功度檢查</strong>。bisoprolol 會讓心率降約 9 bpm（67 對 76），而心率在每次診間測量都會看到；用 Microlife 自動血壓計時，螢幕可能也顯示心率 [推論]。研究者與病人都可能因此推測分組。</li>
+<li>診間血壓是自動測量並直接上傳，ABPM 也客觀，所以解盲對主要終點影響有限；對 AE 回報影響可能較大。</li>
+</ul>
+</li>
+<li><strong>ITT 與 per-protocol</strong>：
+<ul>
+<li>主要分析集排除了 20 位隨機後才被認定「基線已控制」的病人，屬 modified ITT。</li>
+<li>納入全部 183 人的 post hoc 分析結果一致（−8，−12.01 to −4.46），偏差風險低。</li>
+<li>沒有報告 per-protocol 分析。</li>
+</ul>
+</li>
+<li><strong>多重比較</strong>：
+<ul>
+<li>次要終點沒有說明階層檢定或校正方式。所有 p 值都 &lt;0.003，實務上影響不大。</li>
+<li><strong>「P-values were calculated post hoc」</strong>（Statistical analysis）很少見，表示 SAP 原本可能只以 CI 判斷。</li>
+</ul>
+</li>
+<li><strong>缺失資料</strong>：以 multiple imputation 處理，但缺失比例 [無法判定——Table S2 未保留]。</li>
+</ul>
+<h4>A1. 提早停止收案（Platform／Adaptive 子模組不適用；以此替代評估）</h4>
+<ul>
+<li><strong>停止原因</strong>：收案太慢，由 sponsor 決定；作者聲明決策前沒有看過期中結果。
+<ul>
+<li>這和「因效果顯著而提早停止」不同，偏差相對低。</li>
+<li>但沒有獨立 DSMB 說明，也沒有第三方證明 sponsor 未接觸盲性資料 [無法判定]。</li>
+</ul>
+</li>
+<li><strong>選擇性收案風險</strong>：6 個收案國外加 Russia 與 Kazakhstan，各國收案貢獻 [無法判定]；國家已作為分層與共變項。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>主要假說已預先指定</strong>：加 beta blocker 會進一步降壓。這在藥理上幾乎是確定會成立的，所以本試驗屬「低風險假說」，superiority 結論的資訊增量有限。</li>
+<li><strong>合理機轉</strong>：
+<ol>
+<li>降低心輸出量與 renin 分泌：bisoprolol 抑制 β1 介導的 renin 釋放，可抵消 ACEi 與 thiazide 引起的代償性 renin 上升。</li>
+<li>抑制 amlodipine 引起的反射性心搏過速。</li>
+</ol>
+</li>
+<li><strong>可疑的敘事跳躍</strong>：
+<ol>
+<li>從「交感神經過度活化是頑固性高血壓的病理機轉」推到「bisoprolol 是合理的第四線藥」（Introduction）。PATHWAY-2 顯示 volume／aldosterone 才是主要機轉，作者的機轉敘事是選擇性的。</li>
+<li>從「三合一 SPC 在觀察性研究改善順從性與死亡率」推到「四合一 SPC 也會」（Discussion）。本試驗沒有資料支持。</li>
+<li>從「停藥 48 小時血壓仍 &lt;130/80」推到「日常實務中具持續降壓活性」。資料來自 57 位自願者（28 對 29），三合一組結果沒有在正文呈現，且 Methods 寫 exploratory、Discussion 寫 post hoc，前後不一致。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>族群特性</strong>：
+<ul>
+<li>96% 白人，以中東歐國家為主。</li>
+<li>基線血壓偏輕：診間 149/92、ABPM 138/86。</li>
+<li>42–43% 只用 amlodipine 5 mg，不完全符合「maximally tolerated doses」。</li>
+<li>排除心率 &lt;60 與有 beta blocker 必要適應症者。</li>
+<li>是否曾試過或不耐受 MRA [無法判定]。</li>
+</ul>
+</li>
+<li><strong>外推分級</strong>：
+<ol>
+<li><strong>一般高血壓族群</strong>：不適用，本試驗只針對頑固性高血壓。</li>
+<li><strong>頑固性高血壓且 MRA 不適用的歐洲病人</strong>：可外推，條件是已確認順從性、心率 ≥60。</li>
+<li><strong>特殊族群</strong>：
+<ul>
+<li>亞洲人（包括台灣）與黑人：距離遠，樣本只有 3 位亞洲人與 1 位黑人。</li>
+<li>高齡：65–84 歲僅 48 人，資料有限。</li>
+<li>慢性腎病：eGFR 分布 [無法判定]。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<ul>
+<li><strong>比較組是否適當（Gyawali 框架）</strong>：
+<ul>
+<li>核心問題是：這是我日常會給這類病人的治療嗎？答案是否定的。對三合一仍未控制的病人，標準做法是<strong>加 spironolactone</strong>（或把 amlodipine 調到 10 mg）。</li>
+<li>所以本試驗只能證明「加 bisoprolol 優於不加任何藥」，不能證明「優於或等同於現行第四線標準」。</li>
+<li><strong>這是本文主張「effective alternative」最大的證據落差</strong>。</li>
+</ul>
+</li>
+<li><strong>最可能造成偏差的設計點</strong>：
+<ol>
+<li><strong>Sponsor 全程控制，沒有獨立分析</strong>：可能讓效果被誇大；方向是偏向四合一組。</li>
+<li><strong>心率差異造成功能性解盲</strong>：可能讓主觀 AE 回報與研究者行為出現差異。對客觀的診間血壓與 ABPM 影響小，對安全性結論的影響方向不確定。</li>
+<li><strong>Modified ITT 與分母不一致</strong>：全隨機集的敏感度分析和主要分析一致，對效果方向影響有限，但削弱報告的可信度。</li>
+</ol>
+</li>
+<li><strong>Run-in 選擇</strong>：8 週 run-in 加上順從性 ≥90% 的篩選，加 bisoprolol 後的效果是在高順從族群中得到的。實務中順從性較差，絕對效果可能較小。不過作者主張的 SPC 好處正好是改善順從性，兩者方向相反。</li>
+<li><strong>前期證據</strong>：沒有提到 Phase 2；bisoprolol 加在三合一上的效果已有 PATHWAY-2 證據。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>測量品質好</strong>：三種經驗證的血壓測量方式結果一致，是本試驗最大的強項。效果在 24 h ABPM 同樣出現（−8），表示不是白袍效應或測量偏差。</li>
+<li><strong>終點是 surrogate</strong>：血壓是公認的替代終點，已有大量證據連結到心血管事件。但 beta blocker 對中風預防較弱，同樣的降壓幅度不一定換來同等的事件減少。</li>
+<li><strong>真實世界效益</strong>：
+<ul>
+<li>診間控制率多 23 個百分點，8 週 NNT 約 4.4 [自行計算]，數字可觀。</li>
+<li>但真實世界中第四線的對照是 spironolactone，不是「什麼都不加」。相對 spironolactone 的增量效益可能是零甚至負值（PATHWAY-2 居家 SBP：spironolactone 比 bisoprolol 多降 4 mmHg）。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI + MCID）</h4>
+<p><strong>Step 1：MCID</strong></p>
+<ul>
+<li>文內沒有預先指定 MCID，樣本數計算用的是 3 mmHg。</li>
+<li>[推算] 取 δ = 5 mmHg。依據是 BPLTTC（Lancet 2021）：SBP 每降 5 mmHg，主要心血管事件約減少 10%，這是常見的臨床有意義門檻。</li>
+</ul>
+<p><strong>Step 2：CI 位置</strong></p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>介入組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD</th>
+<th>MCID</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>診間 SBP 變化</td>
+<td>−21</td>
+<td>−11</td>
+<td>MD −8 mmHg</td>
+<td>−11.99 to −4.09</td>
+<td>—</td>
+<td>5 mmHg [推算]（研究假設值 3）</td>
+<td><strong>IMPRECISE (+)</strong>（以 δ=5 判斷）；<strong>POSITIVE</strong>（以 δ=3 判斷）</td>
+<td>確定優於 null；最可能具臨床意義，但 CI 下界未完全排除 &lt;5 mmHg</td>
+</tr>
+<tr>
+<td>24 h SBP 變化</td>
+<td>−14</td>
+<td>−7</td>
+<td>MD −8 mmHg</td>
+<td>−10.95 to −4.11</td>
+<td>—</td>
+<td>5 mmHg [推算]</td>
+<td>IMPRECISE (+)／POSITIVE</td>
+<td>同上，且不受白袍效應影響</td>
+</tr>
+<tr>
+<td>診間 DBP 變化</td>
+<td>−11</td>
+<td>−5</td>
+<td>MD −6 mmHg</td>
+<td>−9.00 to −3.27</td>
+<td>—</td>
+<td>未定義</td>
+<td>顯著</td>
+<td>—</td>
+</tr>
+<tr>
+<td>診間控制率</td>
+<td>66%</td>
+<td>43%</td>
+<td>OR 3.12</td>
+<td>1.51–6.44</td>
+<td><strong>＋23 個百分點</strong></td>
+<td>—</td>
+<td>顯著</td>
+<td>8 週 NNT 約 4.4 [自行計算]</td>
+</tr>
+<tr>
+<td>Ambulatory 控制率</td>
+<td>51%</td>
+<td>21%</td>
+<td>OR 4.12</td>
+<td>2.05–8.27</td>
+<td>＋30 個百分點</td>
+<td>—</td>
+<td>顯著（分母可疑）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TEAE</td>
+<td>11%</td>
+<td>8%</td>
+<td>—</td>
+<td>未報告</td>
+<td>＋3 個百分點 [自行計算]</td>
+<td>—</td>
+<td><strong>INCONCLUSIVE</strong>：事件數太少</td>
+<td>無法支持「耐受性相同」</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Step 3：統計謬誤檢查</strong></p>
+<ul>
+<li>作者以事後樣本數計算（75 人/組）合理化樣本不足，屬 post-hoc power 類謬誤。</li>
+<li>用「no differences in the incidence and type of TEAEs」（Discussion）描述安全性，屬於把「p 值不顯著或沒有檢定」當作「沒有差異」的謬誤。
+<ul>
+<li>每組只有約 90 人、8 週追蹤。即使罕見嚴重 AE 為 0，依三分之一法則（rule of three），上限仍可到約 3.3% [自行計算]。</li>
+</ul>
+</li>
+</ul>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>若真實效果是 3 mmHg，每組 80 人的 power 約 <strong>25–30%</strong> [自行計算：SE ≈ 2.2]。</li>
+<li>觀察到的效果 8 mmHg 比原假設大 2.7 倍。在低 power 的試驗中，跨過顯著門檻的估計值有被系統性高估的傾向，這是典型 <strong>Winner's Curse 訊號</strong>。</li>
+<li>不過本試驗的 z 值約 4（SE 約 2），CI 下界 −4.1 已高於原先假設的 3 mmHg。所以即使有高估，真實效果仍很可能 ≥4 mmHg，Type S error 風險極低。</li>
+<li>合理的解讀：<strong>真實效果大概在 4–8 mmHg，點估計 8 可能偏高</strong>。PATHWAY-2 bisoprolol 比 placebo 的居家 SBP 差約 5 mmHg [推論：依 editorial 的數字，9 減 4 推算]，可以作為外部校準。</li>
+<li><strong>建議</strong>：後續試驗若要和 spironolactone 做 non-inferiority 比較，不應以 8 mmHg 估計樣本數。</li>
+</ul>
+<h4>C3. Bayesian 補充分析</h4>
+<ul>
+<li>不執行。主要終點 p&lt;0.0001，CI 遠離 null，不屬於「p 接近 0.05」或 Neutral／Negative 有爭議的情境。</li>
+</ul>
+<h4>C4. 報告完整性與其他統計紅旗</h4>
+<ol>
+<li><strong>收案只有計畫的 38%</strong>，由 sponsor 決定停止，沒有獨立 DSMB 的說明。</li>
+<li><strong>Modified ITT 排除了 11% 的隨機病人</strong>：原因是「基線已控制」，表示收案時的判定有誤，SAP 雖然預先定義了這種處理。</li>
+<li><strong>分母多處不一致</strong>：
+<ul>
+<li>82 對 83。</li>
+<li>安全性 89/94 對 88/95。</li>
+<li>ABPM 控制組 n=84，超過主要分析集的 80 人。</li>
+<li>Table 2 基線控制人數和收案條件矛盾。</li>
+</ul>
+</li>
+<li><strong>安全性數字前後矛盾</strong>：orthostatic hypotension 3 對 1（表）vs 4 對 4（正文）；高膽固醇 2 對 0 vs 6 對 3。</li>
+<li><strong>P 值事後計算</strong>；次要終點沒有說明多重比較策略。</li>
+<li><strong>事後樣本數計算</strong>用來合理化結論。</li>
+<li><strong>原始差與校正差的落差</strong>：原始組間差 −10，ANCOVA 校正後 −8，只校正治療的敏感度分析為 −9（−14.18 to −4.71）。隨機化下基線幾乎相同（151 對 150），但三者有 1–2 mmHg 落差，沒有說明 [推論：可能與 imputation 或國家分層有關]。</li>
+</ol>
+<p><strong>[圖頁判讀]</strong></p>
+<ul>
+<li><strong>Figure 3、4（長條圖）</strong>：
+<ul>
+<li>y 軸從 0 起算，沒有用截斷座標誇大效果。</li>
+<li>但長條呈現的是絕對血壓值，不是變化量；誤差線為 SD，沒有 CI。</li>
+<li><strong>Figure 4 圖例誤標為「Week 8／Post-week 8」</strong>，實際應是 Baseline／Week 8，屬編輯錯誤。</li>
+<li>Figure 4 標示的組內變化 −14 ± 13 與 −7 ± 12，沒有出現在 Table 2。</li>
+</ul>
+</li>
+<li><strong>Figure 5（控制率長條圖）</strong>：
+<ul>
+<li>圖說把四種指標都寫成「office SBP &lt;140 且 DBP &lt;90」，和 ABPM、HBPM 實際用的門檻（&lt;130/80、&lt;135/85）不符，屬圖說錯誤。</li>
+<li>各組分母分別為 80/82、80/82、84/82、61/63。</li>
+</ul>
+</li>
+<li><strong>Figure 2（CONSORT 流程圖）</strong>：
+<ul>
+<li>798 − 329 = 469 ✓；469 − 286 = 183 ✓；89 − 9 = 80 ✓；94 − 11 = 83 ✓。</li>
+<li>469 位 selected 但 run-in set 為 466 人，有 3 人的差距沒有說明。</li>
+<li>每組失訪人數未在圖中呈現。</li>
+</ul>
+</li>
+<li>本試驗沒有 Kaplan-Meier 曲線與 forest plot，不適用相關判讀。</li>
+</ul>
+<h3>D. 次組分析評估</h3>
+<p><strong>降脂藥或降糖藥使用者的控制率（Table S4）</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>標準</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 有無 interaction p 值</td>
+<td>無</td>
+</tr>
+<tr>
+<td>2. 與其他研究方向一致</td>
+<td>無對應研究</td>
+</tr>
+<tr>
+<td>3. 是否預先指定並有預期方向</td>
+<td>未說明，看起來是事後分析</td>
+</tr>
+<tr>
+<td>4. 是否有合理生物機轉</td>
+<td>沒有特別理由</td>
+</tr>
+<tr>
+<td>5. 是否為 within-study 比較</td>
+<td>不適用</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>可信度：推測性</strong>。這組分析只是在展示「各子族群都有效」，不提供額外資訊。</li>
+<li>markdown 未保留 Table S4 的數值。</li>
+</ul>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：比較組是「不加藥」而非 spironolactone，無法支持「替代選擇」的主張。</li>
+<li><strong>設計</strong>：兩組藥丸數相同，SPC 的順從性優勢完全沒有被測試，卻是 Discussion 的主軸。</li>
+<li><strong>設計</strong>：bisoprolol 5 mg 被稱為「full-dose」，用詞誇大。</li>
+<li><strong>統計</strong>：收案只有 38%；Winner's Curse 讓 8 mmHg 的點估計可能偏高。</li>
+<li><strong>統計</strong>：分母與安全性數字多處不一致；Figure 4、5 的圖例與圖說有錯誤。</li>
+<li><strong>統計</strong>：以事後樣本數計算合理化結論；P 值事後計算。</li>
+<li><strong>COI</strong>：sponsor 全程掌控（隨機化名單、分析、寫作、停止決策），作者半數是 Servier 員工。</li>
+<li><strong>COI</strong>：通訊作者是刊登期刊的 Deputy Editor，文內沒有說明迴避機制。</li>
+<li><strong>敘事</strong>：安全性用「no differences」、「well tolerated」描述，但事件數極少、追蹤 8 週，beta blocker 的長期 AE（疲倦、性功能、代謝）無法評估。</li>
+<li><strong>外推</strong>：96% 白人，3 位亞洲人。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>效果量被隨機高估（Winner's Curse）</strong>：
+<ul>
+<li>支持：原假設 3 mmHg，觀察到 8 mmHg；試驗提早停止且收案不足。</li>
+<li>反對：ABPM 和居家血壓同方向，z≈4，CI 下界仍 &gt;4 mmHg。</li>
+</ul>
+</li>
+<li><strong>功能性解盲使行為或測量有系統差異</strong>：
+<ul>
+<li>支持：心率差約 9 bpm，且沒有做盲法檢查。</li>
+<li>反對：診間血壓是自動測量並上傳，ABPM 和 HBPM 也一致。</li>
+<li>結論：對效果主張影響小，對安全性主張的影響較大。</li>
+</ul>
+</li>
+<li><strong>效果來自「把 amlodipine 調到最大劑量就能達到的空間」</strong>：
+<ul>
+<li>支持：42% 只用 5 mg。</li>
+<li>反對：amlodipine 劑量是分層因子，兩組相同。</li>
+<li>結論：仍說明「加 bisoprolol」不一定是最佳下一步。</li>
+</ul>
+</li>
+<li><strong>選擇偏差</strong>：
+<ul>
+<li>支持：469 位 run-in 病人中有 286 人篩選失敗，最終族群是高順從、血壓偏輕的亞群。</li>
+<li>這不影響內部效度，但會影響外推性。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>：<strong>中</strong>。
+<ul>
+<li>「加 bisoprolol 降壓」的內部效度中到高。</li>
+<li>「四合一 SPC 是頑固性高血壓的有效替代選擇」這個主張為低：比較組不對，SPC 好處也沒有被測試。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：
+<ul>
+<li>MRA 不耐受或有禁忌。</li>
+<li>心率 ≥60、沒有 beta blocker 禁忌。</li>
+<li>已穩定使用 PER/IND/AML 的歐洲型病人。</li>
+<li>預期可讓診間 SBP 多降 4–8 mmHg。</li>
+</ul>
+</li>
+<li><strong>不建議採用的情境</strong>：
+<ul>
+<li>尚未試過 spironolactone 的病人。</li>
+<li>需要個別調整劑量者。</li>
+<li>亞洲或黑人族群。</li>
+<li>以中風預防為主要目標。</li>
+<li>用本試驗主張四合一能改善順從性或預後。</li>
+</ul>
+</li>
+<li><strong>最需要的 3 個關鍵改進</strong>：
+<ol>
+<li>做 head-to-head 試驗：四合一 SPC 對比「三合一 + spironolactone」，可採 non-inferiority 設計，margin 需事前合理定義。</li>
+<li>用 pragmatic、開放標示的設計，比較 SPC 和自由組合的順從性與持續性，最好以藥物濃度檢測或 MEMS 客觀測量。</li>
+<li>進行 ≥12 個月的追蹤，並由獨立統計單位重新分析 IPD；Vivli 已可申請資料。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：在三合一控制不佳的病人加 bisoprolol，確實能再降約 8 mmHg；但證據不足以說它能取代 spironolactone，也沒有證明「一顆藥」本身的好處。</li>
+</ul>
+<hr />
+<p>Sources:</p>
+<ul>
+<li><a href="https://doi.org/10.1093/eurheartj/ehag274">An DW, Zhang DY, Staessen JA. Single-pill combinations in the management of hypertension. Eur Heart J 2026 (doi:10.1093/eurheartj/ehag274)</a></li>
+<li><a href="https://www.unipi.it/en/about-us/organisation/people/stefano-taddei-4006-en/">University of Pisa – Stefano Taddei profile</a></li>
+<li><a href="https://ae-info.org/ae/User/Narkiewicz_Krzysztof/CV">Krzysztof Narkiewicz – Academia Europaea CV</a></li>
+<li><a href="https://academic.oup.com/EURHEARTJ/pages/About">European Heart Journal – About the Journal (OUP)</a></li>
+<li><a href="https://www.escardio.org/Journals/ESC-Journal-Family/Impact-Factors">ESC – Impact Factors</a></li>
+<li><a href="https://manusights.com/blog/european-heart-journal-review-time">Manusights – European Heart Journal review time</a></li>
+<li><a href="https://clinicaltrials.servier.com/wp-content/uploads/CL3-05179-002-anonymised-synopsis-2024.10.10.pdf">Servier CL3-05179-002 synopsis</a></li>
+<li><a href="https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-004891-16/IT">EU Clinical Trials Register 2020-004891-16</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5446818">Nedogoda et al., PER/IND/AML SPC vs dual-pill (PMC5446818)</a></li>
+<li><a href="https://www.frontiersin.org/articles/10.3389/fphys.2012.00284/full">Frontiers in Physiology review (Taddei co-author)</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：rct  ·  產出時間：2026-12-27 19:32 CST</footer>
+</main>
+</body>
+</html>
