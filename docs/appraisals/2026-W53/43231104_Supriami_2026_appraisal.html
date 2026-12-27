@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Risk and Progression From Coronary Artery Disease to Ischemic Cardiomyopathy.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Genetic Risk and Progression From Coronary Artery Disease to Ischemic Cardiomyopathy.</h1>
+<h1>批判性評讀：DCM 遺傳風險與 CAD 進展為缺血性心肌病變</h1>
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Genetic Risk and Progression From Coronary Artery Disease to Ischemic Cardiomyopathy</li>
+<li><strong>期刊／年份</strong>：<em>Circulation</em> 2026;154:00–00（First proof）[文內]</li>
+<li><strong>DOI／PMID</strong>：10.1161/CIRCULATIONAHA.126.081681／43231104</li>
+<li><strong>文章類型（路由）</strong>：多 biobank 回溯性世代研究（retrospective cohort）。內含三種設計：
+<ul>
+<li>ICM 病例的基因富集分析：橫斷面、類病例對照設計</li>
+<li>CAD 世代中 incident LV dysfunction 的 Cox 存活分析</li>
+<li>UKB CMR 子群的橫斷面比較</li>
+</ul>
+</li>
+<li><strong>執行模組</strong>：SKILL-A（觀察性子模組）＋因果推論 Appendix</li>
+<li><strong>混血警示</strong>：不適用。但要注意一個框架落差：題目與結論用的是「progression」這種帶因果與時序意味的語言，實際分析卻是基因型與 EHR 診斷碼之間的關聯，暴露本身也不是可介入的變項。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>
+<ul>
+<li>Krishna G. Aragam（Cleveland Clinic Heart, Vascular and Thoracic Institute）[文內]。主持 Cleveland Clinic 心血管基因體與精準醫學 section，研究 DCM 遺傳結構（例如 CD36 變異與 DCM）[外部: Cleveland Clinic ConsultQD]。</li>
+<li>Akl C. Fahed（MGH Cardiovascular Research Center）[文內]。介入心臟科醫師兼研究者，長期做 CAD polygenic risk score 的臨床應用，包括生命歷程風險、PRS 與社會決定因素交互作用、阿拉伯族群可攜性 [外部: EurekAlert, MGH Advances, Mass General Brigham newsroom]。</li>
+</ul>
+</li>
+<li><strong>團隊構成</strong>：Broad Institute／MGB（Ellinor、Natarajan）、Amsterdam UMC（Bezzina、Jurgens）、Stanford/VA MVP（Tsao、Assimes、Huffman）的心血管遺傳學核心團隊 [文內]。正文 markdown 未保留 Author Contributions [限制]。</li>
+<li><strong>團隊過往研究</strong>
+<ul>
+<li>本文使用的 DCM PRS 來自 Jurgens 等人 2024 年 <em>Nat Genet</em> 的 DCM GWAS（9,365 例、70 個 loci），由同一群作者（Jurgens、Aragam 等）發表 [外部: Nat Genet 2024;56:2636–2645]。</li>
+<li>換句話說，<strong>這是開發者用自己的 PRS 延伸應用到新情境</strong>，不是獨立驗證。</li>
+<li>在 stable CAD 中，DCM 罕見變異與重塑及預後相關的研究（Jones 等，<em>Eur J Heart Fail</em>，UKB＋倫敦 CMR 世代）已先出現：carrier LVEF 47±10% vs 57±8%；death/MACE HR 1.57（1.22–2.01）[外部: PubMed 37702310]。本文第 15 號文獻很可能就是這篇 [推論]。</li>
+<li>團隊屬於此領域核心研究者，不是跨領域首次切入。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：Aragam／Jurgens 團隊一貫主張 DCM 遺傳風險會調控「secondary cardiomyopathy」（文內 ref 14、27 的框架）。Fahed／Natarajan 團隊長期推動 PRS 進入臨床。本文結論與兩邊的既有立場高度一致，有確認偏差風險 [推論]。</li>
+<li><strong>利益揭露 [文內]</strong>
+<ul>
+<li>Natarajan：Amgen 員工兼股東；持有 MyOme、TenSixteen Bio 等公司股權；曾獲 Allelica 研究經費。</li>
+<li>Fahed：Goodpath、Avigena 共同創辦人；MyOme 科學顧問。</li>
+<li>Aragam：Sarepta、Bayer、Foresite Labs 研究經費；與 Novartis 研究合作。</li>
+<li>經費來源以 NIH、AHA、荷蘭心臟基金會為主；研究者聲明 funder 不參與研究。</li>
+<li><strong>評估</strong>：多位作者與 PRS／基因檢測商業化公司（MyOme、Allelica）有股權或顧問關係。Discussion 及 Clinical Perspective「把心肌特異性遺傳風險納入風險評估」的敘事與這些商業利益方向一致。這不代表數據錯誤，但結論的外推幅度需要更嚴格檢視。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>Received／Accepted</strong>：2026-07-08／2026-10-19 [文內]，審查約 <strong>103 天</strong>（自行計算）。</li>
+<li><strong>線上發表</strong>：約 2026-12-22～23 [外部: JClub、news-medical]。</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。無法比較本篇速度相對平均值的快慢。</li>
+<li><strong>影響係數</strong>
+<ul>
+<li>2024 IF 38.7 [外部: Wolters Kluwer catalog]</li>
+<li>2025 IF 41.3 [外部: Manusights，非 Clarivate 一手來源]</li>
+<li>另有網站列 13.16，與其他來源明顯不一致，不採信</li>
+<li>Q1、心血管領域頂尖期刊</li>
+</ul>
+</li>
+<li><strong>Open Access</strong>：[無法取得]（出版社頁面回傳 403）。</li>
+<li><strong>邀稿 vs 投稿</strong>：Original Research Article，未揭露邀稿 [文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>既有事實</strong>
+<ul>
+<li>ICM 是 CAD 病人 HF 與死亡的主因。</li>
+<li>冠狀動脈解剖或梗塞負荷相近的病人，LV 功能惡化程度差異很大。</li>
+<li>TTN truncating variants（TTNtv）與 DCM PRS 會增加 DCM 及亞臨床重塑風險。</li>
+<li>DCM 遺傳風險會放大周產期、酒精、化療等 secondary cardiomyopathy。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：「原發性心肌易感性」的遺傳決定因素（相對於動脈粥狀硬化遺傳風險）是否推動 CAD→ICM，尚未被系統性評估。</li>
+<li><strong>Research question</strong>：在 CAD 病人中，DCM 罕見變異與 DCM PRS 是否與 ICM 富集、incident LV dysfunction、亞臨床 LVEF 下降相關？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：UKB、MGBB、AoU、MVP 共 1,279,221 人（有完整基因與共變項者）。CAD 世代 122,505 人；CMR 子群 981 人 [Figure 1]。</li>
+<li><strong>I（暴露）</strong>
+<ul>
+<li>DCM 罕見變異 carrier：TTN/DSP/FLNC/LMNA 的 high-confidence pLoF，加上 11 個 ClinGen 基因中 ClinVar P/LP 變異。TTN 限 PSI&gt;0.9 外顯子 [Supplement Methods]。</li>
+<li>DCM PRS Q5（top 20%）。</li>
+</ul>
+</li>
+<li><strong>C</strong>：noncarrier；DCM PRS Q3。</li>
+<li><strong>O</strong>
+<ul>
+<li>ICM 診斷（ICD-10 I25.5）。</li>
+<li><strong>Incident LV dysfunction</strong>：UKB/MGBB/AoU 定義為 I50.2、I42.0、I42.6、I25.5 或 ICD-9 428.2/425.5；MVP 定義為 I50.1、I42.0、I42.6、I25.5，加 NLP 擷取 EF ≤40% [Supplement Methods 表格]。</li>
+<li>CMR LVEF 等參數。</li>
+</ul>
+</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li><strong>CAD 定義</strong>：EHR 的 MI 或 PCI/CABG；UKB 另含自述。MVP 只用 MI 碼，所以 MVP 的 CAD 世代 100% 有 MI [Table 2 footnote]。</li>
+<li><strong>時間零點</strong>：最早的 CAD 診斷日。UKB 包含入組前的自述 CAD [Supplement Methods]。</li>
+<li><strong>Primary PRS 比較</strong>：Q5 vs Q3。</li>
+<li><strong>ICM 富集</strong>：cohort-specific logistic regression，罕見變異用 Firth 迴歸，之後做 random-effects 統合。</li>
+<li><strong>Incident 分析</strong>：Cox 模型，調整年齡、性別、遺傳祖源、10 PCs、HTN、高膽固醇、DM、CKD。</li>
+<li><strong>補充分析</strong>：time-varying CAD 模型；MGBB 冠狀動脈攝影子世代（n=5,748，加調 Gensini score）。</li>
+<li><strong>敏感度分析</strong>：排除 I25.5、Fine-Gray、3 個月 blanking、LOCO、ACMG 判讀變異。</li>
+<li><strong>多重比較</strong>：未校正，以 P&lt;0.05 為顯著。</li>
+<li><strong>ICM 碼驗證</strong>：MGBB 隨機抽 200 例 I25.5 做病歷審查，PPV 87.5%。審查者對基因資訊盲 [Supplement Methods]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p>以下高風險組指 carrier 或 PRS Q5，參考組指 noncarrier 或 PRS Q3。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">高風險組</th>
+<th style="text-align:right">參考組</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ICM 盛行（罕見變異）</strong>：橫斷面 I25.5 比例</td>
+<td style="text-align:right">UKB <strong>0.7%</strong>／MGBB <strong>9.1%</strong>／AoU <strong>2.1%</strong>／MVP <strong>15.9%</strong></td>
+<td style="text-align:right">0.2%／2.9%／0.8%／5.6%</td>
+<td style="text-align:right">pooled OR <strong>3.36（2.81–4.03）</strong></td>
+<td style="text-align:right">1.90×10⁻³⁹</td>
+<td>富集穩定；但對照組含非 CAD 一般族群</td>
+</tr>
+<tr>
+<td><strong>ICM 盛行（PRS Q5 vs Q3）</strong></td>
+<td style="text-align:right">0.3%／4.2%／1.1%／5.9%</td>
+<td style="text-align:right">0.2%／2.7%／0.8%／4.6%</td>
+<td style="text-align:right">pooled OR <strong>1.44（1.31–1.58）</strong></td>
+<td style="text-align:right">2.74×10⁻¹⁴</td>
+<td>相對效應小，絕對差 0.1–1.5 個百分點</td>
+</tr>
+<tr>
+<td><strong>Incident LV dysfunction（罕見變異）</strong>：/1000 PY，CAD 世代</td>
+<td style="text-align:right"><strong>12.59／40.62／41.16／46.23</strong></td>
+<td style="text-align:right">3.42／16.51／26.52／25.95</td>
+<td style="text-align:right">pooled aHR <strong>2.40（1.61–3.59）</strong></td>
+<td style="text-align:right">2.02×10⁻⁵</td>
+<td>絕對差 +9～+24/1000 PY [自行計算]；各世代 HR 1.56–4.31</td>
+</tr>
+<tr>
+<td><strong>Incident LV dysfunction（PRS Q5 vs Q3）</strong></td>
+<td style="text-align:right"><strong>4.41／22.52／30.14／29.17</strong></td>
+<td style="text-align:right">3.49／16.13／27.04／24.85</td>
+<td style="text-align:right">pooled aHR <strong>1.24（1.14–1.35）</strong></td>
+<td style="text-align:right">7.63×10⁻⁷</td>
+<td>絕對差 +0.9～+6.4/1000 PY [自行計算]</td>
+</tr>
+<tr>
+<td>DCM PRS vs CAD PRS（聯合模型，每 SD）</td>
+<td style="text-align:right">DCM PRS <strong>1.18（1.11–1.25）</strong>，I² 88%</td>
+<td style="text-align:right">CAD PRS <strong>1.07（0.98–1.17）</strong>，I² 92.7%</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">&lt;0.0001／0.15</td>
+<td>異質性極高；MVP 的 CAD PRS 1.16 反而大於 DCM PRS 1.11</td>
+</tr>
+<tr>
+<td><strong>MGBB 攝影子世代（罕見變異，完整調整）</strong>：加調 Gensini、病灶範圍、PCI、適應症</td>
+<td style="text-align:right">49 carriers，18 例事件</td>
+<td style="text-align:right">4,522 noncarriers</td>
+<td style="text-align:right">HR <strong>1.37（0.84–2.21）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>調整 CAD 嚴重度後 CI 跨 1；無定論</td>
+</tr>
+<tr>
+<td>MGBB 攝影子世代（PRS，每 SD）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">HR <strong>1.25（1.17–1.33）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>PRS 關聯不受解剖負荷影響</td>
+</tr>
+<tr>
+<td><strong>排除 I25.5 的 LV dysfunction</strong>：只剩 HFrEF/DCM 類碼</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">罕見變異 aHR：UKB <strong>7.88</strong>、MGBB <strong>5.95</strong>、AoU 1.77、MVP 2.16</td>
+<td style="text-align:right">各世代 &lt;0.05</td>
+<td>去掉「缺血性」碼後效應<strong>反而變大</strong></td>
+</tr>
+<tr>
+<td><strong>ΔC-statistic</strong>（Model 2 加入兩種基因指標）</td>
+<td style="text-align:right">UKB <strong>+0.022</strong>／MGBB +0.019／AoU +0.008／MVP +0.006</td>
+<td style="text-align:right">基線 0.587–0.667</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td>區辨力增益很小，未報告校準</td>
+</tr>
+<tr>
+<td><strong>CMR LVEF（罕見變異）</strong>：UKB 無 HF 的 CAD 者</td>
+<td style="text-align:right">中位數 <strong>46%</strong>，<strong>n=3</strong></td>
+<td style="text-align:right">54%，n=906</td>
+<td style="text-align:right">β <strong>−10.50（−18.43 to −2.56）</strong></td>
+<td style="text-align:right">0.01</td>
+<td>只有 3 人；不能作為臨床結論</td>
+</tr>
+<tr>
+<td>CMR LVEF（PRS Q5 vs Q3）</td>
+<td style="text-align:right">中位數 <strong>53%</strong>，n=173</td>
+<td style="text-align:right">54%，n=190</td>
+<td style="text-align:right">β <strong>−2.07（−3.58 to −0.56）</strong></td>
+<td style="text-align:right">0.007</td>
+<td>統計顯著，但 CI 上限只約 3.6 個百分點，臨床意義微小</td>
+</tr>
+<tr>
+<td><strong>ACMG 判讀 carrier（UKB 敏感度）</strong></td>
+<td style="text-align:right">9 位 CAD carrier，<strong>2 例事件</strong></td>
+<td style="text-align:right">9,236 人</td>
+<td style="text-align:right">HR <strong>15.50（3.80–63.03）</strong></td>
+<td style="text-align:right">1.31×10⁻⁴</td>
+<td>2 個事件撐起的估計，極不穩定</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>正文數字誤植</strong>：Results 寫「CAD 中 carrier 12.59/40.62/41.16/46.23，相較於 noncarrier 的 3.83/14.45/18.18/11.49」。對照 Figure 3 與 [Supplement eTable 6]，後面這組數字其實是 <strong>non-CAD 族群中的 carrier</strong> 發生率。CAD 中 noncarrier 的正確數字是 3.42/16.51/26.52/25.95。正文這樣寫會讓絕對差看起來更大，例如 MVP 從 +20.3 被寫成像 +34.7。</li>
+<li><strong>Time-varying 模型</strong>：在 UKB，「無 CAD 但為 carrier」的 HR 15.0，大於「有 CAD 但非 carrier」的 7.8 [Supplement eTable 8]。也就是說，DCM 基因型本身對 LV dysfunction 的相對效應，在沒有 CAD 時更強。</li>
+<li><strong>乘法交互作用</strong>：四個世代的交互作用 HR 都<strong>顯著 &lt;1</strong>（罕見變異 0.28–0.70；PRS 0.60–0.81）[Supplement eTable 8、eFigure 2，可見所有 CI 都在 1 的左側]。正文只說「not greater than multiplicative」，低估了「顯著次乘法」這個訊息。</li>
+<li><strong>絕對尺度</strong>：罕見變異的 RERI 點估計（UKB 10.6、MGBB 22.3、AoU 3.1、MVP 7.8）[自行計算，無 CI] 提示可能有超加法交互作用。這比較支持作者的「絕對風險」論點，但作者並未正式報告。</li>
+<li><strong>人數不一致</strong>
+<ul>
+<li>Figure 1 寫 CAD 世代有罕見變異資料者 54,948 人。Table 2 各世代分母加總是 54,452；Figure 5 各世代加總是 54,335。</li>
+<li>MGBB carrier 數：Table 2 寫 77，Figure 5 是 30+39=69。</li>
+<li>CMR 子群 Q5：Table S1 寫 190，Figure 6 寫 n=173。</li>
+<li>Table S1 高血壓「400 (58.8%)」：400/981 實為 40.8%。</li>
+</ul>
+</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：DCM 罕見變異與 PRS 都與 ICM 富集、CAD 後 LV dysfunction 及亞臨床 LVEF 下降相關，而且與 CAD PRS「正交」。作者支持一個「DCM 遺傳風險＋CAD」的合併風險框架。</li>
+<li><strong>與文獻的一致處</strong>：與 Jones 等（stable CAD 中 DCM RV 與 LVEF 較低、預後較差）一致。</li>
+<li><strong>與文獻的差異</strong>：作者說明在 ICM 中的相對效應比在非缺血情境小。他們的解釋是 CAD 族群基線風險高，所以絕對差較大。</li>
+<li><strong>作者列出的限制 [文內]</strong>
+<ol>
+<li>EHR 碼誤分類</li>
+<li>定量影像只有 UKB</li>
+<li>殘餘混淆（用藥、實驗室數值、粥狀硬化負荷、生活型態）</li>
+<li>罕見變異事件數少</li>
+<li>變異判讀不完整</li>
+<li>C-statistic 只屬探索性</li>
+</ol>
+</li>
+<li><strong>[評估] 作者避重就輕之處</strong>
+<ul>
+<li><strong>沒有討論 outcome 定義本身含 I42.0（DCM 碼）</strong>。carrier 一旦被診斷，很可能直接被編成 DCM。</li>
+<li><strong>沒有討論排除 I25.5 後效應變大的含義</strong>：基因訊號主要落在非缺血編碼的 LV dysfunction，這與「促進缺血後進展」的敘事方向相反。</li>
+<li><strong>沒有討論 CMR 的罕見變異比較只有 3 人</strong>，abstract 卻把 46% vs 54% 當作主要結果呈現。</li>
+<li><strong>沒有說明 UKB 以入組前 CAD 日期作時間零點時，如何處理 left truncation</strong>。</li>
+</ul>
+</li>
+<li><strong>[評估] 臨床建議超出數據</strong>：Discussion 推論「LVEF 臨界或輕度下降的 carrier 可降低提早用 cardioprotective therapy 的門檻」，並連結 β-blocker 試驗異質性。本研究沒有任何治療交互作用數據，基因指標的 ΔC 也只有 0.006–0.022。這是假說，不是臨床建議。</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li><strong>同期 editorial</strong>：搜尋 &quot;[標題] editorial／commentary&quot; 與 PubMed 相關，[無法取得]，未發現同期 editorial 或公開評論。因為沒有找到 editorial DOI，沒有呼叫全文擷取指令。</li>
+<li>只找到一般新聞稿（news-medical）與 AI 摘要站（JClub），不作為專業意見來源。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：作為「已知 DCM 基因 carrier（尤其 TTNtv）合併 CAD 時，LV 功能追蹤應更積極」的支持性證據。此時 carrier 身分已知，絕對發生率 12.6–46/1000 PY，追蹤成本低。</li>
+<li><strong>不建議套用的情境</strong>
+<ul>
+<li>為了 CAD 病人的風險分層去做 DCM PRS 或基因篩檢。</li>
+<li>根據基因結果改變 β-blocker／RAAS／MRA 的使用門檻。</li>
+<li>對非歐洲祖源族群（AoU 效應最弱，祖源分層分析未報告）直接外推。</li>
+<li>亞洲族群外推：CAD 世代中 Asian 只占 0.6–3.5%。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>
+<ol>
+<li>已知 TTNtv 或 DCM P/LP carrier 的 CAD/MI 病人，即使基線 EF 正常，也應規劃定期 echo 追蹤。若出現與梗塞範圍不成比例的 LV dysfunction，要考慮「CAD 合併遺傳性 DCM」而非單純 ICM，並啟動家族評估。</li>
+<li>病人若「冠狀動脈負荷輕，LV 功能卻差」，應把遺傳性心肌病變放進鑑別診斷，不要自動標成 I25.5。</li>
+<li>目前不應把 DCM PRS 納入 CAD 病人的常規風險評估：區辨增益 ΔC &lt;0.025，且沒有校準或決策影響證據。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>
+<ul>
+<li>「DCM 遺傳風險與 CAD 病人的 LV dysfunction 有關聯」：<strong>中</strong>（四世代一致，但有結局誤分類與時序問題）。</li>
+<li>「遺傳風險驅動 CAD→ICM 的缺血後進展」：<strong>弱</strong>。</li>
+<li>「臨床應用價值」：<strong>弱</strong>。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀（觀察性研究）</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數估算</strong>
+<ul>
+<li>沒有事前 power calculation（biobank 便利樣本）。</li>
+<li>CAD 世代中 carrier 總數只有 359 人（134+77+74+74）；可用於 Cox 的事件數約 92 例（12+30+20+30）[Figure 5]。</li>
+</ul>
+</li>
+<li><strong>暴露測量</strong>
+<ul>
+<li>基因型在受孕時就固定，不受疾病影響。這是本研究相對於一般觀察性研究最大的優勢：反向因果與傳統混淆都較少。</li>
+<li>但 WES（UKB/MGBB）與 WGS（AoU/MVP）來源不同，而且 MVP 只有 79,271 人有 WGS（全體 538,182 人）。罕見變異資料的取得是否隨機，未說明。</li>
+<li><strong>AoU 的 DCM PRS 分布異常</strong>：CAD 子群平均 −0.85、SD 0.52，其他世代約為 0／1，作者沒有解釋 [Table 2]。</li>
+</ul>
+</li>
+<li><strong>結局定義跨世代不一致</strong>
+<ul>
+<li>MVP 用 I50.1（left ventricular failure，未區分 EF）加 EF ≤40% 的 NLP 結果；其他世代用 I50.2（systolic HF）。</li>
+<li>ICM 碼 PPV 87.5%，但驗證只在 MGBB 做，而且<strong>沒有依基因型分層</strong>。</li>
+</ul>
+</li>
+<li><strong>缺失資料</strong>：一律以 complete-case 方式排除缺年齡、性別或 PC 的人（Figure 1：29,305 人／1,460 人）。沒有做填補。</li>
+<li><strong>比例風險假設</strong>：[無法判定——文內未報告 PH 檢驗]。KM 曲線大致呈持續分離，沒有明顯交叉 [Figure 4]。</li>
+<li><strong>統合方法</strong>：4 個世代用 random-effects 統合。主要 RV 與 PRS 的 pooled HR <strong>未報告 I²、τ² 或 prediction interval</strong>；只有聯合 PRS 模型報告 I² 88%／92.7%。只有 4 個研究時，τ² 估計很不穩定。</li>
+<li><strong>多重比較</strong>：完全沒有校正。主要 p 值本身極小，影響有限；但 ACMG、CMR、TTN/non-TTN 等次要分析容易出現偽陽性。</li>
+</ul>
+<h4>觀察性研究的混淆控制方法</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>本研究使用</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多變量迴歸</td>
+<td>是（年齡、性別、祖源、PCs、4 項風險因子）</td>
+<td>基因暴露的主要混淆是 population stratification，已用 10 PCs 處理；但沒有 ancestry-stratified 結果</td>
+</tr>
+<tr>
+<td>Propensity score</td>
+<td>否</td>
+<td>基因暴露不適用</td>
+</tr>
+<tr>
+<td>Instrumental variable／MR</td>
+<td>否</td>
+<td>本研究其實可以把 DCM PRS 視為 LV 功能的工具變數；但作者的 framing 是風險分層，而非 MR</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>殘餘混淆</strong>：傳統混淆因子很難影響基因型。真正的威脅是<strong>選擇偏差</strong>（誰進入 biobank、誰被診斷為 CAD）、<strong>偵測偏差</strong>、<strong>結局誤分類</strong>，作者沒有對這些做量化敏感度分析。</li>
+</ul>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>合理機轉</strong>
+<ol>
+<li>TTNtv／sarcomere 變異降低收縮儲備，缺血後重塑代償能力較差（「two-hit」假說）。</li>
+<li>DCM PRS 反映 LV 幾何與功能的常見變異負荷，與梗塞後 remodeling 相關。</li>
+</ol>
+</li>
+<li><strong>最可疑的敘事跳躍</strong>
+<ol>
+<li><strong>從「與 LV dysfunction 相關」跳到「促進 CAD→ICM 進展」</strong>
+<ul>
+<li>證據：outcome 包含 I42.0（DCM）碼 [Supplement Methods]。排除 I25.5 後，罕見變異 HR 升高（UKB 4.31→7.88；MGBB 2.85→5.95）[Supplement eTable 12]。</li>
+<li>這更像是「carrier 合併 CAD 時，被診斷出遺傳性 DCM」，而不是「缺血損傷被基因放大」。</li>
+</ul>
+</li>
+<li><strong>「遺傳易感性在 CAD 背景下影響更大」</strong>
+<ul>
+<li>證據：相對效應在無 CAD 時更強（UKB 無 CAD 的 carrier HR 15.0）；四個世代的乘法交互作用都顯著 &lt;1 [Supplement eTable 8]。</li>
+<li>作者只能主張絕對尺度上的加成，而絕對尺度的 RERI 沒有被正式報告。</li>
+</ul>
+</li>
+<li><strong>「CMR 顯示亞臨床 LVEF 下降先於臨床 ICM」</strong>
+<ul>
+<li>證據：罕見變異組只有 n=3；LVEDV 中位數只有 98 mL，比 noncarrier 的 149 mL 還小 [Supplement eFigure 3]，不是 DCM 的擴張表型。</li>
+<li>另外這是橫斷面資料，不能說「先於」。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>基線差異</strong>
+<ul>
+<li>CAD 世代中 MVP 女性只占 4.1%，UKB 白人占 94.2%；各世代 MI 比例 66.8–100%。</li>
+<li>MGBB 是醫院型 biobank，ICM 盛行 2.8%，遠高於 UKB 的 0.2%，有轉診偏差。</li>
+</ul>
+</li>
+<li><strong>外推性分級</strong>
+<ol>
+<li><strong>一般健康族群</strong>：不適用（研究問題限定 CAD 病人）。</li>
+<li><strong>CAD/MI 病人</strong>：歐洲祖源、男性、已在醫療體系內的病人外推性「中」。MVP 的 CAD 全部是 MI，因此對「慢性穩定型、沒有 MI」的 CAD 外推有限。</li>
+<li><strong>特殊族群</strong>
+<ul>
+<li>非洲祖源：TTNtv 在非洲祖源者與 DCM 不相關，這有外部證據 [外部: Haggerty, Circulation 2019]。本研究 AoU（22.8% Black）罕見變異 HR 最弱（1.56，CI 下限 1.00），卻沒有祖源分層分析。</li>
+<li>東亞／台灣族群：CAD 世代中 Asian 僅 0.6–3.5%，PRS 可攜性未驗證。外推性「遠」。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差</h4>
+<p><strong>最可能造成偏差的三個設計點</strong></p>
+<ol>
+<li><strong>結局誤分類與診斷偵測偏差（讓效應變大）</strong>
+<ul>
+<li>LV dysfunction 的定義包含 I42.0（DCM）。</li>
+<li>carrier 若在 biobank 外已被告知基因結果，或因家族史接受 echo，會更容易被診斷並編碼（MGBB 與 MVP 有 return of results 的可能 [推論]）。</li>
+<li>排除 I25.5 後 HR 上升 [Supplement eTable 12] 支持「基因訊號集中在非缺血性編碼」。</li>
+<li>ICM 碼驗證中，6% 是「沒有先前 CAD 的 HFrEF」；在 carrier 中這個比例可能更高，但驗證沒有依基因型分層。</li>
+</ul>
+</li>
+<li><strong>時序與 CAD 偵測方向（讓效應變大）</strong>
+<ul>
+<li>CAD 由 MI 碼或 PCI/CABG 定義。病人因 LV dysfunction 接受心導管、順便發現 CAD，就會出現 CAD 與 LV dysfunction 同時編碼。</li>
+<li>Figure 4 中 MGBB、AoU、MVP 的 carrier 曲線在 t=0 附近<strong>立刻跳升約 5–10%</strong>（圖可見），代表相當比例的「incident」事件發生在 CAD 診斷當下。</li>
+<li>MGBB 攝影子世代有 8.4% 的適應症是 HF／移植評估 [Supplement eTable 11]。</li>
+<li>3 個月 blanking 後 HR 大致不變 [Supplement eTable 14]，部分緩解了這個疑慮，但無法排除「HF 檢查發現 CAD 後，數月才補上 LV dysfunction 碼」的情形。</li>
+</ul>
+</li>
+<li><strong>時間零點與 left truncation／immortal time（方向不確定）</strong>
+<ul>
+<li>UKB 的時間零點是「最早 CAD 日期」，包含入組前的自述 CAD。KM 曲線延伸到 CAD 後 30 年，但中位追蹤只有 6.96 年 [Figure 4、正文]。</li>
+<li>參與者必須活到入組，而且入組時沒有 HF／心肌病變（Figure 1 已排除）。若沒有用 delayed entry 處理，入組前的無事件時間會變成 immortal time。</li>
+<li>遺傳易感性最高、在入組前就已進展的 carrier 會被排除（depletion of susceptibles），HR 方向可能偏向 null。但 immortal person-time 也會壓低兩組的發生率。</li>
+<li>文內沒有交代處理方式 [無法判定]。</li>
+</ul>
+</li>
+</ol>
+<p><strong>其他偏差</strong></p>
+<ul>
+<li><strong>Index event／collider</strong>：分析以「有 CAD」為條件。若 DCM 基因型影響 CAD 是否被偵測（見第 2 點），就會引入選擇偏差；DCM 基因型不太可能透過動脈粥狀硬化路徑影響 CAD 本身。</li>
+<li><strong>ICM 富集分析的對照組設計</strong>：對照組含非 CAD 的一般族群。這使得 OR 同時反映「有 CAD」與「LV dysfunction」，無法分離「在 CAD 中進展為 ICM」的效應。Table S5 的 CAD 主效應 OR 13–36，凸顯對照組的組成問題。</li>
+<li><strong>對照組適當性</strong>：Q5 vs Q3 的比較屬於事前指定，合理；Q5 vs Q1 或 P10 vs P1 會放大效應，作者主分析沒有使用，值得肯定。</li>
+</ul>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li><strong>結局是行政碼，不是 LVEF 測量</strong>（MVP 部分例外）。沒有 EF 數值、梗塞範圍、GDMT 用藥資料。</li>
+<li><strong>CMR 測量</strong>
+<ul>
+<li>UKB CMR 是標準化測量，本身可靠。</li>
+<li>但「CAD 且無 HF」的 non-carrier LVEF 中位數只有 54%，Q1 為 55% [Figure 6]。</li>
+<li>PRS 1 個百分點的中位數差異，低於 CMR test-retest 變異（約 2–3 個百分點 [推論，未查證]）。</li>
+</ul>
+</li>
+<li><strong>就算結果是真的，真實世界用處有多大</strong>
+<ul>
+<li><strong>罕見變異</strong>：CAD 病人中只有 0.5–1.0% 是 carrier；即使每 1000 PY 多 9–24 例，以族群層級來看，可歸因的 ICM 很少。對「已知 carrier」的個人化追蹤有價值。</li>
+<li><strong>PRS</strong>：Q5 vs Q3 每 1000 PY 多 0.9–6.4 例；ΔC 0.006–0.022；MVP 基線 C 只有 0.530。<strong>作為篩檢工具，實務價值很低</strong>。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI＋臨床相關門檻）</h4>
+<p>本研究是預後關聯研究，沒有事前 MCID。以下門檻屬 [推算]：</p>
+<ul>
+<li>二元基因暴露：HR ≥1.25（接近臨床風險因子的最低有意義增量）</li>
+<li>LVEF：5 個百分點</li>
+<li>ΔC：≥0.02–0.05</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>終點</th>
+<th>估計（95% CI）</th>
+<th>CI 相對於門檻</th>
+<th>分類</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>罕見變異 → LV dysfunction（pooled）</td>
+<td>HR 2.40（1.61–3.59）</td>
+<td>CI 完全高於 1.25</td>
+<td><strong>POSITIVE ✅</strong>（關聯層級）</td>
+</tr>
+<tr>
+<td>PRS Q5 vs Q3 → LV dysfunction</td>
+<td>HR 1.24（1.14–1.35）</td>
+<td>CI 跨過 1.25</td>
+<td><strong>IMPRECISE (+)</strong>：效應小</td>
+</tr>
+<tr>
+<td>罕見變異 → LV dysfunction（MGBB 完整調整攝影）</td>
+<td>HR 1.37（0.84–2.21）</td>
+<td>CI 同時含 1 與 1.25</td>
+<td><strong>INCONCLUSIVE ❓</strong></td>
+</tr>
+<tr>
+<td>CAD PRS（聯合模型）</td>
+<td>HR 1.07（0.98–1.17）</td>
+<td>CI 排除 1.25，但含 1</td>
+<td><strong>NEGATIVE ❌</strong>：排除有意義的效應，但不等於沒有效應</td>
+</tr>
+<tr>
+<td>CMR LVEF：罕見變異</td>
+<td>β −10.5（−18.4 to −2.6），n=3</td>
+<td>CI 跨 −5</td>
+<td><strong>IMPRECISE (+)</strong>，樣本極小</td>
+</tr>
+<tr>
+<td>CMR LVEF：PRS Q5 vs Q3</td>
+<td>β −2.07（−3.58 to −0.56）</td>
+<td>CI 完全在 ±5 內</td>
+<td>統計顯著，但<strong>臨床上微小</strong>（CI 落在等效區）</td>
+</tr>
+<tr>
+<td>ΔC-statistic</td>
+<td>+0.006 to +0.022</td>
+<td>低於 0.02–0.05</td>
+<td>增益微小</td>
+</tr>
+</tbody>
+</table></div>
+<h4>C2. Underpowered 判斷與 Winner's Curse</h4>
+<ul>
+<li><strong>UKB 罕見變異 HR 4.31</strong> 來自 12 例事件；<strong>ACMG 判讀 HR 15.50</strong> 來自 2 例事件；<strong>ICM 富集 OR 8.78</strong> 也只有 2 例 carrier 事件 [Supplement eTable 4]。這些是典型的小樣本「顯著」估計，Type M error 風險高，不應被引用為效應大小。作者在正文以 P 值呈現，有誤導之虞。</li>
+<li>罕見變異的效應從 UKB（4.31）到 AoU（1.56）遞減，與事件數成反比。這符合小樣本效應被高估的型態。後續研究若要估算樣本數，應以 pooled 2.40 或攝影子世代的 1.37 為上限，不能用 4.31。</li>
+<li><strong>ACMG 盛行率標示錯誤</strong>：238/200,337 = 0.12%，不是正文的「0.001%」。</li>
+</ul>
+<h4>C3. Bayesian 補充分析</h4>
+<p>主要終點的 p 值遠小於 0.05，沒有 Neutral vs Negative 的爭議，因此不執行。唯一接近邊界的是 MGBB 攝影子世代的罕見變異（1.37，0.84–2.21），但原始數據不足以重建後驗分布 [限制]。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<p><strong>Kaplan-Meier／累積發生率曲線 [Figure 4]</strong></p>
+<ul>
+<li><strong>完全沒有 numbers at risk</strong>。曲線延伸到 30 年，但中位追蹤只有 6–9 年。</li>
+<li>UKB carrier 曲線在 20–30 年呈大階梯，最終約 0.65，CI 帶極寬（圖可見），尾端顯然只剩極少數人。<strong>尾端累積發生率（如 MGBB carrier 約 0.8）不可解讀。</strong></li>
+<li>PRS 曲線（B、D、F、H）在 UKB 幾乎重疊，與 HR 1.29 的微小效應一致。</li>
+<li><strong>Informative censoring</strong>：死亡以 Fine-Gray 處理 [Supplement eTable 13]；但退出 VA 或 MGB 醫療體系（失去 EHR 追蹤）屬於潛在的資訊性設限，作者沒有討論。</li>
+</ul>
+<p><strong>Forest plot [Figure 2、5]</strong></p>
+<ul>
+<li>所有世代的點估計與 CI 都在 1 的右側。AoU 罕見變異 HR 的 CI 下限剛好碰到 1.00。</li>
+<li>X 軸為線性刻度，從 1 開始。HR 的比較在視覺上合理，但比率在線性軸上會讓高 HR 的世代（UKB）顯得更突出。</li>
+</ul>
+<p><strong>Figure 6 標註不一致</strong></p>
+<ul>
+<li>PRS Q3 vs Q5 標「*」（P&lt;0.05），正文寫 P=0.0077（應為 **）。</li>
+<li>LVGCS Q5 vs Q3 在 eFigure 3 標「*」，但 eTable 17 的迴歸 p=0.061。前者是未調整的 t 檢定，後者是調整後的迴歸；圖面呈現偏向顯著。</li>
+</ul>
+<p><strong>統計紅旗清單</strong></p>
+<ol>
+<li>罕見變異 CMR 比較 n=3，卻寫進 abstract。</li>
+<li>主要 pooled 估計沒有報告 I² 或 prediction interval。</li>
+<li>沒有 numbers at risk；時間零點與 delayed entry 處理未說明。</li>
+<li>Time-varying 模型（eTable 8）只調整性別、祖源、PCs，<strong>沒有調整年齡</strong>（時間尺度未說明），HR 數值可能被年齡混淆。</li>
+<li>多重比較未校正，ACMG／CMR／TTN 次群依賴未校正的 p 值。</li>
+<li>正文、圖、表之間有多處數字不一致（見 SECTION-0 第 5 節）。</li>
+<li>區辨力只報 C-statistic，沒有校準、NRI 或 decision curve。</li>
+</ol>
+<h3>D. 次組分析評估</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組分析</th>
+<th>Interaction p</th>
+<th>跨世代一致性</th>
+<th>事前指定</th>
+<th>生物機轉</th>
+<th>研究內比較</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TTN vs non-TTN</td>
+<td>無正式檢驗</td>
+<td>AoU 的 TTN 不顯著（1.34，0.78–2.32），其他世代都顯著</td>
+<td>部分</td>
+<td>有（TTNtv 為主要 DCM 機轉）</td>
+<td>是</td>
+<td><strong>低–中</strong></td>
+</tr>
+<tr>
+<td>CAD × DCM 遺傳（time-varying）</td>
+<td>有，交互作用 HR 顯著 &lt;1</td>
+<td>四世代方向一致</td>
+<td>是</td>
+<td>作者沒有對「次乘法」提出機轉</td>
+<td>是</td>
+<td><strong>中</strong>（但結論與作者敘事相反）</td>
+</tr>
+<tr>
+<td>MGBB 攝影子世代（CAD 嚴重度調整）</td>
+<td>不適用（調整分析）</td>
+<td>單一世代</td>
+<td>是</td>
+<td>合理</td>
+<td>是</td>
+<td><strong>中</strong>（PRS）；<strong>低</strong>（RV，CI 跨 1）</td>
+</tr>
+<tr>
+<td>祖源分層</td>
+<td><strong>未報告</strong></td>
+<td>—</td>
+<td>—</td>
+<td>有外部證據支持存在差異</td>
+<td>—</td>
+<td>無法評估（<strong>重要缺漏</strong>）</td>
+</tr>
+</tbody>
+</table></div>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：「LV dysfunction」包含 I42.0（DCM 碼），排除 I25.5 後效應變大，與「缺血後進展」的敘事相悖。</li>
+<li><strong>設計</strong>：CAD 與 LV dysfunction 的時序靠行政碼，t=0 附近事件跳升，有「先有心衰竭再發現 CAD」的反向偵測風險。</li>
+<li><strong>設計</strong>：UKB 以入組前 CAD 日為時間零點，left truncation 未交代。</li>
+<li><strong>統計</strong>：abstract 主打的 CMR 罕見變異結果只有 n=3。</li>
+<li><strong>統計</strong>：ACMG HR 15.5／OR 8.78 都只來自 2 例事件。</li>
+<li><strong>統計</strong>：乘法交互作用顯著 &lt;1，被淡化為「not greater than multiplicative」。</li>
+<li><strong>報告</strong>：正文把 non-CAD carrier 的發生率誤寫成 CAD noncarrier；Figure 1、Table 2、Figure 5 的人數不一致；ACMG 盛行率寫成 0.001%（應為 0.12%）。</li>
+<li><strong>敘事</strong>：Discussion 延伸到 β-blocker 試驗異質性與降低治療門檻，沒有任何治療效果數據支持。</li>
+<li><strong>COI</strong>：多位作者持有 PRS／基因檢測公司（MyOme、Allelica 等）股權或擔任顧問；PRS 由同一團隊開發。</li>
+<li><strong>外推</strong>：沒有祖源分層；AoU 效應最弱；亞洲族群幾乎沒有代表性。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>「遺傳性 DCM 合併偶然 CAD」被編碼為 ICM／LV dysfunction</strong>
+<ul>
+<li>支持：排除 I25.5 後 HR 上升；無 CAD 的 carrier HR 15.0 高於 CAD 本身的 7.8；CMR carrier 的心室沒有擴張；ICM 碼中 6% 是沒有 CAD 的 HFrEF。</li>
+<li>反對：攝影子世代的 PRS 效應在調整 Gensini 後不變。</li>
+</ul>
+</li>
+<li><strong>診斷偵測偏差：carrier 或高風險者接受更多影像檢查</strong>
+<ul>
+<li>支持：MGBB 是醫院型 biobank；結局依賴診斷碼。</li>
+<li>反對：基因型通常未回報給病人；PRS 不可能被臨床醫師知道，PRS 效應較不受此偏差影響。</li>
+</ul>
+</li>
+<li><strong>反向時序：因 HF 檢查而發現 CAD</strong>
+<ul>
+<li>支持：Figure 4 在 t=0 跳升；8.4% 心導管適應症是 HF 評估。</li>
+<li>反對：3 個月 blanking 後 HR 大致不變；排除 HF 評估適應症後，攝影子世代的 PRS HR 仍為 1.24。</li>
+</ul>
+</li>
+<li><strong>真正的缺血後易感性（作者的解釋）</strong>
+<ul>
+<li>支持：四世代一致；有劑量反應（PRS Q1→Q5 遞增）；DCM PRS 與 CAD PRS 分離。</li>
+<li>反對：缺少梗塞大小、基線 EF、GDMT 資料，無法區分「同樣梗塞、不同重塑」與上述 1–3 的解釋。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度</strong>
+<ul>
+<li>關聯層級：<strong>中</strong>。</li>
+<li>「遺傳易感性驅動 CAD→ICM 進展」的機轉主張：<strong>低</strong>。</li>
+</ul>
+</li>
+<li><strong>可採用的條件</strong>：已知 DCM 罕見變異 carrier 的 CAD/MI 病人，用於提高 LV 功能追蹤強度，並提醒「ICM」診斷要考慮合併遺傳性 DCM。</li>
+<li><strong>不建議採用的情境</strong>
+<ul>
+<li>用 DCM PRS 篩檢 CAD 病人。</li>
+<li>依基因結果改變藥物治療門檻。</li>
+<li>外推到非歐洲祖源族群。</li>
+<li>引用 CMR 罕見變異或 ACMG 子分析的效應量。</li>
+</ul>
+</li>
+<li><strong>若要改觀，最需要的三項改進</strong>
+<ol>
+<li>前瞻性 post-MI 世代：有基線與追蹤 echo/CMR（含 LGE 梗塞大小）和 GDMT 資料，直接檢驗「相同梗塞負荷下基因型造成不同重塑」。</li>
+<li>依基因型分層的結局驗證（病歷審查 carrier 的 ICM/LV dysfunction 碼），並把 I42.x 與 I25.5 分開作為結局。</li>
+<li>祖源分層、delayed entry 處理、附 numbers at risk，並報告絕對尺度交互作用（RERI 附 CI）與校準／淨重分類。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：帶有 DCM 基因風險的冠心病人較常出現左心室功能不全，但這是否真是「缺血後惡化較快」，目前證據還不足。</li>
+</ul>
+<hr />
+<h2>CONDITIONAL OUTPUT：效果量表</h2>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>暴露組</th>
+<th>對照組</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD（/1000 PY）[自行計算]</th>
+<th>門檻 [推算]</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>罕見變異 → incident LV dysfunction</td>
+<td>carrier 12.6–46.2/1000 PY</td>
+<td>noncarrier 3.4–26.5</td>
+<td>pooled aHR 2.40</td>
+<td>1.61–3.59</td>
+<td>UKB +9.2、MGBB +24.1、AoU +14.6、MVP +20.3</td>
+<td>HR 1.25</td>
+<td>POSITIVE（關聯）</td>
+<td>已知 carrier 值得加強追蹤</td>
+</tr>
+<tr>
+<td>PRS Q5 vs Q3 → incident LV dysfunction</td>
+<td>4.4–30.1</td>
+<td>3.5–27.0</td>
+<td>pooled aHR 1.24</td>
+<td>1.14–1.35</td>
+<td>+0.9／+6.4／+3.1／+4.3</td>
+<td>HR 1.25</td>
+<td>IMPRECISE (+)</td>
+<td>個人層級的風險增量小</td>
+</tr>
+<tr>
+<td>罕見變異（MGBB 攝影，完整調整）</td>
+<td>18/49 事件</td>
+<td>—</td>
+<td>HR 1.37</td>
+<td>0.84–2.21</td>
+<td>未報告</td>
+<td>HR 1.25</td>
+<td>INCONCLUSIVE</td>
+<td>調整解剖負荷後無定論</td>
+</tr>
+<tr>
+<td>CAD PRS（聯合模型，每 SD）</td>
+<td>—</td>
+<td>—</td>
+<td>pooled HR 1.07</td>
+<td>0.98–1.17</td>
+<td>—</td>
+<td>HR 1.25</td>
+<td>NEGATIVE</td>
+<td>CAD PRS 對 LV dysfunction 沒有有意義的預測力</td>
+</tr>
+<tr>
+<td>CMR LVEF（PRS Q5 vs Q3）</td>
+<td>53%</td>
+<td>54%</td>
+<td>β −2.07</td>
+<td>−3.58 to −0.56</td>
+<td>—</td>
+<td>5 個百分點</td>
+<td>統計顯著、臨床微小</td>
+<td>不足以作為亞臨床標記</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>非顯著結果說明</strong></p>
+<ul>
+<li>MGBB 攝影子世代的罕見變異 HR（1.37，0.84–2.21）屬 <strong>Inconclusive</strong>：CI 同時含 1 與門檻 1.25，代表樣本不足，不能解讀為「調整 CAD 嚴重度後沒有關聯」。</li>
+<li>CAD PRS pooled HR 1.07（0.98–1.17）屬 <strong>Negative</strong>：CI 排除了 HR ≥1.25 的效應，但仍容許小幅正效應，所以不能說「CAD PRS 與 LV dysfunction 無關」。</li>
+</ul>
+<hr />
+<h2>APPENDIX：因果推論框架</h2>
+<p><strong>Target trial 思維</strong>：本研究的核心主張可以想像成這樣一個試驗：在 MI/CAD 診斷當下，比較「相同梗塞範圍、相同基線 EF、相同 GDMT」但心肌遺傳易感性不同的病人，追蹤 LV 重塑。但基因型無法隨機分派，而孟德爾隨機分配原則上提供了「自然隨機化」。真正缺的是以下幾點：</p>
+<ul>
+<li><strong>時間零點對齊</strong>：CAD 診斷日在 EHR 中常與 HF 檢查同時發生；UKB 又含入組前的自述日期。</li>
+<li><strong>基線條件</strong>：沒有基線 EF，無法排除時間零點時已存在的 LV dysfunction。</li>
+<li><strong>結局一致性</strong>：DCM 與 ICM 碼混在同一個結局裡。</li>
+</ul>
+<p><strong>三大可識別性條件</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>條件</th>
+<th>評估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exchangeability</td>
+<td>基因型相對不受傳統混淆影響；population stratification 已用 PCs 調整。主要威脅是以 CAD 為條件的選擇偏差，以及進入 biobank 的選擇（MGBB 為醫院型、MVP 為退伍軍人）。</td>
+</tr>
+<tr>
+<td>Positivity</td>
+<td>罕見變異 carrier 在 CAD 中只有 359 人；在攝影子世代按 Gensini／適應症分層後，部分層別的 carrier 可能接近 0，造成 random positivity violation [推論]，這解釋了完整調整後 CI 變寬。</td>
+</tr>
+<tr>
+<td>Consistency</td>
+<td>「DCM 罕見變異」把 TTNtv、LMNA、FLNC、MYH7 等表型差異很大的變異合併；ACMG 清單甚至納入 MYBPC3（主要是 HCM 基因）[Supplement eTable 3]。暴露定義異質性高。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Time-varying 分析</strong>：作者用 time-varying CAD 回答「CAD 作為獲得性暴露」是對的方向，但模型沒有調整年齡，而年齡同時影響 CAD 發生與 LV dysfunction，交互作用估計可能受混淆。</p>
+<hr />
+<p><strong>Sources：</strong></p>
+<ul>
+<li><a href="https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.081681">Genetic Risk and Progression From CAD to ICM – Circulation（AHA）</a></li>
+<li><a href="https://jclub.com.au/a/43231104">JClub 摘要頁（PMID 43231104）</a></li>
+<li><a href="https://www.news-medical.net/news/20261222/Genetic-risk-shapes-heart-failure-progression-in-coronary-artery-disease-patients.aspx">News-Medical 新聞稿</a></li>
+<li><a href="https://www.wolterskluwer.com/en/solutions/ovid/circulation-455">Wolters Kluwer – Circulation 期刊資訊</a></li>
+<li><a href="https://manusights.com/blog/circulation-impact-factor">Manusights – Circulation impact factor</a></li>
+<li><a href="https://www.scijournal.org/circulation">SciJournal – Circulation</a></li>
+<li><a href="https://consultqd.clevelandclinic.org/common-cd36-variant-is-a-major-genetic-contributor-to-dcm">Cleveland Clinic ConsultQD – CD36 variant and DCM</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/6602806">Haggerty et al. Circulation 2019（TTNtv genomics-first，PMC6602806）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11631752">Jurgens et al. Nat Genet 2024 DCM GWAS（PMC11631752）</a></li>
+<li><a href="https://www.pubmed.gov/37702310/">Jones et al. DCM genetic/phenotypic features in CAD（PubMed 37702310）</a></li>
+<li><a href="https://www.eurekalert.org/news-releases/1157063">EurekAlert – Fahed CAD PRS 與社會決定因素</a></li>
+<li><a href="https://www.massgeneralbrigham.org/en/about/newsroom/press-releases/polygenic-risk-score-predicts-risk-of-cardiovascular-conditions">Mass General Brigham – integrated PRS press release</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：observational  ·  產出時間：2026-12-27 19:59 CST</footer>
+</main>
+</body>
+</html>
