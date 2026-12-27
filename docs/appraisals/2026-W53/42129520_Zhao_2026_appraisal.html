@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood pressure variability and cardiovascular events in high-risk individuals: individual patient data analysis of SPRINT and ACCORD trials.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Blood pressure variability and cardiovascular events in high-risk individuals: individual patient data analysis of SPRINT and ACCORD trials.</h1>
+<h1>批判性評讀：SPRINT + ACCORD 合併分析中，就診間血壓變異度（BPV）與心血管事件的關係</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Blood pressure variability and cardiovascular events in high-risk individuals: individual patient data analysis of SPRINT and ACCORD trials</li>
+<li><strong>期刊／年份</strong>：<em>European Heart Journal</em> 2026;47:7331–7345</li>
+<li><strong>DOI</strong>：10.1093/eurheartj/ehag330；PMID 42129520</li>
+<li><strong>文章類型（路由）</strong>：觀察性研究。是兩個 RCT 的事後（post hoc）個別病人資料（IPD）合併分析，暴露（BPV）不是隨機分配的，所以套用 SKILL-A 主流程、觀察性子模組，以及因果推論 Appendix。文章同時也做預後預測分析（ROC、C-index、NRI），這部分輔以預測模型的觀點。</li>
+<li><strong>混血警示</strong>：作者稱之為「來自兩個隨機試驗的高等級證據」（Discussion 第一段），但就 BPV 這個暴露而言，本質上是世代研究。隨機化只保護了 intensive 與 standard 降壓的比較，不保護 BPV 與結局之間的因果推論。<strong>自稱的證據層級與實際設計有落差。</strong></li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>（共 4 位）：Wenbo Zhao、Junwei Hao、Xunming Ji（首都醫科大學宣武醫院神經內科／國家神經疾病醫學中心），以及 Hugh S. Markus（University of Cambridge Stroke Research Group）[文內]。</li>
+<li><strong>團隊構成</strong>：以神經內科與腦中風研究者為主，Cambridge 團隊提供流行病學與統計人力（Harshfield 等）[文內]。文內未見 Author Contributions 段落 [markdown 未保留]。</li>
+<li><strong>團隊過往研究</strong>：
+<ul>
+<li>外部搜尋找到 Zhao 在 ESOC 2026 發表的 SPRINT MIND／ACCORD MIND 合併分析：高收縮壓 BPV 與白質病灶進展加速相關，樣本 952 人，屬會議報告、未經同儕審查 [外部: VJNeurology]。</li>
+<li>Cambridge repository 有一篇以 ACCORD-BP + SPRINT 做 BPV target trial emulation 的條目，但無法確認作者是否重疊 [外部: Cambridge Repository]。</li>
+<li>3–5 篇可核實的代表作清單：[無法取得]，本次搜尋未取得。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：[推論] 這個團隊已多次用 SPRINT／ACCORD 衍生資料發表「BPV 有害」方向的結果（同一資料集反覆分析），存在 prior commitment 的風險。</li>
+<li><strong>利益揭露</strong>：作者聲明 &quot;Nothing to declare&quot;；經費來自 NSFC、British Heart Foundation、Alzheimer's Society、NIHR 等公部門或公益來源 [文內]。沒有產業資助，funding 偏誤的風險低。</li>
+</ul>
+<h3>2. 文獻 Metadata</h3>
+<ul>
+<li><strong>審查天數</strong>：Received 2025-10-07、revised 2026-01-15、accepted 2026-04-14、online 2026-05-14 [文內]，約 <strong>189 天</strong>（自行計算）。</li>
+<li><strong>期刊平均審查天數</strong>：EHJ 未公開官方的投稿到接受中位數 [無法取得]。第三方網站估計 first decision 約 20 天 [外部: Manusights]，但這不是同一個指標，無法直接比較。整體來說 189 天、經過一輪修改，算是正常範圍。</li>
+<li><strong>期刊屬性</strong>：
+<ul>
+<li>2025 JIF 45.3（OUP 期刊頁，Cardiac &amp; Cardiovascular Systems 類別 2/237）；ESC 頁面另列 43.5，兩者有出入 [外部: OUP / ESC]。</li>
+<li>Q1；本文為 CC BY Open Access [文內]。</li>
+</ul>
+</li>
+<li><strong>邀稿或投稿</strong>：屬一般投稿的 Clinical Research 文章，並附同期 editorial [文內]。</li>
+</ul>
+<h3>3. 研究背景（僅依文內）</h3>
+<ul>
+<li><strong>既有事實</strong>：平均血壓與心血管事件呈連續相關，降壓的效益大致與藥物種類無關；但即使血壓達標，仍有殘餘風險。</li>
+<li><strong>知識缺口</strong>：既有 BPV 文獻在測量次數、間隔、指標與族群上異質性很大，效應大小不一致。</li>
+<li><strong>研究問題</strong>：在高風險族群中，就診間 BPV 是否獨立於平均血壓而與主要心血管事件（MCE）相關？兩者是線性還是非線性關係？BPV 的預測力能否與平均 SBP／DBP 相比？</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<ul>
+<li><strong>PICO</strong>：
+<ul>
+<li><strong>P</strong>：SPRINT 9361 人加 ACCORD 10251 人，排除 1197 人後納入 18415 人（SPRINT 8655、ACCORD 9760）。</li>
+<li><strong>I／E</strong>：第 3 個月起的就診間 BPV。主要指標為 SBP-VIM，敏感度分析用 SD、CV、ARV，以及對應的 DBP 指標。</li>
+<li><strong>C</strong>：BPV 最低三分位（T1）。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要：首次 MCE（MI、stroke、CV death）。</li>
+<li>次要：各組成事件（計入所有事件）。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>設計細節</strong>：
+<ul>
+<li>合併分析，資料來自 BioLINCC；中位追蹤 1320 天，每人中位 12 次血壓測量。</li>
+<li>Cox Model 1：age、sex、ethnicity。</li>
+<li>Model 2：再加研究期間的平均 SBP（或 DBP）。</li>
+<li>Model 3：再加 CVD／stroke 病史、吸菸、HF、糖尿病、高血壓、aspirin、statin、基線血糖、HDL、BMI。</li>
+<li>其他分析：RCS（4 knots）、Fine-Gray、BPV × log(time)、rolling-window 時間更新暴露、16 個亞組、logistic ROC（DeLong）、Harrell's C、NRI／IDI、MICE 插補。</li>
+</ul>
+</li>
+<li><strong>暴露的操作型定義（關鍵）</strong>：BPV 用「第 3 個月到發生 MCE 或試驗結束」<strong>之間所有</strong>的血壓值計算。也就是說，暴露的定義包含了事件發生前的整段追蹤期 (Methods)。</li>
+<li><strong>平均血壓的定義</strong>：同一段期間的 on-treatment 平均值，屬於治療後變項。</li>
+<li><strong>未納入模型的變項</strong>：試驗來源（SPRINT／ACCORD）、隨機分組（intensive 與否；ACCORD glycemia／lipid 臂）、eGFR／CKD、albuminuria、降壓藥種類與數量、服藥順從性，皆未見於模型 (Methods; Table 3 footnote)。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p><strong>主要結果表</strong>（SBP-VIM 三分位，Model 3；Table 3、eTable 4–6、Figure 5）</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">T1（最低）</th>
+<th style="text-align:right">T2</th>
+<th style="text-align:right">T3（最高）</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SBP-VIM</strong>（variation independent of mean）：經平均值校正的收縮壓變異，不是單純 SD</td>
+<td style="text-align:right"><strong>6.79</strong></td>
+<td style="text-align:right"><strong>10.53</strong></td>
+<td style="text-align:right"><strong>15.80</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>各組平均值；T2 與 T3 的落差較大</td>
+</tr>
+<tr>
+<td>研究期間平均 SBP</td>
+<td style="text-align:right">128.7 mmHg</td>
+<td style="text-align:right">128.1</td>
+<td style="text-align:right">127.8</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td>三組平均 SBP 幾乎相同</td>
+</tr>
+<tr>
+<td>Intensive 降壓組比例</td>
+<td style="text-align:right">33.0%</td>
+<td style="text-align:right">34.5%</td>
+<td style="text-align:right"><strong>40.8%</strong></td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">未報告</td>
+<td>高 BPV 組中隨機分到 intensive 的比例較高，但模型未校正</td>
+</tr>
+<tr>
+<td><strong>MCE</strong>（MI、stroke、CV death 首發）</td>
+<td style="text-align:right">373 件，<strong>15.34</strong>/1000 PY</td>
+<td style="text-align:right">348 件，<strong>13.52</strong></td>
+<td style="text-align:right">523 件，<strong>20.87</strong></td>
+<td style="text-align:right">T2：HR 0.82（0.71–0.95）；T3：HR <strong>1.15（1.00–1.32）</strong></td>
+<td style="text-align:right">0.007／0.048</td>
+<td>T3 的 CI 下限剛好碰到 1；粗發生率差約 <strong>＋5.5/1000 PY</strong>［自行計算］</td>
+</tr>
+<tr>
+<td>MCE，每單位 VIM</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">HR 1.03（1.02–1.04）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>換算每 IQR（約 5.3 單位）≈ HR 1.17［自行計算］</td>
+</tr>
+<tr>
+<td>MCE，Fine-Gray（競爭風險）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">T2：sHR 0.82（0.71–0.95）；T3：sHR 1.14（<strong>0.99–1.32</strong>）</td>
+<td style="text-align:right">0.009／<strong>0.061</strong></td>
+<td>校正競爭風險後，T3 的 CI 跨越 1</td>
+</tr>
+<tr>
+<td>MI（全部事件 n=718）</td>
+<td style="text-align:right">21.33</td>
+<td style="text-align:right">24.51</td>
+<td style="text-align:right">34.86</td>
+<td style="text-align:right">T2：0.89（0.74–1.08）；T3：1.18（<strong>0.99–1.42</strong>）</td>
+<td style="text-align:right">0.253／0.072</td>
+<td>三分位比較不顯著；只有連續變項 HR 1.03 顯著</td>
+</tr>
+<tr>
+<td>Stroke（n=281）</td>
+<td style="text-align:right">7.45</td>
+<td style="text-align:right">6.43</td>
+<td style="text-align:right">11.50</td>
+<td style="text-align:right">T2：<strong>0.66（0.48–0.90）</strong>；T3：1.03（0.78–1.37）</td>
+<td style="text-align:right">0.009／0.825</td>
+<td>高 BPV 不增加中風；只有 T2 低於 T1</td>
+</tr>
+<tr>
+<td>CV death（n=362）</td>
+<td style="text-align:right">7.57</td>
+<td style="text-align:right">8.91</td>
+<td style="text-align:right">16.46</td>
+<td style="text-align:right">T2：0.89（0.67–1.18）；T3：<strong>1.38（1.07–1.79）</strong></td>
+<td style="text-align:right">0.412／0.015</td>
+<td>這是訊號最強的終點，但 T1 沒有比 T2 高，看不到 J 型</td>
+</tr>
+<tr>
+<td><strong>Harrell's C</strong>：區辨力，0.5 等於擲硬幣</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">base 0.594 → ＋mean SBP 0.609 → ＋兩者 <strong>0.616</strong></td>
+<td style="text-align:right">未報告</td>
+<td>在平均 SBP 之上只增加 <strong>0.007</strong>［自行計算］</td>
+</tr>
+<tr>
+<td>AUC（logistic，MCE）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">0.56 → 0.58 → 0.60</td>
+<td style="text-align:right">DeLong 結果未報告</td>
+<td>整體區辨力很差</td>
+</tr>
+<tr>
+<td><strong>NRI／IDI</strong>（加入 VIM）</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">NRI 0.148（0.091–0.205）；IDI <strong>0.003</strong>（0.002–0.004）</td>
+<td style="text-align:right">&lt;0.001</td>
+<td>IDI 幾乎為零；category-free NRI 容易高估</td>
+</tr>
+</tbody>
+</table></div>
+<p>補充說明：</p>
+<ul>
+<li><strong>排除的事件</strong>：流程圖（Figure 1）顯示排除的 1197 人中有 <strong>339 件 MCE</strong>（61 件發生在 3 個月內，278 件發生在 ≥3 個月但血壓測量少於 3 次），佔原始 1583 件事件的 <strong>21.4%</strong>［自行計算］。被排除的都是早期事件。</li>
+<li><strong>其他 BPV 指標的 T3 結果並不一致</strong>：Model 3 中，T3 顯著的只有 SBP-CV（1.16）、SBP-ARV（1.30）、DBP-ARV（1.15）。SBP-SD 為 1.05（0.91–1.21）、DBP-SD 為 1.05、DBP-CV 為 1.07、DBP-VIM 為 1.04，皆不顯著 [eTable 2]。各指標之間真正一致的是「T2 低於 T1」，而不是「T3 高於 T1」。</li>
+<li><strong>時間依賴分析</strong>：Model 3 的 SBP-VIM 主效應 HR 0.80（0.69–0.92），× log(time) 為 1.04（1.02–1.06）(Table 4)。若時間單位為天、取自然對數，換算約 1 年時 HR≈1.01，3.6 年時 HR≈1.06［自行計算，時間單位未說明，僅供參考］。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<ul>
+<li><strong>主要訊息</strong>：BPV 與 MCE 呈 J 型關係，低 BPV 與高 BPV 都有害；BPV 的預後價值「與平均血壓相當」；在 intensive 降壓下 BPV 的預後價值減弱；作者認為這是來自 RCT 的高等級證據。</li>
+<li><strong>與既有文獻的比較</strong>：
+<ul>
+<li>先前一篇 SPRINT 分析未見關聯。作者歸因於該分析的複合終點較寬、測量次數只有 4 次。</li>
+<li>UK Biobank 報告為線性關係。作者歸因於該研究測量稀疏。</li>
+</ul>
+</li>
+<li><strong>作者列出的限制</strong> [文內]：族群為高風險者、無法推論因果、只有診間血壓、BPV 起算點會影響結果、stroke 檢定力不足、非預先指定的假說、殘餘混淆、兩試驗的測量情境不同。</li>
+<li><strong>[評估] 作者完全沒提的三個關鍵限制</strong>：
+<ol>
+<li>暴露定義涵蓋到事件前的整段期間，造成 look-ahead／immortal time bias。</li>
+<li>排除了 21% 的事件。</li>
+<li>未校正試驗來源與隨機分組。</li>
+</ol>
+</li>
+<li><strong>[評估] 結論超出數據的地方</strong>：
+<ul>
+<li>「intensive 降壓下 BPV 預後價值減弱」：交互作用 p=0.569（Figure 3），不支持。</li>
+<li>「BPV 與平均血壓預後價值相當」：C-index 中，base+VIM 為 0.601，base+mean SBP 為 0.609，平均 SBP 反而較好；就 stroke 而言，mean SBP 的 AUC 0.66 遠高於 VIM 的 0.60（eFigure 11）。</li>
+<li>Graphical abstract 寫「Monitoring and optimizing BPV may improve outcomes」，屬於因果式推論。</li>
+</ul>
+</li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<p><strong>Parati G, Ochoa JE. Visit-to-visit blood pressure variability and outcomes in high-risk patients: a complex relationship deserving further investigation. <em>Eur Heart J</em> 2026;47:7346–7349. doi:10.1093/eurheartj/ehag631</strong> [外部: 期刊 editorial 全文]</p>
+<ul>
+<li><strong>肯定之處</strong>：認為本研究「timely and clinically important」，確認長期 BPV 帶有平均血壓以外的預後資訊；J 型曲線是最具挑戰性的發現。</li>
+<li><strong>對低 BPV 的詮釋</strong>：
+<ul>
+<li>可能反映高順從、intensive 治療下的極低平均血壓（作者指出 BPV 與平均血壓線性相關，VIM 也無法完全消除這層關係）。</li>
+<li>也可能反映自律神經或 baroreflex 失能、衰弱、生理儲備不足。</li>
+</ul>
+</li>
+<li><strong>方法學批評</strong>：
+<ul>
+<li>屬事後次級分析，無法證明改變 BPV 能改變結局。</li>
+<li>SPRINT 與 ACCORD 的族群、治療流程、就診排程、目標都不同。</li>
+<li>BPV 受就診次數、間隔、治療調整、急性事件、指標選擇影響；就診次數越多、間隔越長，BPV 越高。</li>
+<li>attended 與 unattended 量測的差異。</li>
+<li>只有診間血壓，缺少 ABPM／家庭血壓。</li>
+</ul>
+</li>
+<li><strong>臨床建議</strong>：BPV 不應作為獨立治療目標，也不應刻意「提高」低 BPV。極高或意外偏低的 BPV 應觸發臨床重新評估（量測品質、順從性、藥物劑型與間隔、過度治療、姿勢性症狀、自律神經功能）。</li>
+<li><strong>[評估]</strong>：editorial 點出了「就診次數與時機」的問題，但沒有指出「BPV 計算到事件為止」所造成的時間偏差。graphical abstract 把 ACCORD 寫成 n=9054，與原文 10251 不符。Parati 揭露曾收 Omron 演講費，而 Omron 正是兩試驗使用的血壓計廠牌，屬輕度 COI。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<ul>
+<li><strong>可採用的情境</strong>：在已接受治療的高風險高血壓病人中，若連續多次診間血壓波動特別大，可視為「需要重新評估」的風險訊號，但不改變治療目標。</li>
+<li><strong>不建議直接套用的情境</strong>：
+<ul>
+<li>以 BPV 作為調藥目標。</li>
+<li>因為病人「BPV 太低」而放寬降壓。</li>
+<li>推論到低風險、未治療或社區族群。</li>
+<li>用 BPV 做個人層級的風險分層（C 只增加 0.007）。</li>
+</ul>
+</li>
+<li><strong>實務建議</strong>：
+<ol>
+<li>先處理平均血壓。對 stroke 來說，mean SBP 的區辨力明顯優於 VIM。</li>
+<li>BPV 偏高時，先排除量測技術問題、服藥順從性不佳、短效藥物、合併急性疾病。</li>
+<li>對 BPV 偏低又衰弱的病人，評估是否有過度治療與姿勢性低血壓，但不要以此為由降低降壓強度。</li>
+</ol>
+</li>
+<li><strong>證據強度</strong>：
+<ul>
+<li>「高 BPV 與 CV death 相關」：<strong>中偏弱</strong>。方向一致，但時間偏差與反向因果難以排除。</li>
+<li>「J 型、低 BPV 有害」：<strong>弱</strong>。</li>
+<li>「BPV 為可介入的因果因子」：<strong>無證據</strong>。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>SKILL-A：批判性評讀</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>樣本數／power</strong>：沒有事前 power calculation（事後分析）。MCE 1244 件、Model 3 約 15 個參數，EPV 足夠；但 stroke 只有 281 件，切三分位後檢定力有限（作者也承認）。</li>
+<li><strong>隨機化</strong>：對 BPV 這個暴露不適用。值得注意的是，intensive 降壓這個隨機化變項在 T3 佔 40.8%、T1 佔 33.0%，<strong>卻未進入模型</strong>，原本由隨機化帶來的保護因此沒有被利用。</li>
+<li><strong>多重比較</strong>：8 種 BPV 指標 × 4 個終點 × 4 個模型 × 三分位／連續／RCS × 16 個亞組，完全沒有校正。</li>
+<li><strong>比例風險假設</strong>：Schoenfeld 檢定在 SD、CV、VIM 都顯著違反（p=0.00021／0.00033／0.00047；ARV 為 0.0543）[eFigure 3]，但主分析仍報告固定 HR。圖說把參考線寫成「HR = 0 為 null」，實際應為 β=0，屬標示錯誤。從殘差散布圖可見事件集中在約 370 天以後。</li>
+<li><strong>缺失資料</strong>：共變項缺失 0–10.93%（albuminuria 10.93%、AF 5.34%），以 MICE 插補 [eTable 1]。Albuminuria 與 AF 雖然插補了，卻沒有放進 Model 3。</li>
+<li><strong>兩試驗的就診頻率不同</strong>：SPRINT 每 3 個月一次；ACCORD intensive 組每 2 個月、standard 組每 4 個月 [eFigure 1]。就診頻率隨治療分組而異，會直接影響 ARV 與 SD 的估計，分析中未做處理。</li>
+</ul>
+<p><strong>觀察性研究的混淆控制</strong>：只用多變量迴歸。沒有 propensity score、negative control、E-value 或試驗分層，也沒有殘餘混淆的敏感度分析。</p>
+<h3>B. 批判性評估</h3>
+<h4>B1. 假說與理論邏輯</h4>
+<ul>
+<li><strong>J 型假說是看了資料之後才提出的</strong>：
+<ul>
+<li>證據：Methods 沒有預先指定非線性假說；Results 先看到 KM 曲線中 T2 最低，才稱之為 J 型。作者自己也承認「not a pre-specified hypothesis」(Limitations)。</li>
+<li>風險方向：誇大低 BPV 的有害性。</li>
+<li>需要什麼才放心：在獨立資料中預先指定非線性檢定。</li>
+</ul>
+</li>
+<li><strong>低 BPV 有害的機轉敘事有跳躍</strong>：
+<ul>
+<li>證據：作者以「T1 共病較少卻風險較高」推論低 BPV 是一種「distinct phenotype」，並訴諸「自律神經失能」，但完全沒有自律神經測量資料。</li>
+<li>數據本身的問題：T1 的超額風險只出現在 T1 對 T2 的比較，而且 <strong>CV death 與 MI 的 T1 並不高於 T2</strong>（T2 HR 0.89，不顯著）。</li>
+</ul>
+</li>
+<li><strong>較合理的機轉</strong>：
+<ol>
+<li>高 BPV 是「動脈硬化、腎功能下降、病況惡化」的標記。</li>
+<li>事件前的血壓擾動（瀕臨 HF 或終末期血壓下降）會推高 SD。</li>
+</ol>
+</li>
+</ul>
+<h4>B2. 受試者與外推性</h4>
+<ul>
+<li><strong>族群特性</strong>：SPRINT 無糖尿病、ACCORD 為第 2 型糖尿病、平均 65 歲；兩者皆為高度標準化的試驗照護，血壓計為 Omron。</li>
+<li><strong>外推性分級</strong>：
+<ol>
+<li><strong>一般健康族群：遠</strong>。族群不同、未治療、量測稀疏。</li>
+<li><strong>已治療的高風險高血壓病人：中</strong>。可參考「高 BPV 屬於風險標記」，但 J 型不宜外推。</li>
+<li><strong>特殊族群</strong>：Black 受試者 HR 0.98（0.95–1.01），看不到關聯 (Figure 3)；有 AF 者 HR 0.97，AF 本身會讓自動血壓計讀值不穩；高齡衰弱者的資料不足。對這些族群無法外推。</li>
+</ol>
+</li>
+</ul>
+<h4>B3. 研究設計與偏差（最可能造成偏差的 3 點）</h4>
+<ol>
+<li><strong>暴露窗涵蓋到事件為止，加上「至少 3 次測量」的納入條件，造成 immortal time 與 look-ahead bias</strong>：
+<ul>
+<li>證據：Methods 寫明 BPV 用「until a MCE or until trial completion」的資料計算；KM 曲線在約 300–400 天以前幾乎平坦 (Figure 2)，與「事件前必須先累積 3 次測量」的設計相符。</li>
+<li>機制：發生事件的人，BPV 只由較少次的測量算出（早期事件可能只有 3–5 次）。小樣本 SD 的抽樣分布較寬，兩端都比較極端。未發生事件的人約有 12 次測量，BPV 會集中在中段。<strong>光是這一點就足以製造「兩端風險高、中段最低」的 U／J 型曲線</strong>。Table 4 顯示早期 HR 接近 1、晚期升高，也與這種偏差模式相容。</li>
+<li>風險方向：製造假的 J 型，並扭曲高 BPV 端的效應大小。</li>
+<li>時間更新分析：rolling-window 分析 (eTable 3) 每單位 HR 1.04，部分緩解了這個問題，但只報告連續變項，<strong>沒有在時間更新暴露下檢驗 J 型</strong>，也沒有校正每人測量次數。</li>
+</ul>
+</li>
+<li><strong>排除 339 件早期事件（佔 21.4%）</strong>：留下來的是「存活到能測 3 次血壓」的人，屬於選擇偏差。方向不確定，但會讓結果無法外推到早期高風險病人。</li>
+<li><strong>條件化在治療後變項上，且未校正隨機分組</strong>：
+<ul>
+<li>BPV 與「研究期間平均 SBP」都受到隨機分到 intensive 降壓的影響（intensive 組的調藥本身會增加波動）。</li>
+<li>Model 3 沒有放入試驗來源、BP 分組、glycemia 分組；ACCORD intensive glycemia 已知會增加死亡。</li>
+<li>也沒有校正 eGFR／CKD：T3 中 eGFR &lt;60 的比例為 21.4%，T1 為 15.0% (Table 1)；CKD 同時與 BPV 及 CV death 強烈相關。</li>
+<li>風險方向：高 BPV 的效應可能被高估。</li>
+</ul>
+</li>
+</ol>
+<p><strong>對照組適當性</strong>：參考組為 T1（最低 BPV），讓「T2 較低」看起來像保護效應。若改以 T2（中位）為參考，結論就變成「T3 風險較高、T1 風險略高」。參考組的選擇會左右讀者對「低 BPV 有害」的印象。</p>
+<p><strong>Crossover／後續治療</strong>：不適用。但事件前試驗內的調藥頻率（BP 失控時 intensive 加藥）會同時影響 BPV 與結局。</p>
+<h4>B4. 測量工具與實務意義</h4>
+<ul>
+<li>每次就診取 3 次讀值平均，裝置有驗證，這是本研究的強項。但 SPRINT 有部分 unattended 量測、ACCORD 為 attended。作者主張量測情境的系統性偏移在變異度計算中會被抵消，這只在「每位受試者的量測情境始終一致」時成立，文內並未證明。</li>
+<li><strong>就算關聯是真的，臨床用處也很有限</strong>：
+<ul>
+<li>在平均 SBP 之上加入 VIM，C-index 只增加 0.007，IDI 0.003。</li>
+<li>三分位的粗發生率差約 5.5/1000 人年，必須追蹤約 180 人年才多看到 1 件 MCE［自行計算］，而且這不是可介入的差值。</li>
+</ul>
+</li>
+</ul>
+<h3>C. 統計與資料完整性</h3>
+<h4>C1. 結果分類（CI 加臨床有意義門檻）</h4>
+<p>本研究是預後關聯研究，不是療效試驗，沒有傳統意義的 MCID。以下門檻為［推算］：</p>
+<ul>
+<li>三分位比較：HR ≥1.20 視為臨床上值得關注的風險增加。</li>
+<li>預測增益：ΔC-index ≥0.02 視為有臨床意義。</li>
+</ul>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>高 BPV（T3）</th>
+<th>參考（T1）</th>
+<th>效果量</th>
+<th>95% CI</th>
+<th>ARD（粗）</th>
+<th>門檻［推算］</th>
+<th>結果分類</th>
+<th>實務意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCE（Cox）</td>
+<td>20.87/1000 PY</td>
+<td>15.34</td>
+<td>HR 1.15</td>
+<td>1.00–1.32</td>
+<td>＋5.5/1000 PY</td>
+<td>HR 1.20</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>CI 下限壓在 1，上限跨過門檻</td>
+</tr>
+<tr>
+<td>MCE（Fine-Gray）</td>
+<td>—</td>
+<td>—</td>
+<td>sHR 1.14</td>
+<td>0.99–1.32</td>
+<td>—</td>
+<td>HR 1.20</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>結果隨競爭風險處理方式而改變，不穩健</td>
+</tr>
+<tr>
+<td>MI</td>
+<td>34.86</td>
+<td>21.33</td>
+<td>HR 1.18</td>
+<td>0.99–1.42</td>
+<td>＋13.5/1000 PY</td>
+<td>HR 1.20</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>摘要寫「particularly MI」，三分位數據不支持</td>
+</tr>
+<tr>
+<td>Stroke</td>
+<td>11.50</td>
+<td>7.45</td>
+<td>HR 1.03</td>
+<td>0.78–1.37</td>
+<td>＋4.1</td>
+<td>HR 1.20</td>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>CI 同時涵蓋 1 與 1.20；不能說成「沒有關聯」</td>
+</tr>
+<tr>
+<td>CV death</td>
+<td>16.46</td>
+<td>7.57</td>
+<td>HR 1.38</td>
+<td>1.07–1.79</td>
+<td>＋8.9</td>
+<td>HR 1.20</td>
+<td><strong>IMPRECISE (+)</strong></td>
+<td>訊號最強，但最容易受事件前血壓擾動（反向因果）影響</td>
+</tr>
+<tr>
+<td>低 BPV（T1 相對 T2，MCE）</td>
+<td>15.34</td>
+<td>13.52</td>
+<td>HR 1/0.82 ≈ 1.22［自行計算］</td>
+<td>未直接報告</td>
+<td>＋1.8</td>
+<td>HR 1.20</td>
+<td>無法正式分類</td>
+<td>「低 BPV 有害」完全建立在這個間接比較上</td>
+</tr>
+<tr>
+<td>ΔC-index（＋VIM 對 ＋mean SBP）</td>
+<td>0.616</td>
+<td>0.609</td>
+<td>Δ0.007</td>
+<td>未報告</td>
+<td>—</td>
+<td>0.02</td>
+<td><strong>NEGATIVE（就臨床增益而言）</strong></td>
+<td>對個人風險分層幾乎沒有幫助</td>
+</tr>
+</tbody>
+</table></div>
+<h4>C2. Underpowered 與 Winner's Curse</h4>
+<ul>
+<li>MCE 主分析的事件數足夠，不屬於 underpowered。但 T3 的 p=0.048 剛好跨過門檻，在多重比較下很可能屬於「被挑出來的顯著結果」。</li>
+<li>Stroke 與 MI 的三分位比較 CI 同時涵蓋 null 與臨床門檻，屬 underpowered。作者用「no significant association with stroke」描述 (Discussion)，<strong>犯了 p &gt; 0.05 等於沒有差異的錯誤</strong>。</li>
+</ul>
+<h4>C3. Bayesian 補充</h4>
+<p>主要 T3 結果 p=0.048，Fine-Gray 為 0.061，正好落在可用 Bayesian 補充的情境。但文內沒有可重建後驗分布的資料，[無法執行]。若以 HR 1.15 搭配 SE≈0.07 粗估，Pr(HR&gt;1) 雖然高，Pr(HR&gt;1.20) 不到一半［推論，未正式計算］。</p>
+<h4>C4. 報告完整性與其他統計問題</h4>
+<p><strong>KM 圖判讀</strong> (Figure 2、eFigure 2/6/9/12)：</p>
+<ul>
+<li>曲線約在 300–400 天以前幾乎為零，原因見 B3 第 1 點。</li>
+<li>T3 約從 1000 天開始明顯分離；T1 與 T2 在 MI 與 CV death 的圖中前期重疊、甚至交叉。</li>
+<li>Number at risk 在 1500 天時約剩 2413–2922 人（約 40–48%），2000 天剩 915–1092 人，2500 天只剩 274–314 人（約 5%）。曲線末端 T3 陡升的部分不可靠。</li>
+<li>Y 軸標示「(%)」，但刻度 0–0.20 實為比例，屬標示錯誤。</li>
+</ul>
+<p><strong>RCS 圖判讀</strong> (Figure 4、eFigure 5/7/10/13)：</p>
+<ul>
+<li>所謂「J 型」的左臂，主要落在直方圖幾乎沒有人的區段：SBP-VIM 1–3 附近 HR 約 3，CI 很寬；DBP-VIM 左端 HR 約 10，CI 向上延伸超出圖框。</li>
+<li>右端 SBP-VIM 30–38 的 HR 約 6.5，同樣幾乎沒有樣本。</li>
+<li>曲線形狀受 knot 位置（5th 與 95th 百分位）與稀疏資料主導，視覺上的「J」比 Table 3 的數字誇張得多。</li>
+<li>圖說說直方圖代表「systolic BPV」，但 DBP panel 也沿用同一句，屬標示錯誤。</li>
+</ul>
+<p><strong>統計紅旗清單</strong>：</p>
+<ol>
+<li>暴露窗涵蓋到事件為止，屬 look-ahead／immortal time 設計，可能人為製造 J 型。</li>
+<li>排除 21.4% 的事件，而且都是早期事件。</li>
+<li>未校正試驗來源、隨機分組、CKD、藥物種類。</li>
+<li>比例風險假設已違反，主分析仍以固定 HR 呈現。</li>
+<li>大量多重比較沒有校正，主要 T3 結果 p=0.048。</li>
+<li>Fine-Gray 分析中 T3 失去顯著性，作者仍寫「consistent」。</li>
+<li>區辨力分析用 in-sample logistic，忽略時間與 censoring，沒有內外部驗證；category-free NRI 容易誇大。</li>
+<li><strong>數字不一致</strong>：
+<ul>
+<li>Figure 3 的 overall HR 為 1.02（1.01–1.04），Table 3 為 1.03（1.02–1.04）。</li>
+<li>eTable 6 的 base AUC 為 0.54、＋mean SBP 為 0.55，Figure 5 分別為 0.56 與 0.58。</li>
+<li>MI 事件數在 Table 2 為 706（首發），Table 3 為 718（全部）。這部分有解釋，但容易混淆。</li>
+</ul>
+</li>
+<li><strong>不合理數值</strong>：
+<ul>
+<li>DBP 模型加入 mean DBP 後，AUC 從 0.56 降到 0.51（Figure 5）；CV death 從 0.59 降到 0.50（eFigure 14）。巢狀、in-sample 的 logistic 模型在加入變項後 AUC 不應大幅下降，顯示模型或標示有錯。</li>
+<li>eTable 2 中 DBP-SD 與 DBP-CV 的 Model 2 三分位數值完全相同（0.70（0.53–0.91）、0.72（0.58–0.90）），而且 T3 方向與 Model 1、Model 3 相反，疑似複製貼上錯誤。</li>
+</ul>
+</li>
+<li>文內宣稱的 DeLong 檢定結果沒有報告。</li>
+</ol>
+<h3>D. 次組分析評估（Figure 3）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>次組</th>
+<th>Interaction p</th>
+<th>方向一致？</th>
+<th>預先指定？</th>
+<th>生物機轉</th>
+<th>可信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ethnicity（White 1.03 vs Black <strong>0.98</strong>）</td>
+<td>0.007</td>
+<td>與既有文獻不一致</td>
+<td>否，16 項之一</td>
+<td>弱</td>
+<td><strong>低</strong></td>
+</tr>
+<tr>
+<td>Education（&lt; 高中 0.98；高中 1.06；大學 1.00）</td>
+<td>0.003</td>
+<td>非單調；文內「低教育者較強」的描述<strong>與圖不符</strong></td>
+<td>否</td>
+<td>無</td>
+<td><strong>推測性</strong></td>
+</tr>
+<tr>
+<td>CHF（有 1.07 vs 無 1.02）</td>
+<td>0.019</td>
+<td>與 HF 文獻相符</td>
+<td>否</td>
+<td>中等（HF 時血壓不穩）</td>
+<td><strong>低–中</strong></td>
+</tr>
+<tr>
+<td>Intensive 降壓（Yes 1.01 vs No 1.02）</td>
+<td><strong>0.569</strong></td>
+<td>—</td>
+<td>否</td>
+<td>—</td>
+<td>作者在 Discussion 稱「attenuated」，<strong>沒有交互作用證據支持，屬過度詮釋</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>16 個亞組中出現 3 個 p&lt;0.05，在未校正的情況下，部分可能只是偶然。</p>
+<h3>E. 紅旗清單</h3>
+<ul>
+<li><strong>設計</strong>：BPV 用「到事件為止」的資料計算，屬未來資訊滲入暴露定義；排除 21% 的事件。</li>
+<li><strong>統計</strong>：主結果 p=0.048 且在 Fine-Gray 中消失；比例風險違反；多重比較；多處 AUC 與表格數字互相矛盾或不合理。</li>
+<li><strong>敘事</strong>：稱「高等級隨機試驗證據」；「particularly MI」的說法缺乏三分位數據支持；「intensive 下減弱」缺乏交互作用支持；「各指標一致」與 eTable 2 不符；graphical abstract 寫「optimizing BPV may improve outcomes」。</li>
+<li><strong>COI</strong>：作者無產業 COI。同團隊反覆使用同一資料集，存在 prior commitment 風險。</li>
+<li><strong>外推</strong>：Black 與 AF 受試者看不到關聯；兩試驗為高度標準化的照護環境。</li>
+</ul>
+<h3>F. 反向解釋</h3>
+<ol>
+<li><strong>測量次數與時間窗造成的人工 J 型</strong>：
+<ul>
+<li>支持：BPV 計算到事件為止；KM 前段平坦；Table 4 顯示 HR 隨時間上升；RCS 兩端樣本稀疏。</li>
+<li>反對：rolling-window 分析中連續變項 HR 仍為 1.04，但該分析沒有檢驗非線性。</li>
+</ul>
+</li>
+<li><strong>反向因果</strong>：
+<ul>
+<li>支持：事件前的病況惡化（HF、CKD 進展、終末期血壓下降）會推高 SD；CV death 的訊號最強，而 stroke 反而沒有。</li>
+<li>反對：文內沒有 lag 分析，無法判定。</li>
+</ul>
+</li>
+<li><strong>殘餘混淆</strong>（衰弱、CKD、順從性差、多重用藥）：
+<ul>
+<li>支持：T3 的 HF 比例 6.2%（T1 2.6%）、eGFR &lt;60 為 21.4%（T1 15.0%）、大學學歷較少，而 eGFR 與 albuminuria 都未進入模型。</li>
+<li>反對：從 Model 2 到 Model 3，T3 的 HR 從 1.30 降到 1.15，顯示校正越多、效應越弱，方向上反而支持此解釋。</li>
+</ul>
+</li>
+<li><strong>治療分組與調藥</strong>：
+<ul>
+<li>支持：T3 中 intensive 降壓者較多；ACCORD intensive glycemia 分組未校正；兩試驗的就診頻率依分組而不同。</li>
+<li>反對：intensive 亞組的交互作用不顯著，但檢定力有限。</li>
+</ul>
+</li>
+</ol>
+<h3>G. 最終裁決</h3>
+<ul>
+<li><strong>整體可信度：低至中</strong>。「高 BPV 與 CV death／MCE 呈正相關」的方向可信，但效應大小不確定；J 型與「低 BPV 有害」的可信度低。</li>
+<li><strong>可採用的條件</strong>：作為已治療高風險病人的風險訊號，提醒臨床端重新評估量測品質、順從性與共病。</li>
+<li><strong>不建議採用的情境</strong>：作為治療目標；作為放寬降壓的理由；用於個人風險分數；外推到低風險、Black、AF 族群。</li>
+<li><strong>若要改觀，最需要的 3 項改進</strong>：
+<ol>
+<li>採用 landmark 設計：以固定窗（例如第 3–12 個月）計算 BPV，之後才開始計算事件，並校正每人測量次數。</li>
+<li>校正試驗來源、隨機分組、eGFR、藥物種類，並做 lag 敏感度分析。</li>
+<li>預先指定非線性假說，在獨立世代（例如 ALLHAT、STEP）中驗證，並做外部驗證的預測評估。</li>
+</ol>
+</li>
+<li><strong>一句話結論</strong>：血壓忽高忽低的高風險病人，心血管風險確實較高，但「血壓太穩也危險」很可能是分析方式造成的假象，目前不應因此改變治療。</li>
+</ul>
+<hr />
+<h2>APPENDIX：因果推論框架</h2>
+<ul>
+<li><strong>Target trial</strong>：理想的試驗是在血壓達標的病人中，隨機分配「降低 BPV 的策略」（例如長效藥物、固定劑量複方、提升順從性）與一般照護，並維持相同的平均血壓。本研究與此相去甚遠：時間零點不明確，暴露是在追蹤過程中、事件發生前才被定義出來，違反「暴露先於結局」的時序原則。</li>
+<li><strong>Exchangeability</strong>：CKD、衰弱、順從性、藥物種類未測量或未校正，殘餘混淆最可能讓高 BPV 的效應看起來更大。</li>
+<li><strong>Positivity</strong>：RCS 兩端（SBP-VIM &lt;3 或 &gt;30）幾乎沒有人，接近結構性的 positivity 問題，曲線尾端屬於外插。</li>
+<li><strong>Consistency</strong>：「低 BPV」可能來自高順從、過度治療、或自律神經失能，是不同的「治療版本」，屬定義不清的暴露。</li>
+<li><strong>Time-varying confounding</strong>：平均 SBP、調藥與 BPV 會隨時間互相影響。把研究期間平均 SBP 當作共變項校正，屬於條件化在中介／治療後變項上，需要 MSM 或 g-formula 才能適當處理，本研究未使用。</li>
+</ul>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1093/eurheartj/ehag631">Parati &amp; Ochoa editorial, Eur Heart J 2026 (doi:10.1093/eurheartj/ehag631)</a></li>
+<li><a href="https://academic.oup.com/EURHEARTJ/pages/About">European Heart Journal – About the Journal (OUP)</a></li>
+<li><a href="https://www.escardio.org/Journals/ESC-Journal-Family/Impact-Factors">ESC Journal Impact Factors</a></li>
+<li><a href="https://manusights.com/blog/european-heart-journal-review-time">Manusights – EHJ review time</a></li>
+<li><a href="https://www.vjneurology.com/?p=10538">VJNeurology – Zhao ESOC 2026 presentation</a></li>
+<li><a href="https://www.repository.cam.ac.uk/handle/1810/404714">Cambridge Repository entry (ACCORD-BP + SPRINT BPV target trial emulation)</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：observational  ·  產出時間：2026-12-27 19:26 CST</footer>
+</main>
+</body>
+</html>
