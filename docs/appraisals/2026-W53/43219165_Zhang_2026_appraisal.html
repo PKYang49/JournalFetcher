@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence.</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #0b5fff;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px 64px;
+    line-height: 1.72;
+  }
+  main {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 22px 26px;
+  }
+  nav {
+    margin: 0 auto 14px;
+    max-width: 840px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3, h4 { line-height: 1.35; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { border-top: 1px solid var(--border); padding-top: 18px; }
+  code {
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    padding: 1px 4px;
+  }
+  .table-wrap {
+    margin: 1em 0;
+    overflow-x: auto;
+  }
+  .table-wrap.wide {
+    /* Break out of the 840px prose column, centred on the viewport. */
+    width: min(1040px, calc(100vw - 32px));
+    margin-left: calc(50% - min(520px, 50vw - 16px));
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: auto;
+    width: 100%;
+  }
+  .table-wrap.wide {
+    /* Opaque so the <main> card border does not show through the table. */
+    background: var(--card);
+  }
+  /* Width hints go on <th> as percentages: Chrome's auto table layout
+     mis-sizes columns (and overflows) when cells carry min-width. */
+  .table-wrap.wide th:first-child {
+    /* Variable + plain-language definition, e.g. "NCPV (noncalcified ...)". */
+    width: 26%;
+  }
+  .table-wrap.wide th:last-child {
+    /* Last column is usually a one-line interpretation. */
+    width: 20%;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    /* Wrap only at spaces: never split an English word mid-letter. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  blockquote {
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    margin-left: 0;
+    padding-left: 14px;
+  }
+  .appraisal-meta {
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 12px 8px 40px;
+    }
+    main {
+      padding: 16px 12px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    table {
+      font-size: 12px;
+    }
+    .table-wrap.wide {
+      width: calc(100vw - 16px);
+      margin-left: calc(50% - 50vw + 8px);
+    }
+    th, td {
+      padding: 4px 5px;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --card: #242424;
+      --text: #e8e8e8;
+      --muted: #999;
+      --border: #333;
+      --accent: #6ea8ff;
+    }
+  }
+</style>
+</head>
+<body>
+<nav><a href="../../2026-W53.html">← 回到 2026-W53 週報</a></nav>
+<main>
+<h1>Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence.</h1>
+<h1>文獻批判性評讀：Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence</h1>
+<hr />
+<h2>SECTION-0：文章全面描述</h2>
+<h3>0. 文章身份證</h3>
+<ul>
+<li><strong>標題</strong>：Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence</li>
+<li><strong>期刊 / 年份</strong>：<em>European Heart Journal</em>，2026（Clinical Research｜Epidemiology, prevention, and health care policies）[文內]</li>
+<li><strong>DOI / PMID</strong>：10.1093/eurheartj/ehag1029｜PMID 43219165</li>
+<li><strong>文章類型（依路由規則判斷）</strong>：<strong>觀察性研究</strong>，是三個美國前瞻性世代研究（HPFS、NHS、NHS II）的合併分析，暴露變項隨時間更新。依 Skill 路由表，應走 <strong>SKILL-A 主流程＋觀察性子模組＋因果推論框架</strong>。</li>
+<li><strong>⚠️ 路由限制</strong>：[限制：pipeline 預判 route 為 <code>cpg</code>，因此載入的是 CPG / Consensus fragment（A2.0–A2.2）；這和本文實際類型不符，SKILL-A 觀察性子模組的 fragment 沒有載入。]處理方式如下：
+<ul>
+<li>A2.0 建議清單、A2.1 AGREE-II、A2.2 Delphi 評估，對原始世代研究都<strong>不適用</strong>，因此不執行。</li>
+<li>已載入 fragment 中的通用段落 B–F（論證架構、引用品質、過度推論、結構完整性、最終裁決）仍用來批判本文論證。</li>
+<li>觀察性研究特有的偏差，例如 healthy adherer、反向因果、時間變動干擾，放進 SECTION-0 第 6 節與 B–F 討論。我不憑記憶補一套 SKILL-A 格式。</li>
+</ul>
+</li>
+<li><strong>資料來源說明</strong>：正文是 PDF 轉出的 markdown。我另外實際檢視了 7 張 PDF 頁面圖檔（p.1、2、6、7、8、9、10）。Supplement 有兩份檔案，<code>supp_01</code> 與 <code>supp_02</code> 的目錄與內容相同，判斷是重複上傳，以下一律引用 supp_01。</li>
+</ul>
+<h3>1. 作者團隊評論</h3>
+<ul>
+<li><strong>通訊作者</strong>：
+<ul>
+<li>Edward Giovannucci：Harvard T.H. Chan School of Public Health 營養學系與流行病學系教授。他長期以 NHS、HPFS、Physicians' Health Study 世代研究營養、身體活動與癌症／慢性病 [外部: Harvard T.H. Chan 教師頁面]。</li>
+<li>Chao Zheng：浙江大學醫學院附屬第二醫院內分泌科 [文內]。</li>
+</ul>
+</li>
+<li><strong>作者構成</strong>：兩位共同第一作者 Tianyue Zhang（浙大／Harvard）與 Yiwen Zhang（Harvard）。Dong Hoon Lee（Yonsei）、Leandro Rezende（巴西 UNIFESP）、Kenneth Mukamal（BIDMC，心血管流病）為共同作者。文內 Contributors 只寫「所有作者參與設計…」，沒有逐人分工 [文內]。</li>
+<li><strong>機構地位</strong>：NHS／HPFS 是全球最具代表性的營養與生活型態世代資料之一，這個團隊屬於該領域的核心研究群 [推論：依外部搜尋結果與世代規模]。</li>
+<li><strong>團隊過往相關研究</strong>（同一資料來源、同一類敘事）：
+<ul>
+<li>Lee DH, Rezende LFM, …, Giovannucci E. Long-term leisure-time physical activity intensity and all-cause and cause-specific mortality. <em>Circulation</em> 2022;146:523–534。結論是活動量約達指引下限 2–4 倍後，額外效益接近飽和 [外部: PubMed/PMC]。</li>
+<li>Zhang Y, …, Giovannucci E. Consistent adherence to physical activity guidelines and digestive system cancer risk and mortality. <em>JAMA Oncology</em> 2025。結論是「持續達標」約 17 MET-h/week 時 HR 0.83；新聞稿標題為「consistency is key」[外部: EurekAlert／AMA／HealthDay 二手報導；未取得全文]。本文 ref 21 所說的「our previous publication」很可能就是這篇 [推論：RGA 定義相同]。</li>
+<li>Fang Z, Song M, Rosner B, Giovannucci E. 同三個世代的「sustained physical activity」與慢性病研究（本文 ref 9；<em>Nature Communications</em>）[外部: 二手新聞頁面；原文未取得]。</li>
+</ul>
+</li>
+<li><strong>作者立場史</strong>：同一團隊已經在癌症（JAMA Oncol 2025）、慢性病（Fang et al.）兩個結局上，用同一批世代、同一種「repeated guideline attainment」指標，發表「持續達標比追求更大量重要」的論述。本篇把同一敘事延伸到 CVD。<strong>這有 prior-commitment 的風險，而且目前沒有任何外部世代的獨立重現。</strong></li>
+<li><strong>利益揭露</strong>：作者聲明無相關利益衝突。經費來自 NCI 的世代基礎建設補助（U01／UM1／R01），Rezende 另有 CNPq 支持 [文內]。研究沒有產業資助，商業利益影響低。主要偏差風險來自學術立場，而非產業。</li>
+</ul>
+<h3>2. 文獻 Metadata 整理</h3>
+<ul>
+<li><strong>審查期間</strong>：Received 2026-03-27、Revised 2026-06-01、Accepted 2026-12-03 [文內]。投稿到接受共 <strong>251 天</strong> [自行計算]。第一次修訂只用了 66 天，修訂後卻又過了 185 天才接受。
+<ul>
+<li>[推論] 這可能代表經過多輪修訂。正文大量出現「不構成因果」「不能建立 equivalence／non-inferiority」「RGA 未經驗證」這類防禦性語句，和 Abstract 結論的謹慎措辭一致，看起來像是審稿人要求降調後的結果。</li>
+</ul>
+</li>
+<li><strong>期刊平均審查天數</strong>：[無法取得]。EHJ 沒有公開官方的投稿到接受中位天數，第三方網站只有首次決定約 20 天的估計，無法驗證 [外部: Manusights，可信度有限]。因此無法判斷本篇偏快或偏慢。</li>
+<li><strong>期刊指標</strong>：2025 JCR Impact Factor 約 45.3（OUP About 頁）或 43.5（ESC 頁面），兩個來源不一致。Cardiac &amp; Cardiovascular Systems 類別排名 2/237，屬 Q1 [外部: OUP／ESC]。</li>
+<li><strong>Open Access</strong>：版權頁標示「All rights reserved」，不是 OA [文內]。</li>
+<li><strong>邀稿或投稿</strong>：文章為 Clinical Research 投稿類別，沒有邀稿跡象 [文內]。</li>
+</ul>
+<h3>3. 研究背景 [文內]</h3>
+<ul>
+<li><strong>已知事實</strong>：
+<ul>
+<li>規律身體活動與較低 CVD 風險相關。</li>
+<li>2018 Physical Activity Guidelines for Americans 建議每週 150–300 分鐘中強度，約等於 7.5–15 MET-h/week。</li>
+<li>過去單次評估或累積平均的研究顯示，活動量遠高於指引下限時，風險可能仍持續下降（PURE、UK Biobank accelerometer）。</li>
+</ul>
+</li>
+<li><strong>知識缺口</strong>：
+<ul>
+<li>單次評估會有 regression dilution，也抓不到行為變化。</li>
+<li>累積平均可能把「是否反覆達標」這件事掩蓋掉。</li>
+<li>目前不清楚活動量與 CVD 的關聯是否會因反覆達標程度而不同。</li>
+</ul>
+</li>
+<li><strong>研究問題</strong>：除了累積平均活動量之外，「反覆達到 ≥7.5 MET-h/week 的比例（RGA）」是否能額外提供 CVD 風險資訊？文內寫明為 primary hypothesis。</li>
+</ul>
+<h3>4. 研究設計與方法</h3>
+<p><strong>PICO</strong></p>
+<ul>
+<li><strong>P</strong>：HPFS（男性醫事人員）、NHS 與 NHS II（女性護理師）。排除基線已有 CVD 或癌症者，共 225,245 人（42,351／70,876／112,018）。基線平均年齡 45.3 歲，人時中約 95–96% 為白人。</li>
+<li><strong>I／Exposure</strong>：
+<ul>
+<li>休閒身體活動累積平均（MET-h/week），以 2 年延遲更新，每份問卷權重相同。</li>
+<li><strong>RGA</strong>：過去「可得」評估中達到 ≥7.5 MET-h/week 的比例。缺漏的評估同時從分子與分母排除，不做插補。</li>
+</ul>
+</li>
+<li><strong>C</strong>：活動量 &lt;7.5 MET-h/week 且 RGA 0% 者（從未達標）。</li>
+<li><strong>O</strong>：
+<ul>
+<li>主要終點：致死或非致死 MI、致死或非致死 stroke、CABG、PCI 的複合終點。</li>
+<li>次要終點：MI＋stroke、MI、stroke 各自分析；revascularization 另外單獨分析。</li>
+</ul>
+</li>
+</ul>
+<p><strong>關鍵設計細節</strong></p>
+<ul>
+<li>追蹤期：1988／1991 起，至 2016–2020 止；平均追蹤 24.7 年。</li>
+<li>活動評估次數：HPFS 14 次，NHS 11 次，NHS II 7 次。</li>
+<li>統計模型：cause-specific Cox，以年齡（月）為時間尺度，依日曆年與世代分層。非心血管死亡視為設限。</li>
+<li><strong>失聯不設限</strong>：理由是致死事件仍可由死亡登記追得。</li>
+<li><strong>共變數</strong>：種族、CVD 家族史、吸菸狀態與 pack-years、酒精、總熱量、AHEI-2010、aspirin、停經與荷爾蒙使用。BMI、糖尿病、高血壓、高血脂因可能是中介，只在補充模型中調整（Supplementary Figure 3 有 DAG）。</li>
+<li><strong>缺漏共變數處理</strong>：單一週期 LOCF，其後用 missing indicator。87.4% 有完整基線共變數。</li>
+<li><strong>Joint analysis</strong>：活動量 6 類 × RGA 5 類。四個稀疏組合在圖中省略，完整數值放在 eTable 10。</li>
+<li><strong>其他分析</strong>：
+<ul>
+<li>RCS 劑量反應分析：3 個 knot，位於 1.6、14.6、57.4 MET-h/week；排除 &gt;100 MET-h/week。</li>
+<li>前 12 年活動軌跡分為 8 類。</li>
+<li>敏感度分析：4 年延遲、≥80% 問卷完成率、8 年 landmark、時間加權 RGA、只納入基線就有的活動種類、另外調整篩檢與 SES、共變數改用連續變項。</li>
+</ul>
+</li>
+<li><strong>事前註冊</strong>：無（「Not applicable」）[文內]。</li>
+</ul>
+<p><strong>主要變項定義</strong></p>
+<ul>
+<li>結局以病歷判定，判定醫師不知道受試者的風險因子。</li>
+<li>MI 依 WHO／2000 ESC-ACC 定義；stroke 依 National Survey of Stroke 標準。</li>
+<li>自述 CABG/PCI 經病歷確認：HPFS 96%，NHS II 66/71 [Supplement Methods]。</li>
+</ul>
+<h3>5. 研究結果重點整理</h3>
+<p>整體共 24,766 個首次複合事件：MI 7,485、stroke 6,036、<strong>revascularization 11,245（佔 45%）</strong>。總人時約 556 萬人年，粗發生率約 4.5/1,000 人年 [自行計算：依 Table 1 人年加總]。</p>
+<p><strong>主要結果表</strong></p>
+<p>各列參照組都是「&lt;7.5 MET-h/week 且 RGA 0%」（3,375 事件／854,650 人年）；HR 均為多變項調整 [文內 Figure 3／Supplement eTable 10、15、16]。</p>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>變項（代表什麼）</th>
+<th style="text-align:right">參照組（&lt;7.5、RGA 0%）</th>
+<th style="text-align:right">比較組</th>
+<th style="text-align:right">組間差（95% CI）</th>
+<th style="text-align:right">p 值</th>
+<th>如何解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>主要複合終點</strong>：RGA 100%、7.5–&lt;15 MET-h/week</td>
+<td style="text-align:right">粗率 <strong>395</strong>；年齡性別校正 <strong>670</strong>／10⁵ 人年</td>
+<td style="text-align:right">814 事件；粗率 <strong>236</strong>；校正 <strong>473</strong>／10⁵ 人年</td>
+<td style="text-align:right"><strong>HR 0.77（0.72–0.84）</strong></td>
+<td style="text-align:right">未報告</td>
+<td>相對減少 23%；校正後絕對差約 <strong>197／10⁵ 人年</strong> [自行計算]</td>
+</tr>
+<tr>
+<td>RGA 100%、15–&lt;22.5</td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">1,358 事件；校正 455</td>
+<td style="text-align:right">HR 0.78（0.73–0.83）</td>
+<td style="text-align:right">未報告</td>
+<td>與 7.5–&lt;15 幾乎相同</td>
+</tr>
+<tr>
+<td>RGA 100%、22.5–&lt;30</td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">1,370 事件；校正 447</td>
+<td style="text-align:right">HR 0.80（0.75–0.85）</td>
+<td style="text-align:right">未報告</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>RGA 100%、30–&lt;45</td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">1,979 事件；校正 411</td>
+<td style="text-align:right">HR 0.77（0.73–0.82）</td>
+<td style="text-align:right">未報告</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>RGA 100%、≥45（中位 61）</td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">2,255 事件；校正 <strong>388</strong></td>
+<td style="text-align:right">HR 0.77（0.73–0.82）</td>
+<td style="text-align:right">未報告</td>
+<td>HR 平坦，但年齡性別校正率仍下降 18% [自行計算]</td>
+</tr>
+<tr>
+<td><strong>MI</strong>：RGA 100%、7.5–&lt;15</td>
+<td style="text-align:right">1,297 事件</td>
+<td style="text-align:right">312 事件</td>
+<td style="text-align:right">HR 0.76（0.67–0.87）</td>
+<td style="text-align:right">未報告</td>
+<td>更高活動量的 HR 約 0.69–0.73，略低但 CI 重疊</td>
+</tr>
+<tr>
+<td><strong>Stroke</strong>：RGA 100%、7.5–&lt;15</td>
+<td style="text-align:right">886 事件</td>
+<td style="text-align:right">181 事件</td>
+<td style="text-align:right">HR 0.69（0.59–0.82）</td>
+<td style="text-align:right">未報告</td>
+<td>點估計是三個終點中最大的效果</td>
+</tr>
+<tr>
+<td><strong>Revascularization</strong>（PCI/CABG）：RGA 100%、7.5–&lt;15</td>
+<td style="text-align:right">1,553 事件</td>
+<td style="text-align:right">413 事件</td>
+<td style="text-align:right">HR 0.84（0.76–0.94）</td>
+<td style="text-align:right">未報告</td>
+<td>效果最弱；22.5–&lt;30 組 HR 0.93（0.85–1.01）跨越 1</td>
+</tr>
+<tr>
+<td>同樣 7.5–&lt;15、但 <strong>RGA 50–&lt;75%</strong></td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">2,629 事件</td>
+<td style="text-align:right">HR 0.92（0.88–0.97）</td>
+<td style="text-align:right">未報告</td>
+<td>活動量相同，只差在是否曾有一次低於門檻</td>
+</tr>
+<tr>
+<td>≥45 MET-h/week、但 <strong>RGA 75–&lt;100%</strong>（中位 53）</td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">348 事件</td>
+<td style="text-align:right">HR 0.85（0.76–0.96）</td>
+<td style="text-align:right">未報告</td>
+<td>平均量是 4 倍以上，HR 反而不如 RGA 100% 的 7.5–&lt;15 組</td>
+</tr>
+<tr>
+<td><strong>活動量梯度（整體、僅限 ≥7.5 者）</strong>：≥45 vs 7.5–&lt;15</td>
+<td style="text-align:right">7.5–&lt;15 為參照</td>
+<td style="text-align:right">2,671 事件</td>
+<td style="text-align:right">HR 0.85（0.81–0.89）</td>
+<td style="text-align:right">P trend &lt;0.001</td>
+<td>整體族群中更多活動量仍有梯度</td>
+</tr>
+<tr>
+<td><strong>活動量梯度（RGA 100% 內）</strong>：≥45 vs 7.5–&lt;15</td>
+<td style="text-align:right">7.5–&lt;15 為參照</td>
+<td style="text-align:right">2,255 事件</td>
+<td style="text-align:right">HR 0.97（0.89–1.06）</td>
+<td style="text-align:right">P trend 0.150</td>
+<td>CI 下界 0.89，<strong>無法排除再降 11%</strong></td>
+</tr>
+<tr>
+<td><strong>活動量梯度（RGA 50–&lt;100% 內）</strong>：≥45 vs 7.5–&lt;15</td>
+<td style="text-align:right">7.5–&lt;15 為參照</td>
+<td style="text-align:right">414 事件</td>
+<td style="text-align:right">HR 0.92（0.83–1.03）</td>
+<td style="text-align:right">P trend 0.035</td>
+<td>這一層也近乎平坦，平坦不是 100% 組獨有</td>
+</tr>
+<tr>
+<td><strong>模型比較</strong>：只有活動量的模型 vs 再加入 RGA</td>
+<td style="text-align:right">Model a</td>
+<td style="text-align:right">Model b</td>
+<td style="text-align:right">LR χ²(4)=86.7；ΔAIC −78.7</td>
+<td style="text-align:right">6.5×10⁻¹⁸</td>
+<td>檢定的是 RGA 主效應，<strong>不是</strong>交互作用</td>
+</tr>
+<tr>
+<td><strong>軌跡</strong>：增加到 ≥7.5 vs 持續低</td>
+<td style="text-align:right">持續低（1,968 事件）</td>
+<td style="text-align:right">2,238 事件</td>
+<td style="text-align:right">HR 0.86（0.81–0.91）</td>
+<td style="text-align:right">未報告</td>
+<td>開始運動者風險較低</td>
+</tr>
+<tr>
+<td><strong>軌跡</strong>：下降到 &lt;7.5 vs 持續低</td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">1,620 事件</td>
+<td style="text-align:right">HR 1.03（0.97–1.11）</td>
+<td style="text-align:right">未報告</td>
+<td>CI 跨越 1；過去有運動、後來不動，看不到殘餘效益</td>
+</tr>
+<tr>
+<td><strong>軌跡</strong>：持續中等／持續高 vs 持續低</td>
+<td style="text-align:right">同上</td>
+<td style="text-align:right">2,391／2,545 事件</td>
+<td style="text-align:right">兩者均 HR 0.81（0.76–0.86）</td>
+<td style="text-align:right">未報告</td>
+<td>持續達標即可，更高量沒有再降</td>
+</tr>
+<tr>
+<td><strong>8 年 landmark</strong>（≥3 次問卷）：RGA 100%、7.5–&lt;15</td>
+<td style="text-align:right">參照組</td>
+<td style="text-align:right">17,527 事件（全體）</td>
+<td style="text-align:right">HR 0.64（0.54–0.75）</td>
+<td style="text-align:right">未報告</td>
+<td>效果更強，但族群經過存活與作答篩選</td>
+</tr>
+</tbody>
+</table></div>
+<p>表格以外的重點：</p>
+<ul>
+<li><strong>其他敏感度分析</strong>（RGA 100%、7.5–&lt;15 組）：
+<ul>
+<li>4 年延遲：HR 0.80（0.74–0.86）</li>
+<li>≥80% 問卷完成率：0.74（0.68–0.82）</li>
+<li>時間加權 RGA：0.80（0.75–0.86）</li>
+<li>只用基線就有的活動種類：0.77（0.72–0.82）</li>
+<li>另外調整篩檢與 SES：0.77（0.71–0.83）</li>
+<li>再調整 BMI 或心代謝疾病：效果減弱但方向一致（數值見 Supplementary Figure 4–5；markdown 只保留目錄，沒有圖值）[限制]。</li>
+</ul>
+</li>
+<li><strong>效應修飾</strong>：三因子交互作用 P 值為性別 0.326、年齡 0.946、BMI 0.773、飲食 0.082、吸菸 0.066；世代間異質性 P 0.239–0.934 [Supplement eTable 12–13]。只檢驗乘法尺度，<strong>沒有評估加法交互作用</strong>。</li>
+<li><strong>設限情形</strong>：16.8% 因非 CVD 死亡設限。另有 12,693 人最後三次問卷都沒有回覆，仍被當作「無事件至追蹤結束」。</li>
+<li><strong>安全性</strong>：沒有評估 AF、心衰竭等可能和高量運動有關的結局（作者自承）。</li>
+</ul>
+<p><strong>圖頁判讀</strong>（依實際檢視的 PDF 頁面圖）：</p>
+<ul>
+<li><strong>Figure 1（p.7，RCS）</strong>：
+<ul>
+<li>Y 軸為 log scale，範圍 0.6–1.2，從 1.0 參照線起算，沒有誇大。</li>
+<li>複合終點曲線在約 40 MET-h/week 後趨平，HR 約 0.74；60 以上 CI 明顯變寬。</li>
+<li><strong>MI 曲線在約 45 之後可見輕微上翹</strong>，從約 0.67 升到 100 時約 0.70，CI 同時變寬；正文說「similar pattern」，沒有提這個上翹。</li>
+<li>只有 3 個 knot，曲線形狀受限，「L 形」有一部分來自模型設定。</li>
+</ul>
+</li>
+<li><strong>Figure 2（p.8）</strong>：
+<ul>
+<li>RGA 0% 的組 100% 是 &lt;7.5，RGA 100% 的組 0% 是 &lt;7.5。兩者在<strong>定義上就互斥</strong>，參照組與 100% 組不可能出現在同一活動量欄。</li>
+<li>RGA 100% 組內各活動量的分布為 15.3%／20.4%／17.5%／22.8%／23.9%，與正文一致。</li>
+</ul>
+</li>
+<li><strong>Figure 3（p.9，forest-type 點圖）</strong>：
+<ul>
+<li>綠點（50–&lt;75%）在 ≥45 欄 CI 很寬：複合終點約 0.65–1.05，stroke 約 0.45–1.3。</li>
+<li>橘點（75–&lt;100%）在各活動量欄都落在 0.85–0.90 左右，幾乎是水平的，與 eTable 10 一致。<strong>也就是說，不只粉紅點（100%）平坦，各 RGA 層內部都相當平坦。</strong></li>
+</ul>
+</li>
+<li><strong>Figure 4（p.10）</strong>：
+<ul>
+<li>右欄「Very high RGA（100%）」把參照組（&lt;7.5、RGA 0%）的深藍點畫在 1.0，再接粉紅線。圖說雖已寫明這是外部參照，但視覺上仍會讓人以為「跨過門檻就降 23%，之後持平」。</li>
+<li><strong>左欄 B（MI 整體族群）與 C（Stroke 整體族群）兩張圖目測幾乎一模一樣</strong>：點估計都約 0.84、0.79、0.77、0.72、0.70，CI 帶形狀也相同。正文與 supplement 都沒有提供這兩條曲線的對應數值，無法核對。[圖判讀：疑似圖面重複或繪圖錯誤，需向期刊或作者查證；本評讀不據此下結論]</li>
+</ul>
+</li>
+<li><strong>Graphical Abstract（p.2）</strong>：Take Home Message 寫「strongly supporting indications in guidelines」，比 Abstract 結論更強，也和正文的謹慎措辭不一致。</li>
+</ul>
+<h3>6. 作者討論與評論重點</h3>
+<p><strong>作者的主要訊息</strong></p>
+<ul>
+<li>整體族群中，活動量越高 CVD 風險越低。</li>
+<li>但在「每次評估都達標」的人中，7.5–&lt;15 以上再增加活動量，HR 大致相同。</li>
+<li>RGA 能提供活動量以外的資訊。</li>
+<li>開始運動（增加軌跡）與較低風險相關，停止運動者則與持續低活動者相近。</li>
+</ul>
+<p><strong>與既有文獻的比較</strong></p>
+<ul>
+<li>和 PURE、UK Biobank accelerometer「指引量以上仍有效益」的結果部分不同。作者以暴露測量方式（單次 vs 重複）來解釋差異。</li>
+<li>和同團隊 Fang et al. 的「持續活動」論述一致。</li>
+</ul>
+<p><strong>作者自承的限制</strong>：</p>
+<ol>
+<li>自述活動量；RGA 與累積平均指標沒有獨立驗證。</li>
+<li>殘餘與時間變動干擾，沒有使用 g-methods。</li>
+<li>停止回覆問卷後的非致死事件可能被漏記。</li>
+<li>共變數缺漏處理可能有偏差。</li>
+<li>軌跡分析過度簡化。</li>
+<li>族群以白人醫事人員為主。</li>
+<li>只看休閒活動。</li>
+<li>劑量反應形狀取決於 knot 設定。</li>
+</ol>
+<p>整體而言相當完整，但有三個關鍵議題沒有處理：</p>
+<ul>
+<li><strong>RGA 本身就是「是否曾出現一次低活動」的指標</strong>。任何疾病、受傷、照護負擔造成的一次低值，都會讓人永久離開 100% 層。這是一種內建於暴露定義的反向因果和健康衝擊標記，2 年或 4 年延遲都無法完全排除，因為 RGA 是累積性的。</li>
+<li><strong>各 RGA 層內活動量梯度都偏平</strong>（eTable 10／15），這點沒有被討論。作者在 Discussion 寫「higher activity volume remained generally associated with lower hazard among participants with less than 100% RGA」，但 eTable 15 顯示 50–&lt;100% 層 HR 為 1.02、0.97、0.96、0.92，CI 全部跨越 1；&gt;0–&lt;50% 層 P trend 為 0.147。<strong>數據不支持這句話。</strong></li>
+<li><strong>核心主張沒有做 RGA × 活動量的正式交互作用檢定</strong>。eTable 14 的 LR test 只加入 RGA 主效應，「100% 層才出現 plateau」這種效應修飾的說法，缺少直接的統計檢定。</li>
+</ul>
+<p><strong>[評估]</strong></p>
+<ul>
+<li>Abstract 與 Discussion 的最後結論相當節制，明確寫出「不建立 equivalence／non-inferiority」。</li>
+<li>但<strong>標題「importance of guideline adherence」與 Graphical Abstract 的「strongly supporting indications in guidelines」帶有因果與政策意涵，超出數據支持的範圍。</strong></li>
+</ul>
+<h3>7. 外部專業意見</h3>
+<ul>
+<li>[無法取得]：以英文標題、作者、DOI 與關鍵字做了多次搜尋（含 extended 模式），沒有找到針對本文的同期 EHJ editorial 或 commentary。因為沒有可擷取的 DOI，所以沒有呼叫 <code>fetch_editorial.py</code>。</li>
+<li>搜尋找到的 JACC 2026 editorial comment「Is Resistance Training an Essential Component of a Heart-Healthy Lifestyle?」評論的是同團隊另一篇阻力訓練研究，<strong>不是本文</strong>，因此不納入。</li>
+</ul>
+<h3>8. 臨床建議</h3>
+<p><strong>可以採用的情境</strong></p>
+<ul>
+<li>對一般成人，特別是中年、原本無 CVD 的人做初級預防衛教時，可以用本研究支持「<strong>先做到、並長期維持每週 150–300 分鐘中強度活動</strong>」。</li>
+<li>這和現行指引方向一致。本研究的附加價值是強調「維持」，而不是一次性達標。</li>
+</ul>
+<p><strong>不建議直接套用的情境</strong></p>
+<ul>
+<li>不能用本研究告訴病人「超過指引量沒有用」。RGA 100% 層內 ≥45 vs 7.5–&lt;15 的 HR 為 0.97（0.89–1.06），仍可能有約 10% 的額外效益，作者自己也說不能建立 equivalence。</li>
+<li>不適用於已有 CVD 的病人、心臟復健族群、非白人或低社經族群、職業性高體力勞動者。</li>
+<li>也不能拿來評估極高量耐力運動員的 AF 或心衰竭風險，本研究沒有評估這些結局。</li>
+</ul>
+<p><strong>實務建議</strong></p>
+<ol>
+<li>門診衛教的首要目標放在「讓不動的人開始動，並持續達到 7.5 MET-h/week」。軌跡分析中，增加到 ≥7.5 者 HR 0.86，停止運動者 HR 1.03，提示效益要靠持續維持。</li>
+<li>對已經穩定達標、還想加量的病人，不必勸阻（沒有觀察到傷害訊號），但要誠實說明「額外 CVD 獲益不確定」，也不要承諾一定有額外降幅。</li>
+<li>若用本研究的 23% 相對減少做衛教，請換算成絕對值：年齡性別校正後每 10 萬人年約少 197 件，約 2/1,000 人年 [自行計算，依 eTable 10]。</li>
+</ol>
+<p><strong>證據強度分級</strong></p>
+<ul>
+<li>「維持達標與較低 CVD 風險相關」：<strong>中</strong>。樣本極大、追蹤長、結局經過判定，與既有文獻一致。</li>
+<li>「達標後再加量沒有額外效益（plateau）」：<strong>弱</strong>。這個結論只來自亞層分析、沒有交互作用檢定、CI 無法排除臨床上有意義的效益，而且暴露定義本身和反向因果糾纏。</li>
+</ul>
+<hr />
+<h2>SKILL-B（通用段落 B–F；A2.0–A2.2 不適用）</h2>
+<h3>A. 補充技術細節</h3>
+<ul>
+<li><strong>宣稱範疇</strong>：
+<ul>
+<li>Abstract 限定於「overall population」與「100% RGA 參與者」。</li>
+<li>但標題和 Graphical Abstract 的 Take Home Message 把結論推向指引與政策層次（「importance of guideline adherence」「strongly supporting indications in guidelines」）。目標族群（美國白人醫事人員、無 CVD）在標題中沒有反映。</li>
+</ul>
+</li>
+<li><strong>引用文獻時間範圍</strong>：有引用 PURE、UK Biobank accelerometer（ref 3、35）與近期 Fang et al.（ref 9）。比較對象主要是單次評估研究。</li>
+<li><strong>A2.0／A2.1／A2.2</strong>：本文是原始世代研究，沒有臨床建議清單、建議分級或共識程序，<strong>不適用</strong>，略過。</li>
+</ul>
+<h3>B. 論證架構重建（第一階段，只描述不評判）</h3>
+<p><strong>主論點</strong>：除了累積活動量之外，「反覆達到指引門檻」本身攜帶 CVD 風險資訊；在持續達標者中，達標以上的活動量與更低風險無明顯關聯。</p>
+<pre><code>1. 前提 A：單次評估有 regression dilution，累積平均可能掩蓋「是否反覆達標」
+   └─ 支撐依據：ref 7、8（同團隊重複測量方法學）
+   └─ 推論：需要一個描述「達標一致性」的新指標 → RGA
+
+2. 前提 B：RGA 與累積平均在數學上相關，但不可互換
+   └─ 支撐依據：Figure 2（100% 組內活動量分布寬）；eTable 9（RGA 75–100% 層 Spearman r 0.23–0.27）
+   └─ 推論：可以把兩者交叉分類，分開估計
+
+3. 前提 C：加入 RGA 改善模型適配
+   └─ 支撐依據：eTable 14（LR χ² 86.7，ΔAIC −78.7）
+   └─ 推論：RGA 提供累積平均以外的資訊
+
+4. 中間結論：交叉分類中，RGA 100% 層的 HR 在 7.5–&lt;15 到 ≥45 都約 0.77–0.80；
+   限定 ≥7.5 者時，100% 層內 P trend 0.150，整體族群 P trend &lt;0.001
+   └─ 推論：活動量與 CVD 的關聯會隨 RGA 程度不同
+
+5. 補強：軌跡分析（增加 HR 0.86、下降 HR 1.03）＋ 多項敏感度分析結果一致
+
+6. 最終結論：維持達標很重要；達標族群中更高量的額外效益不確定；
+   此為觀察性關聯，不建立因果或 equivalence
+</code></pre>
+<ul>
+<li><strong>敘事策略</strong>：從方法學缺口（單次評估不足）→ 提出新指標 → 交叉分類 → 亞層 plateau → 用軌跡與敏感度分析補強。</li>
+<li><strong>作者承認的限制</strong>：Discussion 末段的 Limitations 共五點（見 SECTION-0 第 6 節）；Abstract 結論最後一句；Supplement Statistical analysis 也承認沒有使用 g-methods [markdown 未保留頁碼]。</li>
+</ul>
+<h3>C. 引用品質評估（第二階段，開始批判）</h3>
+<div class="table-wrap wide"><table>
+<thead>
+<tr>
+<th>論點編號</th>
+<th>引用／依據類型</th>
+<th>證據層級</th>
+<th>與論點關聯性</th>
+<th>問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>方法學文獻（同團隊）＋既有世代研究</td>
+<td>中</td>
+<td>直接</td>
+<td>引用以自家世代為主（ref 7–9、21）</td>
+</tr>
+<tr>
+<td>2</td>
+<td>本文內部描述統計（Figure 2、eTable 9）</td>
+<td>中</td>
+<td>直接</td>
+<td>Spearman CI 沒有考慮個人內相關（eTable 9 註腳自承），CI 過窄</td>
+</tr>
+<tr>
+<td>3</td>
+<td>本文模型比較（eTable 14）</td>
+<td>中</td>
+<td><strong>間接</strong></td>
+<td>檢定的是 RGA 主效應，不是活動量 × RGA 交互作用；不能支持論點 4 的「效應修飾」</td>
+</tr>
+<tr>
+<td>4</td>
+<td>亞層 Cox（eTable 10、15）</td>
+<td>低–中</td>
+<td>間接</td>
+<td>用「亞層內不顯著」推論「沒有效益」；沒有正式交互作用檢定；其他層同樣平坦</td>
+</tr>
+<tr>
+<td>5</td>
+<td>軌跡分析（eTable 16）</td>
+<td>低–中</td>
+<td>間接</td>
+<td>只用基線共變數調整；切點事先指定；作者自稱 exploratory</td>
+</tr>
+<tr>
+<td>對照文獻</td>
+<td>PURE（單次自述）、UK Biobank（accelerometer）</td>
+<td>中</td>
+<td>類推</td>
+<td>拿來對照的只是測量方式不同，沒有討論 HUNT、Copenhagen 等其他重複測量世代 [推論：文內 ref 清單沒有呈現]</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>引用品質紅旗</strong></p>
+<ul>
+<li><strong>自我引用比重高</strong>：RGA 定義（ref 21）、sustained activity（ref 9）、spline 方法（ref 8）都來自同團隊，而且<strong>用的是同一批世代</strong>。目前沒有外部重現。</li>
+<li><strong>反面證據討論不足</strong>：ref 37 雖提到高強度運動的心血管風險，但沒有處理「自述高活動量的測量誤差」，也沒有討論有 accelerometer 的研究（UK Biobank）為什麼看到持續梯度，只用一句「測量差異」帶過。</li>
+<li>沒有用動物或細胞研究直接推論人體。</li>
+</ul>
+<h3>D. 過度推論分析</h3>
+<p><strong>推論 1：標題「importance of guideline adherence」與 Take Home「strongly supporting indications in guidelines」</strong></p>
+<ul>
+<li>原始依據：RGA 100%、7.5–&lt;15 組 vs 從未達標組，HR 0.77（觀察性）。</li>
+<li>作者的說法：維持遵循指引「重要」，並「強力支持」指引。</li>
+<li>跳躍點：
+<ul>
+<li>參照組在定義上就是「每次都 &lt;7.5」，比較組是「每次都 ≥7.5」。這個對比本質上是「一直有運動 vs 一直沒運動」，並不能證明「遵循」這個行為本身有獨立效果。</li>
+<li>作者自己在正文寫「findings do not establish independent causal effects or a causal interaction」，和標題語氣互相矛盾。</li>
+</ul>
+</li>
+<li>嚴重程度：<strong>中度</strong>。</li>
+</ul>
+<p><strong>推論 2：「在 &lt;100% RGA 者中，活動量越高仍與較低風險相關」（Discussion 第 1 段）</strong></p>
+<ul>
+<li>原始依據：
+<ul>
+<li>eTable 15：RGA 50–&lt;100% 層 HR 1.02、0.97、0.96、0.92，CI 全部跨越 1，P trend 0.035。</li>
+<li>eTable 15：&gt;0–&lt;50% 層 P trend 0.147。</li>
+<li>eTable 10：75–&lt;100% 欄 HR 0.90→0.85，幾乎水平。</li>
+</ul>
+</li>
+<li>作者的說法：&lt;100% 者的梯度「仍然存在」，以此對比 100% 層的 plateau。</li>
+<li>跳躍點：各層的梯度都很弱。整體族群的梯度（HR 0.85）主要來自<strong>不同活動量類別中 RGA 100% 所佔比例不同</strong>：≥45 類別中 RGA 100% 佔絕大多數（Figure 2B、eTable 10 人年）。這比較接近組成效應，而不是 100% 層獨有的 plateau。</li>
+<li>嚴重程度：<strong>中度</strong>。這動搖了「RGA 修飾劑量反應」的核心敘事。</li>
+</ul>
+<p><strong>推論 3：「達標族群中更高量 HR 相近，可能是 plateau」</strong></p>
+<ul>
+<li>原始依據：RGA 100% 層內 ≥45 vs 7.5–&lt;15，HR 0.97（0.89–1.06）。</li>
+<li>作者的說法：可能存在 plateau，額外效益不確定。作者最後也聲明不構成 equivalence。</li>
+<li>跳躍點：
+<ul>
+<li>CI 下界 0.89，相容於約 11% 的額外下降，和整體族群的 0.85 差距有限。</li>
+<li>該層的年齡性別校正發生率從 473 降到 388（約 −18%）[自行計算，eTable 10]，代表「平坦」是在多變項調整（飲食、酒精、世代或日曆分層）後才出現的。作者說兩者不能直接比較，這點合理，但正因如此，plateau 的穩健性需要另外證明。</li>
+</ul>
+</li>
+<li>嚴重程度：<strong>輕微到中度</strong>。正文措辭大致節制，但 Graphical Abstract 的視覺呈現強化了 plateau 印象。</li>
+</ul>
+<p><strong>推論 4：Figure 4 右欄的視覺敘事</strong></p>
+<ul>
+<li>原始依據：100% 層裡沒有 &lt;7.5 的人，參照點來自另一個不同的族群。</li>
+<li>圖面呈現：深藍參照點畫在 1.0，接著粉紅線落在 0.77，形成「跨門檻就降 23%，然後持平」的視覺印象。</li>
+<li>跳躍點：圖說雖已聲明，但這是兩個在定義上互斥族群的拼接。</li>
+<li>嚴重程度：<strong>輕微</strong>（屬於呈現問題）。</li>
+</ul>
+<h3>E. 論證結構完整性評估</h3>
+<p><strong>隱藏假設</strong></p>
+<ol>
+<li><strong>假設 RGA 主要反映「行為一致性」</strong>，而不是「從來沒有因病或受傷出現一次低活動」。實際上，一次低值就會讓人永久離開 100% 層，因此 RGA 很可能是累積性的健康衝擊標記。</li>
+<li><strong>假設缺漏的問卷是隨機的</strong>。缺漏同時從分子分母剔除，所以問卷完成越少，越容易維持 100%。100%／7.5–&lt;15 這一格的問卷完成率是全表最低的 76.1%（eTable 3）。</li>
+<li><strong>假設高自述活動量的測量誤差不會隨活動量增加</strong>。</li>
+</ol>
+<p><strong>邏輯斷層</strong></p>
+<ul>
+<li>「加入 RGA 改善模型適配」（主效應）被當成「RGA 修飾活動量效果」（交互作用）的證據，這是兩個不同的統計命題。</li>
+<li>RGA 100% 層的人時平均年齡 53.8 歲，比 75–&lt;100% 層的 64.7 歲小 11 歲（eTable 8），代表 100% 層集中在追蹤早期、評估次數較少的時段。雖然以年齡為時間尺度、並依日曆年分層，可以部分處理這個問題，但「至今評估幾次」和「一致性」仍然糾纏在一起。</li>
+</ul>
+<p><strong>替代解釋</strong>（作者沒有討論，但文內數據有線索）</p>
+<ol>
+<li><strong>健康衝擊或反向因果標記</strong>：
+<ul>
+<li>RGA 100%、7.5–&lt;15（中位 11.6）的 HR 0.77，比 RGA 75–&lt;100%、≥45（中位 53.4）的 HR 0.85 更低（eTable 10）。</li>
+<li>若 RGA 反映的是活動劑量，這在生物學上很難說得通。若 RGA 反映的是「從未出現過一次疾病或受傷造成的低活動期」，就說得通。</li>
+<li>「下降到低活動」軌跡 HR 1.03 也符合這個解釋。</li>
+</ul>
+</li>
+<li><strong>高量自述的測量誤差稀釋了頂端梯度</strong>：
+<ul>
+<li>自述活動量越高，過度報告與變異越大，RGA 100% 層內高活動量類別的 misclassification 會讓 HR 趨向平坦。</li>
+<li>UK Biobank 用 accelerometer 時看到持續梯度（文內 ref 35），可以作為旁證。</li>
+</ul>
+</li>
+<li><strong>組成效應</strong>：
+<ul>
+<li>整體族群的劑量梯度，主要來自不同活動量類別中 RGA 100% 所佔比例的差異（Figure 2B）。</li>
+<li>各 RGA 層內部都偏平（eTable 10、15），所以「plateau 只出現在 100% 層」可能是錯誤的二分法。</li>
+</ul>
+</li>
+</ol>
+<p><strong>其他結構性問題</strong></p>
+<ul>
+<li>複合終點中 45% 是 revascularization，這個成分最容易受醫療可近性與篩檢行為影響，revascularization 單獨的 HR 也最弱（0.84）。</li>
+<li>失聯者（12,693 人）被當作無事件，可能低估非致死事件。</li>
+</ul>
+<h3>F. 最終裁決</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>評定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>論證結構完整性</td>
+<td><strong>中</strong>：數據豐富、透明，敏感度分析多，但核心的效應修飾主張缺少交互作用檢定，也忽略各層普遍平坦的事實</td>
+</tr>
+<tr>
+<td>引用品質</td>
+<td><strong>部分適當</strong>：自我引用與同資料來源的比例偏高，缺少獨立重複測量世代的對照</td>
+</tr>
+<tr>
+<td>過度推論嚴重程度</td>
+<td><strong>中度</strong>：主要在標題與 Graphical Abstract；Abstract 與正文結論相對節制</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>可採用的情境</strong></p>
+<ul>
+<li>作為「長期維持指引量活動與較低 CVD 風險相關」的大型觀察性證據，可用於初級預防衛教。</li>
+<li>可作為「達標後加量的額外效益不確定」的參考。</li>
+</ul>
+<p><strong>不建議直接引用的情境</strong></p>
+<ul>
+<li>用來主張「超過 150–300 分鐘沒有額外好處」。</li>
+<li>用來主張「遵循指引」本身有因果效果。</li>
+<li>推論到已有 CVD 的病人、非白人或低社經族群、職業性活動者。</li>
+<li>評估高量運動的 AF 或心衰竭風險。</li>
+</ul>
+<p><strong>若要改變結論，最需要的是：</strong></p>
+<ol>
+<li>正式的活動量 × RGA 交互作用檢定，並以 target-trial emulation 或 g-formula（例如比較「維持 ≥7.5」與「維持 ≥15」的策略）估計絕對風險差，處理時間變動干擾。</li>
+<li>處理「一次低值即永久離開 100% 層」的問題，例如排除低值前後若干年內新診斷的疾病，或以低值前的健康事件做負向對照，來檢驗健康衝擊這個解釋。</li>
+<li>在有客觀活動測量（accelerometer）且有重複測量的外部世代中，獨立重現 RGA 100% 層內的 plateau。</li>
+</ol>
+<p><strong>一句話結論</strong>：長期持續做到指引量運動，與心血管事件較少相關；但「做更多也沒有額外好處」的證據還很薄弱。</p>
+<hr />
+<p><strong>Sources:</strong></p>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43219165">PubMed: Long-term leisure-time physical activity and incident cardiovascular disease (PMID 43219165)</a></li>
+<li><a href="https://hsph.harvard.edu/profile/edward-giovannucci/">Harvard T.H. Chan – Edward Giovannucci profile</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9378548">Lee DH et al. Circulation 2022 (PMC9378548)</a></li>
+<li><a href="https://www.eurekalert.org/news-releases/1103668">EurekAlert: JAMA Oncology 2025 consistent adherence &amp; digestive cancer</a></li>
+<li><a href="https://ama-assn.org/public-health/prevention-wellness/how-much-brisk-exercise-needed-cut-digestive-cancer-risk">AMA: How much brisk exercise is needed to cut digestive cancer risk?</a></li>
+<li><a href="https://www.academicjobs.com/higher-education-news/sustained-physical-activity-benefits-or-harvard-study-or-academicjobs-4457">AcademicJobs news on Fang et al. sustained physical activity</a></li>
+<li><a href="https://academic.oup.com/EURHEARTJ/pages/About">OUP – European Heart Journal About</a></li>
+<li><a href="https://www.escardio.org/publications/journals/european-heart-journal/">ESC – European Heart Journal</a></li>
+<li><a href="https://manusights.com/blog/european-heart-journal-review-time">Manusights – EHJ review time（第三方）</a></li>
+<li><a href="https://www.jacc.org/doi/10.1016/j.jacc.2026.04.036">JACC 2026 resistance training study（同團隊、非本文）</a></li>
+</ul>
+
+<footer class="appraisal-meta">評讀資訊：模型：opus (claude)  ·  route：cpg  ·  產出時間：2026-12-27 19:37 CST</footer>
+</main>
+</body>
+</html>
