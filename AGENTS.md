@@ -35,7 +35,7 @@ modules/claude_exec.py :: try_claude_or_fallback
    ┌────┴────┐
    ▼         ▼
  claude -p   codex exec   ← Codex 是這條路徑
- (Opus 5.5   (GPT 5.6 sol 摘要
+ (最新 Opus  (GPT 5.6 sol 摘要
   全角色)     GPT 6.3 astra 評讀)
 ```
 
@@ -53,18 +53,18 @@ modules/claude_exec.py :: try_claude_or_fallback
 
 | 角色 | Claude（主） | Codex（fallback） | 覆寫 env |
 |---|---|---|---|
-| 摘要 / 短評 / classify | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
-| 完整評讀 | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-6.3-astra` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
-| 週報選文（curation） | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 摘要 / 短評 / classify | `opus`（alias，最新版 Opus） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 完整評讀 | `opus`（alias，最新版 Opus） | `gpt-6.3-astra` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
+| 週報選文（curation） | `opus`（alias，最新版 Opus） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
 | 文章討論（對話框） | Worker 直連 Gemini API（`gemini-helium`，SSE 串流） | 本機 `claude -p`（Gemini 失敗、或還沒有全文時） | Worker var `GEMINI_CHAT_MODEL` / `JOURNAL_FETCHER_CLAUDE_CHAT_MODEL` |
 
-**Claude 端用 family alias、不寫死版本（2026-12-22 起）**：三個角色的預設都是 `opus`，登入探測是 `haiku`。`claude -p --model opus` 由已安裝的 CLI 解析成它認得的最新 Opus（2026-12-22 實測 CLI 2.1.347：`opus` → `claude-opus-5-5`、`haiku` → `claude-haiku-5-5`），所以新 Opus 出來後只要 CLI 自動更新，全部角色就跟著升，不用改程式。要鎖定某一版（例如新版有問題想先擋住）：在 `.env` 設對應的 `JOURNAL_FETCHER_CLAUDE_*_MODEL=claude-opus-5-5`。實際跑到哪個模型看 CLI JSON 的 `modelUsage`。
+**Claude 端用 family alias、不寫死版本（2026-12-22 起）**：三個角色的預設都是 `opus`，登入探測是 `haiku`。`claude -p --model opus` 由已安裝的 CLI 解析成它認得的最新 Opus，所以新 Opus 出來後只要 CLI 自動更新，全部角色就跟著升，不用改程式。要鎖定某一版（例如新版有問題想先擋住）：在 `.env` 設對應的 `JOURNAL_FETCHER_CLAUDE_*_MODEL=<完整 model ID>`。實際跑到哪個模型看 CLI JSON 的 `modelUsage`。
 
-**評讀用最新 Opus 5.5**（2026-10-20 從 Opus 5 升上來；Opus 5 則是 2026-07-25 從 4.8 升）：`claude-opus-5-5` 已實測（2026-10-20，`modelUsage` 回報 `claude-opus-5-5`）。先前 Opus 5 的紀錄：可透過 `claude -p --model` 訂閱 CLI 服務（`modelUsage` 回報 `claude-opus-5`、非 alias；亂填 `claude-opus-99` 會 `is_error:true`）。評讀走 CLI 訂閱額度、非 raw API，故只需改 model 字串、無 API 參數變更（`modules/claude_exec.py::FALLBACK_CLAUDE_APPRAISAL_MODEL`）。⚠️ Opus 5 / 5.5 的正式定價與 tokenizer 尚未查證（單次小 prompt 實測成本與 4.8 同量級，但不足以當定價依據）；先前 4.8 那段「$5/$25、新 tokenizer +35% tokens」的成本估算未在 Opus 5 上重新驗證，月成本與撞限頻率需觀察首週實跑再校正。
+**評讀用最新 Opus**（以下為歷史紀錄：2026-07-25 從 4.8 升到 Opus 5、2026-10-20 升到 5.5，2026-12-22 起改用 alias）：`claude-opus-5-5` 已實測（2026-10-20，`modelUsage` 回報 `claude-opus-5-5`）。先前 Opus 5 的紀錄：可透過 `claude -p --model` 訂閱 CLI 服務（`modelUsage` 回報 `claude-opus-5`、非 alias；亂填 `claude-opus-99` 會 `is_error:true`）。評讀走 CLI 訂閱額度、非 raw API，故只需改 model 字串、無 API 參數變更（`modules/claude_exec.py::FALLBACK_CLAUDE_APPRAISAL_MODEL`）。⚠️ Opus 5 / 5.5 的正式定價與 tokenizer 尚未查證（單次小 prompt 實測成本與 4.8 同量級，但不足以當定價依據）；先前 4.8 那段「$5/$25、新 tokenizer +35% tokens」的成本估算未在 Opus 5 上重新驗證，月成本與撞限頻率需觀察首週實跑再校正。
 
 **Codex 備援模型怎麼決定**（`modules/codex_model.py`）：評讀用 `~/.codex/config.toml` 的預設 `model`（目前 `gpt-6.3-astra`），沒有 config 才用 `FALLBACK_APPRAISAL_MODEL`；摘要 / 選文用「預設模型往前一個 minor 版」，但只認 `gpt-X.Y` 格式，帶後綴（如 `-astra`）時落到 `FALLBACK_SUMMARY_MODEL`（`gpt-5.6-sol`）。兩者都可用 env 覆寫。2026-12-15 實測 `gpt-5.6-sol` / `gpt-6.3-astra` 都可由 `codex exec -m` 呼叫。
 
-**全角色改用 Opus 5.5（2026-12-15 起）**：摘要 / 短評 / classify 與選文的預設從 Haiku 4.5 / Sonnet 5 改成 `claude-opus-5-5`（`FALLBACK_CLAUDE_SUMMARY_MODEL` / `FALLBACK_CLAUDE_SELECTION_MODEL`），理由是品質優先。同日加上 `--strict-mcp-config` + `--disable-slash-commands` 後每次呼叫的 overhead 大減，實測 Opus 摘要每篇 ~$0.05–0.06 API 等價（≈ 原本 Haiku 帶 overhead 的量級），143 篇約佔一個 5h 窗口 25–30%；Opus 選文單次 ~30 秒。登入探測 `verify_claude_auth` 固定用 `haiku` alias（`CLAUDE_AUTH_PROBE_MODEL`）。classify 的 `source` 值仍叫 `"haiku"`（歷史名稱，代表 claude 那層）。想退回：`.env` 設 `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL=claude-haiku-4-5`、`JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL=claude-sonnet-5`。
+**全角色改用 Opus（2026-12-15 起）**：摘要 / 短評 / classify 與選文的預設從 Haiku 4.5 / Sonnet 5 改成 Opus（當時是 5.5，現為 `opus` alias；`FALLBACK_CLAUDE_SUMMARY_MODEL` / `FALLBACK_CLAUDE_SELECTION_MODEL`），理由是品質優先。同日加上 `--strict-mcp-config` + `--disable-slash-commands` 後每次呼叫的 overhead 大減，實測 Opus 摘要每篇 ~$0.05–0.06 API 等價（≈ 原本 Haiku 帶 overhead 的量級），143 篇約佔一個 5h 窗口 25–30%；Opus 選文單次 ~30 秒。登入探測 `verify_claude_auth` 固定用 `haiku` alias（`CLAUDE_AUTH_PROBE_MODEL`）。classify 的 `source` 值仍叫 `"haiku"`（歷史名稱，代表 claude 那層）。想退回：`.env` 設 `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL=claude-haiku-4-5`、`JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL=claude-sonnet-5`。
 
 **（歷史）選文用 Sonnet 5**（2026-09-07 – 2026-12-15）：`weekly/select_articles.py` 原本是 codex-only，2026-W37 遇上 codex CLI 的 models cache 損毀 + refresh timeout，整週 7 篇全掉到 `_fallback_select` 規則式選文、卡片 reason 變成同一句樣板。現在改成 **claude Sonnet 主 → codex `gpt-5.4` 備 → 規則式**（三層都失敗才用規則式，且會印 warn）。選 Sonnet 的理由：選文要一次讀完 ~100 篇 abstract（實測 prompt ~305k 字元 / ~100k tokens），判斷比摘要重、比評讀輕，剛好夾在 Haiku 與 Opus 之間；實測單次 ~71 秒。`selection_raw.json` 多存 `backend` 欄位，事後可查當週是誰選的。
 
@@ -170,7 +170,7 @@ route ∈ {rct, observational, preclinical, sr, nma, cpg, consensus, narrative, 
   ↓ _load_skill_for_route：SKILL.md + 對應 fragment
   ↓ _build_references_section(route)：列出該 route 對應的 JAMA Users' Guides 絕對路徑（cached）
   ↓ APPRAISAL_SYSTEM_PROMPT + APPRAISAL_USER_PROMPT
-  ↓ claude -p Opus 5.5（--append-system-prompt-file + WebSearch + Read on references）
+  ↓ claude -p 最新 Opus（--append-system-prompt-file + WebSearch + Read on references）
   ↓   fallback：codex GPT 6.3 astra（CODEX_REFERENCE_INSTRUCTIONS 前置）
 appraisal.md → render.publish_appraisals → docs/<pmid>.html → git push → Discord
 ```
@@ -341,7 +341,7 @@ Mon 08:00   python3 -m weekly.notify_latest                   # Discord 推播
 
 ### 評讀的用量上限策略（claude-only Opus + 5h 續跑）
 
-- **週報全程 claude-only**：`run_weekly` 開頭設 `JOURNAL_FETCHER_CLAUDE_ONLY=1`，摘要、選文、評讀都用 Opus 5.5，**不 fallback codex**。三個階段共用 `run_with_claude_resume`（`summarize_with_resume` / `select_with_resume` / `appraise_with_resume`）；摘要續跑時跳過已有摘要的文章（`summarize_weekly.has_summary`），暫時性錯誤重試一次後記 `[摘要生成失敗]`；classify 撞限會 raise，由評讀那層等待。放棄（超過重試輪數）時：摘要剩下的標 `[摘要生成失敗]`、選文回空清單（本週不評讀）。
+- **週報全程 claude-only**：`run_weekly` 開頭設 `JOURNAL_FETCHER_CLAUDE_ONLY=1`，摘要、選文、評讀都用最新 Opus（`opus` alias），**不 fallback codex**。三個階段共用 `run_with_claude_resume`（`summarize_with_resume` / `select_with_resume` / `appraise_with_resume`）；摘要續跑時跳過已有摘要的文章（`summarize_weekly.has_summary`），暫時性錯誤重試一次後記 `[摘要生成失敗]`；classify 撞限會 raise，由評讀那層等待。放棄（超過重試輪數）時：摘要剩下的標 `[摘要生成失敗]`、選文回空清單（本週不評讀）。
 - 撞 `ClaudeLimitError` 時同 process `time.sleep` 一個滾動視窗（預設 5h，`JOURNAL_FETCHER_APPRAISAL_RETRY_WAIT` 覆寫）後 reset exhausted flag、續跑沒評完的篇目（`appraise_pdf` 用 report 檔案存在判斷跳過已完成的，不重複燒 Opus）。最多 `JOURNAL_FETCHER_APPRAISAL_RETRY_MAX_CYCLES`（預設 5）輪，之後放棄剩餘篇目。
 - 想退回舊的 codex fallback 行為：`run_weekly --allow-codex`（摘要 / classify / 選文）、`--appraise-allow-codex`（評讀），可分開或一起用。
 - **on-demand「請求評讀」也 claude-only Opus**：`process_appraisal_requests` 開頭設同一 env。15 分鐘 worker 不能 in-process 睡 5h，所以撞限時寫 `status=deferred` + `retry_after`（now+5h）到 state，視窗未到就跳過、到了由後續 run 自動重試（`_state_blocks`）。

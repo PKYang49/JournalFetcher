@@ -1,8 +1,8 @@
 """Run `claude -p` non-interactively, with codex fallback on limit exhaustion.
 
 Primary backend for the weekly pipeline:
-- summaries:  claude -p with Haiku 4.5
-- appraisals: claude -p with Opus 5.5 (latest Opus; verified reachable on the
+- summaries:  claude -p with the latest Opus (`opus` alias)
+- appraisals: claude -p with the latest Opus (`opus` alias; verified reachable on the
   subscription CLI 2026-10-20 — see AGENTS.md model table.)
 
 Fallback: when claude reports a rate-limit / credit-exhausted error the

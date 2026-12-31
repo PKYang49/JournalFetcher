@@ -1,6 +1,6 @@
 """Generate weekly appraisals for selected downloaded PDFs.
 
-Primary backend: `claude -p` with Opus 5.5 (latest Opus; Agent SDK credit).
+Primary backend: `claude -p` with the latest Opus (`opus` alias; Agent SDK credit).
 Fallback: `codex exec` with GPT 6.3 astra, used automatically when claude reports
 a rate-limit / credit-exhausted error.
 
@@ -534,7 +534,7 @@ def _run_appraisal_prompt(
     codex_editorial_fetch: bool = False,
     read_log: Path | None = None,
 ) -> tuple[str | None, str, str]:
-    """Try claude -p Opus 5.5 first (with cached system prompt + WebSearch +
+    """Try claude -p (latest Opus) first (with cached system prompt + WebSearch +
     optional reference Read access); fall back to codex GPT 6.3 astra on rate /
     credit error.
 
