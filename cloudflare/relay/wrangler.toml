@@ -19,3 +19,11 @@ binding = "DB"
 database_name = "journal-fetcher"
 database_id = "34cadd00-9d62-452b-8f03-fc690fa9f9cc"
 migrations_dir = "migrations"
+
+# Original PDFs for the reading page. Private: only reachable through /api,
+# which checks the Access assertion. Enable only after creating the bucket
+# (npx wrangler r2 bucket create journal-fetcher-fulltext); a binding to a
+# missing bucket makes every deploy fail.
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "journal-fetcher-fulltext"

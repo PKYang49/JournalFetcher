@@ -1,6 +1,7 @@
 """Render weekly report HTML using Jinja2."""
 
 import json
+import os
 import re
 from html import escape
 from datetime import datetime, timezone, timedelta
@@ -10,7 +11,7 @@ from urllib.parse import urlencode
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markdown_it import MarkdownIt
 
-from modules.pubmed import is_guideline_or_consensus
+from modules.pubmed import is_guideline_or_consensus, is_review_or_guideline
 from weekly.appraisal_status import AppraisalStatus
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +26,53 @@ def _env() -> Environment:
     return Environment(
         loader=FileSystemLoader(TEMPLATE_DIR),
         autoescape=select_autoescape(["html"]),
+    )
+
+
+def discussion_enabled() -> bool:
+    """Read JOURNAL_FETCHER_DISCUSSION; default off, because the pages need
+    the relay's chat tables, the R2 bucket and weekly.chat_worker in place."""
+    raw = os.getenv("JOURNAL_FETCHER_DISCUSSION", "").strip().lower()
+    return raw in {"1", "true", "yes", "on"}
+
+
+def _discussion_target(article: dict, week_label: str) -> dict[str, str]:
+    """Fields identifying an article to the discussion relay, or {} when it
+    has neither a PMID nor a DOI (local-PDF appraisals)."""
+    pmid = str(article.get("pmid") or "").strip()
+    # Articles without a PMID carry a local "doi-<hash>" / "req-<hash>" id.
+    pmid = pmid if pmid.isdigit() else ""
+    doi = str(article.get("doi") or "").strip()
+    if not pmid and not doi:
+        return {}
+    return {
+        "week": week_label,
+        "pmid": pmid,
+        "doi": doi,
+        "journal": str(article.get("journal_key") or article.get("journal") or ""),
+        "title": str(article.get("title") or ""),
+    }
+
+
+def reading_url(article: dict, week_label: str) -> str:
+    """Link to the split original + discussion page for reviews, guidelines
+    and consensus documents; "" for everything else."""
+    target = _discussion_target(article, week_label)
+    if not target or not is_review_or_guideline(article):
+        return ""
+    return "read.html?" + urlencode(target)
+
+
+def discussion_panel(article: dict, week_label: str, assets: str) -> str:
+    """Markup that turns a page into a split view with the discussion panel."""
+    target = _discussion_target(article, week_label)
+    if not target:
+        return ""
+    data = " ".join(f'data-{key}="{escape(value)}"' for key, value in target.items())
+    return (
+        f'<link rel="stylesheet" href="{assets}/chat.css">\n'
+        f'<div id="jf-discuss" {data}></div>\n'
+        f'<script defer src="{assets}/chat.js"></script>'
     )
 
 
@@ -260,6 +308,9 @@ def render_weekly(
                 "appraisal_state": _appraisal_state(article),
                 "feedback_id": _feedback_id(article),
                 "card_anchor": _card_anchor(article),
+                "reading_url": (
+                    reading_url(article, week_label) if discussion_enabled() else ""
+                ),
             }
         )
 
@@ -388,6 +439,11 @@ def publish_appraisals(
             model=article.get("appraisal_model"),
             route=article.get("appraisal_route"),
             appraised_at=article.get("appraised_at"),
+            discussion_html=(
+                discussion_panel(article, week_label, "../../assets")
+                if discussion_enabled()
+                else ""
+            ),
         )
         html_path.write_text(page, encoding="utf-8")
         article["appraisal_url"] = f"appraisals/{week_label}/{name}"
@@ -451,6 +507,7 @@ def _render_appraisal_page(
     model: str | None = None,
     route: str | None = None,
     appraised_at: str | None = None,
+    discussion_html: str = "",
 ) -> str:
     safe_title = escape(title)
     safe_week = escape(week_label)
@@ -595,6 +652,7 @@ def _render_appraisal_page(
 {body_html}
 {footer_html}
 </main>
+{discussion_html}
 </body>
 </html>
 """

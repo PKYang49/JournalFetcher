@@ -21,6 +21,30 @@ requested → processing → done
 `action=update_appraisal_request` 回報 lifecycle。重新送出同一篇會更新 D1 的
 request timestamp，本機據此辨識它是新 retry，不會被舊的 failed state 擋住。
 
+## 文章討論
+
+評讀頁與 `read.html` 的對話框也走 `/api`。本機 `weekly.chat_worker` 每幾秒用同步 token 呼叫 `action=chat_poll` 領工作，再回報結果。
+
+| 用途 | 呼叫 | 誰可以用 |
+|---|---|---|
+| 讀對話 | `GET ?view=chat` | 登入的瀏覽器 |
+| 送出、重試、清除 | `chat_send`、`chat_retry`、`chat_clear` | 登入的瀏覽器（限同源） |
+| 要求原文、查狀態、讀 PDF | `fulltext_request`、`GET ?view=fulltext_status`、`GET ?view=fulltext` | 登入的瀏覽器 |
+| 領工作、回報 | `chat_poll`、`chat_update`、`chat_reply`、`fulltext_update` | 同步 token |
+| 上傳 PDF | `PUT ?view=fulltext` | 同步 token（Bearer） |
+
+- D1：`chat_messages`（問題與回答）、`chat_worker`（本機最後上線時間，超過 3 分鐘頁面顯示離線）、`article_files`（原文狀態）。
+- R2：私有 bucket `journal-fetcher-fulltext`（binding `FILES`）存原文 PDF。**不要開公開存取**，PDF 有版權。
+
+啟用順序（bucket 不存在時 binding 會讓每次 deploy 失敗，所以先建 bucket）：
+
+```bash
+npx wrangler r2 bucket create journal-fetcher-fulltext
+# 取消 wrangler.toml 裡 [[r2_buckets]] 的註解
+npx wrangler d1 migrations apply journal-fetcher --remote
+npx wrangler deploy
+```
+
 ## 一次性部署
 
 ```bash

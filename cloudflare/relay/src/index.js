@@ -6,6 +6,15 @@ const DOI_RE = /^10\.\S+\/\S+/;
 const APPRAISAL_STATUSES = new Set([
   "requested", "processing", "deferred", "failed", "done",
 ]);
+const CHAT_UPDATE_STATUSES = new Set(["processing", "deferred", "failed"]);
+const CHAT_OPEN_STATUSES = "('pending', 'processing', 'deferred')";
+const CHAT_QUESTION_MAX = 4000;
+const CHAT_ANSWER_MAX = 60000;
+const CHAT_HTML_MAX = 200000;
+const FILE_UPDATE_STATUSES = new Set(["processing", "unavailable"]);
+const ABSTRACT_MAX = 20000;
+const CHAT_HEARTBEAT_WRITE_MS = 60 * 1000;
+const CHAT_ONLINE_WINDOW_MS = 3 * 60 * 1000;
 
 class HttpError extends Error {
   constructor(message, status = 400) {
@@ -28,13 +37,9 @@ function normalizeDoi(value) {
     .toLowerCase();
 }
 
-function validateIdentifier(payload) {
-  const week = text(payload.week, 12);
+function articleIdentifier(payload) {
   const pmid = text(payload.pmid, 16);
   const doi = normalizeDoi(payload.doi);
-  if (!WEEK_RE.test(week)) {
-    throw new HttpError("bad week");
-  }
   if (!pmid && !doi) {
     throw new HttpError("missing identifier");
   }
@@ -44,7 +49,15 @@ function validateIdentifier(payload) {
   if (doi && !DOI_RE.test(doi)) {
     throw new HttpError("bad doi");
   }
-  return { week, pmid, doi, identifier: pmid ? `pmid:${pmid}` : `doi:${doi}` };
+  return { pmid, doi, identifier: pmid ? `pmid:${pmid}` : `doi:${doi}` };
+}
+
+function validateIdentifier(payload) {
+  const week = text(payload.week, 12);
+  if (!WEEK_RE.test(week)) {
+    throw new HttpError("bad week");
+  }
+  return { week, ...articleIdentifier(payload) };
 }
 
 function validateFeedback(payload) {
@@ -83,6 +96,86 @@ function validateAppraisalStatusUpdate(payload) {
     status,
     note: text(payload.note, 500),
   };
+}
+
+function validateChatQuestion(payload) {
+  const base = validateIdentifier(payload);
+  const content = String(payload.content ?? "").trim();
+  if (!content) {
+    throw new HttpError("empty question");
+  }
+  if (content.length > CHAT_QUESTION_MAX) {
+    throw new HttpError(`question over ${CHAT_QUESTION_MAX} characters`, 413);
+  }
+  return {
+    ...base,
+    journal: text(payload.journal, 40),
+    title: text(payload.title, 500),
+    content,
+  };
+}
+
+function validateChatUpdate(payload) {
+  const status = text(payload.status, 20);
+  if (!CHAT_UPDATE_STATUSES.has(status)) {
+    throw new HttpError("bad chat status");
+  }
+  return {
+    id: chatMessageId(payload),
+    status,
+    note: text(payload.note, 500),
+    attempts: nonNegativeInteger(payload.attempts, "attempts"),
+    retryAfter: nonNegativeInteger(payload.retry_after, "retry_after"),
+  };
+}
+
+function validateChatReply(payload) {
+  const content = String(payload.content ?? "").trim();
+  if (!content) {
+    throw new HttpError("empty reply");
+  }
+  const html = String(payload.html ?? "");
+  if (content.length > CHAT_ANSWER_MAX || html.length > CHAT_HTML_MAX) {
+    throw new HttpError("reply too long", 413);
+  }
+  return { id: chatMessageId(payload), content, html, note: text(payload.note, 500) };
+}
+
+function validateFileRequest(payload) {
+  return {
+    ...validateIdentifier(payload),
+    journal: text(payload.journal, 40),
+    title: text(payload.title, 500),
+  };
+}
+
+function validateFileUpdate(payload) {
+  const status = text(payload.status, 20);
+  if (!FILE_UPDATE_STATUSES.has(status)) {
+    throw new HttpError("bad file status");
+  }
+  return {
+    ...articleIdentifier(payload),
+    status,
+    note: text(payload.note, 500),
+    abstract: text(payload.abstract, ABSTRACT_MAX),
+  };
+}
+
+function nonNegativeInteger(value, label) {
+  const number = Number(value ?? 0);
+  if (!Number.isSafeInteger(number) || number < 0) {
+    throw new HttpError(`bad ${label}`);
+  }
+  return number;
+}
+
+function chatMessageId(payload) {
+  const id = nonNegativeInteger(payload.id, "message id");
+  if (id < 1) {
+    throw new HttpError("bad message id");
+  }
+  return id;
 }
 
 function escapeHtml(value) {
@@ -274,6 +367,214 @@ async function feedbackVerdicts(env, week) {
   return result.results || [];
 }
 
+function workerOnline(result) {
+  const lastSeen = Date.parse(result.results?.[0]?.last_seen || "");
+  return Date.now() - lastSeen < CHAT_ONLINE_WINDOW_MS;
+}
+
+async function chatThread(env, identifier) {
+  const [messages, worker] = await env.DB.batch([
+    env.DB.prepare(
+      `SELECT id, ts, role, content, html, status, note, reply_to
+       FROM chat_messages
+       WHERE identifier = ?1
+       ORDER BY id`,
+    ).bind(identifier),
+    env.DB.prepare("SELECT last_seen FROM chat_worker WHERE id = 1"),
+  ]);
+  return { rows: messages.results || [], worker_online: workerOnline(worker) };
+}
+
+async function insertChatQuestion(env, row) {
+  await reserveWrite(env);
+  // One open question per article: answers are generated in order and each
+  // sees the earlier ones as history.
+  const result = await env.DB.prepare(
+    `INSERT INTO chat_messages
+       (ts, week, identifier, pmid, doi, journal, title, role, content, status)
+     SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7, 'user', ?8, 'pending'
+     WHERE NOT EXISTS (
+       SELECT 1 FROM chat_messages
+       WHERE identifier = ?3 AND status IN ${CHAT_OPEN_STATUSES}
+     )`,
+  ).bind(
+    new Date().toISOString(), row.week, row.identifier, row.pmid, row.doi,
+    row.journal, row.title, row.content,
+  ).run();
+  if (Number(result.meta?.changes || 0) < 1) {
+    throw new HttpError("previous question still open", 409);
+  }
+}
+
+async function retryChatQuestion(env, id) {
+  await reserveWrite(env);
+  const result = await env.DB.prepare(
+    `UPDATE chat_messages
+     SET status = 'pending', note = '', attempts = 0, retry_after = 0
+     WHERE id = ?1 AND role = 'user' AND status = 'failed'
+       AND NOT EXISTS (
+         SELECT 1 FROM chat_messages AS other
+         WHERE other.identifier = chat_messages.identifier
+           AND other.status IN ${CHAT_OPEN_STATUSES}
+       )`,
+  ).bind(id).run();
+  if (Number(result.meta?.changes || 0) < 1) {
+    throw new HttpError("question cannot be retried", 409);
+  }
+}
+
+async function clearChatThread(env, identifier) {
+  await reserveWrite(env);
+  await env.DB.prepare("DELETE FROM chat_messages WHERE identifier = ?1")
+    .bind(identifier).run();
+}
+
+function fileKey(identifier) {
+  return `${encodeURIComponent(identifier)}.pdf`;
+}
+
+async function fileStatus(env, identifier) {
+  const [files, worker] = await env.DB.batch([
+    env.DB.prepare(
+      `SELECT status, note, abstract FROM article_files WHERE identifier = ?1`,
+    ).bind(identifier),
+    env.DB.prepare("SELECT last_seen FROM chat_worker WHERE id = 1"),
+  ]);
+  return { file: files.results?.[0] || null, worker_online: workerOnline(worker) };
+}
+
+async function requestFile(env, row) {
+  await reserveWrite(env);
+  // Asking again only restarts a failed fetch.
+  await env.DB.prepare(
+    `INSERT INTO article_files
+       (identifier, ts, week, pmid, doi, journal, title, status)
+     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, 'pending')
+     ON CONFLICT(identifier) DO UPDATE SET
+       ts = excluded.ts, week = excluded.week, status = 'pending', note = ''
+     WHERE article_files.status = 'unavailable'`,
+  ).bind(
+    row.identifier, new Date().toISOString(), row.week, row.pmid, row.doi,
+    row.journal, row.title,
+  ).run();
+}
+
+async function updateFile(env, row) {
+  const result = await env.DB.prepare(
+    `UPDATE article_files SET status = ?1, note = ?2, abstract = ?3
+     WHERE identifier = ?4 AND status <> 'ready'`,
+  ).bind(row.status, row.note, row.abstract, row.identifier).run();
+  if (Number(result.meta?.changes || 0) < 1) {
+    throw new HttpError("file request not found", 404);
+  }
+}
+
+async function storeFile(request, env, identifier) {
+  if (request.headers.get("Content-Type") !== "application/pdf") {
+    throw new HttpError("expected application/pdf", 415);
+  }
+  await env.FILES.put(fileKey(identifier), request.body, {
+    httpMetadata: { contentType: "application/pdf" },
+  });
+  await env.DB.prepare(
+    "UPDATE article_files SET status = 'ready', note = '' WHERE identifier = ?1",
+  ).bind(identifier).run();
+}
+
+async function serveFile(env, identifier) {
+  const object = await env.FILES.get(fileKey(identifier));
+  if (!object) {
+    throw new HttpError("full text not stored", 404);
+  }
+  return new Response(object.body, {
+    headers: {
+      "Content-Type": "application/pdf",
+      "Content-Disposition": "inline",
+      "Cache-Control": "private, max-age=86400",
+      // The reading page on this origin embeds the PDF in an iframe.
+      "Content-Security-Policy": "frame-ancestors 'self'",
+    },
+  });
+}
+
+async function pollWaitingWork(env) {
+  const now = Date.now();
+  const [, waiting, files] = await env.DB.batch([
+    env.DB.prepare(
+      `INSERT INTO chat_worker (id, last_seen) VALUES (1, ?1)
+       ON CONFLICT(id) DO UPDATE SET last_seen = excluded.last_seen
+       WHERE chat_worker.last_seen < ?2`,
+    ).bind(
+      new Date(now).toISOString(),
+      new Date(now - CHAT_HEARTBEAT_WRITE_MS).toISOString(),
+    ),
+    // 'processing' is included so work orphaned by a crash or restart is
+    // offered again; the worker skips the rows it is already busy with.
+    env.DB.prepare(
+      `SELECT id, ts, week, identifier, pmid, doi, journal, title, content, attempts
+       FROM chat_messages
+       WHERE status IN ${CHAT_OPEN_STATUSES} AND retry_after <= ?1
+       ORDER BY id
+       LIMIT 5`,
+    ).bind(Math.floor(now / 1000)),
+    env.DB.prepare(
+      `SELECT week, identifier, pmid, doi, journal, title
+       FROM article_files
+       WHERE status IN ('pending', 'processing')
+       ORDER BY ts
+       LIMIT 5`,
+    ),
+  ]);
+  const questions = waiting.results || [];
+  const work = { questions: [], files: files.results || [] };
+  if (!questions.length) {
+    return work;
+  }
+  const histories = await env.DB.batch(questions.map((question) => env.DB.prepare(
+    `SELECT role, content FROM chat_messages
+     WHERE identifier = ?1 AND id < ?2 AND status = 'done'
+     ORDER BY id`,
+  ).bind(question.identifier, question.id)));
+  work.questions = questions.map((question, index) => ({
+    ...question,
+    history: histories[index].results || [],
+  }));
+  return work;
+}
+
+async function updateChatQuestion(env, row) {
+  const result = await env.DB.prepare(
+    `UPDATE chat_messages
+     SET status = ?1, note = ?2, attempts = ?3, retry_after = ?4
+     WHERE id = ?5 AND role = 'user' AND status <> 'done'`,
+  ).bind(row.status, row.note, row.attempts, row.retryAfter, row.id).run();
+  if (Number(result.meta?.changes || 0) < 1) {
+    throw new HttpError("open question not found", 404);
+  }
+}
+
+async function insertChatReply(env, row) {
+  const [inserted] = await env.DB.batch([
+    env.DB.prepare(
+      `INSERT INTO chat_messages
+         (ts, week, identifier, pmid, doi, journal, title, role, content, html,
+          status, note, reply_to)
+       SELECT ?1, week, identifier, pmid, doi, journal, title, 'assistant', ?2, ?3,
+              'done', ?4, id
+       FROM chat_messages
+       WHERE id = ?5 AND role = 'user' AND status <> 'done'`,
+    ).bind(new Date().toISOString(), row.content, row.html, row.note, row.id),
+    env.DB.prepare(
+      `UPDATE chat_messages
+       SET status = 'done', note = '', retry_after = 0
+       WHERE id = ?1 AND role = 'user'`,
+    ).bind(row.id),
+  ]);
+  if (Number(inserted.meta?.changes || 0) < 1) {
+    throw new HttpError("open question not found", 404);
+  }
+}
+
 async function syncRows(env, table) {
   const result = await env.DB.prepare(
     `SELECT ts, week, pmid, doi, journal, title, ${table === "feedback" ? "verdict" : "status"}, note
@@ -315,8 +616,41 @@ function appraisalResultPage(row, status) {
   );
 }
 
+// Browser-originated chat and full-text writes. The Access cookie alone would also be sent
+// on a cross-site POST, so require the page to be on this Worker's origin.
+function requireSameOrigin(request) {
+  const origin = request.headers.get("Origin");
+  if (origin && origin !== new URL(request.url).origin) {
+    throw new HttpError("cross-origin request rejected", 403);
+  }
+}
+
+const PANEL_ACTIONS = {
+  chat_send: (env, payload) => insertChatQuestion(env, validateChatQuestion(payload)),
+  chat_retry: (env, payload) => retryChatQuestion(env, chatMessageId(payload)),
+  chat_clear: (env, payload) => clearChatThread(env, articleIdentifier(payload).identifier),
+  fulltext_request: (env, payload) => requestFile(env, validateFileRequest(payload)),
+};
+
+const LOCAL_WORKER_ACTIONS = {
+  chat_poll: (env) => pollWaitingWork(env),
+  chat_update: (env, payload) => updateChatQuestion(env, validateChatUpdate(payload)),
+  chat_reply: (env, payload) => insertChatReply(env, validateChatReply(payload)),
+  fulltext_update: (env, payload) => updateFile(env, validateFileUpdate(payload)),
+};
+
 async function handlePost(request, env) {
   const payload = await parsePayload(request);
+  if (Object.hasOwn(PANEL_ACTIONS, payload.action)) {
+    requireSameOrigin(request);
+    await PANEL_ACTIONS[payload.action](env, payload);
+    return jsonResponse({ ok: true });
+  }
+  if (Object.hasOwn(LOCAL_WORKER_ACTIONS, payload.action)) {
+    await requireSecret(payload.token, env.SYNC_TOKEN, "sync token");
+    const result = await LOCAL_WORKER_ACTIONS[payload.action](env, payload);
+    return jsonResponse({ ok: true, ...result });
+  }
   if (payload.action === "sync" || payload.action === "sync_appraisal_requests") {
     await requireSecret(payload.token, env.SYNC_TOKEN, "sync token");
     const table = payload.action === "sync" ? "feedback" : "appraisal_requests";
@@ -350,7 +684,9 @@ function securityHeaders() {
 function withHeaders(response, headers) {
   const merged = new Headers(response.headers);
   for (const [name, value] of Object.entries(headers)) {
-    merged.set(name, value);
+    if (!merged.has(name)) {
+      merged.set(name, value);
+    }
   }
   return new Response(response.body, { status: response.status, headers: merged });
 }
@@ -361,11 +697,22 @@ async function handle(request, env) {
     throw new HttpError("not found", 404);
   }
   await requireAccess(request, env);
+  return route(request, env, url);
+}
+
+async function route(request, env, url) {
   if (request.method === "OPTIONS") {
     return new Response(null, { status: 204 });
   }
   if (request.method === "POST") {
     return handlePost(request, env);
+  }
+  if (request.method === "PUT" && url.searchParams.get("view") === "fulltext") {
+    const token = (request.headers.get("Authorization") || "").replace(/^Bearer /, "");
+    await requireSecret(token, env.SYNC_TOKEN, "sync token");
+    const { identifier } = articleIdentifier(Object.fromEntries(url.searchParams));
+    await storeFile(request, env, identifier);
+    return jsonResponse({ ok: true });
   }
   if (request.method === "GET") {
     if (url.searchParams.get("view") === "appraisal_statuses") {
@@ -375,6 +722,18 @@ async function handle(request, env) {
     if (url.searchParams.get("view") === "feedback") {
       const week = text(url.searchParams.get("week"), 12);
       return jsonResponse({ ok: true, rows: await feedbackVerdicts(env, week) });
+    }
+    if (url.searchParams.get("view") === "chat") {
+      const { identifier } = articleIdentifier(Object.fromEntries(url.searchParams));
+      return jsonResponse({ ok: true, ...(await chatThread(env, identifier)) });
+    }
+    if (url.searchParams.get("view") === "fulltext_status") {
+      const { identifier } = articleIdentifier(Object.fromEntries(url.searchParams));
+      return jsonResponse({ ok: true, ...(await fileStatus(env, identifier)) });
+    }
+    if (url.searchParams.get("view") === "fulltext") {
+      const { identifier } = articleIdentifier(Object.fromEntries(url.searchParams));
+      return serveFile(env, identifier);
     }
     if (url.searchParams.get("view") === "appraise" || url.searchParams.get("action") === "appraise") {
       return appraisalForm(request, Object.fromEntries(url.searchParams));
@@ -412,6 +771,7 @@ export const _test = {
   appraisalForm,
   parsePayload,
   requireAccess,
+  route,
   secretsEqual,
   validateAppraisalRequest,
   validateAppraisalStatusUpdate,

@@ -53,15 +53,18 @@ modules/claude_exec.py :: try_claude_or_fallback
 
 | 角色 | Claude（主） | Codex（fallback） | 覆寫 env |
 |---|---|---|---|
-| 摘要 / 短評 / classify | `claude-opus-5-5` | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
-| 完整評讀 | `claude-opus-5-5` | `gpt-6.3-astra` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
-| 週報選文（curation） | `claude-opus-5-5` | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 摘要 / 短評 / classify | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 完整評讀 | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-6.3-astra` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
+| 週報選文（curation） | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
+| 文章討論（對話框） | `opus`（alias） | 無（claude-only，撞限等視窗後自動補答） | `JOURNAL_FETCHER_CLAUDE_CHAT_MODEL` |
+
+**Claude 端用 family alias、不寫死版本（2026-12-22 起）**：三個角色的預設都是 `opus`，登入探測是 `haiku`。`claude -p --model opus` 由已安裝的 CLI 解析成它認得的最新 Opus（2026-12-22 實測 CLI 2.1.347：`opus` → `claude-opus-5-5`、`haiku` → `claude-haiku-5-5`），所以新 Opus 出來後只要 CLI 自動更新，全部角色就跟著升，不用改程式。要鎖定某一版（例如新版有問題想先擋住）：在 `.env` 設對應的 `JOURNAL_FETCHER_CLAUDE_*_MODEL=claude-opus-5-5`。實際跑到哪個模型看 CLI JSON 的 `modelUsage`。
 
 **評讀用最新 Opus 5.5**（2026-10-20 從 Opus 5 升上來；Opus 5 則是 2026-07-25 從 4.8 升）：`claude-opus-5-5` 已實測（2026-10-20，`modelUsage` 回報 `claude-opus-5-5`）。先前 Opus 5 的紀錄：可透過 `claude -p --model` 訂閱 CLI 服務（`modelUsage` 回報 `claude-opus-5`、非 alias；亂填 `claude-opus-99` 會 `is_error:true`）。評讀走 CLI 訂閱額度、非 raw API，故只需改 model 字串、無 API 參數變更（`modules/claude_exec.py::FALLBACK_CLAUDE_APPRAISAL_MODEL`）。⚠️ Opus 5 / 5.5 的正式定價與 tokenizer 尚未查證（單次小 prompt 實測成本與 4.8 同量級，但不足以當定價依據）；先前 4.8 那段「$5/$25、新 tokenizer +35% tokens」的成本估算未在 Opus 5 上重新驗證，月成本與撞限頻率需觀察首週實跑再校正。
 
 **Codex 備援模型怎麼決定**（`modules/codex_model.py`）：評讀用 `~/.codex/config.toml` 的預設 `model`（目前 `gpt-6.3-astra`），沒有 config 才用 `FALLBACK_APPRAISAL_MODEL`；摘要 / 選文用「預設模型往前一個 minor 版」，但只認 `gpt-X.Y` 格式，帶後綴（如 `-astra`）時落到 `FALLBACK_SUMMARY_MODEL`（`gpt-5.6-sol`）。兩者都可用 env 覆寫。2026-12-15 實測 `gpt-5.6-sol` / `gpt-6.3-astra` 都可由 `codex exec -m` 呼叫。
 
-**全角色改用 Opus 5.5（2026-12-15 起）**：摘要 / 短評 / classify 與選文的預設從 Haiku 4.5 / Sonnet 5 改成 `claude-opus-5-5`（`FALLBACK_CLAUDE_SUMMARY_MODEL` / `FALLBACK_CLAUDE_SELECTION_MODEL`），理由是品質優先。同日加上 `--strict-mcp-config` + `--disable-slash-commands` 後每次呼叫的 overhead 大減，實測 Opus 摘要每篇 ~$0.05–0.06 API 等價（≈ 原本 Haiku 帶 overhead 的量級），143 篇約佔一個 5h 窗口 25–30%；Opus 選文單次 ~30 秒。登入探測 `verify_claude_auth` 固定用 Haiku（`CLAUDE_AUTH_PROBE_MODEL`）。classify 的 `source` 值仍叫 `"haiku"`（歷史名稱，代表 claude 那層）。想退回：`.env` 設 `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL=claude-haiku-4-5`、`JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL=claude-sonnet-5`。
+**全角色改用 Opus 5.5（2026-12-15 起）**：摘要 / 短評 / classify 與選文的預設從 Haiku 4.5 / Sonnet 5 改成 `claude-opus-5-5`（`FALLBACK_CLAUDE_SUMMARY_MODEL` / `FALLBACK_CLAUDE_SELECTION_MODEL`），理由是品質優先。同日加上 `--strict-mcp-config` + `--disable-slash-commands` 後每次呼叫的 overhead 大減，實測 Opus 摘要每篇 ~$0.05–0.06 API 等價（≈ 原本 Haiku 帶 overhead 的量級），143 篇約佔一個 5h 窗口 25–30%；Opus 選文單次 ~30 秒。登入探測 `verify_claude_auth` 固定用 `haiku` alias（`CLAUDE_AUTH_PROBE_MODEL`）。classify 的 `source` 值仍叫 `"haiku"`（歷史名稱，代表 claude 那層）。想退回：`.env` 設 `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL=claude-haiku-4-5`、`JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL=claude-sonnet-5`。
 
 **（歷史）選文用 Sonnet 5**（2026-09-07 – 2026-12-15）：`weekly/select_articles.py` 原本是 codex-only，2026-W37 遇上 codex CLI 的 models cache 損毀 + refresh timeout，整週 7 篇全掉到 `_fallback_select` 規則式選文、卡片 reason 變成同一句樣板。現在改成 **claude Sonnet 主 → codex `gpt-5.4` 備 → 規則式**（三層都失敗才用規則式，且會印 warn）。選 Sonnet 的理由：選文要一次讀完 ~100 篇 abstract（實測 prompt ~305k 字元 / ~100k tokens），判斷比摘要重、比評讀輕，剛好夾在 Haiku 與 Opus 之間；實測單次 ~71 秒。`selection_raw.json` 多存 `backend` 欄位，事後可查當週是誰選的。
 
@@ -93,7 +96,7 @@ launchd 啟動的 process env 幾乎是空的（只有 plist 裡寫的 PATH/HOME
 - 輸出 dict：`{pmid, title, abstract, doi, journal, authors, year, volume, issue, pages, pub_type, pub_types}`。
 
 ### Phase 2a — 中文摘要（`modules/summarize.py`）
-- 主要：`claude -p --model claude-opus-5-5 --output-format json`，prompt 透過 stdin，`cwd=tmpdir`。
+- 主要：`claude -p --model opus --output-format json`，prompt 透過 stdin，`cwd=tmpdir`。
 - Fallback：`codex exec` GPT 5.6 sol（整個 process 永久切換）。
 - System prompt：三句話（研究設計/族群、主要發現、臨床意義），≤ 120 字。循序執行（避免 session 互搶）。
 
@@ -226,6 +229,32 @@ appraisal.md → render.publish_appraisals → docs/<pmid>.html → git push →
 - 對每筆：下載 PDF → `appraise_selected.appraise_pdf` → render 該篇 HTML → 更新該週的 weekly.html「已評讀」區 → Discord 推播。
 - State：`data/appraisal_requests_processed.jsonl`。
 
+### 文章討論（`weekly/chat_worker.py` + `weekly/article_chat.py`，2026-12-31）
+
+兩種頁面右側有對話框，跟 claude 討論那一篇文章：
+
+- **評讀頁**（`docs/appraisals/<週>/*.html`）：左評讀、右對話。
+- **閱讀頁**（`docs/read.html?week=…&pmid=…&doi=…`）：左原文 PDF、右對話。週報卡片的「讀原文＋討論」連過去；`modules/pubmed.py::is_review_or_guideline` 決定哪些文章有（review / systematic review / guideline / consensus；**排除 meta-analysis**，PubMed 標為 guideline 者除外）。
+
+```
+瀏覽器（docs/assets/chat.js、read.js）
+  ↓ /api（Cloudflare Access）
+D1：chat_messages（問題與回答）、article_files（原文狀態）；R2：原文 PDF
+  ↑ 每 5 秒輪詢（有對話時 2 秒）
+weekly.chat_worker（launchd KeepAlive，本機）
+  ├ 問題 → article_chat → claude -p → 回傳 HTML
+  └ 原文 → dlbydoi 下載 → 上傳 R2
+```
+
+- 對話以文章為單位（`pmid:…`，沒有 PMID 才用 `doi:…`），同一篇出現在不同週共用一串。一篇一次只處理一個問題。
+- 全文、評讀報告放 system prompt（後續追問吃 prompt cache）；全文超過 `JOURNAL_FETCHER_CHAT_INLINE_CHARS`（預設 400k 字元）改寫成檔案讓模型 Grep / Read；supplement 一律按需讀取；開 WebSearch / WebFetch。回答下方會標依據（全文／評讀報告／supplement／只有摘要）。
+- 實測（2026-12-31）：追問 7–26 秒；第一次問要多等 PDF 轉檔，評讀過的 ~40 秒，要先下載的 review ~50 秒，完整指引 ~2 分鐘。
+- **原文 PDF 有版權，repo 是 public**：PDF、全文、對話內容都不可寫進 `docs/`。PDF 只放私有 R2 bucket `journal-fetcher-fulltext`，經 `/api?view=fulltext` 讀取；本機快取在 `output/chat/`（gitignored）。
+- 抓不到原文時左側顯示摘要與期刊連結，可按「再試一次」；對話改以摘要回答。失敗後 6 小時內對話不會重抓，按「再試一次」會。
+- 撞限 / 登入過期 → `deferred`，到時間自動補答，頁面會顯示原因；其他錯誤重試 3 次後標 `failed`，頁面有「重試」。
+- **`JOURNAL_FETCHER_DISCUSSION=1` 才會在新頁面放對話框與連結**（`weekly/render.py::discussion_enabled`）。舊頁面用 `python3 scripts/add_discussion_to_pages.py`（預設只預覽，`--apply` 寫入；可重複執行）。
+- worker 常駐在記憶體裡，**改了 `weekly/article_chat.py`、`weekly/chat_worker.py`、`modules/` 要重啟**：`launchctl kickstart -k gui/$(id -u)/com.pokai.article-chat`。
+
 ## 重要 Constraints
 
 ### API
@@ -282,6 +311,11 @@ python3 -m weekly.request_appraisal --doi <DOI> --no-push --no-discord --force  
 python3 -m weekly.request_appraisal --doi <DOI> --backend codex                    # 指定用 codex（跳過 claude）
 # --backend 預設 claude（claude-only Opus，撞限 exit 10、不 silent fallback codex）；--claude-only 為舊別名
 
+# 文章討論
+python3 -m weekly.article_chat --week 2026-W53 --pmid 42129520 "主要限制是什麼？"   # 直接在 terminal 問一題
+python3 -m weekly.chat_worker --once                 # 處理完目前排隊的問題就結束
+python3 scripts/add_discussion_to_pages.py           # 預覽要補對話框的舊頁面（--apply 寫入）
+
 # 分類 heuristic regression（不打 LLM）
 python3 -m weekly.classify_article
 ```
@@ -292,6 +326,7 @@ python3 -m weekly.classify_article
 Sun 03:00   python3 -m weekly.run_weekly --no-discord --select-top 7
 Mon 08:00   python3 -m weekly.notify_latest                   # Discord 推播
 每 15 分鐘   python3 -m weekly.process_appraisal_requests
+常駐         python3 -m weekly.chat_worker                     # 文章討論，KeepAlive
 ```
 
 - 週報主程式**週日 03:00** 起跑（`~/Library/LaunchAgents/com.pokai.weekly-journal.plist`），自選 7 篇評讀；評讀常撞 1–2 次 5h 限（2026-W50 撞 2 次、約週日 18:30 跑完），到 Mon 08:00 推播前仍有緩衝。
@@ -327,7 +362,7 @@ osascript -e 'display notification "完成：[任務名稱]" with title "Journal
 - **launchd 跑完發現 claude path 全部失敗**：先看 `output/logs/weekly.err.log`，確認是否 `USER` / `LOGNAME` 缺失導致的 `Not logged in`。若是，檢查 `claude_env()` 是否還在補。
 - **要不要把 `--select-top` 降回 3**：成本估算每月 ~$25–30（8 篇 Opus + 130 篇 Haiku）；若想塞進 Pro $20 Agent SDK 額度，降到 3 篇是其中一個槓桿。或反過來提到 8 篇但接受月超額。
 - **參考文獻剝除已實作**：`_strip_references` 用 regex 砍 `^#{1,3} References?$` 之後到結尾。指引 / SR 跨期刊測過 OK；偶爾 PDF→md 把 References 轉成粗體無 heading 會漏砍 — 必要時再加 fallback regex。
-- **6/15 之後**：`claude -p` 從訂閱用量改成 Agent SDK 月額度（$20 Pro / $100 Max 5x）；需要一次性 claim。程式邏輯不變 —— dispatcher 看到限額錯誤就 fallback。
+- **`claude -p` 的額度**（2026-12-31 查證）：原訂 6/15 改用 Agent SDK 月額度的方案沒有上線，`claude -p` 仍從訂閱用量扣。另有一筆獨立的每月 API credits（Max $100、Ultra $200，Pro 沒有），要用 Console 的 API key 才能花，本專案沒有使用。來源：[Agent SDK 說明](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan)、[API credits 說明](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)。
 
 ## 開發習慣
 

@@ -1,6 +1,7 @@
 """Phase 1: Fetch article list from PubMed E-utilities API."""
 
 import os
+import re
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -99,6 +100,9 @@ GUIDELINE_PUB_TYPES = {
 }
 
 
+REVIEW_PUB_TYPES = {"Review", "Systematic Review"}
+
+
 def is_guideline_or_consensus(article: dict) -> bool:
     """Return whether an article is a guideline/consensus candidate."""
     pub_types = set(article.get("pub_types") or [])
@@ -106,6 +110,20 @@ def is_guideline_or_consensus(article: dict) -> bool:
         return True
     title = (article.get("title") or "").casefold()
     return any(marker in title for marker in GUIDELINE_TITLE_MARKERS)
+
+
+def is_review_or_guideline(article: dict) -> bool:
+    """Whether the weekly page offers this article for reading + discussion.
+
+    Reviews (narrative and systematic), guidelines and consensus documents.
+    Meta-analyses are left out unless PubMed files them as a guideline.
+    """
+    if set(article.get("pub_types") or []) & GUIDELINE_PUB_TYPES:
+        return True
+    title = (article.get("title") or "").casefold()
+    if article.get("pub_type") == "Meta-Analysis" or re.search(r"meta[- ]analy", title):
+        return False
+    return article.get("pub_type") in REVIEW_PUB_TYPES or is_guideline_or_consensus(article)
 
 
 def _classify_pub_type(pub_types: list[str]) -> str:
