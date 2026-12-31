@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>讀原文</title>
+<link rel="stylesheet" href="assets/chat.css">
+<style>
+  :root {
+    --bg: #fafafa; --card: #ffffff; --text: #1a1a1a; --muted: #6b6b6b;
+    --border: #e5e5e5; --accent: #0b5fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a; --card: #242424; --text: #e8e8e8; --muted: #999;
+      --border: #333; --accent: #6ea8ff;
+    }
+  }
+  [hidden] { display: none !important; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Microsoft JhengHei", sans-serif;
+    line-height: 1.65;
+    margin: 0;
+  }
+  body.jf-split { padding-right: 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { border-bottom: 1px solid var(--border); padding: 10px 16px; }
+  .links { display: flex; flex-wrap: wrap; font-size: 14px; gap: 4px 16px; }
+  .links span { color: var(--muted); }
+  h1 { font-size: 16px; line-height: 1.4; margin: 4px 0 0; }
+  #status { margin: 0 auto; max-width: 680px; padding: 24px 16px 96px; }
+  #retry {
+    background: none; border: 1px solid var(--accent); border-radius: 6px;
+    color: var(--accent); cursor: pointer; font: inherit; padding: 4px 14px;
+  }
+  #abstract-block h2 { font-size: 16px; margin: 24px 0 6px; }
+  #abstract { margin: 0; white-space: pre-wrap; }
+  #pdf { border: 0; display: none; }
+  @media (min-width: 900px) {
+    main {
+      display: flex; flex-direction: column; height: 100vh;
+      margin-right: var(--jf-chat-w);
+    }
+    #status { box-sizing: border-box; overflow-y: auto; width: 100%; }
+    body.has-pdf #pdf { display: block; flex: 1; width: 100%; }
+    body.jf-resizing #pdf { pointer-events: none; }
+    h1 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  }
+  @media (max-width: 899px) {
+    #open-pdf {
+      background: var(--accent); border-radius: 8px; color: var(--card);
+      font-size: 16px; font-weight: 600; margin-top: 8px; padding: 10px 18px;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="links">
+      <a id="back" href="index.html">← 回到週報</a>
+      <span id="journal"></span>
+      <a id="publisher" target="_blank" rel="noopener" hidden>期刊網頁</a>
+      <a id="open-pdf" target="_blank" rel="noopener" hidden>在新分頁開啟 PDF</a>
+    </div>
+    <h1 id="title"></h1>
+  </header>
+  <section id="status" aria-live="polite">
+    <p id="message">正在取得原文…</p>
+    <button id="retry" type="button" hidden>再試一次</button>
+    <div id="abstract-block" hidden>
+      <h2>摘要</h2>
+      <p id="abstract"></p>
+    </div>
+  </section>
+  <iframe id="pdf" title="原文 PDF"></iframe>
+</main>
+<div id="jf-discuss"></div>
+<script defer src="assets/chat.js"></script>
+<script defer src="assets/read.js"></script>
+</body>
+</html>

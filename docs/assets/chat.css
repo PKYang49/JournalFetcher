@@ -1,0 +1,184 @@
+/* Split view: page content on the left, article discussion on the right.
+   Colours come from the host page's variables, so dark mode follows it. */
+:root { --jf-chat-w: clamp(360px, 38vw, 640px); }
+
+.jf-chat {
+  background: var(--card, #fff);
+  color: var(--text, #1a1a1a);
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  line-height: 1.65;
+  position: fixed;
+  z-index: 50;
+}
+.jf-chat-head {
+  align-items: center;
+  border-bottom: 1px solid var(--border, #e5e5e5);
+  display: flex;
+  gap: 8px;
+  padding: 10px 16px;
+}
+.jf-chat-head h2 {
+  border: 0;
+  flex: 1;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+.jf-chat button { cursor: pointer; font: inherit; }
+.jf-chat-quiet {
+  background: none;
+  border: 1px solid var(--border, #e5e5e5);
+  border-radius: 6px;
+  color: var(--muted, #6b6b6b);
+  font-size: 13px !important;
+  padding: 3px 10px;
+}
+.jf-chat-quiet:hover { border-color: var(--accent, #0b5fff); color: var(--accent, #0b5fff); }
+.jf-chat-log {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+}
+.jf-chat-empty { color: var(--muted, #6b6b6b); font-size: 14px; }
+.jf-chat-user {
+  background: color-mix(in srgb, var(--accent, #0b5fff) 12%, transparent);
+  border-radius: 12px;
+  margin: 0 0 14px 15%;
+  overflow-wrap: anywhere;
+  padding: 8px 12px;
+  scroll-margin-top: 12px;
+  white-space: pre-wrap;
+}
+.jf-chat-answer { margin: 0 0 22px; overflow-wrap: anywhere; }
+.jf-chat-answer > :first-child { margin-top: 0; }
+.jf-chat-answer h1, .jf-chat-answer h2, .jf-chat-answer h3, .jf-chat-answer h4 {
+  border: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 18px 0 6px;
+  padding: 0;
+}
+.jf-chat-answer p { margin: 0 0 10px; }
+.jf-chat-answer ul, .jf-chat-answer ol { margin: 0 0 10px; padding-left: 22px; }
+.jf-chat-answer hr { border: 0; border-top: 1px solid var(--border, #e5e5e5); margin: 14px 0; }
+.jf-chat-answer table {
+  border-collapse: collapse;
+  display: block;
+  font-size: 13px;
+  margin: 0 0 12px;
+  overflow-x: auto;
+  width: auto;
+}
+.jf-chat-answer th, .jf-chat-answer td {
+  border: 1px solid var(--border, #e5e5e5);
+  min-width: 72px;
+  padding: 5px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+.jf-chat-note { color: var(--muted, #6b6b6b); font-size: 12px; margin: 0; }
+.jf-chat-wait { color: var(--muted, #6b6b6b); font-size: 14px; margin: 0 0 16px; }
+.jf-chat-wait::before {
+  animation: jf-pulse 1.2s ease-in-out infinite;
+  background: var(--accent, #0b5fff);
+  border-radius: 50%;
+  content: "";
+  display: inline-block;
+  height: 8px;
+  margin-right: 8px;
+  width: 8px;
+}
+@keyframes jf-pulse { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .jf-chat-wait::before { animation: none; } }
+.jf-chat-error { color: #b42318; font-size: 14px; margin: 0 0 12px; }
+.jf-chat-form {
+  border-top: 1px solid var(--border, #e5e5e5);
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+}
+.jf-chat-form textarea {
+  background: var(--bg, #fafafa);
+  border: 1px solid var(--border, #e5e5e5);
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: inherit;
+  flex: 1;
+  field-sizing: content;
+  font: inherit;
+  font-size: 16px; /* below 16px iOS zooms the page on focus */
+  max-height: 40vh;
+  min-height: 44px;
+  padding: 8px 10px;
+  resize: none;
+}
+.jf-chat-form button, .jf-chat-fab {
+  background: var(--accent, #0b5fff);
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+}
+.jf-chat-form button { align-self: flex-end; height: 44px; padding: 0 16px; }
+.jf-chat-form button:disabled { cursor: default; opacity: 0.45; }
+.jf-chat :focus-visible, .jf-chat-fab:focus-visible {
+  outline: 2px solid var(--accent, #0b5fff);
+  outline-offset: 1px;
+}
+
+@media (min-width: 900px) {
+  body.jf-split { padding-right: calc(var(--jf-chat-w) + 16px); }
+  .jf-chat {
+    border-left: 1px solid var(--border, #e5e5e5);
+    inset: 0 0 0 auto;
+    width: var(--jf-chat-w);
+  }
+  .jf-chat-fab, .jf-chat-close { display: none; }
+  .jf-chat-resize {
+    cursor: col-resize;
+    inset: 0 auto 0 -5px;
+    position: absolute;
+    touch-action: none;
+    width: 10px;
+  }
+  .jf-chat-resize:hover, .jf-chat-resize:focus-visible {
+    background: color-mix(in srgb, var(--accent, #0b5fff) 35%, transparent);
+  }
+  /* Wide appraisal tables are sized from the viewport; size them from the
+     left pane instead, or they run underneath the panel. */
+  body.jf-split .table-wrap.wide {
+    --jf-left: calc(100vw - var(--jf-chat-w));
+    margin-left: calc(50% - min(520px, var(--jf-left) / 2 - 16px));
+    width: min(1040px, calc(var(--jf-left) - 32px));
+  }
+}
+
+/* Too narrow for two columns: the panel covers the page on demand. */
+@media (max-width: 899px) {
+  .jf-chat { inset: 0; visibility: hidden; }
+  body.jf-chat-open { overflow: hidden; }
+  body.jf-chat-open .jf-chat { visibility: visible; }
+  .jf-chat-resize { display: none; }
+  .jf-chat-fab {
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    font: inherit;
+    font-weight: 600;
+    padding: 10px 18px;
+    position: fixed;
+    right: 16px;
+    z-index: 40;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .jf-chat-error { color: #ff9b9b; }
+  .jf-chat-form button, .jf-chat-fab { color: #10131a; }
+}
+@media print {
+  .jf-chat, .jf-chat-fab { display: none; }
+  body.jf-split { padding-right: 16px; }
+}
