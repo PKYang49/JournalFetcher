@@ -23,18 +23,20 @@ request timestamp，本機據此辨識它是新 retry，不會被舊的 failed s
 
 ## 文章討論
 
-評讀頁與 `read.html` 的對話框也走 `/api`。本機 `weekly.chat_worker` 每幾秒用同步 token 呼叫 `action=chat_poll` 領工作，再回報結果。
+評讀頁與 `read.html` 的對話框也走 `/api`。當該篇文章的 context JSON 已快取於私有 R2（`context/<id>.json`）且 Worker 設定了 `GEMINI_API_KEY` secret 時，瀏覽器透過 `action=chat_stream` 由 Cloudflare Worker 直接呼叫 Gemini API 並以 SSE 即時串流回傳（Mac 休眠也可使用）；尚未快取、還沒有全文，或 Gemini 失敗時（例如撞到每月花費上限），問題自動轉到 D1 佇列，由本機 `weekly.chat_worker` 補抓全文、上傳 context 並用 claude 回答。
 
 | 用途 | 呼叫 | 誰可以用 |
 |---|---|---|
 | 讀對話 | `GET ?view=chat` | 登入的瀏覽器 |
+| 串流提問／重試 | `chat_stream`（SSE 或退回 `queued`） | 登入的瀏覽器（限同源） |
 | 送出、重試、清除 | `chat_send`、`chat_retry`、`chat_clear` | 登入的瀏覽器（限同源） |
 | 要求原文、查狀態、讀 PDF | `fulltext_request`、`GET ?view=fulltext_status`、`GET ?view=fulltext` | 登入的瀏覽器 |
 | 領工作、回報 | `chat_poll`、`chat_update`、`chat_reply`、`fulltext_update` | 同步 token |
-| 上傳 PDF | `PUT ?view=fulltext` | 同步 token（Bearer） |
+| 上傳 PDF／文章 context、列 context 鍵 | `PUT ?view=fulltext`、`PUT ?view=context`、`GET ?view=context_keys` | 同步 token（Bearer） |
 
-- D1：`chat_messages`（問題與回答）、`chat_worker`（本機最後上線時間，超過 3 分鐘頁面顯示離線）、`article_files`（原文狀態）。
-- R2：私有 bucket `journal-fetcher-fulltext`（binding `FILES`）存原文 PDF。**不要開公開存取**，PDF 有版權。
+- D1：`chat_messages`（問題與回答）、`chat_worker`（本機最後上線時間）、`article_files`（原文狀態）。
+- R2：私有 bucket `journal-fetcher-fulltext`（binding `FILES`）存原文 PDF 與 `context/<id>.json`。**不要開公開存取**，PDF 與全文有版權；`context/*.json` 僅供 Worker 內部讀取，不提供瀏覽器下載。
+- Worker Secret：`npx wrangler secret put GEMINI_API_KEY`；模型與思考深度由 `wrangler.toml` 的 `GEMINI_CHAT_MODEL`、`GEMINI_CHAT_THINKING` 控制。
 
 啟用順序（bucket 不存在時 binding 會讓每次 deploy 失敗，所以先建 bucket）：
 

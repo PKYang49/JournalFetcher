@@ -1,5 +1,13 @@
 import { createRemoteJWKSet, jwtVerify } from "jose";
 
+import {
+  DEFAULT_GEMINI_MODEL,
+  DEFAULT_GEMINI_THINKING,
+  GeminiApiError,
+  streamGeminiAnswer,
+} from "./gemini.js";
+import { renderMarkdown } from "./markdown.js";
+
 const WEEK_RE = /^20\d{2}-W\d{2}$/;
 const PMID_RE = /^\d{6,12}$/;
 const DOI_RE = /^10\.\S+\/\S+/;
@@ -13,6 +21,11 @@ const CHAT_ANSWER_MAX = 60000;
 const CHAT_HTML_MAX = 200000;
 const FILE_UPDATE_STATUSES = new Set(["processing", "unavailable"]);
 const ABSTRACT_MAX = 20000;
+const CONTEXT_MAX_BYTES = 6 * 1024 * 1024;
+// While Gemini answers, the question is kept away from the Mac worker. Renewed
+// during the stream, so a stream that dies frees the question within a minute.
+const DIRECT_STREAM_LEASE_SECONDS = 60;
+const DIRECT_STREAM_RENEW_MS = 20 * 1000;
 const CHAT_HEARTBEAT_WRITE_MS = 60 * 1000;
 const CHAT_ONLINE_WINDOW_MS = 3 * 60 * 1000;
 
@@ -372,17 +385,56 @@ function workerOnline(result) {
   return Date.now() - lastSeen < CHAT_ONLINE_WINDOW_MS;
 }
 
+async function isWorkerOnline(env) {
+  return workerOnline(
+    await env.DB.prepare("SELECT last_seen FROM chat_worker WHERE id = 1").all(),
+  );
+}
+
+async function hasStoredContext(env, identifier, fileRow) {
+  if (env.FILES) {
+    const key = contextKey(identifier);
+    const meta = typeof env.FILES.head === "function"
+      ? await env.FILES.head(key)
+      : await env.FILES.get(key);
+    if (meta) {
+      return true;
+    }
+  }
+  return Boolean(fileRow?.status === "unavailable" && fileRow?.abstract);
+}
+
 async function chatThread(env, identifier) {
-  const [messages, worker] = await env.DB.batch([
+  const [messages, worker, files] = await env.DB.batch([
     env.DB.prepare(
-      `SELECT id, ts, role, content, html, status, note, reply_to
+      `SELECT id, ts, role, content, html, status, note, reply_to, retry_after
        FROM chat_messages
        WHERE identifier = ?1
        ORDER BY id`,
     ).bind(identifier),
     env.DB.prepare("SELECT last_seen FROM chat_worker WHERE id = 1"),
+    env.DB.prepare(
+      "SELECT status, abstract FROM article_files WHERE identifier = ?1",
+    ).bind(identifier),
   ]);
-  return { rows: messages.results || [], worker_online: workerOnline(worker) };
+  const hasContext = await hasStoredContext(env, identifier, files.results?.[0] || null);
+  const online = workerOnline(worker);
+  const direct = Boolean(env.GEMINI_API_KEY && hasContext);
+  const messageRows = messages.results || [];
+  const open = messageRows.find(
+    (row) => row.role === "user" && !["done", "failed"].includes(row.status),
+  );
+  const due = Boolean(open && open.retry_after <= Date.now() / 1000);
+  return {
+    rows: messageRows.map(({ retry_after: _lease, ...row }) => row),
+    worker_online: online,
+    has_context: hasContext,
+    direct_chat: direct,
+    // Gemini is still answering, possibly for a page that was closed since.
+    direct_active: Boolean(open && open.status === "processing" && !due),
+    // Waiting for a Mac that is away, while Gemini could be asked instead.
+    stalled: due && !online && direct,
+  };
 }
 
 async function insertChatQuestion(env, row) {
@@ -431,6 +483,308 @@ async function clearChatThread(env, identifier) {
 
 function fileKey(identifier) {
   return `${encodeURIComponent(identifier)}.pdf`;
+}
+
+function contextKey(identifier) {
+  return `context/${encodeURIComponent(identifier)}.json`;
+}
+
+function decodeContextKey(key) {
+  if (!String(key || "").startsWith("context/") || !String(key).endsWith(".json")) {
+    return null;
+  }
+  try {
+    return decodeURIComponent(key.slice("context/".length, -".json".length));
+  } catch {
+    return null;
+  }
+}
+
+async function storeContext(request, env, identifier) {
+  const contentType = (request.headers.get("Content-Type") || "").toLowerCase();
+  if (!contentType.startsWith("application/json")) {
+    throw new HttpError("expected application/json", 415);
+  }
+  const bodyText = await request.text();
+  if (new TextEncoder().encode(bodyText).byteLength > CONTEXT_MAX_BYTES) {
+    throw new HttpError("context payload too large", 413);
+  }
+  let parsed;
+  try {
+    parsed = JSON.parse(bodyText);
+  } catch {
+    throw new HttpError("bad json");
+  }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new HttpError("invalid context payload");
+  }
+  const updatedAt = text(parsed.updated_at || new Date().toISOString(), 64);
+  await env.FILES.put(contextKey(identifier), bodyText, {
+    httpMetadata: { contentType: "application/json; charset=utf-8" },
+    customMetadata: { identifier, updated_at: updatedAt },
+  });
+}
+
+async function listContextKeys(env) {
+  if (!env.FILES || typeof env.FILES.list !== "function") {
+    return [];
+  }
+  const keys = [];
+  let cursor;
+  while (true) {
+    const page = await env.FILES.list({
+      prefix: "context/",
+      cursor,
+      include: ["customMetadata"],
+    });
+    for (const object of page.objects || []) {
+      const identifier = decodeContextKey(object.key);
+      if (!identifier) continue;
+      keys.push({
+        identifier,
+        updated_at: object.customMetadata?.updated_at || "",
+        size: Number(object.size || 0),
+      });
+    }
+    if (!page.truncated || !page.cursor) {
+      break;
+    }
+    cursor = page.cursor;
+  }
+  return keys;
+}
+
+async function loadArticleContext(env, identifier, fallbackRow = {}) {
+  if (env.FILES) {
+    const object = await env.FILES.get(contextKey(identifier));
+    if (object) {
+      const raw = typeof object.text === "function"
+        ? await object.text()
+        : await new Response(object.body).text();
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === "object") {
+        return {
+          basis: parsed.basis || (parsed.fulltext ? "依據：全文" : "依據：僅摘要（全文無法取得）"),
+          ...parsed,
+        };
+      }
+    }
+  }
+  const fileRow = await env.DB.prepare(
+    `SELECT week, pmid, doi, journal, title, status, abstract
+     FROM article_files
+     WHERE identifier = ?1`,
+  ).bind(identifier).first();
+  if (fileRow?.status === "unavailable" && fileRow.abstract) {
+    return {
+      identifier,
+      week: fileRow.week || fallbackRow.week || "",
+      article: {
+        title: fileRow.title || fallbackRow.title || "",
+        journal: fileRow.journal || fallbackRow.journal || "",
+        pmid: fileRow.pmid || fallbackRow.pmid || "",
+        doi: fileRow.doi || fallbackRow.doi || "",
+        abstract: fileRow.abstract,
+      },
+      fulltext: "",
+      fulltext_tried_at: "file request",
+      appraisal: "",
+      supplements: [],
+      basis: "依據：僅摘要（全文無法取得）",
+    };
+  }
+  return null;
+}
+
+async function loadChatHistory(env, identifier, beforeId) {
+  const result = await env.DB.prepare(
+    `SELECT role, content
+     FROM chat_messages
+     WHERE identifier = ?1 AND id < ?2 AND status = 'done'
+     ORDER BY id`,
+  ).bind(identifier, beforeId).all();
+  return result.results || [];
+}
+
+function directStreamLease() {
+  return Math.floor(Date.now() / 1000) + DIRECT_STREAM_LEASE_SECONDS;
+}
+
+async function renewDirectStreamLease(env, id) {
+  await env.DB.prepare(
+    `UPDATE chat_messages SET retry_after = ?1
+     WHERE id = ?2 AND status = 'processing'`,
+  ).bind(directStreamLease(), id).run();
+}
+
+async function openDirectStreamQuestion(env, row, retryId, macOnline) {
+  await reserveWrite(env);
+  const leaseUntil = directStreamLease();
+  if (retryId) {
+    const updated = await env.DB.prepare(
+      `UPDATE chat_messages
+       SET status = 'processing', note = '正在連線 Gemini…', attempts = 1, retry_after = ?1
+       WHERE id = ?2 AND role = 'user'
+         AND (status = 'failed'
+              OR (?3 = 0 AND status IN ${CHAT_OPEN_STATUSES} AND retry_after <= ?4))
+         AND NOT EXISTS (
+           SELECT 1 FROM chat_messages AS other
+           WHERE other.identifier = chat_messages.identifier
+             AND other.id <> chat_messages.id
+             AND other.status IN ${CHAT_OPEN_STATUSES}
+         )`,
+    ).bind(leaseUntil, retryId, macOnline ? 1 : 0, Math.floor(Date.now() / 1000)).run();
+    if (Number(updated.meta?.changes || 0) < 1) {
+      throw new HttpError("question cannot be retried", 409);
+    }
+    const history = await loadChatHistory(env, row.identifier, retryId);
+    return { id: retryId, content: row.content, history };
+  }
+
+  const inserted = await env.DB.prepare(
+    `INSERT INTO chat_messages
+       (ts, week, identifier, pmid, doi, journal, title, role, content, status,
+        note, attempts, retry_after)
+     SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7, 'user', ?8, 'processing',
+            '正在連線 Gemini…', 1, ?9
+     WHERE NOT EXISTS (
+       SELECT 1 FROM chat_messages
+       WHERE identifier = ?3 AND status IN ${CHAT_OPEN_STATUSES}
+     )
+     RETURNING id`,
+  ).bind(
+    new Date().toISOString(), row.week, row.identifier, row.pmid, row.doi,
+    row.journal, row.title, row.content, leaseUntil,
+  ).first();
+  if (!inserted?.id) {
+    throw new HttpError("previous question still open", 409);
+  }
+  const history = await loadChatHistory(env, row.identifier, inserted.id);
+  return { id: Number(inserted.id), content: row.content, history };
+}
+
+async function handleChatStream(request, env, ctx, payload) {
+  requireSameOrigin(request);
+  const retryId = payload.retry_id ? chatMessageId({ id: payload.retry_id }) : 0;
+  let row;
+  if (retryId) {
+    const existing = await env.DB.prepare(
+      `SELECT id, week, identifier, pmid, doi, journal, title, content, status
+       FROM chat_messages
+       WHERE id = ?1 AND role = 'user'`,
+    ).bind(retryId).first();
+    if (!existing || existing.status === "done") {
+      throw new HttpError("question cannot be retried", 409);
+    }
+    row = existing;
+  } else {
+    row = validateChatQuestion(payload);
+  }
+
+  const apiKey = String(env.GEMINI_API_KEY || "").trim();
+  const context = apiKey ? await loadArticleContext(env, row.identifier, row) : null;
+  const macOnline = await isWorkerOnline(env);
+  // Only the Mac can download a PDF, so it gets one try at a missing full text
+  // before Gemini answers from the abstract and the appraisal.
+  const macShouldFetch = Boolean(
+    context && !context.fulltext && !context.fulltext_tried_at && macOnline,
+  );
+  if (!apiKey || !context || macShouldFetch) {
+    if (retryId) {
+      await retryChatQuestion(env, retryId);
+      return jsonResponse({ ok: true, mode: "queued", id: retryId });
+    }
+    await insertChatQuestion(env, row);
+    return jsonResponse({ ok: true, mode: "queued" });
+  }
+
+  const opened = await openDirectStreamQuestion(env, row, retryId, macOnline);
+  const model = text(env.GEMINI_CHAT_MODEL || DEFAULT_GEMINI_MODEL, 80);
+  const thinkingLevel = text(env.GEMINI_CHAT_THINKING ?? DEFAULT_GEMINI_THINKING, 20);
+  const basis = text(context.basis || "依據：全文", 120);
+
+  const { readable, writable } = new TransformStream();
+  const writer = writable.getWriter();
+  const encoder = new TextEncoder();
+  let clientClosed = false;
+
+  // Never wait for the reader: after the page is closed a write stays pending
+  // forever, and the answer would be lost with it.
+  const sendEvent = (event, data) => {
+    if (clientClosed) return;
+    writer.write(encoder.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`))
+      .catch(() => { clientClosed = true; });
+  };
+
+  const pump = (async () => {
+    const renewal = setInterval(() => {
+      renewDirectStreamLease(env, opened.id).catch((error) => {
+        console.warn(`lease renewal failed: ${error?.message}`);
+      });
+    }, DIRECT_STREAM_RENEW_MS);
+    try {
+      sendEvent("start", { id: opened.id, basis, model });
+      const result = await streamGeminiAnswer({
+        apiKey,
+        model,
+        thinkingLevel,
+        context,
+        history: opened.history,
+        questionContent: opened.content,
+        fetchImpl: env._geminiFetch || fetch,
+        linkFetchImpl: env._linkFetch || fetch,
+        idleTimeoutMs: env._idleTimeoutMs,
+        onStatus: async (note) => sendEvent("status", { note }),
+        onDelta: async (delta) => sendEvent("delta", { text: delta }),
+      });
+      const content = result.content.slice(0, CHAT_ANSWER_MAX);
+      const html = renderMarkdown(content).slice(0, CHAT_HTML_MAX);
+      const note = `${basis} · ${result.model}${result.incomplete ? " · 未完成" : ""}`;
+      try {
+        await insertChatReply(env, { id: opened.id, content, html, note });
+      } catch (error) {
+        if (!(error instanceof HttpError && error.status === 404)) {
+          throw error;
+        }
+      }
+      sendEvent("done", { id: opened.id, content, html, note });
+    } catch (error) {
+      // No answer from Gemini: hand the question to claude on the Mac.
+      const reason = error instanceof GeminiApiError
+        ? error.message
+        : `Gemini 回答時發生錯誤（${error?.message || "internal error"}）`;
+      const note = text(`${reason}，改由本機 Claude 回答。`, 500);
+      console.error(`question ${opened.id} handed to the Mac: ${reason}`);
+      try {
+        await updateChatQuestion(env, {
+          id: opened.id, status: "pending", note, attempts: 0, retryAfter: 0,
+        });
+        sendEvent("handoff", { id: opened.id, note });
+      } catch (updateError) {
+        // 404: the thread was cleared while streaming.
+        if (!(updateError instanceof HttpError && updateError.status === 404)) {
+          console.error(`handoff of question ${opened.id} failed: ${updateError?.message}`);
+        }
+        sendEvent("error", { id: opened.id, error: reason });
+      }
+    } finally {
+      clearInterval(renewal);
+      writer.close().catch(() => {});
+    }
+  })();
+
+  if (ctx && typeof ctx.waitUntil === "function") {
+    ctx.waitUntil(pump);
+  }
+
+  return new Response(readable, {
+    status: 200,
+    headers: {
+      "Content-Type": "text/event-stream; charset=utf-8",
+      "Cache-Control": "no-store",
+      "X-Accel-Buffering": "no",
+    },
+  });
 }
 
 async function fileStatus(env, identifier) {
@@ -639,8 +993,11 @@ const LOCAL_WORKER_ACTIONS = {
   fulltext_update: (env, payload) => updateFile(env, validateFileUpdate(payload)),
 };
 
-async function handlePost(request, env) {
+async function handlePost(request, env, ctx) {
   const payload = await parsePayload(request);
+  if (payload.action === "chat_stream") {
+    return handleChatStream(request, env, ctx, payload);
+  }
   if (Object.hasOwn(PANEL_ACTIONS, payload.action)) {
     requireSameOrigin(request);
     await PANEL_ACTIONS[payload.action](env, payload);
@@ -691,21 +1048,21 @@ function withHeaders(response, headers) {
   return new Response(response.body, { status: response.status, headers: merged });
 }
 
-async function handle(request, env) {
+async function handle(request, env, ctx) {
   const url = new URL(request.url);
   if (url.pathname !== "/api" && !url.pathname.startsWith("/api/")) {
     throw new HttpError("not found", 404);
   }
   await requireAccess(request, env);
-  return route(request, env, url);
+  return route(request, env, url, ctx);
 }
 
-async function route(request, env, url) {
+async function route(request, env, url, ctx) {
   if (request.method === "OPTIONS") {
     return new Response(null, { status: 204 });
   }
   if (request.method === "POST") {
-    return handlePost(request, env);
+    return handlePost(request, env, ctx);
   }
   if (request.method === "PUT" && url.searchParams.get("view") === "fulltext") {
     const token = (request.headers.get("Authorization") || "").replace(/^Bearer /, "");
@@ -714,7 +1071,19 @@ async function route(request, env, url) {
     await storeFile(request, env, identifier);
     return jsonResponse({ ok: true });
   }
+  if (request.method === "PUT" && url.searchParams.get("view") === "context") {
+    const token = (request.headers.get("Authorization") || "").replace(/^Bearer /, "");
+    await requireSecret(token, env.SYNC_TOKEN, "sync token");
+    const { identifier } = articleIdentifier(Object.fromEntries(url.searchParams));
+    await storeContext(request, env, identifier);
+    return jsonResponse({ ok: true });
+  }
   if (request.method === "GET") {
+    if (url.searchParams.get("view") === "context_keys") {
+      const token = (request.headers.get("Authorization") || "").replace(/^Bearer /, "");
+      await requireSecret(token, env.SYNC_TOKEN, "sync token");
+      return jsonResponse({ ok: true, keys: await listContextKeys(env) });
+    }
     if (url.searchParams.get("view") === "appraisal_statuses") {
       const week = text(url.searchParams.get("week"), 12);
       return jsonResponse({ ok: true, rows: await appraisalStatuses(env, week) });
@@ -744,10 +1113,10 @@ async function route(request, env, url) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     let response;
     try {
-      response = await handle(request, env);
+      response = await handle(request, env, ctx);
     } catch (error) {
       const status = error instanceof HttpError ? error.status : 500;
       const message = error instanceof HttpError ? error.message : "internal error";

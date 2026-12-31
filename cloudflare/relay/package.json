@@ -3,10 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node --test --test-timeout=10000 --test-force-exit test/*.test.js"
   },
   "dependencies": {
-    "jose": "^6.1.0"
+    "jose": "^6.1.0",
+    "markdown-it": "^15.3.0"
   },
   "devDependencies": {
     "wrangler": "^4.27.0"

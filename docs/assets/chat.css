@@ -63,6 +63,21 @@
 }
 .jf-chat-answer p { margin: 0 0 10px; }
 .jf-chat-answer ul, .jf-chat-answer ol { margin: 0 0 10px; padding-left: 22px; }
+.jf-chat-answer pre {
+  background: var(--bg, #fafafa);
+  border: 1px solid var(--border, #e5e5e5);
+  border-radius: 6px;
+  font-size: 13px;
+  margin: 0 0 12px;
+  overflow-x: auto;
+  padding: 10px 12px;
+}
+.jf-chat-answer blockquote {
+  border-left: 3px solid var(--border, #e5e5e5);
+  color: var(--muted, #6b6b6b);
+  margin: 0 0 10px;
+  padding: 2px 0 2px 12px;
+}
 .jf-chat-answer hr { border: 0; border-top: 1px solid var(--border, #e5e5e5); margin: 14px 0; }
 .jf-chat-answer table {
   border-collapse: collapse;
@@ -80,6 +95,17 @@
   vertical-align: top;
 }
 .jf-chat-note { color: var(--muted, #6b6b6b); font-size: 12px; margin: 0; }
+.jf-chat-streaming > :last-child::after {
+  animation: jf-pulse 0.9s ease-in-out infinite;
+  background: var(--accent, #0b5fff);
+  border-radius: 1px;
+  content: "";
+  display: inline-block;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -0.15em;
+  width: 2px;
+}
 .jf-chat-wait { color: var(--muted, #6b6b6b); font-size: 14px; margin: 0 0 16px; }
 .jf-chat-wait::before {
   animation: jf-pulse 1.2s ease-in-out infinite;

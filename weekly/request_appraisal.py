@@ -305,6 +305,13 @@ def run(
         week, article, appraisal_url,
         identifier=identifier, no_push=no_push, no_discord=no_discord,
     )
+    if not no_push:
+        try:
+            from weekly import chat_context
+
+            chat_context.upload_context_for_article(week, article)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] chat context upload skipped: {exc}", file=sys.stderr)
 
     full_url = appraisal_url
     if not full_url.startswith(("http://", "https://")):

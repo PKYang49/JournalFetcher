@@ -8,6 +8,14 @@ preview_urls = false
 MAX_DAILY_WRITES = "300"
 TEAM_DOMAIN = "dark-union-5684.cloudflareaccess.com"
 POLICY_AUD = "6367febf3afb41c02107bee5dc5ec9be62db4ef32aaee6d19bdf3bf0930b3af1"
+GEMINI_CHAT_MODEL = "gemini-helium"
+GEMINI_CHAT_THINKING = "medium"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
 
 [assets]
 directory = "../../docs"

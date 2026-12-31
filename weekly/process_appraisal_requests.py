@@ -689,6 +689,13 @@ def _process_one(
         week, article, appraisal_url,
         identifier=identifier, no_push=no_push, no_discord=no_discord,
     )
+    if not no_push:
+        try:
+            from weekly import chat_context
+
+            chat_context.upload_context_for_article(week, article)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[appraisal-request] context upload skipped ({identifier}): {exc}")
 
     _append_state(
         {

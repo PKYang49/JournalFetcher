@@ -502,6 +502,21 @@ def main() -> int:
             print(f"[error] git push failed: {e}")
             traceback.print_exc()
 
+        if selected_articles:
+            try:
+                from weekly import chat_context
+
+                synced = sum(
+                    1
+                    for item in selected_articles
+                    if item.get("appraisal_path")
+                    and chat_context.upload_context_for_article(label, item)
+                )
+                if synced:
+                    print(f"[ok] uploaded {synced} chat context(s) to R2")
+            except Exception as e:  # noqa: BLE001
+                print(f"[warn] chat context sync failed: {e}")
+
     if not args.no_discord:
         try:
             from weekly import publish

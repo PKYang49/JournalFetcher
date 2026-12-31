@@ -9,7 +9,7 @@ from unittest.mock import patch
 
 from modules.claude_exec import ClaudeAuthError, ClaudeLimitError
 from modules.pubmed import is_review_or_guideline
-from weekly import article_chat, chat_worker, render
+from weekly import article_chat, chat_context, chat_worker, render
 
 REVIEW = {"pmid": "43071397", "doi": "10.1001/jama.2026.21415", "title": "HCM: A Review.",
           "journal_key": "JAMA", "pub_type": "Review", "pub_types": ["Review"], "authors": []}
@@ -94,6 +94,7 @@ class FakeRelay:
         self.reports: list[tuple] = []
         self.replies: list[tuple] = []
         self.files: list[tuple] = []
+        self.contexts: list[dict] = []
         self.work: list[tuple[list, list]] = []
 
     def poll(self):
@@ -110,6 +111,9 @@ class FakeRelay:
 
     def upload_pdf(self, request, pdf) -> None:
         self.files.append(("uploaded", pdf.name))
+
+    def upload_context(self, request, payload) -> None:
+        self.contexts.append(payload)
 
 
 def question(**overrides) -> dict:
@@ -129,7 +133,7 @@ class WorkerTests(unittest.TestCase):
         return relay
 
     def test_answer_is_posted_with_its_basis(self) -> None:
-        self.assertEqual(self.run_question("ANSWER").replies, [("ANSWER", "依據：全文")])
+        self.assertEqual(self.run_question("ANSWER").replies, [("ANSWER", "依據：全文 · Claude")])
 
     def test_usage_limit_and_login_wait_without_using_up_attempts(self) -> None:
         for error in (ClaudeLimitError("limit"), ClaudeAuthError("Not logged in")):
@@ -153,9 +157,40 @@ class WorkerTests(unittest.TestCase):
             for found, expected in ((pdf, ("uploaded", "a.pdf")), (None, ("unavailable", "ABS"))):
                 relay = FakeRelay()
                 with (patch.object(article_chat, "forget_failed_download"),
-                      patch.object(article_chat, "obtain_pdf", return_value=({"abstract": "ABS"}, found))):
+                      patch.object(article_chat, "obtain_pdf", return_value=({"abstract": "ABS", "pmid": "123456"}, found)),
+                      patch.object(article_chat, "_fulltext_markdown", return_value=pdf),
+                      patch.object(article_chat, "_find_appraisal", return_value=""),
+                      patch.object(article_chat, "_supplement_files", return_value=())):
                     chat_worker.process_file_request(relay, request)
                 self.assertEqual(relay.files[-1], expected)
+                self.assertEqual(len(relay.contexts), 1)
+                # Marked only when the download failed, so the Mac is not asked again.
+                self.assertEqual("fulltext_tried_at" in relay.contexts[0], found is None)
+
+    def test_question_without_full_text_marks_the_context(self) -> None:
+        self.assertNotIn("fulltext_tried_at", self.run_question("A").contexts[0])
+        missing = sources(fulltext="", fulltext_path=None)
+        self.assertIn("fulltext_tried_at", chat_worker._context_after_download(missing, "2026-W53"))
+        # The sync script never downloads, so its bundles must stay unmarked.
+        self.assertNotIn("fulltext_tried_at", chat_context.build_context_payload(missing))
+
+    def test_context_payload_includes_fulltext_appraisal_and_appendix_first(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            proto = Path(folder) / "protocol.txt"
+            proto.write_text("PROTOCOL", encoding="utf-8")
+            app = Path(folder) / "supplement_appendix.md"
+            app.write_text("APPENDIX", encoding="utf-8")
+            src = sources(
+                article={"pmid": "42129520", "doi": "10.1093/eurheartj/ehag330", "title": "T", "abstract": "ABS"},
+                appraisal="APP",
+                supplement_files=(proto, app),
+            )
+            payload = chat_context.build_context_payload(src, week="2026-W53")
+            self.assertEqual(payload["identifier"], "pmid:42129520")
+            self.assertEqual(payload["fulltext"], "FULLTEXT")
+            self.assertEqual(payload["appraisal"], "APP")
+            self.assertEqual([s["name"] for s in payload["supplements"]], ["supplement_appendix.md", "protocol.txt"])
+            self.assertEqual(payload["basis"], "依據：全文＋評讀報告＋supplement")
 
     def test_running_question_is_not_started_twice(self) -> None:
         relay, release, started = FakeRelay(), threading.Event(), []

@@ -15,6 +15,7 @@ is deferred to the reported reset time and answered then, never handed to codex.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 import time
@@ -28,7 +29,7 @@ import requests
 from dotenv import load_dotenv
 
 from modules import claude_exec
-from weekly import article_chat, claude_auth_alert
+from weekly import article_chat, chat_context, claude_auth_alert
 from weekly.process_appraisal_requests import (
     APPRAISAL_RESET_BUFFER_SECONDS,
     APPRAISAL_RETRY_WAIT_SECONDS,
@@ -111,6 +112,18 @@ class Relay:
             },
         )
 
+    def upload_context(self, request: dict, payload: dict) -> None:
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self._request(
+            "context upload", "PUT", timeout=120, data=body,
+            params={"view": "context", "pmid": request["pmid"], "doi": request["doi"]},
+            headers={
+                **access_headers(),
+                "Authorization": f"Bearer {self._token}",
+                "Content-Type": "application/json; charset=utf-8",
+            },
+        )
+
     def report(
         self, question: dict, status: str, note: str, *, attempts: int, retry_after: int = 0
     ) -> None:
@@ -157,6 +170,18 @@ def _handle_auth(relay: Relay, question: dict, exc: claude_exec.ClaudeAuthError)
     claude_auth_alert.report_auth_expired("文章討論", str(exc), 1)
 
 
+def _context_after_download(sources: article_chat.ArticleSources, week: str) -> dict:
+    """Context bundle, marked when this Mac could not get the full text either.
+
+    Without the mark the Cloudflare Worker keeps sending questions about the
+    article here for another download attempt.
+    """
+    payload = chat_context.build_context_payload(sources, week=week)
+    if not payload["fulltext"]:
+        payload["fulltext_tried_at"] = payload["updated_at"]
+    return payload
+
+
 def process_question(relay: Relay, question: dict) -> None:
     """Answer one question, or record why it is waiting / failed."""
     label = f"#{question['id']} {question['identifier']}"
@@ -175,6 +200,11 @@ def process_question(relay: Relay, question: dict) -> None:
                 question, "processing", note, attempts=attempts
             ),
         )
+        try:
+            payload = _context_after_download(sources, str(question.get("week") or ""))
+            relay.upload_context(question, payload)
+        except Exception as exc:  # noqa: BLE001 - best-effort cache for future SSE turns
+            _log(f"{label}: context upload skipped: {type(exc).__name__}")
         relay.report(question, "processing", "正在閱讀並回答…", attempts=attempts)
         answer = article_chat.answer_question(
             sources, question["history"], question["content"]
@@ -202,7 +232,7 @@ def process_question(relay: Relay, question: dict) -> None:
             )
         return
     claude_auth_alert.clear_auth_blocked()
-    relay.reply(question, answer, sources.basis)
+    relay.reply(question, answer, f"{sources.basis} · Claude")
     _log(f"{label}: answered in {time.monotonic() - started:.0f}s; {sources.basis}")
 
 
@@ -221,9 +251,37 @@ def process_file_request(relay: Relay, request: dict) -> None:
             request, "unavailable", "無法自動下載全文，先顯示摘要。",
             abstract=str(article.get("abstract") or ""),
         )
+        try:
+            sources = article_chat.ArticleSources(
+                article=article,
+                fulltext="",
+                fulltext_path=None,
+                appraisal=article_chat._find_appraisal(article),
+                supplement_files=article_chat._supplement_files(article),
+            )
+            payload = _context_after_download(sources, str(request.get("week") or ""))
+            relay.upload_context(request, payload)
+        except Exception as exc:  # noqa: BLE001
+            _log(f"{label}: abstract context upload skipped: {type(exc).__name__}")
         return
     relay.upload_pdf(request, pdf)
     _log(f"{label}: stored {pdf.stat().st_size / 1e6:.1f} MB")
+    try:
+        fulltext_path = article_chat._fulltext_markdown(pdf, article_chat._cache_dir(request))
+        sources = article_chat.ArticleSources(
+            article=article,
+            fulltext=fulltext_path.read_text(encoding="utf-8"),
+            fulltext_path=fulltext_path,
+            appraisal=article_chat._find_appraisal(article),
+            supplement_files=article_chat._supplement_files(article),
+        )
+        payload = chat_context.build_context_payload(
+            sources, week=str(request.get("week") or "")
+        )
+        relay.upload_context(request, payload)
+        _log(f"{label}: context synced ({len(sources.fulltext):,} chars)")
+    except Exception as exc:  # noqa: BLE001 - PDF is already stored; do not fail file request
+        _log(f"{label}: context upload skipped: {type(exc).__name__}")
 
 
 Handler = Callable[[Relay, dict], None]

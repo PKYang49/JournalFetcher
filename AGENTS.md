@@ -56,7 +56,7 @@ modules/claude_exec.py :: try_claude_or_fallback
 | 摘要 / 短評 / classify | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SUMMARY_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
 | 完整評讀 | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-6.3-astra` | `JOURNAL_FETCHER_CLAUDE_APPRAISAL_MODEL` / `JOURNAL_FETCHER_APPRAISAL_MODEL` |
 | 週報選文（curation） | `opus`（alias，現解析為 `claude-opus-5-5`） | `gpt-5.6-sol` | `JOURNAL_FETCHER_CLAUDE_SELECTION_MODEL` / `JOURNAL_FETCHER_CODEX_MODEL` |
-| 文章討論（對話框） | `opus`（alias） | 無（claude-only，撞限等視窗後自動補答） | `JOURNAL_FETCHER_CLAUDE_CHAT_MODEL` |
+| 文章討論（對話框） | Worker 直連 Gemini API（`gemini-helium`，SSE 串流） | 本機 `claude -p`（Gemini 失敗、或還沒有全文時） | Worker var `GEMINI_CHAT_MODEL` / `JOURNAL_FETCHER_CLAUDE_CHAT_MODEL` |
 
 **Claude 端用 family alias、不寫死版本（2026-12-22 起）**：三個角色的預設都是 `opus`，登入探測是 `haiku`。`claude -p --model opus` 由已安裝的 CLI 解析成它認得的最新 Opus（2026-12-22 實測 CLI 2.1.347：`opus` → `claude-opus-5-5`、`haiku` → `claude-haiku-5-5`），所以新 Opus 出來後只要 CLI 自動更新，全部角色就跟著升，不用改程式。要鎖定某一版（例如新版有問題想先擋住）：在 `.env` 設對應的 `JOURNAL_FETCHER_CLAUDE_*_MODEL=claude-opus-5-5`。實際跑到哪個模型看 CLI JSON 的 `modelUsage`。
 
@@ -231,25 +231,30 @@ appraisal.md → render.publish_appraisals → docs/<pmid>.html → git push →
 
 ### 文章討論（`weekly/chat_worker.py` + `weekly/article_chat.py`，2026-12-31）
 
-兩種頁面右側有對話框，跟 claude 討論那一篇文章：
+兩種頁面右側有對話框，跟 LLM 討論那一篇文章（主要 Gemini，備援本機 claude）：
 
 - **評讀頁**（`docs/appraisals/<週>/*.html`）：左評讀、右對話。
 - **閱讀頁**（`docs/read.html?week=…&pmid=…&doi=…`）：左原文 PDF、右對話。週報卡片的「讀原文＋討論」連過去；`modules/pubmed.py::is_review_or_guideline` 決定哪些文章有（review / systematic review / guideline / consensus；**排除 meta-analysis**，PubMed 標為 guideline 者除外）。
 
 ```
 瀏覽器（docs/assets/chat.js、read.js）
-  ↓ /api（Cloudflare Access）
-D1：chat_messages（問題與回答）、article_files（原文狀態）；R2：原文 PDF
-  ↑ 每 5 秒輪詢（有對話時 2 秒）
-weekly.chat_worker（launchd KeepAlive，本機）
-  ├ 問題 → article_chat → claude -p → 回傳 HTML
-  └ 原文 → dlbydoi 下載 → 上傳 R2
+  ↓ POST /api action=chat_stream（Cloudflare Access + 同源檢查）
+Cloudflare Worker（cloudflare/relay/src/index.js + gemini.js）
+  ├ R2 已有 context/<id>.json → 直打 Gemini API SSE 串流（Mac 休眠照聊）→ 寫回 D1
+  ├ Gemini 失敗（撞花費上限、逾時、被擋）→ 問題轉回 D1 佇列，由本機 claude 回答
+  └ R2 尚無 context → 退回 D1 佇列（mode: "queued"），由本機 weekly.chat_worker 處理並上傳 context
+D1：chat_messages（問題與回答）、article_files（原文狀態）；R2：原文 PDF 與 context/<id>.json
 ```
 
 - 對話以文章為單位（`pmid:…`，沒有 PMID 才用 `doi:…`），同一篇出現在不同週共用一串。一篇一次只處理一個問題。
-- 全文、評讀報告放 system prompt（後續追問吃 prompt cache）；全文超過 `JOURNAL_FETCHER_CHAT_INLINE_CHARS`（預設 400k 字元）改寫成檔案讓模型 Grep / Read；supplement 一律按需讀取；開 WebSearch / WebFetch。回答下方會標依據（全文／評讀報告／supplement／只有摘要）。
-- 實測（2026-12-31）：追問 7–26 秒；第一次問要多等 PDF 轉檔，評讀過的 ~40 秒，要先下載的 review ~50 秒，完整指引 ~2 分鐘。
-- **原文 PDF 有版權，repo 是 public**：PDF、全文、對話內容都不可寫進 `docs/`。PDF 只放私有 R2 bucket `journal-fetcher-fulltext`，經 `/api?view=fulltext` 讀取；本機快取在 `output/chat/`（gitignored）。
+- **Worker 直連 Gemini SSE 串流（2026-12-31 起）**：文章全文、評讀報告與 supplement 打包成 JSON 存在私有 R2（`context/<id>.json`，由 `weekly/chat_context.py` 在評讀完成、`read.html` 下載完 PDF、或 `scripts/sync_chat_contexts.py` 回補時上傳）。Worker 端用 `GEMINI_API_KEY` secret 直打 `gemini-helium`（`thinkingLevel: medium`，開 Google Search Grounding），system instruction 跨輪不變以自動吃 Gemini 4 Implicit Context Cache，SSE 逐字送回瀏覽器並於完成時寫回 D1。串流期間在 D1 設 60 秒 `retry_after` lease、每 20 秒續約，避免本機 `chat_worker` 重複領取；串流中斷後最多 60 秒就會放給本機。
+- **模型選擇（2026-12-31 實測 6 題，medium）**：第一個字 / 答完的中位數，Helium 9 / 14 秒、Neon 18 / 24 秒、`claude -p` 35 秒（不逐字）；一般文章每題約 $0.12（Helium）、$0.23（Neon），品質相當。**Helium 不要用 `low`**：會不查就說查過。換模型改 `wrangler.toml` 的 `GEMINI_CHAT_MODEL` 後重新部署。
+- **Gemini key 有每月花費上限**，撞到時每題都回 429 並自動轉給本機 claude（回答下方標 `· Claude`）。上限在 AI Studio 調整。要測模型先估成本，介面與錯誤處理用假串流測（`cloudflare/relay/test/chat.test.js`）。
+- **離開頁面**：Worker 不等讀者（`sendEvent` 不可 `await`，否則關掉分頁後整個回答會卡死丟失），但 Cloudflare 在斷線後只再給 30 秒，更久的由本機 claude 重答。
+- **半截回答**：`finishReason` 不是 `STOP` 或連線中斷時，保留已產生的文字並標「這則回答沒有完成」。
+- **回答的後處理**（`cloudflare/relay/src/answer.js`）：LaTeX 轉純文字；Google 轉址換成原始網址、去重複、拿掉失效的。
+- **本機退回路徑**：R2 沒有 context、context 沒有全文且還沒試過下載、或 Gemini 失敗時，由本機 `weekly.chat_worker` 抓全文、上傳 context 到 R2 並用 `claude -p` 回答，下一題起切換為 Worker SSE 串流。下載失敗會在 context 記 `fulltext_tried_at`，之後改由 Gemini 依摘要與評讀回答。Mac 離線時頁面有「改問 Gemini」。
+- **原文 PDF 與全文有版權，repo 是 public**：PDF、全文、context JSON、對話內容都不可寫進 `docs/`。只放私有 R2 bucket `journal-fetcher-fulltext`（PDF 經 `/api?view=fulltext` 讀取；`context/*.json` 僅 Worker 內部讀取，不對瀏覽器開放）；本機快取在 `output/chat/`（gitignored）。
 - 抓不到原文時左側顯示摘要與期刊連結，可按「再試一次」；對話改以摘要回答。失敗後 6 小時內對話不會重抓，按「再試一次」會。
 - 撞限 / 登入過期 → `deferred`，到時間自動補答，頁面會顯示原因；其他錯誤重試 3 次後標 `failed`，頁面有「重試」。
 - **`JOURNAL_FETCHER_DISCUSSION=1` 才會在新頁面放對話框與連結**（`weekly/render.py::discussion_enabled`）。舊頁面用 `python3 scripts/add_discussion_to_pages.py`（預設只預覽，`--apply` 寫入；可重複執行）。
@@ -314,6 +319,7 @@ python3 -m weekly.request_appraisal --doi <DOI> --backend codex                 
 # 文章討論
 python3 -m weekly.article_chat --week 2026-W53 --pmid 42129520 "主要限制是什麼？"   # 直接在 terminal 問一題
 python3 -m weekly.chat_worker --once                 # 處理完目前排隊的問題就結束
+python3 scripts/sync_chat_contexts.py --dry-run      # 預覽要同步到私有 R2 的文章 context（移除 --dry-run 上傳）
 python3 scripts/add_discussion_to_pages.py           # 預覽要補對話框的舊頁面（--apply 寫入）
 
 # 分類 heuristic regression（不打 LLM）
